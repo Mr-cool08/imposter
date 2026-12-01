@@ -526,6 +526,7 @@ def replay_javascript(cases, configurations=()):
 
 def test_javascript_table_play_draws_first_clue_giver_once_with_weighted_roles():
     scenarios = [
+        {"mode": "classic"},
         {"mode": "classic", "joker": True},
         *({"extraRole": role} for role in EXTRAS[1:]),
         *({"mode": mode} for mode in ("undercover", "reverse", "all", "none")),
@@ -568,7 +569,8 @@ def test_javascript_table_play_draws_first_clue_giver_once_with_weighted_roles()
 
         for (const settings of scenarios) {
           const { roles } = playRound(settings, 0);
-          const weights = players.map(({ id }) => roles[id] === "civil" ? 10 : 9);
+          const roleWeights = { civil: 10, imposter: 5, spy: 5 };
+          const weights = players.map(({ id }) => roleWeights[roles[id]] ?? 9);
           const total = weights.reduce((sum, weight) => sum + weight, 0);
           let start = 0;
           for (const [index, { id }] of players.entries()) {

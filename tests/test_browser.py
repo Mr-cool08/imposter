@@ -498,6 +498,20 @@ def admin_app_url():
         yield url
 
 
+@pytest.fixture
+def advance_admin_clock(monkeypatch):
+    from time import monotonic
+
+    elapsed = 0
+
+    def advance(seconds):
+        nonlocal elapsed
+        elapsed += seconds
+
+    monkeypatch.setattr("app.live_games.monotonic", lambda: monotonic() + elapsed)
+    return advance
+
+
 def open_admin_dashboard(context):
     admin = context.new_page()
     admin.goto("/admin")
@@ -612,6 +626,116 @@ def test_admin_dashboard_follows_local_rounds(admin_app_url, chromium):
         game.get_by_test_id("local-cancel-round").click()
         game.get_by_test_id("local-confirm-cancel").click()
         expect(games.get_by_text(names[0], exact=True)).to_have_count(0, timeout=12000)
+        assert admin.request.get("/admin/games").json() == {"games": []}
+
+
+def test_admin_keeps_closed_tab_round_until_expiry(admin_app_url, chromium, advance_admin_clock):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    with (
+        browser.new_context(base_url=admin_app_url, **mobile) as player_context,
+        browser.new_context(base_url=admin_app_url) as admin_context,
+    ):
+        game = player_context.new_page()
+        game.goto("/")
+        add_players(game, ["Alva", "Bo", "Cia"])
+        expect(game.get_by_test_id("local-live-games-notice")).to_contain_text("24 timmar")
+        with game.expect_response("**/api/live-games") as report:
+            game.get_by_test_id("local-start").click()
+        assert report.value.status == 204
+
+        admin = open_admin_dashboard(admin_context)
+        games = admin.locator("#admin-games")
+        original, = admin.request.get("/admin/games").json()["games"]
+        expect(games.get_by_text("Ansluten", exact=True)).to_be_visible()
+
+        with game.expect_event("close"):
+            game.close(run_before_unload=True)
+        advance_admin_clock(91)
+        expect(games.get_by_text("Frånkopplad", exact=True)).to_be_visible(timeout=12000)
+        expect(games.locator("[data-game-updated]")).to_have_attribute("datetime", original["updatedAt"])
+        expect(games.locator("[data-phase]")).to_have_text("Visar kort")
+        expect_admin_cards(games, original)
+        assert admin.request.get("/admin/games").json()["games"] == [{**original, "connected": False}]
+
+        advance_admin_clock(24 * 60 * 60 - 91)
+        expect(games.get_by_text("Inga pågående omgångar just nu.")).to_be_visible(timeout=12000)
+        assert admin.request.get("/admin/games").json() == {"games": []}
+
+
+def test_admin_updates_same_round_after_reconnect_and_reload(admin_app_url, chromium, advance_admin_clock):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    names = ["Alva", "Bo", "Cia"]
+    with (
+        browser.new_context(base_url=admin_app_url, **mobile) as player_context,
+        browser.new_context(base_url=admin_app_url) as admin_context,
+    ):
+        game = player_context.new_page()
+        game.goto("/")
+        add_players(game, names)
+        with game.expect_response("**/api/live-games") as report:
+            game.get_by_test_id("local-start").click()
+        assert report.value.status == 204
+
+        admin = open_admin_dashboard(admin_context)
+        games = admin.locator("#admin-games")
+        original, = admin.request.get("/admin/games").json()["games"]
+
+        player_context.set_offline(True)
+        advance_admin_clock(91)
+        expect(games.get_by_text("Frånkopplad", exact=True)).to_be_visible(timeout=12000)
+        game.bring_to_front()
+        read_private_cards(game, names)
+
+        with game.expect_response("**/api/live-games") as report:
+            player_context.set_offline(False)
+        assert report.value.status == 204
+        admin.bring_to_front()
+        expect(games.get_by_text("Ansluten", exact=True)).to_be_visible(timeout=12000)
+        expect(games.locator("[data-phase]")).to_have_text("Spelar")
+        reconnected, = admin.request.get("/admin/games").json()["games"]
+        assert reconnected == {**original, "phase": "playing", "updatedAt": reconnected["updatedAt"]}
+        assert reconnected["updatedAt"] > original["updatedAt"]
+
+        with game.expect_response("**/api/live-games") as report:
+            game.reload()
+        assert report.value.request.method == "PUT"
+        assert report.value.status == 204
+        resumed, = admin.request.get("/admin/games").json()["games"]
+        assert resumed == {**reconnected, "updatedAt": resumed["updatedAt"]}
+
+
+def test_admin_clears_round_cancelled_offline_when_game_page_returns(admin_app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    with (
+        browser.new_context(base_url=admin_app_url, **mobile) as player_context,
+        browser.new_context(base_url=admin_app_url) as admin_context,
+    ):
+        game = player_context.new_page()
+        game.goto("/")
+        add_players(game, ["Alva", "Bo", "Cia"])
+        with game.expect_response("**/api/live-games") as report:
+            game.get_by_test_id("local-start").click()
+        assert report.value.status == 204
+
+        admin = open_admin_dashboard(admin_context)
+        original, = admin.request.get("/admin/games").json()["games"]
+        player_context.set_offline(True)
+        game.bring_to_front()
+        game.get_by_test_id("local-cancel-round").click()
+        game.get_by_test_id("local-confirm-cancel").click()
+        expect(game.get_by_test_id("local-start")).to_be_visible()
+        assert admin.request.get("/admin/games").json()["games"] == [original]
+
+        game.close()
+        player_context.set_offline(False)
+        game = player_context.new_page()
+        with game.expect_response("**/api/live-games") as closure:
+            game.goto("/")
+        assert closure.value.request.method == "DELETE"
+        assert closure.value.status == 204
         assert admin.request.get("/admin/games").json() == {"games": []}
 
 
@@ -731,6 +855,12 @@ def test_cancel_round_while_dealing_keeps_private_cards_hidden(app_url, chromium
         expect(mode).to_have_value("undercover")
         expect(food).to_be_checked()
         expect(page.locator(".local-player-name")).to_have_text(names)
+
+        assert page.evaluate('sessionStorage.getItem("imposter:activeRound")') is None
+        page.reload()
+        expect(start).to_be_enabled(timeout=15000)
+        expect(handoff).to_have_count(0)
+        expect(page.get_by_test_id("local-result")).to_have_count(0)
         start.click()
         expect(handoff.get_by_role("heading", level=1)).to_contain_text("Alex")
         expect(private_content).to_have_count(0)
@@ -765,6 +895,11 @@ def test_cancel_round_while_group_is_playing(app_url, chromium):
         expect(reveal).to_have_count(0)
         expect(page.get_by_test_id("local-result")).to_have_count(0)
 
+        page.reload()
+        expect(start).to_be_enabled(timeout=15000)
+        expect(starter).to_have_count(0)
+        expect(reveal).to_have_count(0)
+
 
 def test_private_handoff_updates_the_focused_button_description(app_url, chromium):
     browser, mobile = chromium
@@ -787,6 +922,96 @@ def test_private_handoff_updates_the_focused_button_description(app_url, chromiu
         expect(show).to_be_focused()
         expect(show).to_have_accessible_description("Alex, spelare 2 av 6")
         expect(private_content).to_have_count(0)
+
+
+@pytest.mark.parametrize("mode", ["classic", "undercover"])
+def test_active_round_resumes_across_card_handoffs_and_during_play(app_url, chromium, mode):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    names = ["Anna", "Bo", "Cia"]
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        page.add_init_script('localStorage.setItem("imposter:preferences", JSON.stringify({ rememberNames: false }))')
+        page.goto(app_url)
+        add_players(page, names)
+        page.locator('select[name="mode"]').select_option(mode)
+        page.get_by_test_id("local-start").click()
+
+        show = page.get_by_test_id("local-show-private")
+        expect(show).to_be_visible()
+        assert page.evaluate('sessionStorage.getItem("imposter:activeRound")') is not None
+        assert saved_players(page) is None
+        private_content = page.get_by_test_id("local-private-content")
+        role_title = private_content.get_by_role("heading", level=2)
+        card_value = private_content.locator(".local-card-value")
+        cards = []
+        for step, name in enumerate(names, start=1):
+            description = f"{name}, spelare {step} av {len(names)}"
+            expect(show).to_have_accessible_description(description)
+            expect(private_content).to_have_count(0)
+            show.click()
+            role, value = role_title.inner_text(), card_value.inner_text()
+            cards.append((name, role, value))
+
+            if step == 1:
+                page.reload()
+                expect(show).to_have_accessible_description(description)
+                expect(private_content).to_have_count(0)
+                show.click()
+                expect(role_title).to_have_text(role)
+                expect(card_value).to_have_text(value)
+
+            page.get_by_test_id("local-hide-card").click()
+            if step == 1:
+                expect(show).to_have_accessible_description(f"{names[1]}, spelare 2 av {len(names)}")
+                page.reload()
+
+        starter = page.get_by_test_id("local-first-clue-giver")
+        first_player = starter.inner_text()
+        assert first_player in {f"{name} börjar" for name in names}
+        page.reload()
+        expect(starter).to_have_text(first_player)
+        expect(page.get_by_test_id("local-handoff")).to_have_count(0)
+        expect(private_content).to_have_count(0)
+        expect(page.get_by_test_id("local-start-voting")).to_be_visible()
+
+        result = confirm_reveal(page, page.get_by_test_id("local-show-roles"))
+        word_counts = Counter(value for _, role, value in cards if mode == "undercover" or role == "Civil")
+        assert sorted(word_counts.values()) == ([1, 2] if mode == "undercover" else [2])
+        expect(result.locator(".local-result-words .local-card-value")).to_have_count(len(word_counts))
+        assert set(result.locator(".local-result-words .local-card-value").all_text_contents()) == set(word_counts)
+        for name, role, value in cards:
+            if mode == "undercover":
+                role = "Undercover" if word_counts[value] == 1 else "Civil"
+            elif role == "Imposter":
+                value = f"Ledtråd – {value}"
+            expect_player_result(result, name, role, value)
+
+        assert page.evaluate('sessionStorage.getItem("imposter:activeRound")') is None
+        page.reload()
+        expect(page.get_by_test_id("local-player-name")).to_be_visible()
+        expect(page.get_by_test_id("local-start")).to_be_disabled()
+        expect(result).to_have_count(0)
+        expect(starter).to_have_count(0)
+
+
+@pytest.mark.parametrize("snapshot", ["{", '{"version":1,"phase":"playing"}'], ids=["invalid-json", "incomplete"])
+def test_invalid_saved_round_opens_setup(app_url, chromium, snapshot):
+    browser, _ = chromium
+    expect = playwright_api.expect
+    with browser.new_context(base_url=app_url) as context:
+        page = context.new_page()
+        page.goto(app_url)
+        add_players(page, ["Anna", "Bo", "Cia"])
+        page.evaluate('(snapshot) => sessionStorage.setItem("imposter:activeRound", snapshot)', snapshot)
+        page.reload()
+
+        start = page.get_by_test_id("local-start")
+        expect(start).to_be_enabled(timeout=15000)
+        expect(page.get_by_test_id("local-handoff")).to_have_count(0)
+        expect(page.get_by_test_id("local-result")).to_have_count(0)
+        start.click()
+        expect(page.get_by_test_id("local-show-private")).to_have_accessible_description("Anna, spelare 1 av 3")
 
 
 @pytest.mark.parametrize("hint_level", ["normal", "none"])
@@ -915,10 +1140,17 @@ def test_mobile_secret_vote_handoffs_and_group_result(app_url, chromium):
         expect(vote).to_have_count(0)
         page.get_by_role("link", name="Tillbaka till spelet", exact=True).click()
 
-        for name in names:
+        vote, confirm = open_private_vote(page, first_voter, names[1:])
+        vote.get_by_role("radio", name=names[1], exact=True).check()
+        expect(confirm).to_be_enabled()
+        page.reload()
+
+        for index, name in enumerate(names):
             options = [option for option in names if option != name]
             target = civils[0] if name == imposter else imposter
             cast_private_vote(page, name, options, target)
+            if index == 0:
+                page.reload()
 
         result = page.get_by_test_id("local-result")
         expect(result).to_be_visible()
@@ -942,6 +1174,10 @@ def test_mobile_secret_vote_handoffs_and_group_result(app_url, chromium):
             next(value for name, _, value in cards if name in civils)
         )
         expect_no_horizontal_scroll(page)
+
+        page.get_by_test_id("local-next-round").click()
+        expect(page.get_by_test_id("local-show-private")).to_have_accessible_description("Anna, spelare 1 av 3")
+        expect(page.get_by_test_id("local-private-content")).to_have_count(0)
 
 
 def test_mobile_secret_vote_tie_uses_round_winner_rules(app_url, chromium):

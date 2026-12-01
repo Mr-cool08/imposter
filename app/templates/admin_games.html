@@ -23,8 +23,14 @@
             <dd><time datetime="{{ game.startedAt }}">{{ game.startedAt[:10] }} {{ game.startedAt[11:19] }} UTC</time></dd>
           </div>
           <div>
-            <dt>Senaste kontakt</dt>
-            <dd><time datetime="{{ game.updatedAt }}">{{ game.updatedAt[:10] }} {{ game.updatedAt[11:19] }} UTC</time></dd>
+            <dt>Status</dt>
+            <dd class="admin-connection" data-connected="{{ 'true' if game.connected else 'false' }}">
+              {{ 'Ansluten' if game.connected else 'Frånkopplad' }}
+            </dd>
+          </div>
+          <div>
+            <dt>Senast uppdaterad</dt>
+            <dd><time data-game-updated datetime="{{ game.updatedAt }}">{{ game.updatedAt[:10] }} {{ game.updatedAt[11:19] }} UTC</time></dd>
           </div>
         </dl>
         {% if game.word %}

@@ -1,6 +1,6 @@
 # Gränssnittet
 
-`app/templates/index.html` laddar ett gemensamt skal och de svenska gränssnittstexterna från `/api/i18n/sv.json`. `ui.mjs` öppnar `mountLocal(ctx)` i spelinställningarna direkt på `/`. Egna ordpaket går att redigera via Appval mellan omgångar.
+`app/templates/index.html` laddar ett gemensamt skal och de svenska gränssnittstexterna från `/api/i18n/sv.json`. `ui.mjs` öppnar `mountLocal(ctx)` direkt på `/` och visar en sparad omgång eller spelinställningarna. Egna ordpaket går att redigera via Appval mellan omgångar.
 
 ## Spelvyn
 
@@ -30,5 +30,6 @@ Tidigare sparade speciallägen flyttas till Random Imposters med motsvarande fas
 
 - `ctx.t(key, values)` hämtar svensk text. `ctx.modeName(id)` och `ctx.roleName(id)` visar läges- och rollnamn.
 - `ctx.el` skapar DOM-element med textnoder. `ctx.button` skapar knappar med gemensam stil och `ctx.notify` visar status och fel.
-- `ctx.storage` sparar namn och mindre inställningar som JSON i `localStorage`. En minneskopia används om lagring blockeras. Pågående privata kort lever i minnet.
+- `ctx.storage` sparar namn och mindre inställningar som JSON i `localStorage`. En minneskopia används om lagring blockeras.
+- Lokalvyn sparar den pågående omgången i `sessionStorage` efter varje bekräftat steg. Vid omladdning i samma flik visas privata kort och röstvyer först när spelaren öppnar dem igen. Den sparade omgången rensas vid avslöjande eller avbrott. Om den inte går att läsa öppnas spelinställningarna.
 - `mountExtras(ctx)` öppnar ordpaketsredigeraren. När redigeraren stängs uppdateras urvalet med `imposter:custom-content`.

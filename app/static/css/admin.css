@@ -38,6 +38,8 @@
 .admin-game-meta dt { color: var(--muted); }
 .admin-game-meta dd { margin: 0; }
 .admin-game-id { font-family: ui-monospace, monospace; }
+.admin-connection { font-weight: 700; }
+.admin-connection[data-connected="false"] { color: var(--danger); }
 
 .admin-game-words {
   padding: .65rem .85rem;

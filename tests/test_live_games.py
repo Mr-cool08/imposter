@@ -1,4 +1,7 @@
 import re
+from datetime import UTC, datetime, timedelta
+from threading import Thread
+from types import SimpleNamespace
 
 import pytest
 
@@ -115,30 +118,101 @@ def test_admin_authentication_and_logout_protect_active_game_data(app):
     assert browser.get("/admin/games").status_code == 401
 
 
-def test_live_game_updates_and_expiry_are_scoped_to_each_browser(app, monkeypatch):
-    now = 100.0
+def test_disconnected_live_game_stays_visible_and_reconnects_on_the_same_row(app, monkeypatch):
+    now = 0.0
+    started_at = datetime(2026, 12, 1, 10, 0, tzinfo=UTC)
     monkeypatch.setattr("app.live_games.monotonic", lambda: now)
+    monkeypatch.setattr("app.live_games.datetime", SimpleNamespace(
+        now=lambda tz: (started_at + timedelta(seconds=now)).astimezone(tz),
+    ))
     player = app.test_client()
     admin = app.test_client()
     assert login(admin).status_code in {302, 303}
 
     assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
     first, = admin.get("/admin/games").json["games"]
-    now += 60
-    assert player.put("/api/live-games", json={**ROUND, "phase": "playing"}, headers=FIRST_GAME).status_code == 204
-    assert player.put("/api/live-games", json=ROUND, headers=SECOND_GAME).status_code == 204
-    games = {game["id"]: game for game in admin.get("/admin/games").json["games"]}
-    assert len(games) == 2
-    assert games[first["id"]]["phase"] == "playing"
-    assert games[first["id"]]["startedAt"] == first["startedAt"]
+    assert first["connected"] is True
+    assert datetime.fromisoformat(first["updatedAt"]) == started_at
 
-    assert player.delete("/api/live-games", headers=SECOND_GAME).status_code == 204
-    assert player.put("/api/live-games", json=ROUND, headers=SECOND_GAME).status_code == 204
-    now += 60
-    active, = admin.get("/admin/games").json["games"]
-    assert active["id"] == first["id"]
-    now += 60
+    now += 89
+    assert admin.get("/admin/games").json == {"games": [first]}
+    now += 1
+    assert admin.get("/admin/games").json == {"games": [{**first, "connected": False}]}
+    anonymous_games = app.test_client().get("/admin/games")
+    assert anonymous_games.status_code == 401
+    assert ROUND_WORD not in anonymous_games.get_data(as_text=True)
+
+    now += 3600
+    assert player.put("/api/live-games", json={**ROUND, "phase": "playing"}, headers=FIRST_GAME).status_code == 204
+    reconnected, = admin.get("/admin/games").json["games"]
+    assert reconnected == {
+        **first,
+        "phase": "playing",
+        "connected": True,
+        "updatedAt": (started_at + timedelta(seconds=now)).isoformat(timespec="milliseconds"),
+    }
+
+    # A delayed report can signal contact without reverting the round to role handoff.
+    now += 90
+    assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
+    assert admin.get("/admin/games").json == {"games": [reconnected]}
+
+
+def test_live_game_expires_24_hours_after_latest_report(app, monkeypatch):
+    now = 0.0
+    monkeypatch.setattr("app.live_games.monotonic", lambda: now)
+    player = app.test_client()
+    admin = app.test_client()
+    assert login(admin).status_code in {302, 303}
+    assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
+
+    now += 60 * 60
+    assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
+    latest, = admin.get("/admin/games").json["games"]
+
+    now += 24 * 60 * 60 - 1
+    assert admin.get("/admin/games").json == {"games": [{**latest, "connected": False}]}
+    now += 1
     assert admin.get("/admin/games").json == {"games": []}
+
+
+def test_live_game_is_purged_when_the_server_is_idle(app, monkeypatch):
+    workers = []
+
+    def capture_worker(*args, **kwargs):
+        worker = Thread(*args, **kwargs)
+        workers.append(worker)
+        return worker
+
+    monkeypatch.setattr("app.live_games.Thread", capture_worker)
+    monkeypatch.setattr("app.live_games.LIVE_GAME_RETENTION_SECONDS", 0.05)
+    player = app.test_client()
+    assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
+
+    worker, = workers
+    worker.join(timeout=5)
+    assert not worker.is_alive()
+    # Check storage directly so a snapshot cannot trigger the cleanup being tested.
+    assert app.extensions["live_games"]._games == {}
+
+
+def test_closing_disconnected_live_game_removes_only_that_round(app, monkeypatch):
+    now = 0.0
+    monkeypatch.setattr("app.live_games.monotonic", lambda: now)
+    player = app.test_client()
+    admin = app.test_client()
+    assert login(admin).status_code in {302, 303}
+    assert player.put("/api/live-games", json=ROUND, headers=FIRST_GAME).status_code == 204
+    first, = admin.get("/admin/games").json["games"]
+    assert player.put("/api/live-games", json=ROUND, headers=SECOND_GAME).status_code == 204
+
+    now += 90
+    assert len(admin.get("/admin/games").json["games"]) == 2
+    assert player.delete("/api/live-games", headers=SECOND_GAME).status_code == 204
+    assert admin.get("/admin/games").json == {"games": [{**first, "connected": False}]}
+
+    assert player.put("/api/live-games", json=ROUND, headers=SECOND_GAME).status_code == 204
+    assert admin.get("/admin/games").json == {"games": [{**first, "connected": False}]}
 
 
 def test_live_game_reporting_rejects_bad_credentials_and_invalid_rounds(app):

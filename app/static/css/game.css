@@ -132,6 +132,26 @@
 
 .local-private-content .button { justify-self: start; }
 
+.local-private-content[data-role] {
+  --role-color: #d3baff;
+  border-color: color-mix(in srgb, var(--role-color) 55%, var(--line));
+  background: color-mix(in srgb, var(--role-color) 9%, var(--raised));
+}
+
+.local-private-content[data-role="civil"] { --role-color: #c9ef9a; }
+.local-private-content[data-role="imposter"] { --role-color: #ff9da8; }
+.local-private-content[data-role="joker"] { --role-color: #f6d487; }
+.local-private-content[data-role="spy"] { --role-color: #a9d8ff; }
+.local-private-content[data-role="accomplice"] { --role-color: #ffc08b; }
+
+.local-private-content[data-role] > h2 {
+  padding: .65rem clamp(.8rem, 3vw, 1.2rem);
+  border-radius: .65rem;
+  color: #201527;
+  background: var(--role-color);
+  font-size: clamp(1.8rem, 5vw, 2.85rem);
+}
+
 .local-vote-choices {
   padding: 0;
   border: 0;
@@ -192,6 +212,8 @@
   display: grid;
   gap: .35rem;
 }
+
+.local-card-data .local-card-value { font-size: clamp(1.4rem, 4.5vw, 2.45rem); }
 
 .local-card-data dd + dt { margin-top: .6rem; }
 

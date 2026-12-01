@@ -1,10 +1,26 @@
-import { createRound } from "./engine.mjs";
+import { loadContent, loadManifest } from "./content.mjs";
+import { createRound, restoreTableRound } from "./engine.mjs";
+import { getCustomContent } from "./extras.mjs";
 import { createLiveGameReporter } from "./live-games.mjs";
 import { DEFAULT_SETTINGS, getRoundSettings, mountSettings } from "./settings.mjs";
 
 const usedWords = [];
 const maxPlayers = 20;
 const maxNameLength = 32;
+const activeRoundKey = "imposter:activeRound";
+const activeRoundVersion = 1;
+
+function isRecord(value) {
+    return value !== null && typeof value === "object" && !Array.isArray(value);
+}
+
+function clearSavedRound() {
+    try {
+        sessionStorage.removeItem(activeRoundKey);
+    } catch {
+        // The game can still run when session storage is unavailable.
+    }
+}
 
 function playerId() {
     const parts = crypto.getRandomValues(new Uint32Array(4));
@@ -31,6 +47,7 @@ export function mountLocal(ctx) {
     let editor;
     let round;
     let roundSelection;
+    let categoryNames;
     let starting = false;
     let privateOpen = false;
 
@@ -50,13 +67,51 @@ export function mountLocal(ctx) {
         storage.set("localSettings", settings);
     }
 
+    function saveActiveRound() {
+        try {
+            sessionStorage.setItem(activeRoundKey, JSON.stringify({
+                version: activeRoundVersion, round: round.snapshotTableRound(), settings, categoryNames,
+                liveGameToken: liveGames?.token,
+            }));
+        } catch {
+            clearSavedRound();
+        }
+    }
+
+    function restoreActiveRound() {
+        try {
+            const value = sessionStorage.getItem(activeRoundKey);
+            if (value === null) return false;
+            const saved = JSON.parse(value);
+            if (saved?.version !== activeRoundVersion || !isRecord(saved.settings)
+                || !Array.isArray(saved.settings.chaos) || !saved.settings.chaos.every(isRecord)
+                || !Array.isArray(saved.settings.disabledChaosModes)
+                || !isRecord(saved.categoryNames) || !Object.values(saved.categoryNames).every(name => typeof name === "string")) {
+                throw new Error("Invalid saved round");
+            }
+            const restored = restoreTableRound(saved.round);
+            players = restored.publicState().players;
+            settings = { ...DEFAULT_SETTINGS, ...saved.settings, language: ctx.lang, freePlay: true };
+            categoryNames = saved.categoryNames;
+            round = restored;
+            if (liveGames) {
+                liveGames.start(round.liveStatus(), saved.liveGameToken);
+                if (liveGames.token !== saved.liveGameToken) saveActiveRound();
+            }
+            return true;
+        } catch {
+            clearSavedRound();
+            return false;
+        }
+    }
+
     function renderSetup() {
         const nameDraft = root.querySelector("#local-name")?.value ?? "";
         editor?.destroy();
         editor = null;
-        liveGames?.stop();
         round = null;
         roundSelection = null;
+        categoryNames = null;
         privateOpen = false;
         ctx.setRoundActive(false);
         root.dataset.localPhase = "setup";
@@ -258,6 +313,14 @@ export function mountLocal(ctx) {
         adjustStart();
     }
 
+    async function loadRoundSelection(selected) {
+        const fetchContent = (input, init) => fetch(input, { ...init, signal });
+        const custom = getCustomContent();
+        const manifest = await loadManifest({ fetch: fetchContent });
+        const content = await loadContent(selected, { manifest, custom, fetch: fetchContent });
+        return { ...content, categories: [...manifest.categories, ...custom.categories] };
+    }
+
     async function beginRound(selection, sourceError, updatePending) {
         if (starting) return;
         const selected = { ...settings, freePlay: true };
@@ -266,9 +329,12 @@ export function mountLocal(ctx) {
         sourceError.textContent = "";
         updatePending();
         try {
-            const rules = await ctx.rules();
+            const [rules, content] = await Promise.all([ctx.rules(), selection ?? loadRoundSelection(selected)]);
             if (signal.aborted) return;
-            round = createRound(roster, getRoundSettings(selected), selection.words, selection.pairs, rules, { used: usedWords, flow: "table" });
+            const nextRound = createRound(roster, getRoundSettings(selected), content.words, content.pairs, rules, { used: usedWords, flow: "table" });
+            categoryNames = Object.fromEntries(content.categories.map(({ id, names }) => [id, names?.[ctx.lang] ?? id]));
+            roundSelection = content;
+            round = nextRound;
         } catch {
             if (!signal.aborted) sourceError.textContent = t("local.error.start");
             return;
@@ -277,17 +343,17 @@ export function mountLocal(ctx) {
             updatePending();
         }
 
-        roundSelection = selection;
         players = roster;
         settings = selected;
         saveSettings();
         savePlayers();
+        liveGames?.start(round.liveStatus());
+        saveActiveRound();
         editor?.destroy();
         editor = null;
         privateOpen = false;
         ctx.setRoundActive(true);
         renderRound();
-        liveGames?.start(round.liveStatus());
     }
 
     const cancelRound = button(t("local.cancel.action"), () => {
@@ -377,7 +443,9 @@ export function mountLocal(ctx) {
             const partners = state.players.filter((player) => card.partners.includes(player.id));
             fields.append(el("dt", {}, t("local.card.partners")), el("dd", {}, partners.map((player) => player.name).join(", ")));
         }
-        content.append(el("div", { class: "local-private-content stack", ...test("private-content") }, role, fields,
+        content.append(el("div", {
+            class: "local-private-content stack", "data-role": card.role, ...test("private-content"),
+        }, role, fields,
             button(t("local.card.hide"), () => advance(id, "ack_role"), test("hide-card"))));
         return role;
     }
@@ -467,8 +535,7 @@ export function mountLocal(ctx) {
 
     function renderResult(stage, state) {
         const { result } = state;
-        const category = roundSelection.categories?.find(({ id }) => id === result.category);
-        const categoryText = category?.names?.[ctx.lang] ?? result.category;
+        const categoryText = Object.hasOwn(categoryNames, result.category) ? categoryNames[result.category] : result.category;
         const wordGroup = el("div", { class: "local-result-words" },
             el("dt", {}, t(result.pairedWord ? "local.result.words" : "local.card.word")),
             el("dd", { class: "local-card-value", lang: settings.language }, result.word));
@@ -497,8 +564,10 @@ export function mountLocal(ctx) {
             el("tbody", {}, rows));
 
         const replayError = el("p", { class: "error", "aria-live": "polite" });
+        const setup = button(t("local.result.settings"), returnToSetup, { variant: "secondary" });
         const next = button(t("local.result.next"), () => void beginRound(roundSelection, replayError, () => {
             next.disabled = starting;
+            setup.disabled = starting;
             if (starting) replayError.textContent = t("local.setup.loading");
         }), test("next-round"));
         stage.setAttribute("data-testid", "local-result");
@@ -508,8 +577,7 @@ export function mountLocal(ctx) {
             el("section", { class: "panel stack local-result-reveal" }, words,
                 result.reused ? paragraph(t("local.result.reused")) : ""),
             el("div", { class: "stack local-result-actions" },
-                el("div", { class: "cluster" }, next,
-                    button(t("local.result.settings"), returnToSetup, { variant: "secondary" })), replayError),
+                el("div", { class: "cluster" }, next, setup), replayError),
             el("section", { class: "panel stack local-result-roles" }, el("h2", {}, t("local.result.roles")), roles));
     }
 
@@ -532,12 +600,17 @@ export function mountLocal(ctx) {
             renderRound({ error: t("local.error.action") });
             return;
         }
+        if (round.phase === "aborted" || round.phase === "reveal") {
+            liveGames?.finish();
+            clearSavedRound();
+        } else {
+            saveActiveRound();
+        }
         if (round.phase === "aborted") {
             returnToSetup();
             return;
         }
         if (round.phase === "reveal") {
-            liveGames?.stop();
             rememberWords(round.publicState().result);
             ctx.setRoundActive(false);
             ctx.feedback("finish");
@@ -561,17 +634,14 @@ export function mountLocal(ctx) {
     const concealOnRestore = (event) => {
         if (!event.persisted) return;
         concealPrivate();
-        if (round) liveGames?.start(round.liveStatus());
+        liveGames?.refresh();
     };
     function refreshSetup() {
         if (root.dataset.localPhase === "setup" && !starting) renderSetup();
     }
 
     window.addEventListener("blur", concealPrivate, { signal });
-    window.addEventListener("pagehide", () => {
-        liveGames?.stop();
-        concealPrivate();
-    }, { signal });
+    window.addEventListener("pagehide", concealPrivate, { signal });
     window.addEventListener("pageshow", concealOnRestore, { signal });
     if (liveGames) window.addEventListener("online", liveGames.refresh, { signal });
     window.addEventListener("popstate", concealPrivate, { signal, capture: true });
@@ -583,10 +653,15 @@ export function mountLocal(ctx) {
         root.querySelector(".local-round-dialog[open]")?.close();
     });
 
-    renderSetup();
+    if (restoreActiveRound()) {
+        ctx.setRoundActive(true);
+        renderRound();
+    } else {
+        renderSetup();
+    }
     return () => {
         editor?.destroy();
-        liveGames?.stop();
+        liveGames?.detach();
         if (round && round.phase !== "reveal") ctx.setRoundActive(false);
         round = null;
     };

@@ -9,6 +9,8 @@ const PHASE_ACTIONS = new Map([
   ["start_voting", "playing"], ["reveal_roles", "playing"],
 ]);
 const FINISHED_PHASES = new Set(["reveal", "aborted"]);
+const TABLE_PHASES = new Set(["roles", "playing", "voting"]);
+const TABLE_SNAPSHOT_VERSION = 1;
 
 export class EngineError extends Error {
   constructor(code, issues = []) {
@@ -375,6 +377,82 @@ export function createRound(players, settings, words, pairs, rules, { rng, used,
   });
 }
 
+function uniqueMembers(values, allowed) {
+  return Array.isArray(values) && new Set(values).size === values.length
+    && values.every(value => allowed.includes(value));
+}
+
+function validStoredWord(word) {
+  return isRecord(word) && [word.id, word.category, word.word].every(nonempty)
+    && (word.hint === null || nonempty(word.hint));
+}
+
+export function restoreTableRound(snapshot) {
+  if (!isRecord(snapshot) || snapshot.version !== TABLE_SNAPSHOT_VERSION) {
+    throw new EngineError("invalid_data");
+  }
+  const { id, players, selected, mode, chosen, roles, order, rules, groupOptions, progress } = snapshot;
+  if (!nonempty(id) || !isRecord(selected) || !isRecord(rules) || !isRecord(rules.modes)
+      || !isRecord(rules.extras) || !stringList(rules.groupOptions) || !Number.isInteger(rules.playerMax)
+      || !Number.isInteger(rules.teamPoints) || !Number.isInteger(rules.jokerPoints)
+      || !nonempty(selected.mode) || !Object.hasOwn(rules.modes, selected.mode) || !isRecord(rules.modes[selected.mode])
+      || !nonempty(mode) || !Object.hasOwn(rules.modes, mode) || !isRecord(rules.modes[mode])
+      || !nonempty(selected.clueStyle) || !Number.isInteger(selected.clueRounds)
+      || !Number.isInteger(selected.discussionSeconds)
+      || !uniqueMembers(groupOptions, rules.groupOptions)
+      || (rules.modes[mode].groupOption && !groupOptions.includes(rules.modes[mode].groupOption))) {
+    throw new EngineError("invalid_data");
+  }
+
+  const roster = checkedPlayers(players, rules);
+  const ids = roster.map(({ id }) => id);
+  if (!Number.isInteger(rules.modes[mode].min) || ids.length === 0
+      || ids.length < rules.modes[mode].min || ids.length > rules.playerMax
+      || !uniqueMembers(order, ids) || order.length !== ids.length
+      || !isRecord(roles) || !isRecord(roles.assignments) || Object.keys(roles.assignments).length !== ids.length) {
+    throw new EngineError("invalid_data");
+  }
+  const allowedRoles = ["civil", "imposter", "undercover", "joker", ...Object.keys(rules.extras)];
+  if (!ids.every(id => Object.hasOwn(roles.assignments, id) && allowedRoles.includes(roles.assignments[id]))) {
+    throw new EngineError("invalid_data");
+  }
+  const assignments = new Map(ids.map(id => [id, roles.assignments[id]]));
+  const imposters = ids.filter(id => {
+    const role = assignments.get(id);
+    return role === "imposter" || rules.extras[role]?.replacesImposter;
+  });
+  const dealtRoles = [...assignments.values()];
+  const needsPair = mode === "undercover" || dealtRoles.includes("undercover") || dealtRoles.includes("spy");
+  const hasAccomplice = dealtRoles.includes("accomplice");
+  if (!uniqueMembers(roles.actual, imposters) || roles.actual.length !== imposters.length
+      || (hasAccomplice ? !imposters.includes(roles.accomplicePartner) : roles.accomplicePartner !== null)
+      || !isRecord(chosen) || !validStoredWord(chosen.word) || typeof chosen.reused !== "boolean"
+      || (chosen.pairedWord === null ? needsPair : !validStoredWord(chosen.pairedWord) || chosen.pairedWord.id === chosen.word.id)) {
+    throw new EngineError("invalid_data");
+  }
+
+  if (!isRecord(progress) || !TABLE_PHASES.has(progress.phase) || typeof progress.paused !== "boolean"
+      || !uniqueMembers(progress.roleReady, ids) || !uniqueMembers(progress.voted, ids)) {
+    throw new EngineError("invalid_data");
+  }
+  const { phase, roleReady, firstClueGiverId, voted, voteTotals } = progress;
+  const ready = phase === "roles" ? firstClueGiverId === null && roleReady.length < ids.length
+    : ids.includes(firstClueGiverId) && roleReady.length === ids.length;
+  const targets = phase === "voting" ? [...ids, ...groupOptions] : [];
+  if (!ready || voted.length >= ids.length || (phase !== "voting" && voted.length > 0)
+      || !Array.isArray(voteTotals) || voteTotals.length !== targets.length
+      || !voteTotals.every(total => Number.isInteger(total) && total >= 0)
+      || voteTotals.reduce((sum, total) => sum + total, 0) !== voted.length) {
+    throw new EngineError("invalid_data");
+  }
+
+  return new Round({
+    id, roster, ids, selected, profile: { settings: { mode } }, chosen, order, rules, groupOptions,
+    roles: { assignments, actual: new Set(roles.actual), accomplicePartner: roles.accomplicePartner },
+    table: true, random: randomValue,
+  }, { ...progress, voteTotals: targets.map((target, index) => [target, voteTotals[index]]) });
+}
+
 function instant(now) {
   if (now == null) return Date.now();
   if (!Number.isInteger(now)) throw new EngineError("invalid_data");
@@ -408,17 +486,51 @@ class Round {
   #guess = null;
   #result = null;
 
-  constructor(round) {
+  constructor(round, progress) {
     this.#round = round;
+    if (progress) {
+      this.#phase = progress.phase;
+      this.#paused = progress.paused;
+      this.#roleReady = new Set(progress.roleReady);
+      this.#firstClueGiverId = progress.firstClueGiverId;
+      this.#votes = new Map(progress.voted.map(id => [id, null]));
+      this.#voteTotals = new Map(progress.voteTotals);
+    }
   }
 
   get phase() {
     return this.#phase;
   }
 
+  snapshotTableRound() {
+    const { id, roster, selected, profile, chosen, roles, order, rules, groupOptions, table } = this.#round;
+    if (!table || !TABLE_PHASES.has(this.#phase)) throw new EngineError("invalid_data");
+    // The table flow skips timed phases and role abilities.
+    return structuredClone({
+      version: TABLE_SNAPSHOT_VERSION, id, players: roster, mode: profile.settings.mode,
+      selected: {
+        mode: selected.mode, clueStyle: selected.clueStyle,
+        clueRounds: selected.clueRounds, discussionSeconds: selected.discussionSeconds,
+      },
+      chosen, order, groupOptions,
+      rules: {
+        playerMax: rules.playerMax, modes: rules.modes, extras: rules.extras,
+        groupOptions: rules.groupOptions, teamPoints: rules.teamPoints, jokerPoints: rules.jokerPoints,
+      },
+      roles: {
+        assignments: Object.fromEntries(roles.assignments), actual: [...roles.actual],
+        accomplicePartner: roles.accomplicePartner,
+      },
+      progress: {
+        phase: this.#phase, paused: this.#paused, roleReady: [...this.#roleReady],
+        firstClueGiverId: this.#firstClueGiverId, voted: [...this.#votes.keys()], voteTotals: [...this.#voteTotals.values()],
+      },
+    });
+  }
+
   liveStatus() {
     const { roster, profile, selected, chosen, table } = this.#round;
-    if (!table || !["roles", "playing", "voting"].includes(this.#phase)) return null;
+    if (!table || !TABLE_PHASES.has(this.#phase)) return null;
     return {
       phase: this.#phase === "voting" ? "playing" : this.#phase,
       mode: profile.settings.mode,
@@ -519,7 +631,10 @@ class Round {
         if (this.#roleReady.size === this.#round.ids.length - 1) {
           const { ids, roles, random, table } = this.#round;
           if (table) {
-            const weights = ids.map(id => roles.assignments.get(id) === "civil" ? 1 : 0.9);
+            const weights = ids.map(id => {
+              if (roles.actual.has(id)) return 0.5;
+              return roles.assignments.get(id) === "civil" ? 1 : 0.9;
+            });
             this.#firstClueGiverId = chooseWeighted(ids, weights, random);
           }
           this.#phase = table ? "playing" : "clues";

@@ -108,7 +108,7 @@
   "settings.random_saved_preset": "Ditt sparade läge {mode} har överförts till detta intervall och följer spelarantalet. Ändra en gräns för att välja ett eget intervall.",
   "local.setup.title": "Spelinställningar",
   "local.setup.intro": "Lägg till spelare och välj spelupplägg. Skicka sedan runt mobilen så att alla får se sitt rollkort.",
-  "local.setup.liveGames": "En administratör kan se spelarnas namn och roller, omgångens ord och innehållet på varje kort medan ni spelar.",
+  "local.setup.liveGames": "En administratör kan se omgångens spelläge, fas, ord, spelarnas namn och roller samt kortens innehåll. De senast rapporterade uppgifterna kan visas i upp till 24 timmar efter senaste kontakt, även om mobilen har kopplats från.",
   "local.setup.start": "Starta omgång",
   "local.setup.loading": "Förbereder omgången…",
   "local.players.title": "Spelare",

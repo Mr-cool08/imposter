@@ -5,14 +5,15 @@ from copy import deepcopy
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from hashlib import sha256
-from threading import Lock
+from threading import Condition, Thread
 from time import monotonic
 from typing import NotRequired, TypeGuard, TypedDict
 
 from flask import Flask, abort, request
 
 
-LIVE_GAME_TTL = 90
+LIVE_GAME_DISCONNECT_SECONDS = 90
+LIVE_GAME_RETENTION_SECONDS = 24 * 60 * 60
 MAX_TRACKED_GAMES = 1000
 MAX_REPORT_BYTES = 256 * 1024
 MAX_NAME_LENGTH = 32
@@ -52,50 +53,79 @@ class LiveGame:
     report: LiveReport
     started_at: str
     updated_at: str
-    expires_at: float
+    last_seen: float
 
 
 class LiveGames:
     def __init__(self) -> None:
         self._games: dict[str, LiveGame] = {}
         self._closed: dict[str, float] = {}
-        self._lock = Lock()
+        self._condition = Condition()
+        self._expiry_worker_active = False
 
     def _prune(self, now: float) -> None:
-        self._games = {key: game for key, game in self._games.items() if game.expires_at > now}
+        self._games = {
+            key: game for key, game in self._games.items()
+            if game.last_seen + LIVE_GAME_RETENTION_SECONDS > now
+        }
         self._closed = {key: expires for key, expires in self._closed.items() if expires > now}
 
+    def _ensure_expiry_worker(self) -> None:
+        if self._expiry_worker_active:
+            return
+        self._expiry_worker_active = True
+        Thread(target=self._expire_while_idle, name="live-game-expiry", daemon=True).start()
+
+    def _expire_while_idle(self) -> None:
+        with self._condition:
+            while True:
+                now = monotonic()
+                self._prune(now)
+                deadlines = [game.last_seen + LIVE_GAME_RETENTION_SECONDS for game in self._games.values()]
+                deadlines.extend(self._closed.values())
+                if not deadlines:
+                    break
+                # Updates and closures cannot move the earliest deadline sooner.
+                self._condition.wait(timeout=min(deadlines) - now)
+            self._expiry_worker_active = False
+
     def record(self, key: str, report: LiveReport) -> bool:
-        with self._lock:
+        with self._condition:
             now = monotonic()
             self._prune(now)
             existing = self._games.get(key)
-            if key in self._closed or (existing and existing.report["phase"] == "playing" and report["phase"] == "roles"):
+            if key in self._closed:
                 return True
             if existing is None and len(self._games) >= MAX_TRACKED_GAMES:
                 return False
             stamp = datetime.now(UTC).isoformat(timespec="milliseconds")
+            if existing and existing.report["phase"] == "playing" and report["phase"] == "roles":
+                report = existing.report
+                stamp = existing.updated_at
             self._games[key] = LiveGame(
                 id=key[:16], report=report,
                 started_at=existing.started_at if existing else stamp,
-                updated_at=stamp, expires_at=now + LIVE_GAME_TTL,
+                updated_at=stamp, last_seen=now,
             )
+            self._ensure_expiry_worker()
             return True
 
     def close(self, key: str) -> None:
-        with self._lock:
+        with self._condition:
             now = monotonic()
             self._prune(now)
             self._games.pop(key, None)
             # A request queued before the end of the round can arrive after this one.
             self._closed.pop(key, None)
-            self._closed[key] = now + LIVE_GAME_TTL
+            self._closed[key] = now + LIVE_GAME_RETENTION_SECONDS
             if len(self._closed) > MAX_TRACKED_GAMES:
                 del self._closed[next(iter(self._closed))]
+            self._ensure_expiry_worker()
 
     def snapshot(self) -> list[dict]:
-        with self._lock:
-            self._prune(monotonic())
+        with self._condition:
+            now = monotonic()
+            self._prune(now)
             games = sorted(self._games.values(), key=lambda game: game.started_at, reverse=True)
         return [
             {
@@ -103,6 +133,7 @@ class LiveGames:
                 **deepcopy(game.report),
                 "startedAt": game.started_at,
                 "updatedAt": game.updated_at,
+                "connected": now < game.last_seen + LIVE_GAME_DISCONNECT_SECONDS,
             }
             for game in games
         ]
