@@ -1077,6 +1077,39 @@ def test_mobile_local_game_after_reload_can_skip_voting(app_url, chromium, hint_
         context.close()
 
 
+@pytest.mark.parametrize("through_setup", [False, True])
+def test_local_round_roles_change_between_rounds(app_url, chromium, through_setup):
+    browser, _ = chromium
+    names = ["Anna", "Bo", "Cecilia"]
+    with browser.new_context(base_url=app_url) as context:
+        page = context.new_page()
+        page.add_init_script("""() => {
+            const getRandomValues = crypto.getRandomValues.bind(crypto);
+            crypto.getRandomValues = (array) => {
+                if (array instanceof Uint32Array && array.length === 1) return array.fill(0);
+                return getRandomValues(array);
+            };
+        }""")
+        page.goto("/")
+        add_players(page, names)
+        page.get_by_test_id("local-start").click()
+        first_cards, reveal = read_private_cards(page, names)
+        result = confirm_reveal(page, reveal)
+
+        if through_setup:
+            result.get_by_role("button", name="Ändra spelinställningar", exact=True).click()
+            page.reload()
+            page.get_by_test_id("local-start").click()
+        else:
+            page.get_by_test_id("local-next-round").click()
+        second_cards, _ = read_private_cards(page, names)
+
+    first, second = ({name: role for name, role, _ in cards} for cards in (first_cards, second_cards))
+    assert second != first
+    assert Counter(second.values()) == Counter(first.values())
+    assert any(first[name] == second[name] for name in names)
+
+
 def open_private_vote(page, name, options):
     expect = playwright_api.expect
     handoff = page.get_by_test_id("local-vote-handoff")

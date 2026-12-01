@@ -267,7 +267,7 @@ function chooseWeighted(values, weights, rng) {
 function chooseProfile(profiles, rng) {
   let maxWeight = 0;
   for (const { settings } of profiles) maxWeight = Math.max(maxWeight, settings.weight);
-  const weights = profiles.map(({ settings }) => settings.weight / maxWeight);
+  const weights = profiles.map(({ settings, countFraction = 1 }) => settings.weight / maxWeight * countFraction);
   return chooseWeighted(profiles, weights, rng);
 }
 
@@ -302,22 +302,35 @@ function selectWords(content, requiresPair, used, rng) {
   return { word, pairedWord, reused: bestRank[0] > 0 };
 }
 
-function assignRoles(ids, profile, count, rng) {
+function assignRoles(ids, profile, count, rng, previousRoles) {
   const { mode, joker, extraRole } = profile.settings;
   const assignments = new Map(ids.map(id => [id, "civil"]));
   const dealt = shuffled(ids, rng);
-  let actual = [];
   if (mode === "undercover") {
     assignments.set(dealt[0], "undercover");
   } else {
-    actual = mode === "reverse" ? dealt.slice(1) : dealt.slice(0, count);
-    for (const id of actual) assignments.set(id, "imposter");
-    if (profile.extra?.replacesImposter) assignments.set(actual[0], extraRole);
+    const imposters = mode === "reverse" ? dealt.slice(1) : dealt.slice(0, count);
+    for (const id of imposters) assignments.set(id, "imposter");
+    if (profile.extra?.replacesImposter) assignments.set(imposters[0], extraRole);
     if (joker) assignments.set(dealt[count], "joker");
     if (profile.extra && !profile.extra.replacesImposter) {
       assignments.set(dealt[count + Number(joker)], extraRole);
     }
   }
+  if (previousRoles && ids.every(id => assignments.get(id) === previousRoles[id])) {
+    const first = dealt[0];
+    const firstRole = assignments.get(first);
+    const alternatives = dealt.filter(id => assignments.get(id) !== firstRole);
+    if (alternatives.length) {
+      const other = choose(alternatives, rng);
+      assignments.set(first, assignments.get(other));
+      assignments.set(other, firstRole);
+    }
+  }
+  const actual = dealt.filter(id => {
+    const role = assignments.get(id);
+    return role === "imposter" || (profile.extra?.replacesImposter && role === extraRole);
+  });
   const accomplicePartner = extraRole === "accomplice" ? choose(actual, rng) : null;
   return { assignments, actual: new Set(actual), accomplicePartner };
 }
@@ -340,7 +353,7 @@ function checkedPlayers(players, rules) {
   });
 }
 
-export function createRound(players, settings, words, pairs, rules, { rng, used, now, flow } = {}) {
+export function createRound(players, settings, words, pairs, rules, { rng, used, now, flow, previousRoles } = {}) {
   const roster = checkedPlayers(players, rules);
   const { selected, profiles, content, issues } = prepare(settings, roster.length, words, pairs, rules);
   if (issues.length) throw new EngineError(issues[0].code, issues);
@@ -348,17 +361,33 @@ export function createRound(players, settings, words, pairs, rules, { rng, used,
   if (flow !== undefined && flow !== "table") throw new EngineError("invalid_data");
   const random = rng ?? randomValue;
   const chaos = selected.mode === "chaos";
-  const drawn = chaos ? chooseProfile(profiles, random) : profiles[0];
-  const count = drawn.rule.imposters === "random" ? choose(drawn.counts, random) : drawn.counts[0];
-  const mode = effectiveMode(drawn.settings.mode, count, roster.length, rules);
+  const ids = roster.map(({ id }) => id);
+  const priorAssignments = isRecord(previousRoles) && Object.keys(previousRoles).length === ids.length
+    && ids.every(id => Object.hasOwn(previousRoles, id)) ? previousRoles : null;
+  let drawn = chaos ? chooseProfile(profiles, random) : profiles[0];
+  let count = drawn.rule.imposters === "random" ? choose(drawn.counts, random) : drawn.counts[0];
+  let mode = effectiveMode(drawn.settings.mode, count, roster.length, rules);
+  if (priorAssignments && (mode === "all" || mode === "none")) {
+    const repeatedRole = mode === "all" ? "imposter" : "civil";
+    if (ids.every(id => priorAssignments[id] === repeatedRole)) {
+      const alternatives = profiles.flatMap(profile => {
+        const counts = profile.counts.filter(count => effectiveMode(profile.settings.mode, count, ids.length, rules) !== mode);
+        return counts.length ? [{ ...profile, counts, countFraction: counts.length / profile.counts.length }] : [];
+      });
+      if (alternatives.length) {
+        drawn = chaos ? chooseProfile(alternatives, random) : alternatives[0];
+        count = drawn.rule.imposters === "random" ? choose(drawn.counts, random) : drawn.counts[0];
+        mode = effectiveMode(drawn.settings.mode, count, ids.length, rules);
+      }
+    }
+  }
   const effectiveRule = rules.modes[mode];
   const profile = {
     ...drawn, rule: effectiveRule,
     settings: { ...drawn.settings, mode, lastGuess: drawn.settings.lastGuess && Boolean(effectiveRule.lastGuess) },
   };
   const chosen = selectWords(content, profile.requiresPair, used ?? [], random);
-  const ids = roster.map(({ id }) => id);
-  const roles = assignRoles(ids, profile, count, random);
+  const roles = assignRoles(ids, profile, count, random, priorAssignments);
   const order = shuffled(ids, random);
   const id = newId(random);
   let groupOptions = effectiveRule.groupOption ? [effectiveRule.groupOption] : [];
@@ -502,6 +531,10 @@ class Round {
     return this.#phase;
   }
 
+  roleAssignments() {
+    return Object.fromEntries(this.#round.roles.assignments);
+  }
+
   snapshotTableRound() {
     const { id, roster, selected, profile, chosen, roles, order, rules, groupOptions, table } = this.#round;
     if (!table || !TABLE_PHASES.has(this.#phase)) throw new EngineError("invalid_data");
@@ -518,7 +551,7 @@ class Round {
         groupOptions: rules.groupOptions, teamPoints: rules.teamPoints, jokerPoints: rules.jokerPoints,
       },
       roles: {
-        assignments: Object.fromEntries(roles.assignments), actual: [...roles.actual],
+        assignments: this.roleAssignments(), actual: [...roles.actual],
         accomplicePartner: roles.accomplicePartner,
       },
       progress: {
@@ -824,7 +857,7 @@ class Round {
       id, mode: profile.settings.mode, selectedMode: selected.mode, wordId: chosen.word.id,
       word: chosen.word.word, pairedWordId: chosen.pairedWord?.id ?? null,
       pairedWord: chosen.pairedWord?.word ?? null, category: chosen.word.category,
-      reused: chosen.reused, roles: Object.fromEntries(roles.assignments),
+      reused: chosen.reused, roles: this.roleAssignments(),
     };
     if (table) {
       details.cardContents = Object.fromEntries(Array.from(roles.assignments, ([playerId, role]) => {

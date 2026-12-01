@@ -11,10 +11,10 @@ function snapshot(round, players, outcome = null) {
   };
 }
 
-function replay({ players, settings, rolls, used, now, events, flow }) {
+function replay({ players, settings, rolls, used, now, events, flow, previousRoles }) {
   let index = 0;
   const rng = () => rolls[index++] ?? 0;
-  const round = createRound(players, settings, content.words, content.pairs, rules, { rng, used, now, flow });
+  const round = createRound(players, settings, content.words, content.pairs, rules, { rng, used, now, flow, previousRoles });
   const frames = [snapshot(round, players)];
   const localGuessNominees = [round.localGuessNominee()];
   for (const [method, ...args] of events) {

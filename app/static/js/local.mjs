@@ -9,6 +9,7 @@ const maxPlayers = 20;
 const maxNameLength = 32;
 const activeRoundKey = "imposter:activeRound";
 const activeRoundVersion = 1;
+const lastRoundRolesKey = "imposter:lastRoundRoles";
 
 function isRecord(value) {
     return value !== null && typeof value === "object" && !Array.isArray(value);
@@ -19,6 +20,14 @@ function clearSavedRound() {
         sessionStorage.removeItem(activeRoundKey);
     } catch {
         // The game can still run when session storage is unavailable.
+    }
+}
+
+function loadLastRoundRoles() {
+    try {
+        return JSON.parse(sessionStorage.getItem(lastRoundRolesKey));
+    } catch {
+        return null;
     }
 }
 
@@ -44,6 +53,7 @@ export function mountLocal(ctx) {
     if (!Array.isArray(players)) players = [];
     players = players.filter((player) => typeof player?.id === "string" && typeof player?.name === "string").slice(0, maxPlayers);
     let settings = { ...DEFAULT_SETTINGS, ...storage.get("localSettings", {}), language: ctx.lang, freePlay: true };
+    let previousRoles = loadLastRoundRoles();
     let editor;
     let round;
     let roundSelection;
@@ -331,7 +341,9 @@ export function mountLocal(ctx) {
         try {
             const [rules, content] = await Promise.all([ctx.rules(), selection ?? loadRoundSelection(selected)]);
             if (signal.aborted) return;
-            const nextRound = createRound(roster, getRoundSettings(selected), content.words, content.pairs, rules, { used: usedWords, flow: "table" });
+            const nextRound = createRound(roster, getRoundSettings(selected), content.words, content.pairs, rules, {
+                used: usedWords, flow: "table", previousRoles,
+            });
             categoryNames = Object.fromEntries(content.categories.map(({ id, names }) => [id, names?.[ctx.lang] ?? id]));
             roundSelection = content;
             round = nextRound;
@@ -601,6 +613,12 @@ export function mountLocal(ctx) {
             return;
         }
         if (round.phase === "aborted" || round.phase === "reveal") {
+            previousRoles = round.roleAssignments();
+            try {
+                sessionStorage.setItem(lastRoundRolesKey, JSON.stringify(previousRoles));
+            } catch {
+                // Keep the previous roles in memory if session storage is unavailable.
+            }
             liveGames?.finish();
             clearSavedRound();
         } else {

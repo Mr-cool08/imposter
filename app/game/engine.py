@@ -2,7 +2,7 @@
 
 from collections import Counter
 from copy import deepcopy
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from math import isfinite
 from random import SystemRandom
 import re
@@ -49,6 +49,7 @@ class _Profile:
     candidate_pairs: list
     requires_pair: bool
     weight: float
+    count_fraction: float = 1.0
 
 
 def _nonempty(value):
@@ -301,7 +302,7 @@ def _shuffle(values, rng):
 
 def _weighted(profiles, rng):
     largest = max(profile.weight for profile in profiles)
-    weights = [profile.weight / largest for profile in profiles]
+    weights = [profile.weight / largest * profile.count_fraction for profile in profiles]
     total = 0.0
     for weight in weights:
         total += weight
@@ -312,6 +313,25 @@ def _weighted(profiles, rng):
         if draw < cumulative:
             return profile
     return profiles[-1]
+
+
+def _draw_profile(profiles, hidden, player_count, rules, rng):
+    profile = _weighted(profiles, rng) if hidden else profiles[0]
+    selected_mode = profile.settings["mode"]
+    imposters = _choose(profile.counts, rng) if selected_mode == "random" else profile.counts[0]
+    return profile, imposters, _effective_mode(selected_mode, imposters, player_count, rules)
+
+
+def _alternate_profiles(profiles, mode, player_count, rules):
+    alternatives = []
+    for profile in profiles:
+        counts = [
+            count for count in profile.counts
+            if _effective_mode(profile.settings["mode"], count, player_count, rules) != mode
+        ]
+        if counts:
+            alternatives.append(replace(profile, counts=counts, count_fraction=len(counts) / len(profile.counts)))
+    return alternatives
 
 
 def _draw_content(profile, used, rng):
@@ -374,7 +394,7 @@ def _guess_key(text):
     return _SPACE_RUN.sub(" ", normalize("NFC", text).lower()).strip(" ")
 
 
-def create_round(players, settings, words, pairs, rules, *, rng=None, used=None, now=None):
+def create_round(players, settings, words, pairs, rules, *, rng=None, used=None, now=None, previous_roles=None):
     """Validate and initialize one private round."""
     if not isinstance(players, list):
         raise EngineError("invalid_players")
@@ -396,10 +416,14 @@ def create_round(players, settings, words, pairs, rules, *, rng=None, used=None,
 
     rng = _DEFAULT_RNG if rng is None else rng
     hidden = selected["mode"] == "chaos"
-    profile = _weighted(profiles, rng) if hidden else profiles[0]
-    selected_profile_mode = profile.settings["mode"]
-    imposters = _choose(profile.counts, rng) if selected_profile_mode == "random" else profile.counts[0]
-    mode = _effective_mode(selected_profile_mode, imposters, len(clean_players), rules)
+    player_count = len(clean_players)
+    profile, imposters, mode = _draw_profile(profiles, hidden, player_count, rules, rng)
+    previous_roles = previous_roles if isinstance(previous_roles, dict) and previous_roles.keys() == ids else None
+    uniform_role = {"all": "imposter", "none": "civil"}.get(mode)
+    if uniform_role and previous_roles and all(role == uniform_role for role in previous_roles.values()):
+        alternatives = _alternate_profiles(profiles, mode, player_count, rules)
+        if alternatives:
+            profile, imposters, mode = _draw_profile(alternatives, hidden, player_count, rules, rng)
     actual = profile.settings | {"mode": mode}
     if not rules["modes"][mode].get("lastGuess"):
         actual["lastGuess"] = False
@@ -407,6 +431,12 @@ def create_round(players, settings, words, pairs, rules, *, rng=None, used=None,
     player_ids = [player["id"] for player in clean_players]
     deal = _shuffle(player_ids, rng)
     roles = _assign_roles(deal, actual, imposters)
+    if roles == previous_roles:
+        first = deal[0]
+        others = [player_id for player_id in deal[1:] if roles[player_id] != roles[first]]
+        if others:
+            other = _choose(others, rng)
+            roles[first], roles[other] = roles[other], roles[first]
     accomplice_knows = None
     if actual["extraRole"] == "accomplice":
         accomplice_knows = _choose([player_id for player_id in deal if roles[player_id] in _ACTUAL_IMPOSTERS], rng)
@@ -418,7 +448,7 @@ def create_round(players, settings, words, pairs, rules, *, rng=None, used=None,
     neutral_guess = False
     if pooled:
         possible = [
-            (item.settings, rules["modes"][_effective_mode(item.settings["mode"], number, len(clean_players), rules)])
+            (item.settings, rules["modes"][_effective_mode(item.settings["mode"], number, player_count, rules)])
             for item in profiles
             for number in item.counts
         ]

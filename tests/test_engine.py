@@ -62,11 +62,11 @@ def players(count):
     return [{"id": f"p{i}", "name": f"Spelare {i}"} for i in range(1, count + 1)]
 
 
-def start(settings=None, *, count=6, rolls=(), used=None):
+def start(settings=None, *, count=6, rolls=(), used=None, previous_roles=None):
     rolls = iter(rolls)
     return create_round(
         players(count), settings or {}, WORDS, PAIRS, RULES,
-        rng=lambda: next(rolls, 0), used=used, now=NOW,
+        rng=lambda: next(rolls, 0), used=used, now=NOW, previous_roles=previous_roles,
     )
 
 
@@ -442,6 +442,9 @@ def result_after_voting(round):
         round.act(id_, "ack_role", {}, NOW)
     while round.phase == "clues":
         round.act(round.public_state()["currentPlayerId"], "clue", {}, NOW)
+    if round.phase == "abilities":
+        for id_ in ids:
+            round.act(id_, "ability", {}, NOW)
     round.act(ids[0], "end_discussion", {}, NOW)
     for index, id_ in enumerate(ids):
         round.act(id_, "vote", {"targetId": ids[(index + 1) % len(ids)]}, NOW)
@@ -522,6 +525,44 @@ def replay_javascript(cases, configurations=()):
         [str(FIXTURES / "engine_replay.mjs")],
         {"cases": cases, "configurations": configurations},
     ))
+
+
+@pytest.mark.parametrize(("settings", "rolls", "change"), [
+    ({"mode": "classic"}, [], "players"),
+    ({"mode": "undercover"}, [], "players"),
+    ({"mode": "classic", "joker": True, "extraRole": "accomplice"}, [], "players"),
+    ({"mode": "all"}, [], None),
+    ({"mode": "none"}, [], None),
+    ({"mode": "random", "freePlay": True}, [0.99], "mode"),
+    ({"mode": "chaos", "chaos": [{"mode": "none", "weight": 1}, {"mode": "undercover", "weight": 1}]}, [], "mode"),
+])
+def test_consecutive_round_roles(settings, rolls, change):
+    original = result_after_voting(start(settings, rolls=rolls))
+    previous_roles = dict(reversed(tuple(original["roles"].items())))
+    next_round = start(settings, rolls=rolls, previous_roles=previous_roles)
+    actual = result_after_voting(next_round)
+    roster = players(6)
+    events = [
+        *(["act", player["id"], "ack_role", {}, NOW] for player in roster),
+        ["act", roster[0]["id"], "reveal_roles", {}, NOW],
+    ]
+    frames = replay_javascript([{
+        "players": roster, "settings": settings, "rolls": rolls, "previousRoles": previous_roles,
+        "now": NOW, "flow": "table", "events": events,
+    }])["rounds"][0]["frames"]
+    javascript = frames[-1]["public"]["result"]
+    assert javascript["roles"] == actual["roles"]
+    assert javascript["mode"] == actual["mode"]
+
+    if change == "players":
+        assert actual["mode"] == original["mode"]
+        assert Counter(actual["roles"].values()) == Counter(previous_roles.values())
+        assert 0 < sum(actual["roles"][id_] == role for id_, role in previous_roles.items()) < len(roster)
+    elif change == "mode":
+        assert actual["mode"] != original["mode"]
+        assert actual["roles"] != previous_roles
+    else:
+        assert actual["roles"] == previous_roles
 
 
 def test_javascript_table_play_draws_first_clue_giver_once_with_weighted_roles():
