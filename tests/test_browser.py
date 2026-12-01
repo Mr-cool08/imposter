@@ -151,11 +151,12 @@ def expect_rules_content(page, translations):
         expect(steps.get_by_text(description, exact=True)).to_be_visible()
 
     modes = guide.locator("#guide-modes")
-    for mode in ("classic", "random", "joker", "undercover", "alliance", "blind", "chaos", "none", "reverse", "all"):
+    for mode in ("classic", "random", "joker", "undercover", "alliance", "chaos", "none", "reverse", "all"):
         entry = modes.locator(f'[data-mode="{mode}"]')
         expect(entry.get_by_text(translations[f"ui.mode.{mode}"], exact=True)).to_be_visible()
         expect(entry.get_by_text(translations[f"guide.mode.{mode}"], exact=True)).to_be_visible()
     expect(modes.locator('[data-mode="random"] [data-mode]')).to_have_count(3)
+    expect(modes.locator('[data-mode="blind"]')).to_have_count(0)
 
     roles = guide.locator("#guide-roles")
     for role in ("civil", "imposter", "joker", "spy", "accomplice", "double_agent", "undercover"):
@@ -296,7 +297,7 @@ def test_start_explains_when_undercover_has_no_word_pairs(app_url, chromium):
         start = page.get_by_test_id("local-start")
         reason = page.locator("#local-start-help")
         expect(start).to_be_disabled()
-        expect(start).to_have_attribute("aria-describedby", "local-start-help")
+        expect(start).to_have_attribute("aria-describedby", re.compile(r"(?:^|\s)local-start-help(?:\s|$)"))
         expect(reason).to_have_attribute("role", "status")
         expect(reason).to_have_attribute("aria-atomic", "true")
         expect(reason).to_have_text(translations["local.players.minimum"])
@@ -476,6 +477,192 @@ def expect_player_result(result, name, role, value):
     playwright_api.expect(row.get_by_role("cell")).to_have_text([role, value])
 
 
+@pytest.fixture
+def admin_app_url():
+    from app import create_app
+
+    app = create_app({
+        "ADMIN_USERNAME": "speladmin",
+        "ADMIN_PASSWORD": "browser-test-password",
+        "ADMIN_COOKIE_SECURE": False,
+    })
+    with serve_app(app) as url:
+        yield url
+
+
+def open_admin_dashboard(context):
+    admin = context.new_page()
+    admin.goto("/admin")
+    admin.locator('input[name="username"]').fill("speladmin")
+    admin.locator('input[name="password"]').fill("browser-test-password")
+    admin.get_by_role("button", name="Logga in", exact=True).click()
+    playwright_api.expect(admin.locator("#admin-games")).to_be_visible()
+    return admin
+
+
+def expect_admin_cards(games, snapshot):
+    expect = playwright_api.expect
+    expect(games.locator("[data-game-mode]")).to_have_attribute("data-game-mode", snapshot["mode"])
+    selected_mode = games.locator("[data-selected-mode]")
+    if snapshot["selectedMode"] == snapshot["mode"]:
+        expect(selected_mode).to_have_count(0)
+    else:
+        expect(selected_mode).to_have_attribute("data-selected-mode", snapshot["selectedMode"])
+
+    expect(games.locator("[data-round-word]")).to_have_text(snapshot["word"])
+    paired_word = games.locator("[data-paired-word]")
+    if snapshot["pairedWord"]:
+        expect(paired_word).to_have_text(snapshot["pairedWord"])
+    else:
+        expect(paired_word).to_have_count(0)
+
+    rows = games.locator("tbody tr")
+    expect(rows).to_have_count(len(snapshot["players"]))
+    for index, player in enumerate(snapshot["players"]):
+        row = rows.nth(index)
+        card = player["card"]
+        expect(row.get_by_role("cell").first).to_have_text(player["name"])
+        expect(row.locator("[data-role]")).to_have_attribute("data-role", player["role"])
+        if card["word"] is not None:
+            expect(row.locator("[data-card-word]")).to_have_text(card["word"])
+        elif card["hint"] is not None:
+            expect(row.locator("[data-card-hint]")).to_have_text(card["hint"])
+        else:
+            expect(row.locator("[data-card-empty]")).to_be_visible()
+        if card["role"] is None:
+            expect(row.get_by_text("Dold roll", exact=True)).to_be_visible()
+        if card["partners"]:
+            partner_names = ", ".join(card["partners"])
+            expect(row.get_by_text(f"Känner till {partner_names}", exact=True)).to_be_visible()
+
+
+def expect_reported_cards_match_handoffs(snapshot, handoffs, translations):
+    cards = {player["name"]: player["card"] for player in snapshot["players"]}
+    assert set(cards) == {name for name, _, _ in handoffs}
+    for name, title, value in handoffs:
+        card = cards[name]
+        role_title = f"rules.roleName.{card['role']}" if card["role"] else "local.card.word"
+        assert title == translations[role_title]
+        assert value == (card["word"] or card["hint"] or translations["local.card.empty"])
+
+
+def test_admin_dashboard_follows_local_rounds(admin_app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    with (
+        browser.new_context(base_url=admin_app_url, **mobile) as player_context,
+        browser.new_context(base_url=admin_app_url, viewport={"width": 390, "height": 844}) as admin_context,
+    ):
+        admin = open_admin_dashboard(admin_context)
+        games = admin.locator("#admin-games")
+
+        game = player_context.new_page()
+        game.goto("/")
+        translations = game.request.get("/api/i18n/sv.json").json()
+        names = ["Alva", "<b>Bo</b>", "Cia"]
+        add_players(game, names)
+        expect(game.get_by_test_id("local-live-games-notice")).to_be_visible()
+        assert game.request.get("/admin/games").status == 401
+        game.get_by_test_id("local-start").click()
+        for name in names:
+            expect(games.get_by_text(name, exact=True)).to_be_visible(timeout=12000)
+        dealing, = admin.request.get("/admin/games").json()["games"]
+        assert dealing["phase"] == "roles"
+        assert dealing["selectedMode"] == dealing["mode"] == "classic"
+        expect_admin_cards(games, dealing)
+        expect_no_horizontal_scroll(admin)
+
+        game.bring_to_front()
+        handoffs, reveal = read_private_cards(game, names)
+        expect_reported_cards_match_handoffs(dealing, handoffs, translations)
+        playing = admin.wait_for_function("""async () => {
+            const response = await fetch('/admin/games');
+            if (!response.ok) return false;
+            const { games } = await response.json();
+            return games.length === 1 && games[0].phase === 'playing' && games[0];
+        }""", polling=100).json_value()
+        assert playing["id"] == dealing["id"]
+        assert playing["players"] == dealing["players"]
+        assert playing["word"] == dealing["word"]
+
+        result = confirm_reveal(game, reveal)
+        expect(result.locator(".local-result-words .local-card-value")).to_have_text(playing["word"])
+        actual_roles = result.locator("tbody tr").evaluate_all("""rows => rows.map(row => ({
+            name: row.querySelector('th').textContent,
+            role: row.querySelector('[data-role]').dataset.role,
+        }))""")
+        assert {player["name"]: player["role"] for player in playing["players"]} == {
+            player["name"]: player["role"] for player in actual_roles
+        }
+        expect(games.get_by_text(names[0], exact=True)).to_have_count(0, timeout=12000)
+        assert admin.request.get("/admin/games").json() == {"games": []}
+
+        game.get_by_test_id("local-next-round").click()
+        expect(games.get_by_text(names[0], exact=True)).to_be_visible(timeout=12000)
+        replay, = admin.request.get("/admin/games").json()["games"]
+        assert replay["id"] != playing["id"]
+        game.get_by_test_id("local-cancel-round").click()
+        game.get_by_test_id("local-confirm-cancel").click()
+        expect(games.get_by_text(names[0], exact=True)).to_have_count(0, timeout=12000)
+        assert admin.request.get("/admin/games").json() == {"games": []}
+
+
+@pytest.mark.parametrize(("selected_mode", "mode", "settings", "role_counts"), [
+    ("undercover", "undercover", {}, {"civil": 2, "undercover": 1}),
+    ("classic", "classic", {"hint": "none"}, {"civil": 2, "imposter": 1}),
+    ("chaos", "alliance", {"chaos": [{"mode": "alliance", "weight": 1}]}, {"civil": 3, "imposter": 2}),
+    ("random", "all", {"randomMin": 3, "randomMax": 3}, {"imposter": 3}),
+])
+def test_admin_cards_match_player_handoffs(admin_app_url, chromium, selected_mode, mode, settings, role_counts):
+    browser, _ = chromium
+    expect = playwright_api.expect
+    saved_settings = {
+        "cookies": [],
+        "origins": [{
+            "origin": admin_app_url,
+            "localStorage": [{
+                "name": "imposter:localSettings",
+                "value": json.dumps({"mode": selected_mode, **settings}),
+            }],
+        }],
+    }
+    with (
+        browser.new_context(base_url=admin_app_url, storage_state=saved_settings) as player_context,
+        browser.new_context(base_url=admin_app_url) as admin_context,
+    ):
+        game = player_context.new_page()
+        game.goto("/")
+        translations = game.request.get("/api/i18n/sv.json").json()
+        names = ["Alva", "Bo", "Cia", "Dante", "Ellie"][:sum(role_counts.values())]
+        add_players(game, names)
+
+        with game.expect_response(lambda response: response.url == f"{admin_app_url}/api/live-games") as report:
+            game.get_by_test_id("local-start").click()
+        assert report.value.status == 204
+
+        admin = open_admin_dashboard(admin_context)
+        snapshot, = admin.request.get("/admin/games").json()["games"]
+        assert snapshot["selectedMode"] == selected_mode
+        assert snapshot["mode"] == mode
+        assert Counter(player["role"] for player in snapshot["players"]) == role_counts
+        expect_admin_cards(admin.locator("#admin-games"), snapshot)
+
+        if mode == "alliance":
+            imposters = {player["name"] for player in snapshot["players"] if player["role"] == "imposter"}
+            for player in snapshot["players"]:
+                if player["name"] in imposters:
+                    assert set(player["card"]["partners"]) == imposters - {player["name"]}
+
+        game.bring_to_front()
+        handoffs, reveal = read_private_cards(game, names)
+        expect_reported_cards_match_handoffs(snapshot, handoffs, translations)
+        result = confirm_reveal(game, reveal)
+        words = [snapshot["word"]]
+        if snapshot["pairedWord"]:
+            words.append(snapshot["pairedWord"])
+        expect(result.locator(".local-result-words .local-card-value")).to_have_text(words)
+
+
 def test_cancel_round_while_dealing_keeps_private_cards_hidden(app_url, chromium):
     browser, mobile = chromium
     expect = playwright_api.expect
@@ -594,8 +781,8 @@ def test_private_handoff_updates_the_focused_button_description(app_url, chromiu
         expect(private_content).to_have_count(0)
 
 
-@pytest.mark.parametrize("mode", ["classic", "blind"])
-def test_mobile_local_game_after_reload(app_url, chromium, mode):
+@pytest.mark.parametrize("hint_level", ["normal", "none"])
+def test_mobile_local_game_after_reload(app_url, chromium, hint_level):
     browser, mobile = chromium
     context = browser.new_context(base_url=app_url, **mobile)
     page = context.new_page()
@@ -603,10 +790,20 @@ def test_mobile_local_game_after_reload(app_url, chromium, mode):
     expect = playwright_api.expect
     try:
         page.goto(app_url)
+        translations = page.request.get("/api/i18n/sv.json").json()
         start = page.get_by_test_id("local-start")
         expect(start).to_be_disabled()
         add_players(page, names)
-        page.locator('select[name="mode"]').select_option(mode)
+        mode = page.locator('select[name="mode"]')
+        hint = page.locator('select[name="hint"]')
+        expect(mode.locator('option[value="blind"]')).to_have_count(0)
+        expect(hint.locator('option[value="none"]')).to_have_text("Ingen ledtråd")
+        hint.select_option(hint_level)
+        mode.select_option("undercover")
+        expect(hint).to_be_hidden()
+        mode.select_option("classic")
+        expect(hint).to_be_visible()
+        expect(hint).to_have_value(hint_level)
         page.get_by_role("button", name="Rensa kategorier", exact=True).click()
         food = page.locator('[data-category="food"] .category-card__select input')
         food.check()
@@ -618,6 +815,7 @@ def test_mobile_local_game_after_reload(app_url, chromium, mode):
         page.get_by_role("link", name="Tillbaka till spelet", exact=True).click()
         expect(start).to_be_enabled(timeout=15000)
         expect(food).to_be_checked()
+        expect(hint).to_have_value(hint_level)
         for name in names:
             expect(page.get_by_text(name, exact=True)).to_be_visible()
         expect_no_horizontal_scroll(page)
@@ -632,7 +830,12 @@ def test_mobile_local_game_after_reload(app_url, chromium, mode):
         expect(result.get_by_role("columnheader", name="Ord eller ledtråd", exact=True)).to_be_visible()
         for name, role, value in cards:
             if role == "Imposter":
-                value = f"Ledtråd – {value}" if mode == "classic" else "Inget ord eller ledtråd"
+                if hint_level == "none":
+                    assert value == translations["local.card.empty"]
+                    value = translations["local.result.empty"]
+                else:
+                    assert value != translations["local.card.empty"]
+                    value = f"Ledtråd – {value}"
             expect_player_result(result, name, role, value)
         expect(page.get_by_test_id("local-next-round")).to_be_enabled()
         expect_no_app_managed_round(page)
@@ -691,6 +894,11 @@ def test_random_fixed_counts_reveal_resolved_mode(app_url, chromium, actual_mode
         minimum, maximum = open_random_settings(page)
         minimum.fill(str(imposters))
         maximum.fill(str(imposters))
+        hint = page.locator('select[name="hint"]')
+        if imposters == 0:
+            expect(hint).to_be_hidden()
+        else:
+            expect(hint).to_be_visible()
         page.get_by_test_id("local-start").click()
 
         cards, reveal = read_private_cards(page, names)
@@ -751,6 +959,35 @@ def test_saved_reverse_becomes_random_with_fixed_roster_relative_counts(app_url,
         context.close()
 
 
+@pytest.mark.parametrize("settings,expected_mode,expected_hint", [
+    ({"mode": "blind", "hint": "easy"}, "classic", "none"),
+    ({"mode": "chaos", "chaos": [{"mode": "blind", "weight": 2}]}, "chaos", "none"),
+    ({"mode": "chaos", "hint": "hard", "chaos": [
+        {"mode": "blind", "weight": 2}, {"mode": "classic", "weight": 1},
+    ]}, "chaos", "hard"),
+])
+def test_saved_blind_settings_are_migrated(app_url, chromium, settings, expected_mode, expected_hint):
+    browser, _ = chromium
+    expect = playwright_api.expect
+    saved_state = {
+        "cookies": [],
+        "origins": [{
+            "origin": app_url,
+            "localStorage": [{"name": "imposter:localSettings", "value": json.dumps(settings)}],
+        }],
+    }
+    with browser.new_context(base_url=app_url, storage_state=saved_state) as context:
+        page = context.new_page()
+        page.goto(app_url)
+        add_players(page, ["Alva", "Bill", "Cia"])
+        expect(page.locator('select[name="mode"]')).to_have_value(expected_mode)
+        expect(page.locator('select[name="hint"]')).to_have_value(expected_hint)
+        if expected_mode == "chaos":
+            choices = page.locator('input[name="chaos_mode"]:checked')
+            assert choices.evaluate_all("inputs => inputs.map(input => input.value)") == ["classic"]
+        expect(page.get_by_test_id("local-start")).to_be_enabled()
+
+
 def test_random_automatic_bounds_track_roster_and_reject_reversed_interval(app_url, chromium):
     browser, _ = chromium
     context = browser.new_context(base_url=app_url)
@@ -800,17 +1037,19 @@ def test_chaos_mode_uses_only_the_saved_mode_selection(app_url, chromium):
         classic = page.locator(f'{choices}[value="classic"]')
         random = page.locator(f'{choices}[value="random"]')
         joker = page.locator(f'{choices}[value="joker"]')
-        blind = page.locator(f'{choices}[value="blind"]')
+        undercover = page.locator(f'{choices}[value="undercover"]')
+        hint = page.locator('select[name="hint"]')
         checked = page.locator(f"{choices}:checked")
         start = page.get_by_test_id("local-start")
         empty_issue = page.locator(".settings-editor").get_by_text(translations["settings.issue.chaos_empty"], exact=True)
 
         mode.select_option("chaos")
         available = page.locator(choices).evaluate_all("inputs => inputs.map(input => input.value)")
-        assert set(available) == {"classic", "random", "joker", "undercover", "alliance", "blind"}
+        assert set(available) == {"classic", "random", "joker", "undercover", "alliance"}
         expect(classic).to_be_checked()
         expect(random).to_be_checked()
         expect(checked).to_have_count(2)
+        expect(hint).to_be_visible()
         classic.click()
         random.click()
         expect(start).to_be_disabled()
@@ -821,11 +1060,15 @@ def test_chaos_mode_uses_only_the_saved_mode_selection(app_url, chromium):
         page.reload()
         expect(start).to_be_enabled()
         mode.select_option("chaos")
-        expect(blind).to_be_visible()
+        expect(undercover).to_be_visible()
         expect(checked).to_have_count(0)
         expect(empty_issue).to_be_visible()
 
-        blind.click()
+        undercover.click()
+        expect(hint).to_be_hidden()
+        classic.click()
+        expect(hint).to_be_visible()
+        classic.click()
         expect(start).to_be_enabled()
         joker.click()
         expect(start).to_be_disabled()
@@ -834,15 +1077,16 @@ def test_chaos_mode_uses_only_the_saved_mode_selection(app_url, chromium):
         expect(start).to_be_enabled()
         page.reload()
         expect(mode).to_have_value("chaos")
-        expect(blind).to_be_checked()
+        expect(undercover).to_be_checked()
         expect(checked).to_have_count(1)
+        expect(hint).to_be_hidden()
         expect_no_horizontal_scroll(page)
         start.click()
 
         _, reveal = read_private_cards(page, names)
         result = confirm_reveal(page, reveal)
         mode_label = result.get_by_text(translations["local.result.mode"], exact=True)
-        expect(mode_label.locator("xpath=following-sibling::dd[1]")).to_have_text(translations["ui.mode.blind"])
+        expect(mode_label.locator("xpath=following-sibling::dd[1]")).to_have_text(translations["ui.mode.undercover"])
 
 
 def test_chaos_mode_retains_custom_profile_settings_when_toggled(app_url, chromium):

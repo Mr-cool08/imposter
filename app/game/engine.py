@@ -97,6 +97,7 @@ def _content(settings, words, pairs):
     categories = set(settings["categories"])
     subcategories = set(settings["subcategories"])
     levels = set(settings["levels"])
+    hint = settings["hint"]
     eligible = {}
     for word in words if isinstance(words, list) else []:
         if not isinstance(word, dict) or not _nonempty(word.get("id")):
@@ -114,9 +115,10 @@ def _content(settings, words, pairs):
         translation = languages.get(settings["language"]) if isinstance(languages, dict) else None
         if not isinstance(translation, dict) or not _nonempty(translation.get("word")):
             continue
-        hints = translation.get("hints")
-        if not isinstance(hints, dict) or not _nonempty(hints.get(settings["hint"])):
-            continue
+        if hint != "none":
+            hints = translation.get("hints")
+            if not isinstance(hints, dict) or not _nonempty(hints.get(hint)):
+                continue
         eligible.setdefault(word["id"], word)
 
     eligible_pairs = []
@@ -480,7 +482,8 @@ class Round:
 
     def _make_cards(self, accomplice_knows):
         word = self._translation(self._word)
-        hint = None if self._mode == "blind" else word["hints"][self._settings["hint"]]
+        hint_setting = self._settings["hint"]
+        hint = None if hint_setting == "none" else word["hints"][hint_setting]
         alliance = [player["id"] for player in self._players if self._roles[player["id"]] in _ACTUAL_IMPOSTERS]
         cards = {}
         for player_id, role in self._roles.items():

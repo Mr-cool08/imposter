@@ -55,9 +55,9 @@
         "word": "Tandläkare",
         "aliases": [],
         "hints": {
-          "easy": "Tänder",
-          "normal": "Borr",
-          "hard": "Karies"
+          "easy": "Borr",
+          "normal": "Karies",
+          "hard": "Bedövning"
         }
       }
     }
@@ -118,8 +118,8 @@
         "word": "Apotekare",
         "aliases": [],
         "hints": {
-          "easy": "Medicin",
-          "normal": "Recept",
+          "easy": "Recept",
+          "normal": "Medicin",
           "hard": "Interaktion"
         }
       }
@@ -163,8 +163,8 @@
         ],
         "hints": {
           "easy": "Rehab",
-          "normal": "Rörelse",
-          "hard": "Övningar"
+          "normal": "Övningar",
+          "hard": "Rörelse"
         }
       }
     }
@@ -225,9 +225,9 @@
         "word": "Veterinär",
         "aliases": [],
         "hints": {
-          "easy": "Djur",
-          "normal": "Djurklinik",
-          "hard": "Vaccin"
+          "easy": "Djurklinik",
+          "normal": "Vaccin",
+          "hard": "Provtagning"
         }
       }
     }
@@ -288,7 +288,7 @@
         "word": "Röntgensjuksköterska",
         "aliases": [],
         "hints": {
-          "easy": "Röntgen",
+          "easy": "Bildtagning",
           "normal": "Strålning",
           "hard": "Positionering"
         }
@@ -351,8 +351,8 @@
         "word": "Audionom",
         "aliases": [],
         "hints": {
-          "easy": "Hörsel",
-          "normal": "Hörapparat",
+          "easy": "Hörapparat",
+          "normal": "Hörsel",
           "hard": "Audiogram"
         }
       }
@@ -376,7 +376,7 @@
         "hints": {
           "easy": "Nedsövning",
           "normal": "Operation",
-          "hard": "Narkos"
+          "hard": "Övervakning"
         }
       }
     }
@@ -395,9 +395,9 @@
         "word": "Förskollärare",
         "aliases": [],
         "hints": {
-          "easy": "Barn",
-          "normal": "Förskola",
-          "hard": "Lek"
+          "easy": "Samling",
+          "normal": "Lek",
+          "hard": "Omsorg"
         }
       }
     }
@@ -416,9 +416,9 @@
         "word": "Lågstadielärare",
         "aliases": [],
         "hints": {
-          "easy": "Skolklass",
-          "normal": "Läsning",
-          "hard": "Lektionsplanering"
+          "easy": "Läsinlärning",
+          "normal": "Skolklass",
+          "hard": "Planering"
         }
       }
     }
@@ -437,9 +437,9 @@
         "word": "Bibliotekarie",
         "aliases": [],
         "hints": {
-          "easy": "Bibliotek",
-          "normal": "Lån",
-          "hard": "Katalog"
+          "easy": "Boklån",
+          "normal": "Katalog",
+          "hard": "Informationssökning"
         }
       }
     }
@@ -458,9 +458,9 @@
         "word": "Arkivarie",
         "aliases": [],
         "hints": {
-          "easy": "Arkiv",
-          "normal": "Handlingar",
-          "hard": "Bevarande"
+          "easy": "Handlingar",
+          "normal": "Bevarande",
+          "hard": "Gallring"
         }
       }
     }
@@ -501,7 +501,7 @@
         "word": "Socialsekreterare",
         "aliases": [],
         "hints": {
-          "easy": "Socialtjänst",
+          "easy": "Försörjningsstöd",
           "normal": "Familjer",
           "hard": "Utredning"
         }
@@ -522,9 +522,9 @@
         "word": "Polis",
         "aliases": [],
         "hints": {
-          "easy": "Uniform",
-          "normal": "Patrull",
-          "hard": "Gripande"
+          "easy": "Patrull",
+          "normal": "Gripande",
+          "hard": "Uniform"
         }
       }
     }
@@ -543,7 +543,7 @@
         "word": "Brandman",
         "aliases": [],
         "hints": {
-          "easy": "Brand",
+          "easy": "Rökdykning",
           "normal": "Slang",
           "hard": "Räddning"
         }
@@ -628,9 +628,9 @@
         "word": "Domstolstolk",
         "aliases": [],
         "hints": {
-          "easy": "Översättning",
-          "normal": "Rättegång",
-          "hard": "Vittnesmål"
+          "easy": "Rättssal",
+          "normal": "Språk",
+          "hard": "Återgivning"
         }
       }
     }
@@ -671,9 +671,9 @@
         "word": "Begravningsentreprenör",
         "aliases": [],
         "hints": {
-          "easy": "Begravning",
-          "normal": "Kista",
-          "hard": "Ceremoni"
+          "easy": "Kista",
+          "normal": "Minnesstund",
+          "hard": "Programblad"
         }
       }
     }
@@ -692,9 +692,9 @@
         "word": "Stadsplanerare",
         "aliases": [],
         "hints": {
-          "easy": "Stadsplan",
-          "normal": "Kvarter",
-          "hard": "Översiktsplan"
+          "easy": "Kvarter",
+          "normal": "Markanvändning",
+          "hard": "Samråd"
         }
       }
     }
@@ -734,9 +734,9 @@
         "word": "Studie- och yrkesvägledare",
         "aliases": [],
         "hints": {
-          "easy": "Yrkesval",
-          "normal": "Utbildningar",
-          "hard": "Vägledning"
+          "easy": "Gymnasieval",
+          "normal": "Studier",
+          "hard": "Samtal"
         }
       }
     }
@@ -778,9 +778,9 @@
           "Snickare"
         ],
         "hints": {
-          "easy": "Såg",
-          "normal": "Stomme",
-          "hard": "Reglar"
+          "easy": "Stomme",
+          "normal": "Reglar",
+          "hard": "Såg"
         }
       }
     }
@@ -799,9 +799,9 @@
         "word": "Rörmokare",
         "aliases": [],
         "hints": {
-          "easy": "Vattenrör",
-          "normal": "Avlopp",
-          "hard": "Läcka"
+          "easy": "Avlopp",
+          "normal": "Läckor",
+          "hard": "Packning"
         }
       }
     }
@@ -820,9 +820,9 @@
         "word": "Elektriker",
         "aliases": [],
         "hints": {
-          "easy": "Elledning",
-          "normal": "Uttag",
-          "hard": "Säkring"
+          "easy": "Uttag",
+          "normal": "Säkring",
+          "hard": "Elschema"
         }
       }
     }
@@ -863,8 +863,8 @@
         "aliases": [],
         "hints": {
           "easy": "Tegel",
-          "normal": "Murbruk",
-          "hard": "Fog"
+          "normal": "Fog",
+          "hard": "Slev"
         }
       }
     }
@@ -884,7 +884,7 @@
         "aliases": [],
         "hints": {
           "easy": "Takpannor",
-          "normal": "Takås",
+          "normal": "Nock",
           "hard": "Fallskydd"
         }
       }
@@ -925,9 +925,9 @@
         "word": "Glasmästare",
         "aliases": [],
         "hints": {
-          "easy": "Glas",
-          "normal": "Fönster",
-          "hard": "Kitt"
+          "easy": "Fönster",
+          "normal": "Kitt",
+          "hard": "Skyddshandskar"
         }
       }
     }
@@ -947,7 +947,7 @@
         "aliases": [],
         "hints": {
           "easy": "Nycklar",
-          "normal": "Låscylinder",
+          "normal": "Cylinder",
           "hard": "Dörrbeslag"
         }
       }
@@ -967,9 +967,9 @@
         "word": "Svetsare",
         "aliases": [],
         "hints": {
-          "easy": "Metall",
-          "normal": "Svetsfog",
-          "hard": "Gnistor"
+          "easy": "Ljusbåge",
+          "normal": "Gnistor",
+          "hard": "Metall"
         }
       }
     }
@@ -988,9 +988,9 @@
         "word": "Möbelsnickare",
         "aliases": [],
         "hints": {
-          "easy": "Möbler",
-          "normal": "Finsnickeri",
-          "hard": "Faner"
+          "easy": "Inredning",
+          "normal": "Faner",
+          "hard": "Träslag"
         }
       }
     }
@@ -1009,9 +1009,9 @@
         "word": "Stenhuggare",
         "aliases": [],
         "hints": {
-          "easy": "Sten",
-          "normal": "Mejsel",
-          "hard": "Granit"
+          "easy": "Mejsel",
+          "normal": "Granit",
+          "hard": "Damm"
         }
       }
     }
@@ -1072,9 +1072,9 @@
         "word": "Urmakare",
         "aliases": [],
         "hints": {
-          "easy": "Urverk",
-          "normal": "Visare",
-          "hard": "Kugghjul"
+          "easy": "Visare",
+          "normal": "Kugghjul",
+          "hard": "Precision"
         }
       }
     }
@@ -1094,7 +1094,7 @@
         "aliases": [],
         "hints": {
           "easy": "Smycken",
-          "normal": "Guld",
+          "normal": "Ädelmetall",
           "hard": "Lödning"
         }
       }
@@ -1157,8 +1157,8 @@
         "word": "Skådespelare",
         "aliases": [],
         "hints": {
-          "easy": "Roller",
-          "normal": "Repliker",
+          "easy": "Repliker",
+          "normal": "Roller",
           "hard": "Manus"
         }
       }
@@ -1179,9 +1179,9 @@
         "word": "Regissör",
         "aliases": [],
         "hints": {
-          "easy": "Regi",
+          "easy": "Tagning",
           "normal": "Inspelning",
-          "hard": "Tagning"
+          "hard": "Instruktioner"
         }
       }
     }
@@ -1201,8 +1201,8 @@
         "aliases": [],
         "hints": {
           "easy": "Scenbyte",
-          "normal": "Kuliss",
-          "hard": "Signal"
+          "normal": "Signal",
+          "hard": "Körschema"
         }
       }
     }
@@ -1223,8 +1223,8 @@
         "aliases": [],
         "hints": {
           "easy": "Kamera",
-          "normal": "Bildspråk",
-          "hard": "Ljussättning"
+          "normal": "Ljussättning",
+          "hard": "Bildspråk"
         }
       }
     }
@@ -1308,8 +1308,8 @@
         "word": "Koreograf",
         "aliases": [],
         "hints": {
-          "easy": "Dans",
-          "normal": "Steg",
+          "easy": "Stegkombination",
+          "normal": "Dans",
           "hard": "Formationer"
         }
       }
@@ -1329,8 +1329,8 @@
         "word": "Illustratör",
         "aliases": [],
         "hints": {
-          "easy": "Teckningar",
-          "normal": "Bokbilder",
+          "easy": "Bokbilder",
+          "normal": "Teckningar",
           "hard": "Uppdrag"
         }
       }
@@ -1415,8 +1415,8 @@
         "word": "Ljudtekniker",
         "aliases": [],
         "hints": {
-          "easy": "Mikrofoner",
-          "normal": "Mixerbord",
+          "easy": "Mixerbord",
+          "normal": "Mikrofoner",
           "hard": "Nivåer"
         }
       }
@@ -1436,9 +1436,9 @@
         "word": "Filmklippare",
         "aliases": [],
         "hints": {
-          "easy": "Klippning",
+          "easy": "Montage",
           "normal": "Tagningar",
-          "hard": "Övergångar"
+          "hard": "Kontinuitet"
         }
       }
     }
@@ -1459,7 +1459,7 @@
         "aliases": [],
         "hints": {
           "easy": "Språk",
-          "normal": "Översättning",
+          "normal": "Text",
           "hard": "Original"
         }
       }
@@ -1479,7 +1479,7 @@
         "word": "Utställningskurator",
         "aliases": [],
         "hints": {
-          "easy": "Utställning",
+          "easy": "Galleri",
           "normal": "Urval",
           "hard": "Katalog"
         }
@@ -1501,8 +1501,8 @@
         "aliases": [],
         "hints": {
           "easy": "Böcker",
-          "normal": "Skrivande",
-          "hard": "Manuskript"
+          "normal": "Manuskript",
+          "hard": "Gestaltning"
         }
       }
     }
@@ -1522,8 +1522,8 @@
         "aliases": [],
         "hints": {
           "easy": "Stavfel",
-          "normal": "Korrektur",
-          "hard": "Kommatecken"
+          "normal": "Kommatecken",
+          "hard": "Sidbrytning"
         }
       }
     }
@@ -1542,8 +1542,8 @@
         "word": "Frisör",
         "aliases": [],
         "hints": {
-          "easy": "Sax",
-          "normal": "Klippning",
+          "easy": "Klippning",
+          "normal": "Sax",
           "hard": "Salong"
         }
       }
@@ -1564,8 +1564,8 @@
         "aliases": [],
         "hints": {
           "easy": "Manikyr",
-          "normal": "Nagellack",
-          "hard": "Filning"
+          "normal": "Filning",
+          "hard": "Formgivning"
         }
       }
     }
@@ -1584,8 +1584,8 @@
         "word": "Massör",
         "aliases": [],
         "hints": {
-          "easy": "Muskler",
-          "normal": "Knådning",
+          "easy": "Knådning",
+          "normal": "Muskler",
           "hard": "Spänning"
         }
       }
@@ -1651,9 +1651,9 @@
         "word": "Barista",
         "aliases": [],
         "hints": {
-          "easy": "Kaffe",
-          "normal": "Espresso",
-          "hard": "Mjölkskum"
+          "easy": "Espresso",
+          "normal": "Kaffe",
+          "hard": "Malningsgrad"
         }
       }
     }
@@ -1673,8 +1673,8 @@
         "word": "Receptionist",
         "aliases": [],
         "hints": {
-          "easy": "Reception",
-          "normal": "Incheckning",
+          "easy": "Incheckning",
+          "normal": "Besökare",
           "hard": "Telefon"
         }
       }
@@ -1695,9 +1695,9 @@
         "word": "Butikskassör",
         "aliases": [],
         "hints": {
-          "easy": "Kassa",
-          "normal": "Skanner",
-          "hard": "Kvitto"
+          "easy": "Streckkod",
+          "normal": "Kvitto",
+          "hard": "Kundkö"
         }
       }
     }
@@ -1737,8 +1737,8 @@
         "word": "Hotellstädare",
         "aliases": [],
         "hints": {
-          "easy": "Sängkläder",
-          "normal": "Städvagn",
+          "easy": "Städvagn",
+          "normal": "Sängkläder",
           "hard": "Rumslista"
         }
       }
@@ -1801,8 +1801,8 @@
         "aliases": [],
         "hints": {
           "easy": "Försäkring",
-          "normal": "Skada",
-          "hard": "Ersättning"
+          "normal": "Ersättning",
+          "hard": "Underlag"
         }
       }
     }
@@ -1846,9 +1846,9 @@
           "Resekonsult"
         ],
         "hints": {
-          "easy": "Resor",
+          "easy": "Resmål",
           "normal": "Bokningar",
-          "hard": "Resmål"
+          "hard": "Paketpris"
         }
       }
     }
@@ -1909,9 +1909,9 @@
         "word": "Bankkassör",
         "aliases": [],
         "hints": {
-          "easy": "Bankkontor",
-          "normal": "Insättning",
-          "hard": "Uttag"
+          "easy": "Insättning",
+          "normal": "Uttag",
+          "hard": "Legitimation"
         }
       }
     }
@@ -1951,9 +1951,9 @@
         "word": "Grönsaksodlare",
         "aliases": [],
         "hints": {
-          "easy": "Grönsaker",
-          "normal": "Odling",
-          "hard": "Växthus"
+          "easy": "Växthus",
+          "normal": "Grönsaksland",
+          "hard": "Skördeplan"
         }
       }
     }
@@ -1972,9 +1972,9 @@
         "word": "Arborist",
         "aliases": [],
         "hints": {
-          "easy": "Träd",
-          "normal": "Beskärning",
-          "hard": "Klättring"
+          "easy": "Beskärning",
+          "normal": "Klättring",
+          "hard": "Kronor"
         }
       }
     }
@@ -2015,8 +2015,8 @@
         "aliases": [],
         "hints": {
           "easy": "Bukett",
-          "normal": "Blomsterbutik",
-          "hard": "Snittblommor"
+          "normal": "Snittblommor",
+          "hard": "Beställning"
         }
       }
     }
@@ -2035,8 +2035,8 @@
         "word": "Landskapsarkitekt",
         "aliases": [],
         "hints": {
-          "easy": "Utemiljö",
-          "normal": "Parkritning",
+          "easy": "Parkritning",
+          "normal": "Utemiljö",
           "hard": "Markplanering"
         }
       }
@@ -2056,9 +2056,9 @@
         "word": "Skogsarbetare",
         "aliases": [],
         "hints": {
-          "easy": "Skog",
+          "easy": "Motorsåg",
           "normal": "Avverkning",
-          "hard": "Motorsåg"
+          "hard": "Gallring"
         }
       }
     }
@@ -2119,9 +2119,9 @@
         "word": "Djurvårdare på djurpark",
         "aliases": [],
         "hints": {
-          "easy": "Djurpark",
-          "normal": "Utfodring",
-          "hard": "Hägn"
+          "easy": "Utfodring",
+          "normal": "Hägn",
+          "hard": "Berikning"
         }
       }
     }
@@ -2140,8 +2140,8 @@
         "word": "Hundfrisör",
         "aliases": [],
         "hints": {
-          "easy": "Päls",
-          "normal": "Trimning",
+          "easy": "Trimning",
+          "normal": "Päls",
           "hard": "Borstning"
         }
       }
@@ -2162,8 +2162,8 @@
         "aliases": [],
         "hints": {
           "easy": "Lydnad",
-          "normal": "Belöning",
-          "hard": "Klicker"
+          "normal": "Klicker",
+          "hard": "Belöning"
         }
       }
     }
@@ -2225,8 +2225,8 @@
         "word": "Kock",
         "aliases": [],
         "hints": {
-          "easy": "Kök",
-          "normal": "Matlagning",
+          "easy": "Matlagning",
+          "normal": "Kök",
           "hard": "Meny"
         }
       }
@@ -2267,8 +2267,8 @@
         "word": "Styckare",
         "aliases": [],
         "hints": {
-          "easy": "Kött",
-          "normal": "Styckschema",
+          "easy": "Köttdelar",
+          "normal": "Slakteri",
           "hard": "Kniv"
         }
       }
@@ -2288,9 +2288,9 @@
         "word": "Fiskhandlare",
         "aliases": [],
         "hints": {
-          "easy": "Fiskdisk",
+          "easy": "Isbädd",
           "normal": "Filéering",
-          "hard": "Isbädd"
+          "hard": "Färskvara"
         }
       }
     }

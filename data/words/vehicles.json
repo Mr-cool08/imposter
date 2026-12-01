@@ -59,9 +59,9 @@
           "Cabrio"
         ],
         "hints": {
-          "easy": "Taklöst",
+          "easy": "Sufflett",
           "normal": "Sol",
-          "hard": "Sufflett"
+          "hard": "Sommar"
         }
       }
     }
@@ -101,9 +101,9 @@
         "word": "Limousin",
         "aliases": [],
         "hints": {
-          "easy": "Lyxbil",
-          "normal": "Chaufför",
-          "hard": "Förlängd"
+          "easy": "Chaufför",
+          "normal": "Förlängd",
+          "hard": "Gala"
         }
       }
     }
@@ -143,9 +143,9 @@
         "word": "Motoriserad trehjuling",
         "aliases": [],
         "hints": {
-          "easy": "Trehjul",
-          "normal": "Motor",
-          "hard": "Stabilitet"
+          "easy": "Dubbelspår",
+          "normal": "Stabilitet",
+          "hard": "Stadskörning"
         }
       }
     }
@@ -167,7 +167,7 @@
         ],
         "hints": {
           "easy": "Dragspel",
-          "normal": "Led",
+          "normal": "Svängradie",
           "hard": "Stadstrafik"
         }
       }
@@ -190,8 +190,8 @@
         ],
         "hints": {
           "easy": "Övervåning",
-          "normal": "London",
-          "hard": "Trappa"
+          "normal": "Trappa",
+          "hard": "London"
         }
       }
     }
@@ -211,8 +211,8 @@
         "aliases": [],
         "hints": {
           "easy": "Smågrupp",
-          "normal": "Sittplatser",
-          "hard": "Skyttel"
+          "normal": "Skyttel",
+          "hard": "Sittplatser"
         }
       }
     }
@@ -231,9 +231,9 @@
         "word": "Husbil",
         "aliases": [],
         "hints": {
-          "easy": "Camping",
-          "normal": "Säng",
-          "hard": "Boende"
+          "easy": "Boendedel",
+          "normal": "Camping",
+          "hard": "Säng"
         }
       }
     }
@@ -252,9 +252,9 @@
         "word": "Husvagn",
         "aliases": [],
         "hints": {
-          "easy": "Släp",
-          "normal": "Camping",
-          "hard": "Dragkrok"
+          "easy": "Camping",
+          "normal": "Dragkrok",
+          "hard": "Uppställning"
         }
       }
     }
@@ -274,8 +274,8 @@
         "aliases": [],
         "hints": {
           "easy": "Akutvård",
-          "normal": "Siren",
-          "hard": "Bår"
+          "normal": "Bår",
+          "hard": "Blåljus"
         }
       }
     }
@@ -296,7 +296,7 @@
         "hints": {
           "easy": "Släckning",
           "normal": "Slang",
-          "hard": "Stege"
+          "hard": "Larm"
         }
       }
     }
@@ -316,8 +316,8 @@
         "aliases": [],
         "hints": {
           "easy": "Avfall",
-          "normal": "Sopkärl",
-          "hard": "Komprimering"
+          "normal": "Komprimering",
+          "hard": "Morgonrunda"
         }
       }
     }
@@ -336,9 +336,9 @@
         "word": "Bärgningsbil",
         "aliases": [],
         "hints": {
-          "easy": "Bärgning",
-          "normal": "Vinsch",
-          "hard": "Haveri"
+          "easy": "Vinsch",
+          "normal": "Haveri",
+          "hard": "Vägren"
         }
       }
     }
@@ -378,9 +378,9 @@
         "word": "Betongbil",
         "aliases": [],
         "hints": {
-          "easy": "Betong",
-          "normal": "Trumma",
-          "hard": "Rotation"
+          "easy": "Trumma",
+          "normal": "Rotation",
+          "hard": "Byggplats"
         }
       }
     }
@@ -399,9 +399,9 @@
         "word": "Tankbil",
         "aliases": [],
         "hints": {
-          "easy": "Vätska",
-          "normal": "Cistern",
-          "hard": "Bränsle"
+          "easy": "Cistern",
+          "normal": "Bränsle",
+          "hard": "Leverans"
         }
       }
     }
@@ -444,7 +444,7 @@
         "aliases": [],
         "hints": {
           "easy": "Snöröjning",
-          "normal": "Plogblad",
+          "normal": "Vägblad",
           "hard": "Vinter"
         }
       }
@@ -464,9 +464,9 @@
         "word": "Moped",
         "aliases": [],
         "hints": {
-          "easy": "Tvåhjul",
+          "easy": "Trimning",
           "normal": "Hastighetsgräns",
-          "hard": "Hjälm"
+          "hard": "Pendling"
         }
       }
     }
@@ -488,8 +488,8 @@
         ],
         "hints": {
           "easy": "Trampa",
-          "normal": "Passagerare",
-          "hard": "Sightseeing"
+          "normal": "Sightseeing",
+          "hard": "Passagerare"
         }
       }
     }
@@ -509,7 +509,7 @@
         "aliases": [],
         "hints": {
           "easy": "Terräng",
-          "normal": "Fyrhjulsdrift",
+          "normal": "Grensle",
           "hard": "Sadel"
         }
       }
@@ -529,7 +529,7 @@
         "word": "Tippbil",
         "aliases": [],
         "hints": {
-          "easy": "Lastflak",
+          "easy": "Tippflak",
           "normal": "Tömning",
           "hard": "Hydraulik"
         }
@@ -550,8 +550,8 @@
         "word": "Segelbåt",
         "aliases": [],
         "hints": {
-          "easy": "Vind",
-          "normal": "Mast",
+          "easy": "Mast",
+          "normal": "Vind",
           "hard": "Kryssning"
         }
       }
@@ -572,8 +572,8 @@
         "aliases": [],
         "hints": {
           "easy": "Åror",
-          "normal": "Sjö",
-          "hard": "Årtullar"
+          "normal": "Årtullar",
+          "hard": "Sjö"
         }
       }
     }
@@ -595,9 +595,9 @@
           "Canadensare"
         ],
         "hints": {
-          "easy": "Paddel",
-          "normal": "Öppen",
-          "hard": "Knästående"
+          "easy": "Enkelpaddel",
+          "normal": "Knästående",
+          "hard": "Öppen"
         }
       }
     }
@@ -616,9 +616,9 @@
         "word": "Kajak",
         "aliases": [],
         "hints": {
-          "easy": "Paddling",
-          "normal": "Sittbrunn",
-          "hard": "Eskimåsväng"
+          "easy": "Sittbrunn",
+          "normal": "Dubbelpaddel",
+          "hard": "Kapell"
         }
       }
     }
@@ -659,8 +659,8 @@
         "aliases": [],
         "hints": {
           "easy": "Atlant",
-          "normal": "Passagerare",
-          "hard": "Linjetrafik"
+          "normal": "Tidtabell",
+          "hard": "Hytter"
         }
       }
     }
@@ -679,9 +679,9 @@
         "word": "Containerfartyg",
         "aliases": [],
         "hints": {
-          "easy": "Last",
+          "easy": "Containrar",
           "normal": "Staplar",
-          "hard": "Hamn"
+          "hard": "Hamnkran"
         }
       }
     }
@@ -702,9 +702,9 @@
           "Ro-ro-fartyg"
         ],
         "hints": {
-          "easy": "Bilfärja",
+          "easy": "Fordonslast",
           "normal": "Ramp",
-          "hard": "Hjullast"
+          "hard": "Ombordkörning"
         }
       }
     }
@@ -724,7 +724,7 @@
         "aliases": [],
         "hints": {
           "easy": "Råolja",
-          "normal": "Sjötransport",
+          "normal": "Tankrum",
           "hard": "Skrov"
         }
       }
@@ -765,8 +765,8 @@
         "word": "Bogserbåt",
         "aliases": [],
         "hints": {
-          "easy": "Bogsering",
-          "normal": "Hamn",
+          "easy": "Hamnassistans",
+          "normal": "Släplina",
           "hard": "Dragkraft"
         }
       }
@@ -786,7 +786,7 @@
         "word": "Isbrytare",
         "aliases": [],
         "hints": {
-          "easy": "Is",
+          "easy": "Isränna",
           "normal": "Polarvatten",
           "hard": "Förstärkt"
         }
@@ -807,9 +807,9 @@
         "word": "Mudderverk",
         "aliases": [],
         "hints": {
-          "easy": "Muddring",
-          "normal": "Bottensediment",
-          "hard": "Farled"
+          "easy": "Bottensediment",
+          "normal": "Farled",
+          "hard": "Djup"
         }
       }
     }
@@ -828,9 +828,9 @@
         "word": "Trålare",
         "aliases": [],
         "hints": {
-          "easy": "Fiske",
-          "normal": "Nät",
-          "hard": "Släpdragning"
+          "easy": "Släpnät",
+          "normal": "Fiske",
+          "hard": "Vinsch"
         }
       }
     }
@@ -870,8 +870,8 @@
         "word": "Ubåt",
         "aliases": [],
         "hints": {
-          "easy": "Undervatten",
-          "normal": "Periskop",
+          "easy": "Periskop",
+          "normal": "Undervatten",
           "hard": "Dykning"
         }
       }
@@ -937,7 +937,7 @@
         "hints": {
           "easy": "Luftkudde",
           "normal": "Kjol",
-          "hard": "Svävning"
+          "hard": "Amfibisk"
         }
       }
     }
@@ -977,9 +977,9 @@
         "word": "Stakbåt",
         "aliases": [],
         "hints": {
-          "easy": "Stakning",
+          "easy": "Stång",
           "normal": "Flatbottnad",
-          "hard": "Cambridge"
+          "hard": "Sommarutflykt"
         }
       }
     }
@@ -998,9 +998,9 @@
         "word": "Pråm",
         "aliases": [],
         "hints": {
-          "easy": "Last",
-          "normal": "Kanal",
-          "hard": "Bogseras"
+          "easy": "Lastdäck",
+          "normal": "Dragfartyg",
+          "hard": "Kanal"
         }
       }
     }
@@ -1020,8 +1020,8 @@
         "aliases": [],
         "hints": {
           "easy": "Flytelement",
-          "normal": "Soldäck",
-          "hard": "Stabil"
+          "normal": "Stabil",
+          "hard": "Soldäck"
         }
       }
     }
@@ -1061,8 +1061,8 @@
         "word": "Gummibåt",
         "aliases": [],
         "hints": {
-          "easy": "Pump",
-          "normal": "Gummi",
+          "easy": "Uppblåsbar",
+          "normal": "Pump",
           "hard": "Reservfarkost"
         }
       }
@@ -1083,8 +1083,8 @@
         "aliases": [],
         "hints": {
           "easy": "Rotor",
-          "normal": "Vertikalt",
-          "hard": "Hovra"
+          "normal": "Hovra",
+          "hard": "Vertikalt"
         }
       }
     }
@@ -1105,9 +1105,9 @@
           "Trafikflygplan"
         ],
         "hints": {
-          "easy": "Passagerare",
-          "normal": "Flygplats",
-          "hard": "Kabin"
+          "easy": "Flygkabin",
+          "normal": "Ombordstigning",
+          "hard": "Flygplats"
         }
       }
     }
@@ -1129,8 +1129,8 @@
         ],
         "hints": {
           "easy": "Gods",
-          "normal": "Lastlucka",
-          "hard": "Pallar"
+          "normal": "Pallar",
+          "hard": "Lastning"
         }
       }
     }
@@ -1172,8 +1172,8 @@
           "Segelplan"
         ],
         "hints": {
-          "easy": "Motorlöst",
-          "normal": "Termik",
+          "easy": "Termik",
+          "normal": "Motorlöst",
           "hard": "Bogsering"
         }
       }
@@ -1235,8 +1235,8 @@
         "word": "Väderballong",
         "aliases": [],
         "hints": {
-          "easy": "Meteorologi",
-          "normal": "Radiosond",
+          "easy": "Radiosond",
+          "normal": "Meteorologi",
           "hard": "Atmosfär"
         }
       }
@@ -1257,8 +1257,8 @@
         "aliases": [],
         "hints": {
           "easy": "Förankring",
-          "normal": "Helium",
-          "hard": "Spaning"
+          "normal": "Spaning",
+          "hard": "Helium"
         }
       }
     }
@@ -1279,8 +1279,8 @@
           "Flottörplan"
         ],
         "hints": {
-          "easy": "Flottörer",
-          "normal": "Vatten",
+          "easy": "Sjösättning",
+          "normal": "Flytkroppar",
           "hard": "Landning"
         }
       }
@@ -1302,7 +1302,7 @@
         "hints": {
           "easy": "Båtskrov",
           "normal": "Sjölandning",
-          "hard": "Amfibisk"
+          "hard": "Flygvingar"
         }
       }
     }
@@ -1322,8 +1322,8 @@
         "aliases": [],
         "hints": {
           "easy": "Skogsbrand",
-          "normal": "Tank",
-          "hard": "Tömning"
+          "normal": "Vattenkast",
+          "hard": "Tank"
         }
       }
     }
@@ -1342,9 +1342,9 @@
         "word": "Biplan",
         "aliases": [],
         "hints": {
-          "easy": "Dubbla",
-          "normal": "Vingar",
-          "hard": "Stag"
+          "easy": "Dubbelvinge",
+          "normal": "Stag",
+          "hard": "Historisk"
         }
       }
     }
@@ -1366,8 +1366,8 @@
         ],
         "hints": {
           "easy": "Frispinnande",
-          "normal": "Rotor",
-          "hard": "Autorotation"
+          "normal": "Rotormast",
+          "hard": "Framdrift"
         }
       }
     }
@@ -1386,9 +1386,9 @@
         "word": "Tiltrotorflygplan",
         "aliases": [],
         "hints": {
-          "easy": "Propellrar",
-          "normal": "Vridning",
-          "hard": "Vertikalt"
+          "easy": "Vridaxel",
+          "normal": "Vertikalt",
+          "hard": "Propellrar"
         }
       }
     }
@@ -1428,7 +1428,7 @@
         "word": "Raketflygplan",
         "aliases": [],
         "hints": {
-          "easy": "Raketmotor",
+          "easy": "Drivmunstycke",
           "normal": "Experiment",
           "hard": "Hastighet"
         }
@@ -1451,7 +1451,7 @@
         "hints": {
           "easy": "Luftbild",
           "normal": "Fjärrstyrning",
-          "hard": "Kamera"
+          "hard": "Batteri"
         }
       }
     }
@@ -1492,8 +1492,8 @@
         "aliases": [],
         "hints": {
           "easy": "Pedaler",
-          "normal": "Muskelkraft",
-          "hard": "Lättvikt"
+          "normal": "Lättvikt",
+          "hard": "Uthållighet"
         }
       }
     }
@@ -1533,9 +1533,9 @@
         "word": "Markeffektfarkost",
         "aliases": [],
         "hints": {
-          "easy": "Markeffekt",
+          "easy": "Ytnära",
           "normal": "Vattenyta",
-          "hard": "Låghöjd"
+          "hard": "Lyftkraft"
         }
       }
     }
@@ -1556,7 +1556,7 @@
         "hints": {
           "easy": "Concorde",
           "normal": "Ljudvall",
-          "hard": "Mach"
+          "hard": "Hastighet"
         }
       }
     }
@@ -1575,9 +1575,9 @@
         "word": "Lyfthelikopter",
         "aliases": [],
         "hints": {
-          "easy": "Luftlyft",
-          "normal": "Last",
-          "hard": "Lyftkrok"
+          "easy": "Lastkrok",
+          "normal": "Hovring",
+          "hard": "Bygglyft"
         }
       }
     }
@@ -1596,9 +1596,9 @@
         "word": "Triplan",
         "aliases": [],
         "hints": {
-          "easy": "Tre",
-          "normal": "Vingar",
-          "hard": "Staplade"
+          "easy": "Vinglager",
+          "normal": "Stag",
+          "hard": "Tredelad"
         }
       }
     }
@@ -1617,7 +1617,7 @@
         "word": "Ånglok",
         "aliases": [],
         "hints": {
-          "easy": "Ånga",
+          "easy": "Ångpanna",
           "normal": "Kol",
           "hard": "Skorsten"
         }
@@ -1638,9 +1638,9 @@
         "word": "Ellok",
         "aliases": [],
         "hints": {
-          "easy": "Ström",
-          "normal": "Kontaktledning",
-          "hard": "Strömavtagare"
+          "easy": "Kontaktledning",
+          "normal": "Strömavtagare",
+          "hard": "Lokstall"
         }
       }
     }
@@ -1659,9 +1659,9 @@
         "word": "Diesellok",
         "aliases": [],
         "hints": {
-          "easy": "Bränsle",
-          "normal": "Motor",
-          "hard": "Avgaser"
+          "easy": "Motorbränsle",
+          "normal": "Avgaser",
+          "hard": "Växellåda"
         }
       }
     }
@@ -1680,9 +1680,9 @@
         "word": "Höghastighetståg",
         "aliases": [],
         "hints": {
-          "easy": "Snabbt",
-          "normal": "Shinkansen",
-          "hard": "Aerodynamik"
+          "easy": "Shinkansen",
+          "normal": "Aerodynamik",
+          "hard": "Tidsvinst"
         }
       }
     }
@@ -1701,8 +1701,8 @@
         "word": "Magnetsvävtåg",
         "aliases": [],
         "hints": {
-          "easy": "Magneter",
-          "normal": "Svävning",
+          "easy": "Magnetfält",
+          "normal": "Upplyftning",
           "hard": "Friktion"
         }
       }
@@ -1743,7 +1743,7 @@
         "word": "Tunnelbanetåg",
         "aliases": [],
         "hints": {
-          "easy": "Tunnel",
+          "easy": "Underjordisk",
           "normal": "Perrong",
           "hard": "Storstad"
         }
@@ -1764,9 +1764,9 @@
         "word": "Enspårståg",
         "aliases": [],
         "hints": {
-          "easy": "Enkelspår",
+          "easy": "Balk",
           "normal": "Upphöjt",
-          "hard": "Balk"
+          "hard": "Stadsbana"
         }
       }
     }
@@ -1785,9 +1785,9 @@
         "word": "Rälsbuss",
         "aliases": [],
         "hints": {
-          "easy": "Räls",
-          "normal": "Lättvikt",
-          "hard": "Landsbygd"
+          "easy": "Lättvikt",
+          "normal": "Landsbygd",
+          "hard": "Stationshus"
         }
       }
     }
@@ -1827,9 +1827,9 @@
         "word": "Kuggstångståg",
         "aliases": [],
         "hints": {
-          "easy": "Kuggar",
-          "normal": "Berg",
-          "hard": "Räls"
+          "easy": "Kuggdrev",
+          "normal": "Klättring",
+          "hard": "Berg"
         }
       }
     }
@@ -1848,9 +1848,9 @@
         "word": "Kabelspårvagn",
         "aliases": [],
         "hints": {
-          "easy": "Vajer",
+          "easy": "Gatuvajer",
           "normal": "Grepp",
-          "hard": "Kuperat"
+          "hard": "Backar"
         }
       }
     }
@@ -1872,8 +1872,8 @@
         ],
         "hints": {
           "easy": "Trampor",
-          "normal": "Räls",
-          "hard": "Utflykt"
+          "normal": "Utflykt",
+          "hard": "Räls"
         }
       }
     }
@@ -1914,8 +1914,8 @@
         "aliases": [],
         "hints": {
           "easy": "Måltid",
-          "normal": "Bord",
-          "hard": "Servering"
+          "normal": "Servering",
+          "hard": "Bord"
         }
       }
     }
@@ -1935,7 +1935,7 @@
         "aliases": [],
         "hints": {
           "easy": "Utsikt",
-          "normal": "Panoramafönster",
+          "normal": "Fönsteryta",
           "hard": "Landskap"
         }
       }
@@ -1955,9 +1955,9 @@
         "word": "Postvagn",
         "aliases": [],
         "hints": {
-          "easy": "Post",
-          "normal": "Sortering",
-          "hard": "Brev"
+          "easy": "Sortering",
+          "normal": "Försändelser",
+          "hard": "Fullastad"
         }
       }
     }
@@ -1976,8 +1976,8 @@
         "word": "Tankvagn",
         "aliases": [],
         "hints": {
-          "easy": "Vätska",
-          "normal": "Järnväg",
+          "easy": "Cistern",
+          "normal": "Vätska",
           "hard": "Frakt"
         }
       }
@@ -1997,9 +1997,9 @@
         "word": "Bottenlossande godsvagn",
         "aliases": [],
         "hints": {
-          "easy": "Bottenlucka",
-          "normal": "Gravitation",
-          "hard": "Spannmål"
+          "easy": "Tömningslucka",
+          "normal": "Spannmål",
+          "hard": "Gravitation"
         }
       }
     }
@@ -2018,9 +2018,9 @@
         "word": "Biltransportvagn",
         "aliases": [],
         "hints": {
-          "easy": "Biltransport",
-          "normal": "Järnväg",
-          "hard": "Våningar"
+          "easy": "Fordonslast",
+          "normal": "Våningar",
+          "hard": "Järnväg"
         }
       }
     }
@@ -2039,9 +2039,9 @@
         "word": "Spårriktare",
         "aliases": [],
         "hints": {
-          "easy": "Ballast",
+          "easy": "Spårläge",
           "normal": "Sliprar",
-          "hard": "Vibration"
+          "hard": "Ballast"
         }
       }
     }
@@ -2060,9 +2060,9 @@
         "word": "Rälssliptåg",
         "aliases": [],
         "hints": {
-          "easy": "Räls",
-          "normal": "Slipsten",
-          "hard": "Gnistor"
+          "easy": "Slipsten",
+          "normal": "Gnistor",
+          "hard": "Underhåll"
         }
       }
     }
@@ -2083,9 +2083,9 @@
           "Järnvägssnöslunga"
         ],
         "hints": {
-          "easy": "Snö",
-          "normal": "Rotor",
-          "hard": "Kast"
+          "easy": "Snöslunga",
+          "normal": "Kast",
+          "hard": "Vinter"
         }
       }
     }
@@ -2104,9 +2104,9 @@
         "word": "Tvåvägsgrävare",
         "aliases": [],
         "hints": {
-          "easy": "Grävning",
-          "normal": "Vägdrift",
-          "hard": "Räls"
+          "easy": "Rälsdrift",
+          "normal": "Väghjul",
+          "hard": "Underhåll"
         }
       }
     }
@@ -2146,9 +2146,9 @@
         "word": "Grävmaskin",
         "aliases": [],
         "hints": {
-          "easy": "Grävning",
-          "normal": "Skopa",
-          "hard": "Grävarm"
+          "easy": "Skopa",
+          "normal": "Schakt",
+          "hard": "Larvband"
         }
       }
     }
@@ -2167,9 +2167,9 @@
         "word": "Bulldozer",
         "aliases": [],
         "hints": {
-          "easy": "Schaktning",
-          "normal": "Schaktblad",
-          "hard": "Larvband"
+          "easy": "Schaktblad",
+          "normal": "Larvband",
+          "hard": "Utjämning"
         }
       }
     }
@@ -2188,9 +2188,9 @@
         "word": "Hjullastare",
         "aliases": [],
         "hints": {
-          "easy": "Materialhantering",
-          "normal": "Skopa",
-          "hard": "Midjestyrning"
+          "easy": "Frontskopa",
+          "normal": "Midjestyrning",
+          "hard": "Upplag"
         }
       }
     }
@@ -2209,8 +2209,8 @@
         "word": "Grävlastare",
         "aliases": [],
         "hints": {
-          "easy": "Grävskopa",
-          "normal": "Dubbelfunktion",
+          "easy": "Bakskopa",
+          "normal": "Kombination",
           "hard": "Stödben"
         }
       }
@@ -2230,9 +2230,9 @@
         "word": "Vägvält",
         "aliases": [],
         "hints": {
-          "easy": "Packning",
-          "normal": "Trumma",
-          "hard": "Asfalt"
+          "easy": "Trumma",
+          "normal": "Asfalt",
+          "hard": "Packning"
         }
       }
     }
@@ -2252,8 +2252,8 @@
         "aliases": [],
         "hints": {
           "easy": "Beläggning",
-          "normal": "Matta",
-          "hard": "Avjämning"
+          "normal": "Avjämning",
+          "hard": "Matta"
         }
       }
     }
@@ -2272,9 +2272,9 @@
         "word": "Asfaltfräs",
         "aliases": [],
         "hints": {
-          "easy": "Fräsning",
-          "normal": "Vägbana",
-          "hard": "Tänder"
+          "easy": "Bortfräsning",
+          "normal": "Trumtänder",
+          "hard": "Vägbana"
         }
       }
     }
@@ -2314,8 +2314,8 @@
         "word": "Motorschaktvagn",
         "aliases": [],
         "hints": {
-          "easy": "Jordmassor",
-          "normal": "Skrapstål",
+          "easy": "Skrapstål",
+          "normal": "Jordmassor",
           "hard": "Transport"
         }
       }
@@ -2335,9 +2335,9 @@
         "word": "Dikesgrävare",
         "aliases": [],
         "hints": {
-          "easy": "Dike",
+          "easy": "Schaktkedja",
           "normal": "Kablar",
-          "hard": "Kedja"
+          "hard": "Markspår"
         }
       }
     }
@@ -2357,8 +2357,8 @@
         "aliases": [],
         "hints": {
           "easy": "Borrkrona",
-          "normal": "Berg",
-          "hard": "Borrsköld"
+          "normal": "Borrsköld",
+          "hard": "Berg"
         }
       }
     }
@@ -2398,8 +2398,8 @@
         "word": "Saxlift",
         "aliases": [],
         "hints": {
-          "easy": "Plattform",
-          "normal": "Kryssarmar",
+          "easy": "Kryssarmar",
+          "normal": "Plattform",
           "hard": "Höjd"
         }
       }
@@ -2419,9 +2419,9 @@
         "word": "Bomlift",
         "aliases": [],
         "hints": {
-          "easy": "Korg",
-          "normal": "Arbetsarm",
-          "hard": "Räckvidd"
+          "easy": "Arbetskorg",
+          "normal": "Räckvidd",
+          "hard": "Manövrering"
         }
       }
     }
@@ -2440,9 +2440,9 @@
         "word": "Mobilkran",
         "aliases": [],
         "hints": {
-          "easy": "Lyft",
-          "normal": "Krok",
-          "hard": "Stödben"
+          "easy": "Teleskopbom",
+          "normal": "Stödben",
+          "hard": "Bygglyft"
         }
       }
     }
@@ -2461,9 +2461,9 @@
         "word": "Grensletruck",
         "aliases": [],
         "hints": {
-          "easy": "Containrar",
-          "normal": "Terminal",
-          "hard": "Högbent"
+          "easy": "Containerlyft",
+          "normal": "Högbent",
+          "hard": "Terminal"
         }
       }
     }
@@ -2503,9 +2503,9 @@
         "word": "Skördetröska",
         "aliases": [],
         "hints": {
-          "easy": "Tröskning",
-          "normal": "Spannmål",
-          "hard": "Skärbord"
+          "easy": "Sädeskörd",
+          "normal": "Skärbord",
+          "hard": "Spannmål"
         }
       }
     }
@@ -2525,7 +2525,7 @@
         "aliases": [],
         "hints": {
           "easy": "Ensilage",
-          "normal": "Hackning",
+          "normal": "Finsnitt",
           "hard": "Majs"
         }
       }
@@ -2545,9 +2545,9 @@
         "word": "Balpress",
         "aliases": [],
         "hints": {
-          "easy": "Hö",
-          "normal": "Balar",
-          "hard": "Bindgarn"
+          "easy": "Bindgarn",
+          "normal": "Hö",
+          "hard": "Packning"
         }
       }
     }
@@ -2587,9 +2587,9 @@
         "word": "Skotare",
         "aliases": [],
         "hints": {
-          "easy": "Timmer",
-          "normal": "Lastning",
-          "hard": "Skotning"
+          "easy": "Timmerlast",
+          "normal": "Gripklo",
+          "hard": "Terräng"
         }
       }
     }
@@ -2608,9 +2608,9 @@
         "word": "Lunnare",
         "aliases": [],
         "hints": {
-          "easy": "Timmer",
-          "normal": "Släpning",
-          "hard": "Vinsch"
+          "easy": "Släpning",
+          "normal": "Vinsch",
+          "hard": "Timmer"
         }
       }
     }
@@ -2650,9 +2650,9 @@
         "word": "Gruvtruck",
         "aliases": [],
         "hints": {
-          "easy": "Gruva",
-          "normal": "Malm",
-          "hard": "Lastkapacitet"
+          "easy": "Malmtransport",
+          "normal": "Lastkapacitet",
+          "hard": "Dagbrott"
         }
       }
     }

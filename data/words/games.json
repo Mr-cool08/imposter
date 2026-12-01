@@ -14,8 +14,8 @@
         ],
         "hints": {
           "easy": "Goombas",
-          "normal": "Underjord",
-          "hard": "Flaggstång"
+          "normal": "Flaggstång",
+          "hard": "Underjord"
         }
       }
     }
@@ -34,8 +34,8 @@
           "MK8D"
         ],
         "hints": {
-          "easy": "Bananskal",
-          "normal": "Antigravitation",
+          "easy": "Antigravitation",
+          "normal": "Bananskal",
           "hard": "Regnbåge"
         }
       }
@@ -55,7 +55,7 @@
           "CTR Nitro-Fueled"
         ],
         "hints": {
-          "easy": "Punggrävlingar",
+          "easy": "Punggrävling",
           "normal": "Sladd",
           "hard": "Lådor"
         }
@@ -77,8 +77,8 @@
           "BOTW"
         ],
         "hints": {
-          "easy": "Hyrule",
-          "normal": "Helgedom",
+          "easy": "Helgedomar",
+          "normal": "Hyrule",
           "hard": "Dvala"
         }
       }
@@ -99,9 +99,9 @@
           "ACNH"
         ],
         "hints": {
-          "easy": "Ö",
-          "normal": "Museum",
-          "hard": "Rovor"
+          "easy": "Öliv",
+          "normal": "Rovor",
+          "hard": "Museum"
         }
       }
     }
@@ -120,7 +120,7 @@
         "hints": {
           "easy": "Bondgård",
           "normal": "Pelican",
-          "hard": "Allaktivitetshus"
+          "hard": "Bygemenskap"
         }
       }
     }
@@ -137,8 +137,8 @@
         "word": "Tetris",
         "aliases": [],
         "hints": {
-          "easy": "Klossar",
-          "normal": "Rader",
+          "easy": "Radrensning",
+          "normal": "Klossar",
           "hard": "Brunn"
         }
       }
@@ -158,8 +158,8 @@
           "Pacman"
         ],
         "hints": {
-          "easy": "Labyrint",
-          "normal": "Spöken",
+          "easy": "Spöken",
+          "normal": "Labyrint",
           "hard": "Piller"
         }
       }
@@ -198,9 +198,9 @@
           "Sims 4"
         ],
         "hints": {
-          "easy": "Familjeliv",
-          "normal": "Husbygge",
-          "hard": "Romb"
+          "easy": "Romb",
+          "normal": "Familjeliv",
+          "hard": "Byggläge"
         }
       }
     }
@@ -217,8 +217,8 @@
         "word": "Portal 2",
         "aliases": [],
         "hints": {
-          "easy": "Öppningar",
-          "normal": "Gel",
+          "easy": "Gel",
+          "normal": "Testkammare",
           "hard": "Samarbete"
         }
       }
@@ -239,9 +239,9 @@
           "HL2"
         ],
         "hints": {
-          "easy": "Fysiker",
-          "normal": "Rekvisita",
-          "hard": "Combine"
+          "easy": "Combine",
+          "normal": "Kofot",
+          "hard": "Fysik"
         }
       }
     }
@@ -259,8 +259,8 @@
         "aliases": [],
         "hints": {
           "easy": "Buss",
-          "normal": "Material",
-          "hard": "Storm"
+          "normal": "Storm",
+          "hard": "Material"
         }
       }
     }
@@ -280,8 +280,8 @@
           "PlayerUnknown's Battlegrounds"
         ],
         "hints": {
-          "easy": "Fallskärm",
-          "normal": "Kycklingmiddag",
+          "easy": "Kycklingmiddag",
+          "normal": "Fallskärm",
           "hard": "Spelzon"
         }
       }
@@ -300,8 +300,8 @@
         "aliases": [],
         "hints": {
           "easy": "Sabotage",
-          "normal": "Misstankar",
-          "hard": "Ventilation"
+          "normal": "Ventilation",
+          "hard": "Omröstning"
         }
       }
     }
@@ -338,8 +338,8 @@
         "aliases": [],
         "hints": {
           "easy": "Hinderbana",
-          "normal": "Kvalomgång",
-          "hard": "Krona"
+          "normal": "Krona",
+          "hard": "Kvalomgång"
         }
       }
     }
@@ -358,9 +358,9 @@
           "Overcooked 2"
         ],
         "hints": {
-          "easy": "Kockar",
+          "easy": "Kökskaos",
           "normal": "Ingredienser",
-          "hard": "Köksgolv"
+          "hard": "Servering"
         }
       }
     }
@@ -377,9 +377,9 @@
         "word": "It Takes Two",
         "aliases": [],
         "hints": {
-          "easy": "Dockor",
-          "normal": "Samarbete",
-          "hard": "Självhjälpsbok"
+          "easy": "Dockparet",
+          "normal": "Självhjälpsbok",
+          "hard": "Terapi"
         }
       }
     }
@@ -396,9 +396,9 @@
         "word": "Split Fiction",
         "aliases": [],
         "hints": {
-          "easy": "Författare",
+          "easy": "Författarduo",
           "normal": "Fantasy",
-          "hard": "Maskin"
+          "hard": "Simulering"
         }
       }
     }
@@ -415,9 +415,9 @@
         "word": "Hollow Knight",
         "aliases": [],
         "hints": {
-          "easy": "Underjordiskt",
+          "easy": "Hallownest",
           "normal": "Cornifer",
-          "hard": "Mörkret"
+          "hard": "Underjord"
         }
       }
     }
@@ -438,7 +438,7 @@
         "hints": {
           "easy": "Nibel",
           "normal": "Ande",
-          "hard": "Träd"
+          "hard": "Ljus"
         }
       }
     }
@@ -477,8 +477,8 @@
         "word": "Hades",
         "aliases": [],
         "hints": {
-          "easy": "Underjorden",
-          "normal": "Olympen",
+          "easy": "Zagreus",
+          "normal": "Underjorden",
           "hard": "Nederlag"
         }
       }
@@ -515,9 +515,9 @@
         "word": "Undertale",
         "aliases": [],
         "hints": {
-          "easy": "Monster",
-          "normal": "Projektiler",
-          "hard": "Barmhärtighet"
+          "easy": "Barmhärtighet",
+          "normal": "Monster",
+          "hard": "Projektiler"
         }
       }
     }
@@ -572,9 +572,9 @@
         "word": "Return of the Obra Dinn",
         "aliases": [],
         "hints": {
-          "easy": "Besättning",
-          "normal": "Dödsögonblick",
-          "hard": "Passagerare"
+          "easy": "Dödsögonblick",
+          "normal": "Besättning",
+          "hard": "Försäkring"
         }
       }
     }
@@ -657,7 +657,7 @@
         "aliases": [],
         "hints": {
           "easy": "Mellanlandet",
-          "normal": "Viloplatser",
+          "normal": "Nåd",
           "hard": "Guld"
         }
       }
@@ -695,7 +695,7 @@
         "aliases": [],
         "hints": {
           "easy": "Yharnam",
-          "normal": "Jägare",
+          "normal": "Jakt",
           "hard": "Docka"
         }
       }
@@ -716,8 +716,8 @@
         ],
         "hints": {
           "easy": "Shinobi",
-          "normal": "Parering",
-          "hard": "Armprotes"
+          "normal": "Armprotes",
+          "hard": "Parering"
         }
       }
     }
@@ -774,8 +774,8 @@
           "Uncharted 4"
         ],
         "hints": {
-          "easy": "Bröder",
-          "normal": "Libertalia",
+          "easy": "Libertalia",
+          "normal": "Bröder",
           "hard": "Skatt"
         }
       }
@@ -796,9 +796,9 @@
           "RDR2"
         ],
         "hints": {
-          "easy": "Revolvermän",
-          "normal": "Dutch",
-          "hard": "Dagbok"
+          "easy": "Dutch",
+          "normal": "Revolvermän",
+          "hard": "Läger"
         }
       }
     }
@@ -819,9 +819,9 @@
           "Grand Theft Auto 5"
         ],
         "hints": {
-          "easy": "Rån",
+          "easy": "Råntrio",
           "normal": "Santos",
-          "hard": "Chiliad"
+          "hard": "Bergstopp"
         }
       }
     }
@@ -879,7 +879,7 @@
         "aliases": [],
         "hints": {
           "easy": "Minnesluckor",
-          "normal": "Färdigheter",
+          "normal": "Tankekabinett",
           "hard": "Partner"
         }
       }
@@ -897,8 +897,8 @@
         "word": "Outer Wilds",
         "aliases": [],
         "hints": {
-          "easy": "Solsystem",
-          "normal": "Nomai",
+          "easy": "Tidsslinga",
+          "normal": "Solsystem",
           "hard": "Sand"
         }
       }
@@ -935,8 +935,8 @@
         "word": "Terraria",
         "aliases": [],
         "hints": {
-          "easy": "Gruvdrift",
-          "normal": "Byggande",
+          "easy": "Pixelvärld",
+          "normal": "Gruvdrift",
           "hard": "Inflyttare"
         }
       }
@@ -954,8 +954,8 @@
         "word": "Factorio",
         "aliases": [],
         "hints": {
-          "easy": "Automation",
-          "normal": "Transportband",
+          "easy": "Transportband",
+          "normal": "Automation",
           "hard": "Järnväg"
         }
       }
@@ -978,8 +978,8 @@
           "Civ 6"
         ],
         "hints": {
-          "easy": "Riken",
-          "normal": "Stadsdistrikt",
+          "easy": "Stadsdistrikt",
+          "normal": "Riken",
           "hard": "Politik"
         }
       }
@@ -1001,9 +1001,9 @@
           "AoE 2"
         ],
         "hints": {
-          "easy": "Medeltid",
-          "normal": "Vildsvin",
-          "hard": "Tidsåldrar"
+          "easy": "Tidsåldrar",
+          "normal": "Medeltid",
+          "hard": "Vildsvin"
         }
       }
     }
@@ -1042,8 +1042,8 @@
         "word": "XCOM 2",
         "aliases": [],
         "hints": {
-          "easy": "Motståndsrörelse",
-          "normal": "Soldater",
+          "easy": "Ockupation",
+          "normal": "Motståndsrörelse",
           "hard": "Träffchans"
         }
       }
@@ -1064,9 +1064,9 @@
           "SF2"
         ],
         "hints": {
-          "easy": "Arkad",
-          "normal": "Kombinationer",
-          "hard": "Bonusbana"
+          "easy": "Hadouken",
+          "normal": "Arkad",
+          "hard": "Bonusrunda"
         }
       }
     }
@@ -1083,9 +1083,9 @@
         "word": "Tekken 3",
         "aliases": [],
         "hints": {
-          "easy": "Mishima",
-          "normal": "Knappar",
-          "hard": "Sidosteg"
+          "easy": "Jin",
+          "normal": "Sidosteg",
+          "hard": "Knappar"
         }
       }
     }
@@ -1146,7 +1146,7 @@
         "word": "Beat Saber",
         "aliases": [],
         "hints": {
-          "easy": "VR",
+          "easy": "Ljusvärd",
           "normal": "Rytm",
           "hard": "Ducka"
         }
@@ -1184,8 +1184,8 @@
         "word": "Metroid Dread",
         "aliases": [],
         "hints": {
-          "easy": "ZDR",
-          "normal": "Områden",
+          "easy": "EMMI",
+          "normal": "ZDR",
           "hard": "Magneter"
         }
       }
@@ -1205,7 +1205,7 @@
         "hints": {
           "easy": "Bossdueller",
           "normal": "Tecknat",
-          "hard": "Djävul"
+          "hard": "Skulder"
         }
       }
     }
@@ -1223,7 +1223,7 @@
         "aliases": [],
         "hints": {
           "easy": "Ordbrickor",
-          "normal": "Ordbyte",
+          "normal": "Regelbyte",
           "hard": "Villkor"
         }
       }
@@ -1243,8 +1243,8 @@
           "DBD"
         ],
         "hints": {
-          "easy": "Överlevare",
-          "normal": "Generatorer",
+          "easy": "Generatorer",
+          "normal": "Överlevare",
           "hard": "Räddning"
         }
       }
@@ -1319,9 +1319,9 @@
         "word": "Luigi",
         "aliases": [],
         "hints": {
-          "easy": "Grön",
-          "normal": "Spöken",
-          "hard": "Dammsugare"
+          "easy": "Grönklädd",
+          "normal": "Dammsugare",
+          "hard": "Spöken"
         }
       }
     }
@@ -1397,9 +1397,9 @@
         "word": "Kirby",
         "aliases": [],
         "hints": {
-          "easy": "Rosa",
-          "normal": "Inandning",
-          "hard": "Kopiering"
+          "easy": "Inandning",
+          "normal": "Kopiering",
+          "hard": "Stjärna"
         }
       }
     }
@@ -1437,7 +1437,7 @@
         "word": "Link",
         "aliases": [],
         "hints": {
-          "easy": "Hyrule",
+          "easy": "Tunika",
           "normal": "Svärd",
           "hard": "Fe"
         }
@@ -1458,9 +1458,9 @@
           "Zelda"
         ],
         "hints": {
-          "easy": "Hyrule",
-          "normal": "Sheik",
-          "hard": "Visdom"
+          "easy": "Sheik",
+          "normal": "Visdom",
+          "hard": "Hyrule"
         }
       }
     }
@@ -1520,8 +1520,8 @@
         "aliases": [],
         "hints": {
           "easy": "Elektricitet",
-          "normal": "Svans",
-          "hard": "Åsksten"
+          "normal": "Åsksten",
+          "hard": "Svans"
         }
       }
     }
@@ -1538,9 +1538,9 @@
         "word": "Eevee",
         "aliases": [],
         "hints": {
-          "easy": "Pokémon",
-          "normal": "Utveckling",
-          "hard": "Krage"
+          "easy": "Utvecklingsval",
+          "normal": "Krage",
+          "hard": "Pokémon"
         }
       }
     }
@@ -1557,9 +1557,9 @@
         "word": "Mewtwo",
         "aliases": [],
         "hints": {
-          "easy": "Pokémon",
-          "normal": "Klon",
-          "hard": "Laboratorium"
+          "easy": "Klon",
+          "normal": "Laboratorium",
+          "hard": "Pokémon"
         }
       }
     }
@@ -1602,8 +1602,8 @@
         ],
         "hints": {
           "easy": "Mustasch",
-          "normal": "Farkoster",
-          "hard": "Robotar"
+          "normal": "Robotar",
+          "hard": "Farkoster"
         }
       }
     }
@@ -1662,9 +1662,9 @@
           "John-117"
         ],
         "hints": {
-          "easy": "Rustning",
+          "easy": "Spartan",
           "normal": "Cortana",
-          "hard": "Spartan"
+          "hard": "Rustning"
         }
       }
     }
@@ -1683,9 +1683,9 @@
           "Freeman"
         ],
         "hints": {
-          "easy": "Fysiker",
-          "normal": "Skyddsdräkt",
-          "hard": "Kofot"
+          "easy": "Kofot",
+          "normal": "Fysiker",
+          "hard": "Skyddsdräkt"
         }
       }
     }
@@ -1702,9 +1702,9 @@
         "word": "GLaDOS",
         "aliases": [],
         "hints": {
-          "easy": "AI",
-          "normal": "Potatis",
-          "hard": "Tårta"
+          "easy": "Potatis",
+          "normal": "Tårta",
+          "hard": "Datorröst"
         }
       }
     }
@@ -1740,9 +1740,9 @@
         "word": "Kratos",
         "aliases": [],
         "hints": {
-          "easy": "Krigare",
-          "normal": "Atreus",
-          "hard": "Kedjor"
+          "easy": "Atreus",
+          "normal": "Kedjor",
+          "hard": "Krigare"
         }
       }
     }
@@ -1759,8 +1759,8 @@
         "word": "Aloy",
         "aliases": [],
         "hints": {
-          "easy": "Jägare",
-          "normal": "Nora",
+          "easy": "Nora",
+          "normal": "Jägare",
           "hard": "Tinning"
         }
       }
@@ -1816,7 +1816,7 @@
         "word": "Isabelle",
         "aliases": [],
         "hints": {
-          "easy": "Administration",
+          "easy": "Stadshus",
           "normal": "Nyheter",
           "hard": "Bjällror"
         }
@@ -1837,7 +1837,7 @@
           "Chun Li"
         ],
         "hints": {
-          "easy": "Sparkar",
+          "easy": "Virvelsparkar",
           "normal": "Klänning",
           "hard": "Interpol"
         }
@@ -1877,9 +1877,9 @@
           "Ken"
         ],
         "hints": {
-          "easy": "Röd",
-          "normal": "Ryu",
-          "hard": "Uppercut"
+          "easy": "Elduppercut",
+          "normal": "Rödklädd",
+          "hard": "Rival"
         }
       }
     }
@@ -1915,9 +1915,9 @@
         "word": "Super Mushroom",
         "aliases": [],
         "hints": {
-          "easy": "Mario",
+          "easy": "Tillväxt",
           "normal": "Prickar",
-          "hard": "Tillväxt"
+          "hard": "Rörmokare"
         }
       }
     }
@@ -1934,7 +1934,7 @@
         "word": "Fire Flower",
         "aliases": [],
         "hints": {
-          "easy": "Mario",
+          "easy": "Eldklot",
           "normal": "Projektiler",
           "hard": "Rörmokare"
         }
@@ -1956,8 +1956,8 @@
           "Blå skalet"
         ],
         "hints": {
-          "easy": "Gokart",
-          "normal": "Ledare",
+          "easy": "Ledarjakt",
+          "normal": "Gokart",
           "hard": "Smäll"
         }
       }
@@ -1975,9 +1975,9 @@
         "word": "Power Star",
         "aliases": [],
         "hints": {
-          "easy": "Peach",
+          "easy": "Tavlor",
           "normal": "Slott",
-          "hard": "Tavlor"
+          "hard": "Samlarobjekt"
         }
       }
     }
@@ -1994,9 +1994,9 @@
         "word": "Triforce",
         "aliases": [],
         "hints": {
-          "easy": "Hyrule",
+          "easy": "Trianglar",
           "normal": "Visdom",
-          "hard": "Mod"
+          "hard": "Hyrule"
         }
       }
     }
@@ -2013,8 +2013,8 @@
         "word": "Master Sword",
         "aliases": [],
         "hints": {
-          "easy": "Hyrule",
-          "normal": "Sockel",
+          "easy": "Sockel",
+          "normal": "Klinga",
           "hard": "Skog"
         }
       }
@@ -2032,9 +2032,9 @@
         "word": "Hylian Shield",
         "aliases": [],
         "hints": {
-          "easy": "Link",
+          "easy": "Vapensköld",
           "normal": "Triangel",
-          "hard": "Vapen"
+          "hard": "Link"
         }
       }
     }
@@ -2051,9 +2051,9 @@
         "word": "Hookshot",
         "aliases": [],
         "hints": {
-          "easy": "Link",
-          "normal": "Hake",
-          "hard": "Avstånd"
+          "easy": "Krokrep",
+          "normal": "Avstånd",
+          "hard": "Link"
         }
       }
     }
@@ -2093,7 +2093,7 @@
           "Poke Ball"
         ],
         "hints": {
-          "easy": "Pokémon",
+          "easy": "Fångst",
           "normal": "Knapp",
           "hard": "Skakningar"
         }
@@ -2112,7 +2112,7 @@
         "word": "Master Ball",
         "aliases": [],
         "hints": {
-          "easy": "Fångst",
+          "easy": "Fångstgaranti",
           "normal": "Bokstav",
           "hard": "Legendarer"
         }
@@ -2133,8 +2133,8 @@
           "Pokedex"
         ],
         "hints": {
-          "easy": "Pokémon",
-          "normal": "Arter",
+          "easy": "Artregister",
+          "normal": "Pokémon",
           "hard": "Professor"
         }
       }
@@ -2154,9 +2154,9 @@
           "Aperture Science Handheld Portal Device"
         ],
         "hints": {
-          "easy": "Öppningar",
-          "normal": "Fysik",
-          "hard": "Orange"
+          "easy": "Väggöppning",
+          "normal": "Orange",
+          "hard": "Fysik"
         }
       }
     }
@@ -2175,7 +2175,7 @@
           "Zero Point Energy Field Manipulator"
         ],
         "hints": {
-          "easy": "Föremål",
+          "easy": "Föremålskast",
           "normal": "Ravenholm",
           "hard": "Ammunition"
         }
@@ -2194,8 +2194,8 @@
         "word": "Leviathan Axe",
         "aliases": [],
         "hints": {
-          "easy": "Kastvapen",
-          "normal": "Återkallning",
+          "easy": "Återkallning",
+          "normal": "Kastvapen",
           "hard": "Dvärgbröder"
         }
       }
@@ -2214,8 +2214,8 @@
         "aliases": [],
         "hints": {
           "easy": "Kedjor",
-          "normal": "Träff",
-          "hard": "Hinder"
+          "normal": "Eld",
+          "hard": "Räckvidd"
         }
       }
     }
@@ -2232,9 +2232,9 @@
         "word": "Morph Ball",
         "aliases": [],
         "hints": {
-          "easy": "Dräkt",
+          "easy": "Rullning",
           "normal": "Bomber",
-          "hard": "Dread"
+          "hard": "Dräkt"
         }
       }
     }
@@ -2394,8 +2394,8 @@
         "aliases": [],
         "hints": {
           "easy": "Sparpunkt",
-          "normal": "Bakslag",
-          "hard": "Omstart"
+          "normal": "Omstart",
+          "hard": "Bakslag"
         }
       }
     }
@@ -2415,7 +2415,7 @@
           "Quick-Time Event"
         ],
         "hints": {
-          "easy": "Knapp",
+          "easy": "Knappsekvens",
           "normal": "Filmsekvens",
           "hard": "Tidsmätare"
         }
@@ -2437,9 +2437,9 @@
           "Split Screen"
         ],
         "hints": {
-          "easy": "Samspel",
-          "normal": "Soffa",
-          "hard": "Skärmyta"
+          "easy": "Skärmyta",
+          "normal": "Samspel",
+          "hard": "Soffa"
         }
       }
     }
@@ -2456,9 +2456,9 @@
         "word": "Matchmaking",
         "aliases": [],
         "hints": {
-          "easy": "Kösystem",
-          "normal": "Skicklighet",
-          "hard": "Matchning"
+          "easy": "Motståndarval",
+          "normal": "Kösystem",
+          "hard": "Skicklighet"
         }
       }
     }
@@ -2494,9 +2494,9 @@
         "word": "Sidouppdrag",
         "aliases": [],
         "hints": {
-          "easy": "Sidoberättelse",
-          "normal": "Bybo",
-          "hard": "Belöning"
+          "easy": "Extrauppdrag",
+          "normal": "Belöning",
+          "hard": "Bybo"
         }
       }
     }
@@ -2532,8 +2532,8 @@
         "word": "Metroidvania",
         "aliases": [],
         "hints": {
-          "easy": "Förmågor",
-          "normal": "Återvändo",
+          "easy": "Återvändande",
+          "normal": "Förmågor",
           "hard": "Avsats"
         }
       }
@@ -2551,8 +2551,8 @@
         "word": "Roguelike",
         "aliases": [],
         "hints": {
-          "easy": "Nederlag",
-          "normal": "Slumpvärld",
+          "easy": "Slumpbanor",
+          "normal": "Nederlag",
           "hard": "Omspelning"
         }
       }

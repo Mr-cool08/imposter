@@ -5,6 +5,9 @@ from pathlib import Path
 
 from flask import abort, jsonify, render_template, send_file
 
+from .admin import register_admin
+
+
 def read_translations(data_dir: Path) -> dict:
     messages = {}
     for source in sorted((data_dir / "i18n").glob("*.sv.json")):
@@ -21,6 +24,7 @@ def read_translations(data_dir: Path) -> dict:
 def register_routes(app, data_dir: Path) -> None:
     catalog = app.extensions["content_catalog"]
     translations = read_translations(data_dir)
+    register_admin(app, translations)
 
     @app.after_request
     def headers(response):
@@ -35,6 +39,7 @@ def register_routes(app, data_dir: Path) -> None:
             "index.html",
             app_name=app.config["APP_NAME"],
             slogan=app.config["SLOGANS"]["sv"],
+            live_games_enabled=app.config.get("ADMIN_ENABLED", False),
         )
 
     @app.get("/healthz")

@@ -4,7 +4,7 @@
 
 Använd UTF-8 och stabila, småbokstaviga ASCII-ID:n med bindestreck eller understreck mellan delarna. Underkategori-ID:n ska vara globalt unika. Använd `<kategori>-<namn>` för grundinnehållets ord-ID:n. Ordets kategori och underkategori måste finnas i metadatan, och båda ord-ID:n i ett par måste finnas i samma innehållskälla. Par får gå över kategorigränser.
 
-I grundpaketen består varje ledtråd av ett ord. En lätt ledtråd ger en tydlig association, medan en svår ledtråd har en mer indirekt koppling till svaret.
+I grundpaketen består varje ledtråd av ett ord. Lätt ger en tydlig association som hjälper spelaren att skilja svaret från närliggande ord. Normal pekar på en konkret egenskap, användning eller miljö. Svår kräver en mer indirekt koppling som går att förstå när ordet avslöjas. Jämför de tre ledtrådarna inom samma ord och bedöm hur mycket de avslöjar även i en liten underkategori.
 
 **Välkända** är ord som en blandad grupp kan känna igen utan specialkunskap. **Mellannivå** rymmer ämnesspecifika ord som är vanliga inom kategorin. **Expert** är till för ovanliga begrepp och detaljer som kräver fördjupad ämneskunskap. Minecraft och Clash Royale börjar på Mellannivå eftersom innehållet bygger på spelkunskap.
 

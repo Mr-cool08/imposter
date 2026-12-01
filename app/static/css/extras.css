@@ -124,7 +124,7 @@
 .guide-entry[data-role="spy"],
 .guide-entry[data-role="accomplice"],
 .guide-entry[data-role="double_agent"],
-.extras-preview-card:is([data-preview-role="previewImposter"], [data-preview-role="previewBlind"]) {
+.extras-preview-card:is([data-preview-role="previewImposter"], [data-preview-role="previewImposterNoHint"]) {
   --role-accent: var(--aux-amber);
 }
 

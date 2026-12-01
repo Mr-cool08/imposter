@@ -15,9 +15,9 @@
           "Avlastningsbord"
         ],
         "hints": {
-          "easy": "hall",
-          "normal": "nycklar",
-          "hard": "smalt"
+          "easy": "avlastning",
+          "normal": "hall",
+          "hard": "nycklar"
         }
       }
     }
@@ -61,7 +61,7 @@
           "Barnstol"
         ],
         "hints": {
-          "easy": "barn",
+          "easy": "matning",
           "normal": "bricka",
           "hard": "sele"
         }
@@ -82,9 +82,9 @@
         "word": "Barstol",
         "aliases": [],
         "hints": {
-          "easy": "disk",
-          "normal": "fotstöd",
-          "hard": "upphöjd"
+          "easy": "fotstöd",
+          "normal": "pub",
+          "hard": "servering"
         }
       }
     }
@@ -189,8 +189,8 @@
         "word": "Gungstol",
         "aliases": [],
         "hints": {
-          "easy": "vagga",
-          "normal": "medar",
+          "easy": "medar",
+          "normal": "vaggning",
           "hard": "rörelse"
         }
       }
@@ -212,9 +212,9 @@
           "Slagbord"
         ],
         "hints": {
-          "easy": "fällskiva",
-          "normal": "platsbesparing",
-          "hard": "gångjärn"
+          "easy": "nedfällbar",
+          "normal": "gångjärn",
+          "hard": "platsbesparing"
         }
       }
     }
@@ -260,7 +260,7 @@
         "hints": {
           "easy": "hjul",
           "normal": "höjdjustering",
-          "hard": "skrivbord"
+          "hard": "arbetsdag"
         }
       }
     }
@@ -304,9 +304,9 @@
           "Nattduksbord"
         ],
         "hints": {
-          "easy": "nattlampa",
-          "normal": "väckarklocka",
-          "hard": "sängkant"
+          "easy": "väckarklocka",
+          "normal": "nattlampa",
+          "hard": "kvällsläsning"
         }
       }
     }
@@ -327,9 +327,9 @@
           "Bufféskåp"
         ],
         "hints": {
-          "easy": "servering",
-          "normal": "skänk",
-          "hard": "förvaring"
+          "easy": "avställningsyta",
+          "normal": "servering",
+          "hard": "porslin"
         }
       }
     }
@@ -350,9 +350,9 @@
           "Saccosäck"
         ],
         "hints": {
-          "easy": "bönor",
-          "normal": "mjuk",
-          "hard": "formar"
+          "easy": "fyllnadskulor",
+          "normal": "formbar",
+          "hard": "mjuk"
         }
       }
     }
@@ -371,7 +371,7 @@
         "word": "Skrivbord",
         "aliases": [],
         "hints": {
-          "easy": "arbete",
+          "easy": "arbetsyta",
           "normal": "dator",
           "hard": "kontor"
         }
@@ -392,8 +392,8 @@
         "word": "Soffa",
         "aliases": [],
         "hints": {
-          "easy": "kuddar",
-          "normal": "vardagsrum",
+          "easy": "vardagsrum",
+          "normal": "kuddar",
           "hard": "vila"
         }
       }
@@ -414,8 +414,8 @@
         "aliases": [],
         "hints": {
           "easy": "fjärrkontroll",
-          "normal": "vardagsrum",
-          "hard": "lågt"
+          "normal": "lågt",
+          "hard": "vardagsrum"
         }
       }
     }
@@ -503,9 +503,9 @@
           "jordkratta"
         ],
         "hints": {
-          "easy": "räfsa",
-          "normal": "jord",
-          "hard": "tänder"
+          "easy": "tänder",
+          "normal": "rabatt",
+          "hard": "vårstädning"
         }
       }
     }
@@ -525,8 +525,8 @@
         "aliases": [],
         "hints": {
           "easy": "gödsel",
-          "normal": "spridning",
-          "hard": "gräsmatta"
+          "normal": "gräsmatta",
+          "hard": "hjul"
         }
       }
     }
@@ -568,8 +568,8 @@
           "lökplanterare"
         ],
         "hints": {
-          "easy": "blomlök",
-          "normal": "hål",
+          "easy": "krokus",
+          "normal": "håltagning",
           "hard": "djup"
         }
       }
@@ -589,9 +589,9 @@
         "word": "Drivbänk",
         "aliases": [],
         "hints": {
-          "easy": "plantor",
-          "normal": "odlingslåda",
-          "hard": "lock"
+          "easy": "glaslock",
+          "normal": "plantskydd",
+          "hard": "förodling"
         }
       }
     }
@@ -635,7 +635,7 @@
         "hints": {
           "easy": "såhål",
           "normal": "spets",
-          "hard": "plantering"
+          "hard": "radavstånd"
         }
       }
     }
@@ -656,8 +656,8 @@
           "bevattningsslang med droppmunstycken"
         ],
         "hints": {
-          "easy": "droppbevattning",
-          "normal": "slang",
+          "easy": "punktbevattning",
+          "normal": "fukt",
           "hard": "rotzon"
         }
       }
@@ -678,8 +678,8 @@
         "aliases": [],
         "hints": {
           "easy": "fågelskydd",
-          "normal": "bär",
-          "hard": "maskor"
+          "normal": "maskor",
+          "hard": "skörd"
         }
       }
     }
@@ -721,9 +721,9 @@
           "grep"
         ],
         "hints": {
-          "easy": "jord",
-          "normal": "luckra",
-          "hard": "tänder"
+          "easy": "luckring",
+          "normal": "tänder",
+          "hard": "odlingsbädd"
         }
       }
     }
@@ -767,7 +767,7 @@
           "vattenslang"
         ],
         "hints": {
-          "easy": "vatten",
+          "easy": "bevattning",
           "normal": "munstycke",
           "hard": "rulle"
         }
@@ -790,9 +790,9 @@
           "trädgårdskvarn"
         ],
         "hints": {
-          "easy": "grenar",
-          "normal": "flis",
-          "hard": "nedbrytning"
+          "easy": "flis",
+          "normal": "grenar",
+          "hard": "kompostering"
         }
       }
     }
@@ -813,9 +813,9 @@
           "trädgårdsspade"
         ],
         "hints": {
-          "easy": "gräva",
-          "normal": "jordkant",
-          "hard": "spadtag"
+          "easy": "grävgrop",
+          "normal": "fotsteg",
+          "hard": "jordkant"
         }
       }
     }
@@ -836,8 +836,8 @@
           "blomspade"
         ],
         "hints": {
-          "easy": "plantering",
-          "normal": "kruka",
+          "easy": "kruka",
+          "normal": "jordskopa",
           "hard": "handtag"
         }
       }
@@ -860,8 +860,8 @@
         ],
         "hints": {
           "easy": "uppbindning",
-          "normal": "fiber",
-          "hard": "tomater"
+          "normal": "tomater",
+          "hard": "fiber"
         }
       }
     }
@@ -884,7 +884,7 @@
         "hints": {
           "easy": "löv",
           "normal": "grenar",
-          "hard": "bärhandtag"
+          "hard": "bortforsling"
         }
       }
     }
@@ -903,8 +903,8 @@
         "word": "Växthus",
         "aliases": [],
         "hints": {
-          "easy": "odling",
-          "normal": "glas",
+          "easy": "glas",
+          "normal": "odling",
           "hard": "värme"
         }
       }
@@ -926,9 +926,9 @@
           "odlingspåse"
         ],
         "hints": {
-          "easy": "säck",
-          "normal": "jord",
-          "hard": "tomater"
+          "easy": "tomatodling",
+          "normal": "planteringsjord",
+          "hard": "balkong"
         }
       }
     }
@@ -949,9 +949,9 @@
           "handkultivator"
         ],
         "hints": {
-          "easy": "klor",
-          "normal": "luckring",
-          "hard": "jord"
+          "easy": "luckring",
+          "normal": "böjda",
+          "hard": "rabatt"
         }
       }
     }
@@ -970,9 +970,9 @@
         "word": "Häcksax",
         "aliases": [],
         "hints": {
-          "easy": "häck",
-          "normal": "formning",
-          "hard": "tänder"
+          "easy": "formklippning",
+          "normal": "buskar",
+          "hard": "skaft"
         }
       }
     }
@@ -994,8 +994,8 @@
         ],
         "hints": {
           "easy": "frostskydd",
-          "normal": "täckduk",
-          "hard": "lätt"
+          "normal": "täckning",
+          "hard": "vikt"
         }
       }
     }
@@ -1014,9 +1014,9 @@
         "word": "Gräsmatteluftare",
         "aliases": [],
         "hints": {
-          "easy": "gräsmatta",
-          "normal": "hål",
-          "hard": "syre"
+          "easy": "markhål",
+          "normal": "syresättning",
+          "hard": "packning"
         }
       }
     }
@@ -1037,9 +1037,9 @@
           "kantjärn"
         ],
         "hints": {
-          "easy": "gräskant",
-          "normal": "gång",
-          "hard": "rak"
+          "easy": "rabatt",
+          "normal": "avgränsning",
+          "hard": "linje"
         }
       }
     }
@@ -1062,7 +1062,7 @@
         "hints": {
           "easy": "utjämning",
           "normal": "tyngd",
-          "hard": "matta"
+          "hard": "frösådd"
         }
       }
     }
@@ -1104,9 +1104,9 @@
         "word": "Gräsklippare",
         "aliases": [],
         "hints": {
-          "easy": "klippa",
+          "easy": "rotorkniv",
           "normal": "gräsmatta",
-          "hard": "gräsrester"
+          "hard": "uppsamlare"
         }
       }
     }
@@ -1127,9 +1127,9 @@
           "lövblåsare"
         ],
         "hints": {
-          "easy": "löv",
-          "normal": "blåst",
-          "hard": "trädgård"
+          "easy": "luftström",
+          "normal": "höststädning",
+          "hard": "gårdsplan"
         }
       }
     }
@@ -1150,9 +1150,9 @@
           "gräsmatteräfsa"
         ],
         "hints": {
-          "easy": "löv",
-          "normal": "räfsa",
-          "hard": "solfjäder"
+          "easy": "solfjäder",
+          "normal": "höststädning",
+          "hard": "plasttänder"
         }
       }
     }
@@ -1171,8 +1171,8 @@
         "word": "Grensax",
         "aliases": [],
         "hints": {
-          "easy": "grenar",
-          "normal": "långskaft",
+          "easy": "långskaft",
+          "normal": "beskärning",
           "hard": "hävstång"
         }
       }
@@ -1192,9 +1192,9 @@
         "word": "Odlingstunnel",
         "aliases": [],
         "hints": {
-          "easy": "odling",
-          "normal": "bågar",
-          "hard": "plast"
+          "easy": "bågar",
+          "normal": "plast",
+          "hard": "tidigsådd"
         }
       }
     }
@@ -1238,9 +1238,9 @@
           "blomfat"
         ],
         "hints": {
-          "easy": "kruka",
-          "normal": "avrinningsvatten",
-          "hard": "underlägg"
+          "easy": "droppskydd",
+          "normal": "underlägg",
+          "hard": "överskott"
         }
       }
     }
@@ -1261,9 +1261,9 @@
           "teleskopsekatör"
         ],
         "hints": {
-          "easy": "höjd",
-          "normal": "grenar",
-          "hard": "teleskop"
+          "easy": "teleskop",
+          "normal": "höjd",
+          "hard": "trädkrona"
         }
       }
     }
@@ -1286,7 +1286,7 @@
         "hints": {
           "easy": "beskärning",
           "normal": "kvist",
-          "hard": "knopp"
+          "hard": "fjäder"
         }
       }
     }
@@ -1307,7 +1307,7 @@
           "beskärningssåg"
         ],
         "hints": {
-          "easy": "gren",
+          "easy": "trädkrona",
           "normal": "tänder",
           "hard": "beskärning"
         }
@@ -1330,9 +1330,9 @@
           "vattentunna"
         ],
         "hints": {
-          "easy": "regnvatten",
-          "normal": "stuprör",
-          "hard": "tappkran"
+          "easy": "stuprör",
+          "normal": "tappkran",
+          "hard": "torka"
         }
       }
     }
@@ -1373,8 +1373,8 @@
         "aliases": [],
         "hints": {
           "easy": "mossa",
-          "normal": "gräsmatta",
-          "hard": "räfsar"
+          "normal": "skåror",
+          "hard": "gräsmatta"
         }
       }
     }
@@ -1395,8 +1395,8 @@
           "pluggbrätte"
         ],
         "hints": {
-          "easy": "frösådd",
-          "normal": "celler",
+          "easy": "cellfack",
+          "normal": "frösådd",
           "hard": "förodling"
         }
       }
@@ -1419,7 +1419,7 @@
         ],
         "hints": {
           "easy": "maskros",
-          "normal": "grepp",
+          "normal": "rötter",
           "hard": "stående"
         }
       }
@@ -1441,9 +1441,9 @@
           "kanttrimmer"
         ],
         "hints": {
-          "easy": "trimtråd",
-          "normal": "gräs",
-          "hard": "kant"
+          "easy": "nylontråd",
+          "normal": "gräskant",
+          "hard": "räckvidd"
         }
       }
     }
@@ -1466,7 +1466,7 @@
         "hints": {
           "easy": "klätterväxt",
           "normal": "rutnät",
-          "hard": "rankor"
+          "hard": "stöd"
         }
       }
     }
@@ -1487,9 +1487,9 @@
           "vattenkanna med stril"
         ],
         "hints": {
-          "easy": "vatten",
-          "normal": "stril",
-          "hard": "krukväxt"
+          "easy": "stril",
+          "normal": "krukväxt",
+          "hard": "påfyllning"
         }
       }
     }
@@ -1508,9 +1508,9 @@
         "word": "Skottkärra",
         "aliases": [],
         "hints": {
-          "easy": "hjul",
-          "normal": "jord",
-          "hard": "tipp"
+          "easy": "enkelhjul",
+          "normal": "tippning",
+          "hard": "lass"
         }
       }
     }
@@ -1531,8 +1531,8 @@
           "airfryer"
         ],
         "hints": {
-          "easy": "varmluft",
-          "normal": "pommes",
+          "easy": "pommes",
+          "normal": "luftcirkulation",
           "hard": "korg"
         }
       }
@@ -1554,9 +1554,9 @@
           "gratängform"
         ],
         "hints": {
-          "easy": "tillagning",
-          "normal": "gratäng",
-          "hard": "keramik"
+          "easy": "gratäng",
+          "normal": "keramik",
+          "hard": "tillagning"
         }
       }
     }
@@ -1577,9 +1577,9 @@
           "ugnsplåt"
         ],
         "hints": {
-          "easy": "plåt",
-          "normal": "kakor",
-          "hard": "ugn"
+          "easy": "småkakor",
+          "normal": "bakpapper",
+          "hard": "kanter"
         }
       }
     }
@@ -1621,8 +1621,8 @@
         "word": "Kapsylöppnare",
         "aliases": [],
         "hints": {
-          "easy": "kapsyl",
-          "normal": "flaskhals",
+          "easy": "flaskhals",
+          "normal": "bändning",
           "hard": "hävstång"
         }
       }
@@ -1642,8 +1642,8 @@
         "word": "Rivjärn",
         "aliases": [],
         "hints": {
-          "easy": "riva",
-          "normal": "ost",
+          "easy": "ost",
+          "normal": "strimlor",
           "hard": "grovlek"
         }
       }
@@ -1709,9 +1709,9 @@
           "burköppnare"
         ],
         "hints": {
-          "easy": "konserv",
-          "normal": "lock",
-          "hard": "skärhjul"
+          "easy": "skärhjul",
+          "normal": "plåtburk",
+          "hard": "lock"
         }
       }
     }
@@ -1730,8 +1730,8 @@
         "word": "Osthyvel",
         "aliases": [],
         "hints": {
-          "easy": "ostskiva",
-          "normal": "hyvel",
+          "easy": "tunnskiva",
+          "normal": "smörgås",
           "hard": "frukost"
         }
       }
@@ -1752,8 +1752,8 @@
         "aliases": [],
         "hints": {
           "easy": "hacka",
-          "normal": "köksproffs",
-          "hard": "brett"
+          "normal": "brett",
+          "hard": "balans"
         }
       }
     }
@@ -1772,9 +1772,9 @@
         "word": "Citruspress",
         "aliases": [],
         "hints": {
-          "easy": "pressa",
-          "normal": "citron",
-          "hard": "fruktkött"
+          "easy": "citron",
+          "normal": "fruktkött",
+          "hard": "saft"
         }
       }
     }
@@ -1793,8 +1793,8 @@
         "word": "Kaffekvarn",
         "aliases": [],
         "hints": {
-          "easy": "bönor",
-          "normal": "malning",
+          "easy": "malning",
+          "normal": "bönor",
           "hard": "arom"
         }
       }
@@ -1816,9 +1816,9 @@
           "filterbryggare"
         ],
         "hints": {
-          "easy": "bryggning",
-          "normal": "filter",
-          "hard": "kanna"
+          "easy": "filter",
+          "normal": "kanna",
+          "hard": "morgonkaffe"
         }
       }
     }
@@ -1860,9 +1860,9 @@
           "kakmått"
         ],
         "hints": {
-          "easy": "pepparkakor",
-          "normal": "deg",
-          "hard": "figur"
+          "easy": "kakfigur",
+          "normal": "kavlad",
+          "hard": "deg"
         }
       }
     }
@@ -1883,9 +1883,9 @@
           "vinöppnare"
         ],
         "hints": {
-          "easy": "vin",
-          "normal": "kork",
-          "hard": "spiral"
+          "easy": "spiral",
+          "normal": "vin",
+          "hard": "flaskhals"
         }
       }
     }
@@ -1926,8 +1926,8 @@
         "aliases": [],
         "hints": {
           "easy": "koktid",
-          "normal": "tickar",
-          "hard": "alarm"
+          "normal": "tickande",
+          "hard": "signal"
         }
       }
     }
@@ -1946,8 +1946,8 @@
         "word": "Matberedare",
         "aliases": [],
         "hints": {
-          "easy": "hackar",
-          "normal": "maskin",
+          "easy": "skivor",
+          "normal": "hackning",
           "hard": "skålfäste"
         }
       }
@@ -1967,8 +1967,8 @@
         "word": "Stekpanna",
         "aliases": [],
         "hints": {
-          "easy": "steka",
-          "normal": "yta",
+          "easy": "stekyta",
+          "normal": "brynning",
           "hard": "handtag"
         }
       }
@@ -1988,8 +1988,8 @@
         "word": "Kökstratt",
         "aliases": [],
         "hints": {
-          "easy": "hällpip",
-          "normal": "kon",
+          "easy": "kon",
+          "normal": "hällning",
           "hard": "spill"
         }
       }
@@ -2011,7 +2011,7 @@
         "hints": {
           "easy": "klyfta",
           "normal": "mos",
-          "hard": "hävstång"
+          "hard": "arom"
         }
       }
     }
@@ -2030,7 +2030,7 @@
         "word": "Elvisp",
         "aliases": [],
         "hints": {
-          "easy": "vispar",
+          "easy": "ballongvispar",
           "normal": "smet",
           "hard": "hastighet"
         }
@@ -2053,9 +2053,9 @@
           "isbricka"
         ],
         "hints": {
-          "easy": "isbitar",
-          "normal": "frys",
-          "hard": "fack"
+          "easy": "frysfack",
+          "normal": "kuber",
+          "hard": "sommarvärme"
         }
       }
     }
@@ -2076,9 +2076,9 @@
           "mixerstav"
         ],
         "hints": {
-          "easy": "stav",
-          "normal": "soppa",
-          "hard": "puré"
+          "easy": "soppa",
+          "normal": "puré",
+          "hard": "botten"
         }
       }
     }
@@ -2099,9 +2099,9 @@
           "elkittel"
         ],
         "hints": {
-          "easy": "koka",
-          "normal": "tekopp",
-          "hard": "avstängning"
+          "easy": "tekopp",
+          "normal": "avstängning",
+          "hard": "ånga"
         }
       }
     }
@@ -2143,9 +2143,9 @@
         "word": "Kökssax",
         "aliases": [],
         "hints": {
-          "easy": "sax",
-          "normal": "örter",
-          "hard": "fjäderfä"
+          "easy": "fjärilssnitt",
+          "normal": "fjäderfä",
+          "hard": "örter"
         }
       }
     }
@@ -2166,7 +2166,7 @@
           "köttermometer"
         ],
         "hints": {
-          "easy": "temperatur",
+          "easy": "innervärme",
           "normal": "kött",
           "hard": "instick"
         }
@@ -2189,9 +2189,9 @@
           "matlagningstång"
         ],
         "hints": {
-          "easy": "greppa",
-          "normal": "vända",
-          "hard": "fjäder"
+          "easy": "vända",
+          "normal": "klämbackar",
+          "hard": "fjädertryck"
         }
       }
     }
@@ -2212,9 +2212,9 @@
           "össlev"
         ],
         "hints": {
-          "easy": "soppa",
-          "normal": "ösa",
-          "hard": "djup"
+          "easy": "ösa",
+          "normal": "gryta",
+          "hard": "servering"
         }
       }
     }
@@ -2233,9 +2233,9 @@
         "word": "Brödform",
         "aliases": [],
         "hints": {
-          "easy": "bröd",
+          "easy": "limpa",
           "normal": "rektangel",
-          "hard": "bakning"
+          "hard": "jäsning"
         }
       }
     }
@@ -2280,8 +2280,8 @@
         ],
         "hints": {
           "easy": "deciliter",
-          "normal": "volym",
-          "hard": "gradering"
+          "normal": "gradering",
+          "hard": "volym"
         }
       }
     }
@@ -2325,9 +2325,9 @@
           "mortel"
         ],
         "hints": {
-          "easy": "stöta",
-          "normal": "kryddor",
-          "hard": "malskål"
+          "easy": "kryddor",
+          "normal": "krossning",
+          "hard": "tyngd"
         }
       }
     }
@@ -2348,7 +2348,7 @@
           "brödpensel"
         ],
         "hints": {
-          "easy": "pensling",
+          "easy": "glasering",
           "normal": "ägg",
           "hard": "smör"
         }
@@ -2371,9 +2371,9 @@
           "skalare"
         ],
         "hints": {
-          "easy": "skal",
-          "normal": "potatis",
-          "hard": "tunna"
+          "easy": "skalremsa",
+          "normal": "rofrukt",
+          "hard": "tunt"
         }
       }
     }
@@ -2395,8 +2395,8 @@
         ],
         "hints": {
           "easy": "rullblad",
-          "normal": "trekant",
-          "hard": "skär"
+          "normal": "portionsbit",
+          "hard": "rund"
         }
       }
     }
@@ -2415,9 +2415,9 @@
         "word": "Tryckkokare",
         "aliases": [],
         "hints": {
-          "easy": "tryck",
-          "normal": "ånga",
-          "hard": "ventil"
+          "easy": "ånga",
+          "normal": "ventil",
+          "hard": "tidsvinst"
         }
       }
     }
@@ -2436,8 +2436,8 @@
         "word": "Kavel",
         "aliases": [],
         "hints": {
-          "easy": "kavla",
-          "normal": "deg",
+          "easy": "deg",
+          "normal": "rulle",
           "hard": "mjöl"
         }
       }
@@ -2458,7 +2458,7 @@
         "aliases": [],
         "hints": {
           "easy": "skrapa",
-          "normal": "bunke",
+          "normal": "skålvägg",
           "hard": "rester"
         }
       }
@@ -2478,8 +2478,8 @@
         "word": "Salladsslunga",
         "aliases": [],
         "hints": {
-          "easy": "salladsblad",
-          "normal": "centrifug",
+          "easy": "centrifug",
+          "normal": "bladgrönt",
           "hard": "vatten"
         }
       }
@@ -2501,7 +2501,7 @@
         "hints": {
           "easy": "sås",
           "normal": "sjuda",
-          "hard": "lock"
+          "hard": "spisplatta"
         }
       }
     }
@@ -2522,9 +2522,9 @@
           "sil"
         ],
         "hints": {
-          "easy": "sikt",
+          "easy": "masknät",
           "normal": "mjöl",
-          "hard": "maskor"
+          "hard": "klumpar"
         }
       }
     }
@@ -2545,9 +2545,9 @@
           "skumslev"
         ],
         "hints": {
-          "easy": "hål",
-          "normal": "avrinning",
-          "hard": "plocka"
+          "easy": "avrinning",
+          "normal": "ösa",
+          "hard": "kokvatten"
         }
       }
     }
@@ -2587,9 +2587,9 @@
         "word": "Buljonggryta",
         "aliases": [],
         "hints": {
-          "easy": "buljong",
-          "normal": "soppa",
-          "hard": "volym"
+          "easy": "soppkok",
+          "normal": "storvolym",
+          "hard": "långkok"
         }
       }
     }
@@ -2608,8 +2608,8 @@
         "word": "Brödrost",
         "aliases": [],
         "hints": {
-          "easy": "rostbröd",
-          "normal": "springa",
+          "easy": "springor",
+          "normal": "smörgås",
           "hard": "smulor"
         }
       }
@@ -2630,8 +2630,8 @@
         "aliases": [],
         "hints": {
           "easy": "vända",
-          "normal": "stekpanna",
-          "hard": "platt"
+          "normal": "platt",
+          "hard": "pannkaka"
         }
       }
     }
@@ -2653,7 +2653,7 @@
         ],
         "hints": {
           "easy": "rutmönster",
-          "normal": "våffelsmet",
+          "normal": "smet",
           "hard": "fras"
         }
       }
@@ -2675,7 +2675,7 @@
           "ballongvisp"
         ],
         "hints": {
-          "easy": "blanda",
+          "easy": "skum",
           "normal": "ägg",
           "hard": "tråd"
         }
@@ -2698,8 +2698,8 @@
           "wok"
         ],
         "hints": {
-          "easy": "stekpanna",
-          "normal": "högvärme",
+          "easy": "snabbstekning",
+          "normal": "rundbottnad",
           "hard": "omrörning"
         }
       }
@@ -2744,9 +2744,9 @@
           "Arkivskåp med lådor"
         ],
         "hints": {
-          "easy": "mappar",
+          "easy": "hängmappar",
           "normal": "lådor",
-          "hard": "dokument"
+          "hard": "handlingar"
         }
       }
     }
@@ -2813,8 +2813,8 @@
           "Postställ"
         ],
         "hints": {
-          "easy": "kuvert",
-          "normal": "ställ",
+          "easy": "fack",
+          "normal": "kuvert",
           "hard": "sortering"
         }
       }
@@ -2857,9 +2857,9 @@
         "word": "Datumstämpel",
         "aliases": [],
         "hints": {
-          "easy": "datum",
+          "easy": "sifferhjul",
           "normal": "bläck",
-          "hard": "stämpeldyna"
+          "hard": "justering"
         }
       }
     }
@@ -2880,9 +2880,9 @@
           "Pappersstrimlare"
         ],
         "hints": {
-          "easy": "sekretess",
-          "normal": "remsor",
-          "hard": "papper"
+          "easy": "remsor",
+          "normal": "sekretess",
+          "hard": "pappersavfall"
         }
       }
     }
@@ -2925,8 +2925,8 @@
         "aliases": [],
         "hints": {
           "easy": "porto",
-          "normal": "kuvert",
-          "hard": "stämpling"
+          "normal": "tryck",
+          "hard": "kuvert"
         }
       }
     }
@@ -2945,8 +2945,8 @@
         "word": "Hängmapp",
         "aliases": [],
         "hints": {
-          "easy": "arkiv",
-          "normal": "gavlar",
+          "easy": "hängskena",
+          "normal": "arkiv",
           "hard": "etikett"
         }
       }
@@ -3014,9 +3014,9 @@
           "Kartotek"
         ],
         "hints": {
-          "easy": "register",
-          "normal": "alfabet",
-          "hard": "flikar"
+          "easy": "alfabet",
+          "normal": "flikar",
+          "hard": "adress"
         }
       }
     }
@@ -3037,9 +3037,9 @@
           "Kvittoblock"
         ],
         "hints": {
-          "easy": "betalning",
-          "normal": "verifikation",
-          "hard": "kopior"
+          "easy": "betalningsbevis",
+          "normal": "kopior",
+          "hard": "avrivning"
         }
       }
     }
@@ -3176,7 +3176,7 @@
         ],
         "hints": {
           "easy": "hålning",
-          "normal": "ryggrad",
+          "normal": "rygg",
           "hard": "rapport"
         }
       }
@@ -3198,8 +3198,8 @@
           "Planeringstavla"
         ],
         "hints": {
-          "easy": "kalender",
-          "normal": "vägg",
+          "easy": "årsöversikt",
+          "normal": "kalender",
           "hard": "överblick"
         }
       }
@@ -3219,9 +3219,9 @@
         "word": "Visitkortsställ",
         "aliases": [],
         "hints": {
-          "easy": "kontaktkort",
+          "easy": "kontaktuppgifter",
           "normal": "presentation",
-          "hard": "bord"
+          "hard": "reception"
         }
       }
     }
@@ -3240,9 +3240,9 @@
         "word": "Bandsåg",
         "aliases": [],
         "hints": {
-          "easy": "sågband",
-          "normal": "kurvor",
-          "hard": "styrhjul"
+          "easy": "kurvsågning",
+          "normal": "hjul",
+          "hard": "verkstad"
         }
       }
     }
@@ -3261,8 +3261,8 @@
         "word": "Bandslip",
         "aliases": [],
         "hints": {
-          "easy": "slipband",
-          "normal": "yta",
+          "easy": "ändlös",
+          "normal": "slätyta",
           "hard": "damm"
         }
       }
@@ -3368,8 +3368,8 @@
         "word": "Cirkelsåg",
         "aliases": [],
         "hints": {
-          "easy": "klinga",
-          "normal": "raka",
+          "easy": "raksnitt",
+          "normal": "klinga",
           "hard": "plywood"
         }
       }
@@ -3390,8 +3390,8 @@
         "aliases": [],
         "hints": {
           "easy": "oscillation",
-          "normal": "finish",
-          "hard": "slipdamm"
+          "normal": "rundplatta",
+          "hard": "finish"
         }
       }
     }
@@ -3410,9 +3410,9 @@
         "word": "Färgskrapa",
         "aliases": [],
         "hints": {
-          "easy": "färg",
-          "normal": "flagor",
-          "hard": "blad"
+          "easy": "flagor",
+          "normal": "blad",
+          "hard": "renovering"
         }
       }
     }
@@ -3479,9 +3479,9 @@
           "Svetstång"
         ],
         "hints": {
-          "easy": "grepp",
-          "normal": "låsning",
-          "hard": "rundning"
+          "easy": "låsning",
+          "normal": "backar",
+          "hard": "ställskruv"
         }
       }
     }
@@ -3500,9 +3500,9 @@
         "word": "Gummiklubba",
         "aliases": [],
         "hints": {
-          "easy": "skonsam",
-          "normal": "slag",
-          "hard": "plattläggning"
+          "easy": "plattläggning",
+          "normal": "skonsam",
+          "hard": "duns"
         }
       }
     }
@@ -3568,8 +3568,8 @@
         ],
         "hints": {
           "easy": "träspån",
-          "normal": "justering",
-          "hard": "egg"
+          "normal": "egg",
+          "hard": "justering"
         }
       }
     }
@@ -3683,7 +3683,7 @@
           "Lodvikt"
         ],
         "hints": {
-          "easy": "lodlinje",
+          "easy": "vertikal",
           "normal": "snöre",
           "hard": "tyngd"
         }
@@ -3730,8 +3730,8 @@
         ],
         "hints": {
           "easy": "gradning",
-          "normal": "yta",
-          "hard": "räfflor"
+          "normal": "räfflor",
+          "hard": "yta"
         }
       }
     }
@@ -3773,9 +3773,9 @@
         "word": "Momentnyckel",
         "aliases": [],
         "hints": {
-          "easy": "åtdragning",
-          "normal": "vridkraft",
-          "hard": "klick"
+          "easy": "vridkraft",
+          "normal": "klick",
+          "hard": "åtdragning"
         }
       }
     }
@@ -3844,9 +3844,9 @@
           "Rörkap"
         ],
         "hints": {
-          "easy": "rör",
+          "easy": "skärhjul",
           "normal": "kapning",
-          "hard": "hjul"
+          "hard": "koppar"
         }
       }
     }
@@ -3865,8 +3865,8 @@
         "word": "Rörtång",
         "aliases": [],
         "hints": {
-          "easy": "rör",
-          "normal": "grepp",
+          "easy": "rörkoppling",
+          "normal": "tandade",
           "hard": "ställbar"
         }
       }
@@ -3954,8 +3954,8 @@
         ],
         "hints": {
           "easy": "limning",
-          "normal": "tryck",
-          "hard": "stycke"
+          "normal": "fastspänning",
+          "hard": "tryck"
         }
       }
     }
@@ -3974,8 +3974,8 @@
         "word": "Slagskruvdragare",
         "aliases": [],
         "hints": {
-          "easy": "skruv",
-          "normal": "pulsslag",
+          "easy": "pulsslag",
+          "normal": "infästning",
           "hard": "bygg"
         }
       }
@@ -4019,7 +4019,7 @@
         "aliases": [],
         "hints": {
           "easy": "hylsa",
-          "normal": "spärr",
+          "normal": "backgång",
           "hard": "klick"
         }
       }
@@ -4043,8 +4043,8 @@
         ],
         "hints": {
           "easy": "rakspår",
-          "normal": "spets",
-          "hard": "skruv"
+          "normal": "platt",
+          "hard": "vridning"
         }
       }
     }
@@ -4089,8 +4089,8 @@
           "Spikdorn"
         ],
         "hints": {
-          "easy": "spikhuvud",
-          "normal": "försänkning",
+          "easy": "försänkning",
+          "normal": "huvud",
           "hard": "slag"
         }
       }
@@ -4110,9 +4110,9 @@
         "word": "Stämjärn",
         "aliases": [],
         "hints": {
-          "easy": "trä",
-          "normal": "urtag",
-          "hard": "egg"
+          "easy": "urtag",
+          "normal": "egg",
+          "hard": "trä"
         }
       }
     }
@@ -4153,8 +4153,8 @@
         "aliases": [],
         "hints": {
           "easy": "rivning",
-          "normal": "blad",
-          "hard": "motorrörelse"
+          "normal": "träregel",
+          "hard": "renovering"
         }
       }
     }
@@ -4174,8 +4174,8 @@
         "aliases": [],
         "hints": {
           "easy": "vikbar",
-          "normal": "längd",
-          "hard": "mått"
+          "normal": "centimeter",
+          "hard": "längd"
         }
       }
     }
@@ -4196,7 +4196,7 @@
         "hints": {
           "easy": "bubbla",
           "normal": "vågrät",
-          "hard": "vinkel"
+          "hard": "lutning"
         }
       }
     }

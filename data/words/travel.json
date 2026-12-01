@@ -98,8 +98,8 @@
         "aliases": [],
         "hints": {
           "easy": "Reykjavik",
-          "normal": "Vulkaner",
-          "hard": "Gejsrar"
+          "normal": "Gejsrar",
+          "hard": "Vulkaner"
         }
       }
     }
@@ -185,8 +185,8 @@
         "aliases": [],
         "hints": {
           "easy": "Madrid",
-          "normal": "Flamenco",
-          "hard": "Tapas"
+          "normal": "Tapas",
+          "hard": "Kastanjetter"
         }
       }
     }
@@ -228,7 +228,7 @@
         "hints": {
           "easy": "Rom",
           "normal": "Pizza",
-          "hard": "Stövel"
+          "hard": "Halvö"
         }
       }
     }
@@ -248,8 +248,8 @@
         "aliases": [],
         "hints": {
           "easy": "Aten",
-          "normal": "Oliver",
-          "hard": "Feta"
+          "normal": "Feta",
+          "hard": "Oliver"
         }
       }
     }
@@ -291,7 +291,7 @@
         "hints": {
           "easy": "Berlin",
           "normal": "Autobahn",
-          "hard": "Pretzels"
+          "hard": "Kringlor"
         }
       }
     }
@@ -310,7 +310,7 @@
         "word": "Schweiz",
         "aliases": [],
         "hints": {
-          "easy": "Alperna",
+          "easy": "Zürich",
           "normal": "Choklad",
           "hard": "Neutralitet"
         }
@@ -332,8 +332,8 @@
         "aliases": [],
         "hints": {
           "easy": "Wien",
-          "normal": "Vals",
-          "hard": "Schnitzel"
+          "normal": "Schnitzel",
+          "hard": "Vals"
         }
       }
     }
@@ -354,7 +354,7 @@
         "hints": {
           "easy": "Amsterdam",
           "normal": "Tulpaner",
-          "hard": "Väderkvarnar"
+          "hard": "Vallar"
         }
       }
     }
@@ -373,9 +373,9 @@
         "word": "Kroatien",
         "aliases": [],
         "hints": {
-          "easy": "Zagreb",
-          "normal": "Adriatiska",
-          "hard": "Dubrovnik"
+          "easy": "Dubrovnik",
+          "normal": "Zagreb",
+          "hard": "Övärld"
         }
       }
     }
@@ -396,7 +396,7 @@
         "hints": {
           "easy": "Tbilisi",
           "normal": "Kaukasus",
-          "hard": "Khachapuri"
+          "hard": "Ostbröd"
         }
       }
     }
@@ -415,8 +415,8 @@
         "word": "Egypten",
         "aliases": [],
         "hints": {
-          "easy": "Kairo",
-          "normal": "Pyramider",
+          "easy": "Pyramider",
+          "normal": "Kairo",
           "hard": "Nilen"
         }
       }
@@ -438,7 +438,7 @@
         "hints": {
           "easy": "Marrakech",
           "normal": "Atlasbergen",
-          "hard": "Tagine"
+          "hard": "Kryddmarknad"
         }
       }
     }
@@ -457,8 +457,8 @@
         "word": "Etiopien",
         "aliases": [],
         "hints": {
-          "easy": "Kaffe",
-          "normal": "Injera",
+          "easy": "Injera",
+          "normal": "Kaffebönor",
           "hard": "Högland"
         }
       }
@@ -500,8 +500,8 @@
         "aliases": [],
         "hints": {
           "easy": "Kilimanjaro",
-          "normal": "Serengeti",
-          "hard": "Zanzibar"
+          "normal": "Zanzibar",
+          "hard": "Gnu"
         }
       }
     }
@@ -520,8 +520,8 @@
         "word": "Sydafrika",
         "aliases": [],
         "hints": {
-          "easy": "Johannesburg",
-          "normal": "Mandela",
+          "easy": "Mandela",
+          "normal": "Johannesburg",
           "hard": "Proteor"
         }
       }
@@ -542,8 +542,8 @@
         "aliases": [],
         "hints": {
           "easy": "Lönnlöv",
-          "normal": "Ishockey",
-          "hard": "Ottawa"
+          "normal": "Ottawa",
+          "hard": "Ishockey"
         }
       }
     }
@@ -564,8 +564,8 @@
           "Förenta staterna"
         ],
         "hints": {
-          "easy": "Hollywood",
-          "normal": "Frihetsgudinnan",
+          "easy": "Frihetsgudinnan",
+          "normal": "Hollywood",
           "hard": "Dollar"
         }
       }
@@ -606,9 +606,9 @@
         "word": "Brasilien",
         "aliases": [],
         "hints": {
-          "easy": "Amazonas",
+          "easy": "Samba",
           "normal": "Karneval",
-          "hard": "Samba"
+          "hard": "Amazonas"
         }
       }
     }
@@ -648,9 +648,9 @@
         "word": "Chile",
         "aliases": [],
         "hints": {
-          "easy": "Anderna",
+          "easy": "Santiago",
           "normal": "Atacama",
-          "hard": "Santiago"
+          "hard": "Anderna"
         }
       }
     }
@@ -753,9 +753,9 @@
         "word": "Nepal",
         "aliases": [],
         "hints": {
-          "easy": "Everest",
-          "normal": "Himalaya",
-          "hard": "Katmandu"
+          "easy": "Katmandu",
+          "normal": "Everest",
+          "hard": "Himalaya"
         }
       }
     }
@@ -902,7 +902,7 @@
         "word": "Stockholm",
         "aliases": [],
         "hints": {
-          "easy": "Huvudstad",
+          "easy": "Riksdagen",
           "normal": "Tunnelbana",
           "hard": "Skärgård"
         }
@@ -925,7 +925,7 @@
         "hints": {
           "easy": "Liseberg",
           "normal": "Spårvagn",
-          "hard": "Göta"
+          "hard": "Hamn"
         }
       }
     }
@@ -944,9 +944,9 @@
         "word": "Malmö",
         "aliases": [],
         "hints": {
-          "easy": "Skåne",
-          "normal": "Öresund",
-          "hard": "Svängd"
+          "easy": "Öresund",
+          "normal": "Skåne",
+          "hard": "Skyskrapa"
         }
       }
     }
@@ -965,9 +965,9 @@
         "word": "Köpenhamn",
         "aliases": [],
         "hints": {
-          "easy": "Danmark",
-          "normal": "Tivoli",
-          "hard": "Sjöjungfru"
+          "easy": "Tivoli",
+          "normal": "Sjöjungfru",
+          "hard": "Cykelstad"
         }
       }
     }
@@ -1008,8 +1008,8 @@
         "aliases": [],
         "hints": {
           "easy": "Finland",
-          "normal": "Domkyrka",
-          "hard": "Sveaborg"
+          "normal": "Sveaborg",
+          "hard": "Domkyrka"
         }
       }
     }
@@ -1052,8 +1052,8 @@
         "aliases": [],
         "hints": {
           "easy": "England",
-          "normal": "Tunnelbana",
-          "hard": "Themsen"
+          "normal": "Themsen",
+          "hard": "Tunnelbana"
         }
       }
     }
@@ -1093,8 +1093,8 @@
         "word": "Rom",
         "aliases": [],
         "hints": {
-          "easy": "Italien",
-          "normal": "Colosseum",
+          "easy": "Colosseum",
+          "normal": "Italien",
           "hard": "Tibern"
         }
       }
@@ -1135,8 +1135,8 @@
         "word": "Barcelona",
         "aliases": [],
         "hints": {
-          "easy": "Katalonien",
-          "normal": "Gaudí",
+          "easy": "Gaudí",
+          "normal": "Katalonien",
           "hard": "Mosaik"
         }
       }
@@ -1157,8 +1157,8 @@
         "aliases": [],
         "hints": {
           "easy": "Portugal",
-          "normal": "Spårvagnar",
-          "hard": "Fado"
+          "normal": "Fado",
+          "hard": "Spårvagnar"
         }
       }
     }
@@ -1198,8 +1198,8 @@
         "word": "Berlin",
         "aliases": [],
         "hints": {
-          "easy": "Tyskland",
-          "normal": "Muren",
+          "easy": "Muren",
+          "normal": "Tyskland",
           "hard": "Björn"
         }
       }
@@ -1240,8 +1240,8 @@
         "word": "Prag",
         "aliases": [],
         "hints": {
-          "easy": "Tjeckien",
-          "normal": "Karlsbron",
+          "easy": "Karlsbron",
+          "normal": "Tjeckien",
           "hard": "Astronomi"
         }
       }
@@ -1262,8 +1262,8 @@
         "aliases": [],
         "hints": {
           "easy": "Bosporen",
-          "normal": "Minareter",
-          "hard": "Kontinenter"
+          "normal": "Kontinenter",
+          "hard": "Minareter"
         }
       }
     }
@@ -1307,7 +1307,7 @@
         "hints": {
           "easy": "Marocko",
           "normal": "Souk",
-          "hard": "Medina"
+          "hard": "Gränder"
         }
       }
     }
@@ -1327,7 +1327,7 @@
         "aliases": [],
         "hints": {
           "easy": "Taffelberget",
-          "normal": "Afrikansk",
+          "normal": "Sydafrika",
           "hard": "Hamnstad"
         }
       }
@@ -1391,9 +1391,9 @@
         "word": "San Francisco",
         "aliases": [],
         "hints": {
-          "easy": "Kalifornien",
-          "normal": "Dimma",
-          "hard": "Branter"
+          "easy": "Kabelspårvagnar",
+          "normal": "Kalifornien",
+          "hard": "Dimma"
         }
       }
     }
@@ -1437,8 +1437,8 @@
           "Mexiko stad"
         ],
         "hints": {
-          "easy": "Huvudstad",
-          "normal": "Azteker",
+          "easy": "Azteker",
+          "normal": "Huvudstad",
           "hard": "Högplatå"
         }
       }
@@ -1483,7 +1483,7 @@
         "hints": {
           "easy": "Karneval",
           "normal": "Copacabana",
-          "hard": "Sockertoppen"
+          "hard": "Linbana"
         }
       }
     }
@@ -1569,7 +1569,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "Shibuya",
-          "hard": "Storstad"
+          "hard": "Pendeltåg"
         }
       }
     }
@@ -1588,9 +1588,9 @@
         "word": "Kyoto",
         "aliases": [],
         "hints": {
-          "easy": "Japan",
-          "normal": "Tempel",
-          "hard": "Geisha"
+          "easy": "Geisha",
+          "normal": "Helgedomar",
+          "hard": "Trädgårdar"
         }
       }
     }
@@ -1631,8 +1631,8 @@
         "aliases": [],
         "hints": {
           "easy": "Thailand",
-          "normal": "Trafik",
-          "hard": "Gatumat"
+          "normal": "Gatumat",
+          "hard": "Trafikstockning"
         }
       }
     }
@@ -1693,8 +1693,8 @@
         "word": "Sydney",
         "aliases": [],
         "hints": {
-          "easy": "Australien",
-          "normal": "Segeltak",
+          "easy": "Segeltak",
+          "normal": "Australien",
           "hard": "Hamnbro"
         }
       }
@@ -1715,8 +1715,8 @@
         "aliases": [],
         "hints": {
           "easy": "Segling",
-          "normal": "Hamnar",
-          "hard": "Vulkaner"
+          "normal": "Vulkaner",
+          "hard": "Hamnar"
         }
       }
     }
@@ -1823,9 +1823,9 @@
           "Arc de Triomphe"
         ],
         "hints": {
-          "easy": "Paris",
-          "normal": "Parad",
-          "hard": "Napoleon"
+          "easy": "Napoleon",
+          "normal": "Paris",
+          "hard": "Parad"
         }
       }
     }
@@ -1845,8 +1845,8 @@
         "aliases": [],
         "hints": {
           "easy": "Gladiatorer",
-          "normal": "Rom",
-          "hard": "Amfiteater"
+          "normal": "Amfiteater",
+          "hard": "Ruin"
         }
       }
     }
@@ -1932,9 +1932,9 @@
         "word": "Big Ben",
         "aliases": [],
         "hints": {
-          "easy": "London",
-          "normal": "Klocka",
-          "hard": "Westminster"
+          "easy": "Klocka",
+          "normal": "Westminster",
+          "hard": "Parlament"
         }
       }
     }
@@ -1953,8 +1953,8 @@
         "word": "Tower Bridge",
         "aliases": [],
         "hints": {
-          "easy": "London",
-          "normal": "Klaffbro",
+          "easy": "Klaffbro",
+          "normal": "London",
           "hard": "Themsen"
         }
       }
@@ -2018,8 +2018,8 @@
         "word": "Parthenon",
         "aliases": [],
         "hints": {
-          "easy": "Aten",
-          "normal": "Akropolis",
+          "easy": "Akropolis",
+          "normal": "Aten",
           "hard": "Pelare"
         }
       }
@@ -2041,8 +2041,8 @@
           "Gizapyramiderna"
         ],
         "hints": {
-          "easy": "Egypten",
-          "normal": "Faraoner",
+          "easy": "Faraoner",
+          "normal": "Egypten",
           "hard": "Gravkammare"
         }
       }
@@ -2064,9 +2064,9 @@
           "Sfinxen"
         ],
         "hints": {
-          "easy": "Lejon",
+          "easy": "Lejonkropp",
           "normal": "Egypten",
-          "hard": "Sandsten"
+          "hard": "Kalksten"
         }
       }
     }
@@ -2106,9 +2106,9 @@
         "word": "Victoriafallen",
         "aliases": [],
         "hints": {
-          "easy": "Vattenfall",
-          "normal": "Zambezi",
-          "hard": "Dimma"
+          "easy": "Zambezi",
+          "normal": "Kaskader",
+          "hard": "Vattenstänk"
         }
       }
     }
@@ -2171,9 +2171,9 @@
           "Golden Gate Bridge"
         ],
         "hints": {
-          "easy": "Kalifornien",
+          "easy": "Orange",
           "normal": "Hängbro",
-          "hard": "Orange"
+          "hard": "Sund"
         }
       }
     }
@@ -2215,9 +2215,9 @@
         "word": "Grand Canyon",
         "aliases": [],
         "hints": {
-          "easy": "Arizona",
-          "normal": "Ravin",
-          "hard": "Colorado"
+          "easy": "Ravin",
+          "normal": "Arizona",
+          "hard": "Floderosion"
         }
       }
     }
@@ -2261,7 +2261,7 @@
         "hints": {
           "easy": "Inka",
           "normal": "Peru",
-          "hard": "Terrasser"
+          "hard": "Bergskam"
         }
       }
     }
@@ -2282,9 +2282,9 @@
           "Cristo Redentor"
         ],
         "hints": {
-          "easy": "Rio",
-          "normal": "Utsträckta",
-          "hard": "Bergstopp"
+          "easy": "Armar",
+          "normal": "Bergstopp",
+          "hard": "Täljsten"
         }
       }
     }
@@ -2327,8 +2327,8 @@
         ],
         "hints": {
           "easy": "Befästning",
-          "normal": "Murverk",
-          "hard": "Vakttorn"
+          "normal": "Vakttorn",
+          "hard": "Bergsrygg"
         }
       }
     }
@@ -2349,7 +2349,7 @@
         "hints": {
           "easy": "Kambodja",
           "normal": "Tempel",
-          "hard": "Lotus"
+          "hard": "Vallgrav"
         }
       }
     }
@@ -2368,8 +2368,8 @@
         "word": "Petra",
         "aliases": [],
         "hints": {
-          "easy": "Jordanien",
-          "normal": "Klippstad",
+          "easy": "Klippstad",
+          "normal": "Jordanien",
           "hard": "Sandsten"
         }
       }
@@ -2414,7 +2414,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "Häger",
-          "hard": "Vit"
+          "hard": "Murar"
         }
       }
     }
@@ -2433,8 +2433,8 @@
         "word": "Borobudur",
         "aliases": [],
         "hints": {
-          "easy": "Java",
-          "normal": "Buddhism",
+          "easy": "Buddhism",
+          "normal": "Java",
           "hard": "Stupa"
         }
       }
@@ -2480,8 +2480,8 @@
         ],
         "hints": {
           "easy": "Australien",
-          "normal": "Sandsten",
-          "hard": "Rödfärgad"
+          "normal": "Rödfärgad",
+          "hard": "Sandsten"
         }
       }
     }
@@ -2524,8 +2524,8 @@
         ],
         "hints": {
           "easy": "Luxor",
-          "normal": "Amon",
-          "hard": "Pelarsal"
+          "normal": "Pelarsal",
+          "hard": "Amon"
         }
       }
     }
@@ -2612,8 +2612,8 @@
         "aliases": [],
         "hints": {
           "easy": "Järnväg",
-          "normal": "Giltighet",
-          "hard": "Resperiod"
+          "normal": "Resperiod",
+          "hard": "Giltighet"
         }
       }
     }
@@ -2633,8 +2633,8 @@
         "aliases": [],
         "hints": {
           "easy": "Hyrbil",
-          "normal": "Legitimation",
-          "hard": "Behörighet"
+          "normal": "Behörighet",
+          "hard": "Översättning"
         }
       }
     }
@@ -2653,9 +2653,9 @@
         "word": "Tulldeklaration",
         "aliases": [],
         "hints": {
-          "easy": "Tull",
+          "easy": "Varulista",
           "normal": "Införsel",
-          "hard": "Varulista"
+          "hard": "Gränskontroll"
         }
       }
     }
@@ -2674,9 +2674,9 @@
         "word": "Reseförsäkringsintyg",
         "aliases": [],
         "hints": {
-          "easy": "Försäkring",
-          "normal": "Sjukvård",
-          "hard": "Intyg"
+          "easy": "Vårdkostnader",
+          "normal": "Ersättning",
+          "hard": "Utlandsvistelse"
         }
       }
     }
@@ -2697,9 +2697,9 @@
           "Väskbricka"
         ],
         "hints": {
-          "easy": "Namnbricka",
-          "normal": "Bagage",
-          "hard": "Handtag"
+          "easy": "Kontaktuppgifter",
+          "normal": "Handtag",
+          "hard": "Förväxling"
         }
       }
     }
@@ -2720,9 +2720,9 @@
           "Incheckningskvitto för bagage"
         ],
         "hints": {
-          "easy": "Bagage",
-          "normal": "Kvitto",
-          "hard": "Streckkod"
+          "easy": "Streckkod",
+          "normal": "Incheckning",
+          "hard": "Spårning"
         }
       }
     }
@@ -2741,9 +2741,9 @@
         "word": "Resväska",
         "aliases": [],
         "hints": {
-          "easy": "Bagage",
-          "normal": "Packning",
-          "hard": "Hjul"
+          "easy": "Packning",
+          "normal": "Hjul",
+          "hard": "Draghandtag"
         }
       }
     }
@@ -2764,9 +2764,9 @@
           "Klädfodral"
         ],
         "hints": {
-          "easy": "Kostym",
-          "normal": "Galge",
-          "hard": "Veck"
+          "easy": "Galge",
+          "normal": "Veck",
+          "hard": "Förvaring"
         }
       }
     }
@@ -2785,7 +2785,7 @@
         "word": "Packkub",
         "aliases": [],
         "hints": {
-          "easy": "Organisering",
+          "easy": "Sorteringsfack",
           "normal": "Packning",
           "hard": "Dragkedja"
         }
@@ -2807,8 +2807,8 @@
         "aliases": [],
         "hints": {
           "easy": "Nackstöd",
-          "normal": "Sömn",
-          "hard": "Hästsko"
+          "normal": "Hästsko",
+          "hard": "Sömn"
         }
       }
     }
@@ -2869,8 +2869,8 @@
         "word": "Parlör",
         "aliases": [],
         "hints": {
-          "easy": "Översättning",
-          "normal": "Fraser",
+          "easy": "Fraser",
+          "normal": "Översättning",
           "hard": "Turist"
         }
       }
@@ -2892,9 +2892,9 @@
           "Hotellnyckelkort"
         ],
         "hints": {
-          "easy": "Hotell",
-          "normal": "Dörr",
-          "hard": "Kortläsare"
+          "easy": "Dörrlås",
+          "normal": "Magnetremsa",
+          "hard": "Reception"
         }
       }
     }
@@ -2913,9 +2913,9 @@
         "word": "Stör ej-skylt",
         "aliases": [],
         "hints": {
-          "easy": "Dörrhandtag",
-          "normal": "Ostört",
-          "hard": "Hotell"
+          "easy": "Ostört",
+          "normal": "Dörrhandtag",
+          "hard": "Städning"
         }
       }
     }
@@ -2936,8 +2936,8 @@
           "Resväskelås"
         ],
         "hints": {
-          "easy": "Stöldskydd",
-          "normal": "Sifferkod",
+          "easy": "Sifferkod",
+          "normal": "Stöldskydd",
           "hard": "Dragkedja"
         }
       }

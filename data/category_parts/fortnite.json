@@ -1,0 +1,39 @@
+{
+  "id": "fortnite",
+  "names": {
+    "sv": "Fortnite"
+  },
+  "icon": "☂",
+  "subcategories": [
+    {
+      "id": "fortnite-match",
+      "names": {
+        "sv": "Spelbegrepp"
+      }
+    },
+    {
+      "id": "fortnite-items",
+      "names": {
+        "sv": "Vapen och föremål"
+      }
+    },
+    {
+      "id": "fortnite-mobility",
+      "names": {
+        "sv": "Fordon och förflyttning"
+      }
+    },
+    {
+      "id": "fortnite-locations",
+      "names": {
+        "sv": "Platser"
+      }
+    },
+    {
+      "id": "fortnite-outfits",
+      "names": {
+        "sv": "Karaktärer och skins"
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='css/extras.css') }}">
   <script type="module" src="{{ url_for('static', filename='js/ui.mjs') }}"></script>
 </head>
-<body data-app-name="{{ app_name }}">
+<body data-app-name="{{ app_name }}"{% if live_games_enabled %} data-live-games="true"{% endif %}>
   <a href="#app-view" class="skip-link" data-i18n="ui.skip">Till innehållet</a>
   <header class="site-header">
     <div class="layout site-header__inner">

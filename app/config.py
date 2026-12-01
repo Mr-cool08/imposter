@@ -33,4 +33,7 @@ def load_config() -> dict:
         "APP_NAME": os.getenv("APP_NAME", "Imposter Party"),
         "SLOGANS": {"sv": "Lita inte på någon"},
         "DATA_DIR": ROOT / "data",
+        "ADMIN_USERNAME": os.getenv("ADMIN_USERNAME", ""),
+        "ADMIN_PASSWORD": os.getenv("ADMIN_PASSWORD", ""),
+        "ADMIN_COOKIE_SECURE": env_flag("ADMIN_COOKIE_SECURE"),
     }

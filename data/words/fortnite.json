@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "fortnite-battle-bus",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Battle Bus",
+        "aliases": [
+          "Stridsbuss"
+        ],
+        "hints": {
+          "easy": "Ballongfärd",
+          "normal": "Avhopp",
+          "hard": "Tuta"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-victory-royale",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Victory Royale",
+        "aliases": [],
+        "hints": {
+          "easy": "Förstaplats",
+          "normal": "Segerskärm",
+          "hard": "Konfetti"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-zero-build",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Zero Build",
+        "aliases": [
+          "Nollbygge"
+        ],
+        "hints": {
+          "easy": "Byggförbud",
+          "normal": "Översköld",
+          "hard": "Terräng"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-victory-crown",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Victory Crown",
+        "aliases": [
+          "Segerkrona"
+        ],
+        "hints": {
+          "easy": "Huvudbonad",
+          "normal": "Guldglans",
+          "hard": "Prestige"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-battle-pass",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Battle Pass",
+        "aliases": [
+          "Stridspass"
+        ],
+        "hints": {
+          "easy": "Belöningsspår",
+          "normal": "Säsong",
+          "hard": "Upplåsning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-v-bucks",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "V-Bucks",
+        "aliases": [],
+        "hints": {
+          "easy": "Spelvaluta",
+          "normal": "Butik",
+          "hard": "Saldo"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-supply-llama",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Supply Llama",
+        "aliases": [
+          "Loot Llama"
+        ],
+        "hints": {
+          "easy": "Piñata",
+          "normal": "Packdjur",
+          "hard": "Pastell"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-storm-circle",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Storm Circle",
+        "aliases": [
+          "Stormcirkeln"
+        ],
+        "hints": {
+          "easy": "Krympzon",
+          "normal": "Kartmarkering",
+          "hard": "Förflyttning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-reboot-van",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Reboot Van",
+        "aliases": [
+          "Återstartsbuss"
+        ],
+        "hints": {
+          "easy": "Återupplivning",
+          "normal": "Skåpbil",
+          "hard": "Laddning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-reboot-card",
+    "category": "fortnite",
+    "subcategory": "fortnite-match",
+    "tags": [
+      "match"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Reboot Card",
+        "aliases": [],
+        "hints": {
+          "easy": "Lagåterkomst",
+          "normal": "Upphämtning",
+          "hard": "Nedräkning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-chug-jug",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Chug Jug",
+        "aliases": [],
+        "hints": {
+          "easy": "Fulladdning",
+          "normal": "Stordunk",
+          "hard": "Drickpaus"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-slurp-juice",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Slurp Juice",
+        "aliases": [],
+        "hints": {
+          "easy": "Läkedryck",
+          "normal": "Sköldpåfyllning",
+          "hard": "Klunk"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-small-shield-potion",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Small Shield Potion",
+        "aliases": [
+          "Mini Shield"
+        ],
+        "hints": {
+          "easy": "Småflaska",
+          "normal": "Halvsköld",
+          "hard": "Klunk"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-shield-potion",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Shield Potion",
+        "aliases": [
+          "Big Shield"
+        ],
+        "hints": {
+          "easy": "Storflaska",
+          "normal": "Blådryck",
+          "hard": "Påfyllning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-med-kit",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Med Kit",
+        "aliases": [
+          "Medkit"
+        ],
+        "hints": {
+          "easy": "Helläkning",
+          "normal": "Förbandslåda",
+          "hard": "Väntetid"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-bandages",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Bandages",
+        "aliases": [
+          "Bandage"
+        ],
+        "hints": {
+          "easy": "Sårvård",
+          "normal": "Remsor",
+          "hard": "Delbehandling"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-boogie-bomb",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Boogie Bomb",
+        "aliases": [],
+        "hints": {
+          "easy": "Danstvång",
+          "normal": "Discokula",
+          "hard": "Rytm"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-port-a-fort",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Port-A-Fort",
+        "aliases": [],
+        "hints": {
+          "easy": "Metalltorn",
+          "normal": "Snabbbygge",
+          "hard": "Höjdövertag"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-port-a-fortress",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Port-A-Fortress",
+        "aliases": [],
+        "hints": {
+          "easy": "Metallborg",
+          "normal": "Massbygge",
+          "hard": "Tinnar"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-cozy-campfire",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Cozy Campfire",
+        "aliases": [],
+        "hints": {
+          "easy": "Eldläkning",
+          "normal": "Ved",
+          "hard": "Samlingsplats"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-pump-shotgun",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Pump Shotgun",
+        "aliases": [],
+        "hints": {
+          "easy": "Skottpaus",
+          "normal": "Hagelsvärm",
+          "hard": "Närstrid"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-tactical-shotgun",
+    "category": "fortnite",
+    "subcategory": "fortnite-items",
+    "tags": [
+      "items"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Tactical Shotgun",
+        "aliases": [
+          "Tac Shotgun"
+        ],
+        "hints": {
+          "easy": "Eldtempo",
+          "normal": "Hagel",
+          "hard": "Uppföljning"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-shockwave-grenade",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Shockwave Grenade",
+        "aliases": [],
+        "hints": {
+          "easy": "Fallskydd",
+          "normal": "Tryckvåg",
+          "hard": "Luftfärd"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-impulse-grenade",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Impulse Grenade",
+        "aliases": [],
+        "hints": {
+          "easy": "Knuff",
+          "normal": "Landningsrisk",
+          "hard": "Båge"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-grappler",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Grappler",
+        "aliases": [],
+        "hints": {
+          "easy": "Sugpropp",
+          "normal": "Väggkrok",
+          "hard": "Takås"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-rift-to-go",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Rift-To-Go",
+        "aliases": [],
+        "hints": {
+          "easy": "Himmelsflykt",
+          "normal": "Glidflykt",
+          "hard": "Omgruppering"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-launch-pad",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Launch Pad",
+        "aliases": [],
+        "hints": {
+          "easy": "Studsplatta",
+          "normal": "Flygstart",
+          "hard": "Omväg"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-the-baller",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "The Baller",
+        "aliases": [],
+        "hints": {
+          "easy": "Rullkula",
+          "normal": "Gripkrok",
+          "hard": "Genomskinlig"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-shopping-cart",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Shopping Cart",
+        "aliases": [],
+        "hints": {
+          "easy": "Metallkorg",
+          "normal": "Skjuts",
+          "hard": "Handtag"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-all-terrain-kart",
+    "category": "fortnite",
+    "subcategory": "fortnite-mobility",
+    "tags": [
+      "mobility"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "All Terrain Kart",
+        "aliases": [
+          "ATK"
+        ],
+        "hints": {
+          "easy": "Golfbil",
+          "normal": "Fyrsitsig",
+          "hard": "Sladd"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-tilted-towers",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Tilted Towers",
+        "aliases": [],
+        "hints": {
+          "easy": "Skyskrapor",
+          "normal": "Stadskärna",
+          "hard": "Takstrid"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-loot-lake",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Loot Lake",
+        "aliases": [],
+        "hints": {
+          "easy": "Öhus",
+          "normal": "Inlandsvatten",
+          "hard": "Mittpunkt"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-retail-row",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Retail Row",
+        "aliases": [],
+        "hints": {
+          "easy": "Butiksstråk",
+          "normal": "Skyltfönster",
+          "hard": "Kundparkering"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-greasy-grove",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Greasy Grove",
+        "aliases": [],
+        "hints": {
+          "easy": "Hamburgerställe",
+          "normal": "Snabbmat",
+          "hard": "Maskot"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-risky-reels",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Risky Reels",
+        "aliases": [],
+        "hints": {
+          "easy": "Bilbio",
+          "normal": "Filmduk",
+          "hard": "Projektor"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-junk-junction",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Junk Junction",
+        "aliases": [],
+        "hints": {
+          "easy": "Skrotupplag",
+          "normal": "Bilhögar",
+          "hard": "Metallama"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-haunted-hills",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Haunted Hills",
+        "aliases": [],
+        "hints": {
+          "easy": "Kyrkogård",
+          "normal": "Gravstenar",
+          "hard": "Ruiner"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-snobby-shores",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Snobby Shores",
+        "aliases": [],
+        "hints": {
+          "easy": "Lyxvillor",
+          "normal": "Bunker",
+          "hard": "Häckar"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-shifty-shafts",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Shifty Shafts",
+        "aliases": [],
+        "hints": {
+          "easy": "Gruva",
+          "normal": "Tunnelgångar",
+          "hard": "Labyrint"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-lucky-landing",
+    "category": "fortnite",
+    "subcategory": "fortnite-locations",
+    "tags": [
+      "locations"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Lucky Landing",
+        "aliases": [],
+        "hints": {
+          "easy": "Pagodtak",
+          "normal": "Körsbärsblom",
+          "hard": "Söderläge"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-peely",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Peely",
+        "aliases": [],
+        "hints": {
+          "easy": "Banan",
+          "normal": "Fruktskal",
+          "hard": "Mognad"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-fishstick",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Fishstick",
+        "aliases": [],
+        "hints": {
+          "easy": "Fiskhuvud",
+          "normal": "Ögon",
+          "hard": "Fångst"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-cuddle-team-leader",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Cuddle Team Leader",
+        "aliases": [],
+        "hints": {
+          "easy": "Nallemask",
+          "normal": "Rosa",
+          "hard": "Hjärta"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-meowscles",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Meowscles",
+        "aliases": [],
+        "hints": {
+          "easy": "Muskelkatt",
+          "normal": "Agent",
+          "hard": "Hängslen"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-midas",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Midas",
+        "aliases": [],
+        "hints": {
+          "easy": "Guldförvandling",
+          "normal": "Beröring",
+          "hard": "Spionchef"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-drift",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Drift",
+        "aliases": [],
+        "hints": {
+          "easy": "Rävmask",
+          "normal": "Neon",
+          "hard": "Gatukläder"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-raven",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Raven",
+        "aliases": [],
+        "hints": {
+          "easy": "Fjäderhuva",
+          "normal": "Lysögon",
+          "hard": "Skuggor"
+        }
+      }
+    }
+  },
+  {
+    "id": "fortnite-the-reaper",
+    "category": "fortnite",
+    "subcategory": "fortnite-outfits",
+    "tags": [
+      "outfits"
+    ],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "The Reaper",
+        "aliases": [],
+        "hints": {
+          "easy": "Lönnmördare",
+          "normal": "Kostym",
+          "hard": "Säsongsbelöning"
+        }
+      }
+    }
+  }
+]

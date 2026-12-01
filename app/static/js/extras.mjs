@@ -608,7 +608,7 @@ export function mountExtras(ctx) {
         previewCard("previewCivil", translation.word, "previewWord"),
         previewCard("previewImposter", hint || t("previewNoHint"), "previewHint"),
         previewCard("previewJoker", translation.word, "previewWord"),
-        previewCard("previewBlind", t("previewNoHint"), "previewHint"),
+        previewCard("previewImposterNoHint", t("previewNoHint"), "previewHint"),
       ) : e("p", { class: "muted" }, t(words.length ? "previewNoWord" : "noWords")),
       hint && translation.word.trim() ? e("div", { class: "extras-flag-form stack" },
         e("label", { class: "field" }, t("flagReason"), reason),

@@ -13,8 +13,8 @@
         "word": "Pizza",
         "aliases": [],
         "hints": {
-          "easy": "topping",
-          "normal": "trianglar",
+          "easy": "trianglar",
+          "normal": "topping",
           "hard": "kartong"
         }
       }
@@ -55,7 +55,7 @@
         "word": "Spaghetti med köttfärssås",
         "aliases": [],
         "hints": {
-          "easy": "köttfärs",
+          "easy": "långpasta",
           "normal": "gaffel",
           "hard": "stänk"
         }
@@ -78,7 +78,7 @@
           "Carbonara"
         ],
         "hints": {
-          "easy": "ägg",
+          "easy": "äggsås",
           "normal": "svartpeppar",
           "hard": "eftervärme"
         }
@@ -101,7 +101,7 @@
           "Mac and cheese"
         ],
         "hints": {
-          "easy": "krämigt",
+          "easy": "osttäcke",
           "normal": "gratäng",
           "hard": "smulor"
         }
@@ -122,9 +122,9 @@
         "word": "Köttbullar",
         "aliases": [],
         "hints": {
-          "easy": "runda",
-          "normal": "stekpanna",
-          "hard": "lingon"
+          "easy": "lingon",
+          "normal": "runda",
+          "hard": "stekpanna"
         }
       }
     }
@@ -164,9 +164,9 @@
         "word": "Korv med bröd",
         "aliases": [],
         "hints": {
-          "easy": "korv",
-          "normal": "senap",
-          "hard": "kiosken"
+          "easy": "senap",
+          "normal": "kiosk",
+          "hard": "kokt"
         }
       }
     }
@@ -185,9 +185,9 @@
         "word": "Tacos",
         "aliases": [],
         "hints": {
-          "easy": "tortilla",
-          "normal": "fyllning",
-          "hard": "fredag"
+          "easy": "fredagsmys",
+          "normal": "tortilla",
+          "hard": "fyllning"
         }
       }
     }
@@ -248,9 +248,9 @@
         "word": "Enchiladas",
         "aliases": [],
         "hints": {
-          "easy": "tortilla",
-          "normal": "sås",
-          "hard": "ugn"
+          "easy": "gratinerad",
+          "normal": "tortilla",
+          "hard": "sås"
         }
       }
     }
@@ -292,7 +292,7 @@
         "hints": {
           "easy": "spett",
           "normal": "pitabröd",
-          "hard": "tzatziki"
+          "hard": "lök"
         }
       }
     }
@@ -353,8 +353,8 @@
         "word": "Paella",
         "aliases": [],
         "hints": {
-          "easy": "ris",
-          "normal": "saffran",
+          "easy": "saffran",
+          "normal": "ris",
           "hard": "panna"
         }
       }
@@ -419,7 +419,7 @@
         "aliases": [],
         "hints": {
           "easy": "nudlar",
-          "normal": "buljong",
+          "normal": "Japan",
           "hard": "ägghalva"
         }
       }
@@ -526,8 +526,8 @@
         "aliases": [],
         "hints": {
           "easy": "risskål",
-          "normal": "koreanskt",
-          "hard": "gochujang"
+          "normal": "gochujang",
+          "hard": "blandas"
         }
       }
     }
@@ -611,7 +611,7 @@
         "hints": {
           "easy": "buljong",
           "normal": "räkor",
-          "hard": "aioli"
+          "hard": "dill"
         }
       }
     }
@@ -630,9 +630,9 @@
         "word": "Ärtsoppa",
         "aliases": [],
         "hints": {
-          "easy": "senap",
-          "normal": "torsdag",
-          "hard": "pannkakor"
+          "easy": "torsdag",
+          "normal": "senap",
+          "hard": "fläsk"
         }
       }
     }
@@ -672,8 +672,8 @@
         "word": "Gazpacho",
         "aliases": [],
         "hints": {
-          "easy": "kall",
-          "normal": "tomat",
+          "easy": "tomat",
+          "normal": "kall",
           "hard": "Andalusien"
         }
       }
@@ -738,8 +738,8 @@
         "aliases": [],
         "hints": {
           "easy": "paprika",
-          "normal": "gryta",
-          "hard": "Ungern"
+          "normal": "Ungern",
+          "hard": "gryta"
         }
       }
     }
@@ -761,8 +761,8 @@
         ],
         "hints": {
           "easy": "rödvin",
-          "normal": "gryta",
-          "hard": "champinjoner"
+          "normal": "champinjoner",
+          "hard": "gryta"
         }
       }
     }
@@ -783,7 +783,7 @@
         "hints": {
           "easy": "tupp",
           "normal": "rödvin",
-          "hard": "stekgryta"
+          "hard": "småputtrar"
         }
       }
     }
@@ -825,8 +825,8 @@
           "Murgh makhani"
         ],
         "hints": {
-          "easy": "tomatsås",
-          "normal": "gräddigt",
+          "easy": "smörsås",
+          "normal": "tomat",
           "hard": "tandoor"
         }
       }
@@ -847,8 +847,8 @@
         "aliases": [],
         "hints": {
           "easy": "tandoor",
-          "normal": "gräddig",
-          "hard": "tomat"
+          "normal": "tomatsås",
+          "hard": "gräddig"
         }
       }
     }
@@ -891,8 +891,8 @@
         ],
         "hints": {
           "easy": "linser",
-          "normal": "kryddor",
-          "hard": "gryta"
+          "normal": "gurkmeja",
+          "hard": "spiskummin"
         }
       }
     }
@@ -955,7 +955,7 @@
         "hints": {
           "easy": "stekpanna",
           "normal": "gula",
-          "hard": "franskant"
+          "hard": "frasighet"
         }
       }
     }
@@ -974,9 +974,9 @@
         "word": "Äggröra",
         "aliases": [],
         "hints": {
-          "easy": "krämigt",
-          "normal": "frukost",
-          "hard": "omrörning"
+          "easy": "omrörning",
+          "normal": "krämigt",
+          "hard": "frukost"
         }
       }
     }
@@ -1062,7 +1062,7 @@
         "hints": {
           "easy": "råriven",
           "normal": "fläsk",
-          "hard": "lingon"
+          "hard": "rivjärn"
         }
       }
     }
@@ -1081,7 +1081,7 @@
         "word": "Kroppkakor",
         "aliases": [],
         "hints": {
-          "easy": "kokas",
+          "easy": "potatisdeg",
           "normal": "fläsk",
           "hard": "lingon"
         }
@@ -1125,8 +1125,8 @@
         "word": "Kåldolmar",
         "aliases": [],
         "hints": {
-          "easy": "paket",
-          "normal": "köttfärs",
+          "easy": "kålblad",
+          "normal": "paket",
           "hard": "sirap"
         }
       }
@@ -1146,9 +1146,9 @@
         "word": "Löksoppa",
         "aliases": [],
         "hints": {
-          "easy": "gratinerad",
-          "normal": "buljong",
-          "hard": "krutong"
+          "easy": "osttäcke",
+          "normal": "krutong",
+          "hard": "buljong"
         }
       }
     }
@@ -1190,7 +1190,7 @@
         "hints": {
           "easy": "snurra",
           "normal": "pärlsocker",
-          "hard": "fika"
+          "hard": "vetedeg"
         }
       }
     }
@@ -1232,8 +1232,8 @@
           "Chokladcroissant"
         ],
         "hints": {
-          "easy": "smördeg",
-          "normal": "chokladstänger",
+          "easy": "chokladstänger",
+          "normal": "smördeg",
           "hard": "bageri"
         }
       }
@@ -1316,9 +1316,9 @@
         "word": "Mjuk kringla",
         "aliases": [],
         "hints": {
-          "easy": "kringla",
+          "easy": "knut",
           "normal": "salt",
-          "hard": "knut"
+          "hard": "alkalisk"
         }
       }
     }
@@ -1337,7 +1337,7 @@
         "word": "Scones",
         "aliases": [],
         "hints": {
-          "easy": "tekaka",
+          "easy": "tebröd",
           "normal": "bakpulver",
           "hard": "smulig"
         }
@@ -1358,9 +1358,9 @@
         "word": "Muffins",
         "aliases": [],
         "hints": {
-          "easy": "bakform",
-          "normal": "topp",
-          "hard": "blåbär"
+          "easy": "blåbär",
+          "normal": "bakform",
+          "hard": "kafé"
         }
       }
     }
@@ -1406,7 +1406,7 @@
         "hints": {
           "easy": "jul",
           "normal": "kryddor",
-          "hard": "pepparkaksform"
+          "hard": "kavling"
         }
       }
     }
@@ -1428,8 +1428,8 @@
         ],
         "hints": {
           "easy": "smör",
-          "normal": "smular",
-          "hard": "Skottland"
+          "normal": "Skottland",
+          "hard": "smular"
         }
       }
     }
@@ -1450,7 +1450,7 @@
           "Chocolate chip cookie"
         ],
         "hints": {
-          "easy": "chokladbitar",
+          "easy": "chokladprickar",
           "normal": "seg",
           "hard": "bakplåt"
         }
@@ -1471,9 +1471,9 @@
         "word": "Brownie",
         "aliases": [],
         "hints": {
-          "easy": "choklad",
+          "easy": "kladdig",
           "normal": "fyrkant",
-          "hard": "kladdig"
+          "hard": "smör"
         }
       }
     }
@@ -1538,8 +1538,8 @@
           "Naanbröd"
         ],
         "hints": {
-          "easy": "indiskt",
-          "normal": "tandoor",
+          "easy": "tandoor",
+          "normal": "indiskt",
           "hard": "uppblåst"
         }
       }
@@ -1583,7 +1583,7 @@
         "aliases": [],
         "hints": {
           "easy": "italiensk",
-          "normal": "porer",
+          "normal": "luftporer",
           "hard": "skorpa"
         }
       }
@@ -1625,8 +1625,8 @@
         "aliases": [],
         "hints": {
           "easy": "kanel",
-          "normal": "deg",
-          "hard": "vaniljsås"
+          "normal": "vaniljsås",
+          "hard": "deg"
         }
       }
     }
@@ -1647,9 +1647,9 @@
           "Key lime pie"
         ],
         "hints": {
-          "easy": "syrlig",
+          "easy": "Florida",
           "normal": "kexbotten",
-          "hard": "Florida"
+          "hard": "syrlig"
         }
       }
     }
@@ -1714,9 +1714,9 @@
           "Panna cotta"
         ],
         "hints": {
-          "easy": "grädde",
-          "normal": "gelé",
-          "hard": "bärsås"
+          "easy": "gräddpudding",
+          "normal": "bärsås",
+          "hard": "kyls"
         }
       }
     }
@@ -1782,7 +1782,7 @@
         "aliases": [],
         "hints": {
           "easy": "luftig",
-          "normal": "vispad",
+          "normal": "kakao",
           "hard": "efterrätt"
         }
       }
@@ -1804,9 +1804,9 @@
           "Rispudding"
         ],
         "hints": {
-          "easy": "risgryn",
-          "normal": "mjölk",
-          "hard": "kanel"
+          "easy": "gryn",
+          "normal": "kanel",
+          "hard": "mjölk"
         }
       }
     }
@@ -1825,8 +1825,8 @@
         "word": "Banana split",
         "aliases": [],
         "hints": {
-          "easy": "glass",
-          "normal": "halvor",
+          "easy": "halvor",
+          "normal": "glass",
           "hard": "chokladsås"
         }
       }
@@ -1888,8 +1888,8 @@
         "word": "Trifle",
         "aliases": [],
         "hints": {
-          "easy": "lager",
-          "normal": "sockerkaka",
+          "easy": "sockerkaka",
+          "normal": "lager",
           "hard": "glasskål"
         }
       }
@@ -1911,9 +1911,9 @@
           "Profiteroles"
         ],
         "hints": {
-          "easy": "petitesser",
-          "normal": "luftiga",
-          "hard": "fyllning"
+          "easy": "petitschoux",
+          "normal": "fyllning",
+          "hard": "luftig"
         }
       }
     }
@@ -1977,7 +1977,7 @@
         "aliases": [],
         "hints": {
           "easy": "rinnande",
-          "normal": "choklad",
+          "normal": "kakao",
           "hard": "ugnstid"
         }
       }
@@ -2018,9 +2018,9 @@
         "word": "Äpple",
         "aliases": [],
         "hints": {
-          "easy": "äppelskrutt",
-          "normal": "kärnhus",
-          "hard": "fruktträd"
+          "easy": "kärnhus",
+          "normal": "fruktträd",
+          "hard": "paj"
         }
       }
     }
@@ -2039,9 +2039,9 @@
         "word": "Päron",
         "aliases": [],
         "hints": {
-          "easy": "grön",
-          "normal": "saftig",
-          "hard": "avsmalnande"
+          "easy": "avsmalnande",
+          "normal": "grön",
+          "hard": "saftig"
         }
       }
     }
@@ -2061,8 +2061,8 @@
         "aliases": [],
         "hints": {
           "easy": "gul",
-          "normal": "skal",
-          "hard": "klase"
+          "normal": "klase",
+          "hard": "skal"
         }
       }
     }
@@ -2081,9 +2081,9 @@
         "word": "Apelsin",
         "aliases": [],
         "hints": {
-          "easy": "citrus",
+          "easy": "frukostjuice",
           "normal": "klyfta",
-          "hard": "frukostjuice"
+          "hard": "citrus"
         }
       }
     }
@@ -2102,9 +2102,9 @@
         "word": "Mandarin",
         "aliases": [],
         "hints": {
-          "easy": "citrus",
-          "normal": "småklyftor",
-          "hard": "jul"
+          "easy": "småklyftor",
+          "normal": "jul",
+          "hard": "citrus"
         }
       }
     }
@@ -2125,7 +2125,7 @@
         "hints": {
           "easy": "syrlig",
           "normal": "gul",
-          "hard": "zest"
+          "hard": "rivet"
         }
       }
     }
@@ -2165,9 +2165,9 @@
         "word": "Ananas",
         "aliases": [],
         "hints": {
-          "easy": "taggig",
-          "normal": "krona",
-          "hard": "ringar"
+          "easy": "krona",
+          "normal": "ringar",
+          "hard": "taggig"
         }
       }
     }
@@ -2209,7 +2209,7 @@
         "hints": {
           "easy": "ludet",
           "normal": "stenfrukt",
-          "hard": "rodnad"
+          "hard": "sommar"
         }
       }
     }
@@ -2228,9 +2228,9 @@
         "word": "Nektarin",
         "aliases": [],
         "hints": {
-          "easy": "slätt",
+          "easy": "slätskalig",
           "normal": "stenfrukt",
-          "hard": "saftig"
+          "hard": "sommar"
         }
       }
     }
@@ -2270,8 +2270,8 @@
         "word": "Körsbär",
         "aliases": [],
         "hints": {
-          "easy": "par",
-          "normal": "stjälk",
+          "easy": "stjälk",
+          "normal": "par",
           "hard": "kärna"
         }
       }
@@ -2291,8 +2291,8 @@
         "word": "Vindruva",
         "aliases": [],
         "hints": {
-          "easy": "klase",
-          "normal": "russin",
+          "easy": "russin",
+          "normal": "klase",
           "hard": "vin"
         }
       }
@@ -2334,8 +2334,8 @@
         "aliases": [],
         "hints": {
           "easy": "nätmönster",
-          "normal": "melon",
-          "hard": "apelsinfärgad"
+          "normal": "apelsinfärgad",
+          "hard": "fruktsallad"
         }
       }
     }
@@ -2354,9 +2354,9 @@
         "word": "Granatäpple",
         "aliases": [],
         "hints": {
-          "easy": "röda",
-          "normal": "kärnor",
-          "hard": "granat"
+          "easy": "kärnor",
+          "normal": "rubinröd",
+          "hard": "sallad"
         }
       }
     }
@@ -2399,8 +2399,8 @@
         ],
         "hints": {
           "easy": "luden",
-          "normal": "sked",
-          "hard": "grön"
+          "normal": "grön",
+          "hard": "sked"
         }
       }
     }
@@ -2461,8 +2461,8 @@
         "word": "Potatis",
         "aliases": [],
         "hints": {
-          "easy": "knöl",
-          "normal": "mos",
+          "easy": "mos",
+          "normal": "knöl",
           "hard": "jord"
         }
       }
@@ -2545,9 +2545,9 @@
         "word": "Purjolök",
         "aliases": [],
         "hints": {
-          "easy": "blad",
-          "normal": "sand",
-          "hard": "soppa"
+          "easy": "soppa",
+          "normal": "stjälk",
+          "hard": "sand"
         }
       }
     }
@@ -2587,8 +2587,8 @@
         "word": "Gurka",
         "aliases": [],
         "hints": {
-          "easy": "sallad",
-          "normal": "vatten",
+          "easy": "vattnig",
+          "normal": "sallad",
           "hard": "växthus"
         }
       }
@@ -2608,9 +2608,9 @@
         "word": "Zucchini",
         "aliases": [],
         "hints": {
-          "easy": "squash",
-          "normal": "grön",
-          "hard": "ratatouille"
+          "easy": "steks",
+          "normal": "ratatouille",
+          "hard": "avlång"
         }
       }
     }
@@ -2630,8 +2630,8 @@
         "aliases": [],
         "hints": {
           "easy": "röd",
-          "normal": "saftig",
-          "hard": "lycopen"
+          "normal": "sallad",
+          "hard": "lykopen"
         }
       }
     }
@@ -2650,9 +2650,9 @@
         "word": "Aubergine",
         "aliases": [],
         "hints": {
-          "easy": "svampig",
+          "easy": "moussaka",
           "normal": "lila",
-          "hard": "moussaka"
+          "hard": "mjuknar"
         }
       }
     }
@@ -2713,7 +2713,7 @@
         "word": "Brysselkål",
         "aliases": [],
         "hints": {
-          "easy": "småkål",
+          "easy": "minihuvuden",
           "normal": "jul",
           "hard": "stjälk"
         }
@@ -2734,9 +2734,9 @@
         "word": "Spenat",
         "aliases": [],
         "hints": {
-          "easy": "blad",
-          "normal": "järn",
-          "hard": "förväller"
+          "easy": "järn",
+          "normal": "blad",
+          "hard": "bladgrönt"
         }
       }
     }
@@ -2758,7 +2758,7 @@
         ],
         "hints": {
           "easy": "pepprig",
-          "normal": "sallad",
+          "normal": "bladsallad",
           "hard": "flikig"
         }
       }
@@ -2800,8 +2800,8 @@
         "aliases": [],
         "hints": {
           "easy": "spjut",
-          "normal": "vår",
-          "hard": "topp"
+          "normal": "topp",
+          "hard": "vår"
         }
       }
     }
@@ -2881,9 +2881,9 @@
         "word": "Linser",
         "aliases": [],
         "hints": {
-          "easy": "baljväxt",
+          "easy": "dal",
           "normal": "soppa",
-          "hard": "dal"
+          "hard": "baljväxt"
         }
       }
     }
@@ -2904,7 +2904,7 @@
         "hints": {
           "easy": "hummus",
           "normal": "baljväxt",
-          "hard": "kikärtsvatten"
+          "hard": "spad"
         }
       }
     }
@@ -2921,9 +2921,9 @@
         "word": "Svarta bönor",
         "aliases": [],
         "hints": {
-          "easy": "baljväxt",
-          "normal": "burrito",
-          "hard": "gryta"
+          "easy": "burrito",
+          "normal": "baljväxt",
+          "hard": "fyllning"
         }
       }
     }
@@ -2978,8 +2978,8 @@
         "word": "Quinoa",
         "aliases": [],
         "hints": {
-          "easy": "frö",
-          "normal": "Anderna",
+          "easy": "Anderna",
+          "normal": "frö",
           "hard": "protein"
         }
       }
@@ -3016,7 +3016,7 @@
         "word": "Vetemjöl",
         "aliases": [],
         "hints": {
-          "easy": "vetebak",
+          "easy": "bakning",
           "normal": "gluten",
           "hard": "pudrar"
         }
@@ -3055,8 +3055,8 @@
         "aliases": [],
         "hints": {
           "easy": "jäsmedel",
-          "normal": "koldioxid",
-          "hard": "sockerkaka"
+          "normal": "sockerkaka",
+          "hard": "koldioxid"
         }
       }
     }
@@ -3113,7 +3113,7 @@
         "hints": {
           "easy": "fluffig",
           "normal": "toppar",
-          "hard": "fet"
+          "hard": "efterrätt"
         }
       }
     }
@@ -3130,9 +3130,9 @@
         "word": "Gräddfil",
         "aliases": [],
         "hints": {
-          "easy": "syrlighet",
+          "easy": "taco",
           "normal": "klick",
-          "hard": "taco"
+          "hard": "syrlighet"
         }
       }
     }
@@ -3151,9 +3151,9 @@
           "Cottage cheese"
         ],
         "hints": {
-          "easy": "ostmassa",
-          "normal": "grynig",
-          "hard": "protein"
+          "easy": "grynig",
+          "normal": "ostmassa",
+          "hard": "mellanmål"
         }
       }
     }
@@ -3251,8 +3251,8 @@
         "aliases": [],
         "hints": {
           "easy": "blåmögel",
-          "normal": "italiensk",
-          "hard": "ådrig"
+          "normal": "ådrig",
+          "hard": "Italien"
         }
       }
     }
@@ -3269,8 +3269,8 @@
         "word": "Olivolja",
         "aliases": [],
         "hints": {
-          "easy": "oliver",
-          "normal": "pressad",
+          "easy": "kallpressad",
+          "normal": "Medelhavet",
           "hard": "dressing"
         }
       }
@@ -3288,9 +3288,9 @@
         "word": "Kokosmjölk",
         "aliases": [],
         "hints": {
-          "easy": "kokos",
-          "normal": "gräddigt",
-          "hard": "curryrätt"
+          "easy": "curryrätt",
+          "normal": "krämig",
+          "hard": "konserv"
         }
       }
     }
@@ -3347,8 +3347,8 @@
           "Senap"
         ],
         "hints": {
-          "easy": "kryddfrö",
-          "normal": "korv",
+          "easy": "korv",
+          "normal": "kryddfrö",
           "hard": "stark"
         }
       }
@@ -3465,7 +3465,7 @@
           "Balsamico"
         ],
         "hints": {
-          "easy": "sallad",
+          "easy": "sötsyrlig",
           "normal": "Modena",
           "hard": "druvmust"
         }
@@ -3504,8 +3504,8 @@
         "aliases": [],
         "hints": {
           "easy": "pannkakor",
-          "normal": "sav",
-          "hard": "Kanada"
+          "normal": "Kanada",
+          "hard": "sav"
         }
       }
     }
@@ -3526,7 +3526,7 @@
         "hints": {
           "easy": "bubblor",
           "normal": "mineral",
-          "hard": "kolsyra"
+          "hard": "flaska"
         }
       }
     }
@@ -3543,9 +3543,9 @@
         "word": "Apelsinjuice",
         "aliases": [],
         "hints": {
-          "easy": "frukost",
+          "easy": "fruktkött",
           "normal": "pressad",
-          "hard": "fruktkött"
+          "hard": "frukost"
         }
       }
     }
@@ -3563,8 +3563,8 @@
         "aliases": [],
         "hints": {
           "easy": "fruktpress",
-          "normal": "frukost",
-          "hard": "äppelmust"
+          "normal": "grumlig",
+          "hard": "syrlighet"
         }
       }
     }
@@ -3623,7 +3623,7 @@
           "Lemonad"
         ],
         "hints": {
-          "easy": "citrus",
+          "easy": "syrlig",
           "normal": "svalka",
           "hard": "socker"
         }
@@ -3644,9 +3644,9 @@
           "Tonicvatten"
         ],
         "hints": {
-          "easy": "kinin",
+          "easy": "gin",
           "normal": "bitter",
-          "hard": "gin"
+          "hard": "kinin"
         }
       }
     }
@@ -3703,8 +3703,8 @@
         "word": "Kefir",
         "aliases": [],
         "hints": {
-          "easy": "fermenterad",
-          "normal": "kultur",
+          "easy": "mjölkdryck",
+          "normal": "fermenterad",
           "hard": "syrlig"
         }
       }
@@ -3741,8 +3741,8 @@
         "word": "Espresso",
         "aliases": [],
         "hints": {
-          "easy": "koncentrerat",
-          "normal": "kopp",
+          "easy": "kaffeshot",
+          "normal": "koncentrerat",
           "hard": "crema"
         }
       }
@@ -3760,8 +3760,8 @@
         "word": "Bryggkaffe",
         "aliases": [],
         "hints": {
-          "easy": "brygga",
-          "normal": "kanna",
+          "easy": "kanna",
+          "normal": "filter",
           "hard": "droppar"
         }
       }
@@ -3783,8 +3783,8 @@
         ],
         "hints": {
           "easy": "mjölk",
-          "normal": "espresso",
-          "hard": "skikt"
+          "normal": "ångmunstycke",
+          "hard": "barista"
         }
       }
     }
@@ -3802,7 +3802,7 @@
         "aliases": [],
         "hints": {
           "easy": "mjölkskum",
-          "normal": "espresso",
+          "normal": "skikt",
           "hard": "kopp"
         }
       }
@@ -3824,7 +3824,7 @@
         "hints": {
           "easy": "grönt",
           "normal": "vispa",
-          "hard": "Japan"
+          "hard": "pulveriserat"
         }
       }
     }
@@ -3864,8 +3864,8 @@
         ],
         "hints": {
           "easy": "tapioka",
-          "normal": "sugrör",
-          "hard": "pärlor"
+          "normal": "pärlor",
+          "hard": "sugrör"
         }
       }
     }
@@ -3903,7 +3903,7 @@
         "hints": {
           "easy": "mynta",
           "normal": "lime",
-          "hard": "rom"
+          "hard": "sodavatten"
         }
       }
     }
@@ -3920,9 +3920,9 @@
         "word": "Margarita",
         "aliases": [],
         "hints": {
-          "easy": "tequila",
-          "normal": "lime",
-          "hard": "saltkant"
+          "easy": "saltkant",
+          "normal": "tequila",
+          "hard": "lime"
         }
       }
     }
@@ -3939,8 +3939,8 @@
         "word": "Popcorn",
         "aliases": [],
         "hints": {
-          "easy": "majs",
-          "normal": "bio",
+          "easy": "bio",
+          "normal": "majs",
           "hard": "puff"
         }
       }
@@ -3960,9 +3960,9 @@
           "Chips"
         ],
         "hints": {
-          "easy": "salt",
-          "normal": "krisp",
-          "hard": "fredagsmys"
+          "easy": "krisp",
+          "normal": "fredagsmys",
+          "hard": "salt"
         }
       }
     }
@@ -4003,7 +4003,7 @@
         ],
         "hints": {
           "easy": "orange",
-          "normal": "bågar",
+          "normal": "ostpulver",
           "hard": "fingrar"
         }
       }
@@ -4043,8 +4043,8 @@
         "aliases": [],
         "hints": {
           "easy": "puffat",
-          "normal": "riskorn",
-          "hard": "rund"
+          "normal": "runda",
+          "hard": "krispigt"
         }
       }
     }
@@ -4061,7 +4061,7 @@
         "word": "Rostade jordnötter",
         "aliases": [],
         "hints": {
-          "easy": "saltat",
+          "easy": "saltade",
           "normal": "baljväxt",
           "hard": "tilltugg"
         }
@@ -4103,9 +4103,9 @@
           "Nöt- och fruktmix"
         ],
         "hints": {
-          "easy": "nötter",
-          "normal": "russin",
-          "hard": "vandring"
+          "easy": "russin",
+          "normal": "nötter",
+          "hard": "ryggsäck"
         }
       }
     }
@@ -4145,9 +4145,9 @@
           "Beef jerky"
         ],
         "hints": {
-          "easy": "torkat",
-          "normal": "segt",
-          "hard": "protein"
+          "easy": "segt",
+          "normal": "marinerat",
+          "hard": "färdkost"
         }
       }
     }
@@ -4166,8 +4166,8 @@
           "Gummibjörnar"
         ],
         "hints": {
-          "easy": "gelé",
-          "normal": "figurer",
+          "easy": "fruktgelé",
+          "normal": "sega",
           "hard": "godispåse"
         }
       }
@@ -4206,9 +4206,9 @@
         "word": "Jordnötsbräck",
         "aliases": [],
         "hints": {
-          "easy": "karamell",
-          "normal": "knäckig",
-          "hard": "nötter"
+          "easy": "knäckig",
+          "normal": "nötter",
+          "hard": "karamell"
         }
       }
     }
@@ -4229,7 +4229,7 @@
         "hints": {
           "easy": "gräddigt",
           "normal": "segt",
-          "hard": "socker"
+          "hard": "smör"
         }
       }
     }
@@ -4272,7 +4272,7 @@
         ],
         "hints": {
           "easy": "fläta",
-          "normal": "chokladsnurra",
+          "normal": "marmorerad",
           "hard": "jästdeg"
         }
       }

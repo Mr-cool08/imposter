@@ -55,7 +55,7 @@
       "sv": {
         "word": "Rovdjuret",
         "aliases": [],
-        "hints": {"easy": "Djungel", "normal": "Kamouflage", "hard": "Lera"}
+        "hints": {"easy": "Kamouflage", "normal": "Djungel", "hard": "Lera"}
       }
     }
   },
@@ -85,7 +85,7 @@
       "sv": {
         "word": "Monsters, Inc.",
         "aliases": ["Monsters Inc"],
-        "hints": {"easy": "Barnskrik", "normal": "Garderobsdörrar", "hard": "Fabrik"}
+        "hints": {"easy": "Garderobsdörrar", "normal": "Barnskrik", "hard": "Fabrik"}
       }
     }
   },
@@ -115,7 +115,7 @@
       "sv": {
         "word": "Lejonkungen",
         "aliases": [],
-        "hints": {"easy": "Lejonunge", "normal": "Savann", "hard": "Vårtsvin"}
+        "hints": {"easy": "Lejonunge", "normal": "Savann", "hard": "Tronföljd"}
       }
     }
   },
@@ -130,7 +130,7 @@
       "sv": {
         "word": "Frost",
         "aliases": [],
-        "hints": {"easy": "Is", "normal": "Arendal", "hard": "Ren"}
+        "hints": {"easy": "Ismagi", "normal": "Arendal", "hard": "Handskar"}
       }
     }
   },
@@ -160,7 +160,7 @@
       "sv": {
         "word": "Spirited Away",
         "aliases": [],
-        "hints": {"easy": "Badhus", "normal": "Föräldrar", "hard": "Tåg"}
+        "hints": {"easy": "Badhus", "normal": "Grisar", "hard": "Tåg"}
       }
     }
   },
@@ -175,7 +175,7 @@
       "sv": {
         "word": "Min granne Totoro",
         "aliases": [],
-        "hints": {"easy": "Systrar", "normal": "Skog", "hard": "Kattbuss"}
+        "hints": {"easy": "Kattbuss", "normal": "Skog", "hard": "Systrar"}
       }
     }
   },
@@ -220,7 +220,7 @@
       "sv": {
         "word": "När Harry träffade Sally...",
         "aliases": ["När Harry träffade Sally","När Harry mötte Sally"],
-        "hints": {"easy": "Relation", "normal": "Manhattan", "hard": "Beställning"}
+        "hints": {"easy": "Deli", "normal": "Vänskap", "hard": "Nyår"}
       }
     }
   },
@@ -235,7 +235,7 @@
       "sv": {
         "word": "Ensam hemma",
         "aliases": [],
-        "hints": {"easy": "Inbrottstjuvar", "normal": "Jul", "hard": "Färgpytsar"}
+        "hints": {"easy": "Fällor", "normal": "Jullov", "hard": "Färgpytsar"}
       }
     }
   },
@@ -250,7 +250,7 @@
       "sv": {
         "word": "Måndag hela veckan",
         "aliases": [],
-        "hints": {"easy": "Tidsloop", "normal": "Murmeldjur", "hard": "Väckarklocka"}
+        "hints": {"easy": "Tidsloop", "normal": "Väderprognos", "hard": "Väckarklocka"}
       }
     }
   },
@@ -265,7 +265,7 @@
       "sv": {
         "word": "Tillbaka till framtiden",
         "aliases": [],
-        "hints": {"easy": "Tidsresa", "normal": "DeLorean", "hard": "Klocktorn"}
+        "hints": {"easy": "DeLorean", "normal": "Tidsresa", "hard": "Blixt"}
       }
     }
   },
@@ -280,7 +280,7 @@
       "sv": {
         "word": "The Truman Show",
         "aliases": [],
-        "hints": {"easy": "Tv", "normal": "Småstad", "hard": "Segelbåt"}
+        "hints": {"easy": "Realityserie", "normal": "Småstad", "hard": "Segelbåt"}
       }
     }
   },
@@ -295,7 +295,7 @@
       "sv": {
         "word": "E.T. the Extra-Terrestrial",
         "aliases": ["E.T.","ET"],
-        "hints": {"easy": "Utomjording", "normal": "Cykel", "hard": "Fullmåne"}
+        "hints": {"easy": "Utomjording", "normal": "Cykel", "hard": "Godis"}
       }
     }
   },
@@ -310,7 +310,7 @@
       "sv": {
         "word": "Nyckeln till frihet",
         "aliases": [],
-        "hints": {"easy": "Fängelse", "normal": "Bankman", "hard": "Affisch"}
+        "hints": {"easy": "Fängelserymning", "normal": "Bankman", "hard": "Affisch"}
       }
     }
   },
@@ -325,7 +325,7 @@
       "sv": {
         "word": "Den gröna milen",
         "aliases": [],
-        "hints": {"easy": "Dödsdömd", "normal": "Fängelse", "hard": "Mus"}
+        "hints": {"easy": "Dödscell", "normal": "Fångvaktare", "hard": "Mus"}
       }
     }
   },
@@ -340,7 +340,7 @@
       "sv": {
         "word": "Gudfadern",
         "aliases": [],
-        "hints": {"easy": "Maffia", "normal": "Corleone", "hard": "Sicilien"}
+        "hints": {"easy": "Maffiafamilj", "normal": "Sicilien", "hard": "Bröllop"}
       }
     }
   },
@@ -355,7 +355,7 @@
       "sv": {
         "word": "Maffiabröder",
         "aliases": [],
-        "hints": {"easy": "Gangster", "normal": "Lufthansa", "hard": "Nattklubb"}
+        "hints": {"easy": "Gangster", "normal": "Angivare", "hard": "Nattklubb"}
       }
     }
   },
@@ -370,7 +370,7 @@
       "sv": {
         "word": "Sound of Music",
         "aliases": [],
-        "hints": {"easy": "Guvernant", "normal": "Trapp", "hard": "Gardiner"}
+        "hints": {"easy": "Familjekör", "normal": "Guvernant", "hard": "Gardiner"}
       }
     }
   },
@@ -385,7 +385,7 @@
       "sv": {
         "word": "Singin' in the Rain",
         "aliases": ["Singin’ in the Rain"],
-        "hints": {"easy": "Hollywood", "normal": "Paraply", "hard": "Dubbning"}
+        "hints": {"easy": "Paraplydans", "normal": "Dubbning", "hard": "Stumfilm"}
       }
     }
   },
@@ -400,7 +400,7 @@
       "sv": {
         "word": "I hetaste laget",
         "aliases": [],
-        "hints": {"easy": "Gangstrar", "normal": "Florida", "hard": "Damorkester"}
+        "hints": {"easy": "Damorkester", "normal": "Förklädnad", "hard": "Florida"}
       }
     }
   },
@@ -430,7 +430,7 @@
       "sv": {
         "word": "Fönstret åt gården",
         "aliases": [],
-        "hints": {"easy": "Fotograf", "normal": "Innergård", "hard": "Inkräktare"}
+        "hints": {"easy": "Grannspaning", "normal": "Fotograf", "hard": "Benbrott"}
       }
     }
   },
@@ -445,7 +445,7 @@
       "sv": {
         "word": "12 edsvurna män",
         "aliases": [],
-        "hints": {"easy": "Jurymedlem", "normal": "Juryrum", "hard": "Kniv"}
+        "hints": {"easy": "Jury", "normal": "Rättegång", "hard": "Kniv"}
       }
     }
   },
@@ -460,7 +460,7 @@
       "sv": {
         "word": "Det sjunde inseglet",
         "aliases": [],
-        "hints": {"easy": "Riddare", "normal": "Schack", "hard": "Dödsdans"}
+        "hints": {"easy": "Schack", "normal": "Riddare", "hard": "Strand"}
       }
     }
   },
@@ -505,7 +505,7 @@
       "sv": {
         "word": "The Shining",
         "aliases": [],
-        "hints": {"easy": "Hotell", "normal": "Snö", "hard": "Labyrint"}
+        "hints": {"easy": "Spökhotell", "normal": "Labyrint", "hard": "Snö"}
       }
     }
   },
@@ -520,7 +520,7 @@
       "sv": {
         "word": "Psycho",
         "aliases": [],
-        "hints": {"easy": "Motell", "normal": "Dusch", "hard": "Uppstoppning"}
+        "hints": {"easy": "Duschscen", "normal": "Motell", "hard": "Uppstoppning"}
       }
     }
   },
@@ -535,7 +535,7 @@
       "sv": {
         "word": "Moonlight",
         "aliases": [],
-        "hints": {"easy": "Miami", "normal": "Chiron", "hard": "Simning"}
+        "hints": {"easy": "Chiron", "normal": "Miami", "hard": "Simning"}
       }
     }
   },
@@ -550,7 +550,7 @@
       "sv": {
         "word": "Her",
         "aliases": [],
-        "hints": {"easy": "Digitalröst", "normal": "Samantha", "hard": "Ensamhet"}
+        "hints": {"easy": "Digitalröst", "normal": "Ensamhet", "hard": "Brevskrivare"}
       }
     }
   },
@@ -595,7 +595,7 @@
       "sv": {
         "word": "Bränd",
         "aliases": [],
-        "hints": {"easy": "Växthus", "normal": "Katt", "hard": "Förmögenhet"}
+        "hints": {"easy": "Växthus", "normal": "Förmögenhet", "hard": "Katt"}
       }
     }
   },
@@ -610,7 +610,7 @@
       "sv": {
         "word": "Den skyldige",
         "aliases": [],
-        "hints": {"easy": "Larmoperatör", "normal": "Telefon", "hard": "Ljud"}
+        "hints": {"easy": "Larmcentral", "normal": "Samtal", "hard": "Bakgrundsljud"}
       }
     }
   },
@@ -625,7 +625,7 @@
       "sv": {
         "word": "Vänner",
         "aliases": ["Friends"],
-        "hints": {"easy": "Manhattan", "normal": "Kafé", "hard": "Förhållanden"}
+        "hints": {"easy": "Kafé", "normal": "Soffa", "hard": "Rumskamrater"}
       }
     }
   },
@@ -655,7 +655,7 @@
       "sv": {
         "word": "The Office",
         "aliases": ["The Office US"],
-        "hints": {"easy": "Dokumentärlik", "normal": "Mifflin", "hard": "Häftapparat"}
+        "hints": {"easy": "Scranton", "normal": "Kontorshumor", "hard": "Häftapparat"}
       }
     }
   },
@@ -685,7 +685,7 @@
       "sv": {
         "word": "Brooklyn Nine-Nine",
         "aliases": [],
-        "hints": {"easy": "Polis", "normal": "Holt", "hard": "Halloween"}
+        "hints": {"easy": "Polisstation", "normal": "Holt", "hard": "Arrest"}
       }
     }
   },
@@ -700,7 +700,7 @@
       "sv": {
         "word": "Modern Family",
         "aliases": [],
-        "hints": {"easy": "Släktgrenar", "normal": "Pritchett", "hard": "Familjekamera"}
+        "hints": {"easy": "Pritchett", "normal": "Släktgrenar", "hard": "Intervjuer"}
       }
     }
   },
@@ -730,7 +730,7 @@
       "sv": {
         "word": "Bob's Burgers",
         "aliases": ["Bob’s Burgers"],
-        "hints": {"easy": "Hamburgerrestaurang", "normal": "Belcher", "hard": "Kaninöron"}
+        "hints": {"easy": "Hamburgerrestaurang", "normal": "Restaurangfamilj", "hard": "Kaninöron"}
       }
     }
   },
@@ -775,7 +775,7 @@
       "sv": {
         "word": "Stranger Things",
         "aliases": [],
-        "hints": {"easy": "Försvunnen", "normal": "Hawkins", "hard": "Julgransbelysning"}
+        "hints": {"easy": "Hawkins", "normal": "Julgransbelysning", "hard": "Försvinnande"}
       }
     }
   },
@@ -790,7 +790,7 @@
       "sv": {
         "word": "Dark",
         "aliases": [],
-        "hints": {"easy": "Tidsresor", "normal": "Winden", "hard": "Grotta"}
+        "hints": {"easy": "Tidsresor", "normal": "Grotta", "hard": "Kraftverk"}
       }
     }
   },
@@ -820,7 +820,7 @@
       "sv": {
         "word": "Downton Abbey",
         "aliases": [],
-        "hints": {"easy": "Aristokratfamilj", "normal": "Crawley", "hard": "Arvsordningen"}
+        "hints": {"easy": "Crawley", "normal": "Herrgård", "hard": "Arvsordning"}
       }
     }
   },
@@ -835,7 +835,7 @@
       "sv": {
         "word": "Cityakuten",
         "aliases": ["ER"],
-        "hints": {"easy": "Akutmottagning", "normal": "Chicago", "hard": "Ambulans"}
+        "hints": {"easy": "Akutmottagning", "normal": "Chicago", "hard": "Skiftarbete"}
       }
     }
   },
@@ -880,7 +880,7 @@
       "sv": {
         "word": "Better Call Saul",
         "aliases": [],
-        "hints": {"easy": "Advokat", "normal": "Albuquerque", "hard": "Broder"}
+        "hints": {"easy": "Advokat", "normal": "Bedrägeri", "hard": "Broder"}
       }
     }
   },
@@ -910,7 +910,7 @@
       "sv": {
         "word": "Severance",
         "aliases": [],
-        "hints": {"easy": "Minnen", "normal": "Lumon", "hard": "Belöning"}
+        "hints": {"easy": "Minnesdelning", "normal": "Lumon", "hard": "Våfflor"}
       }
     }
   },
@@ -925,7 +925,7 @@
       "sv": {
         "word": "Arkiv X",
         "aliases": [],
-        "hints": {"easy": "FBI", "normal": "Scully", "hard": "Solrosfröätare"}
+        "hints": {"easy": "UFO", "normal": "FBI", "hard": "Solrosfrön"}
       }
     }
   },
@@ -940,7 +940,7 @@
       "sv": {
         "word": "Lost",
         "aliases": [],
-        "hints": {"easy": "Överlevare", "normal": "Ö", "hard": "Sifferföljd"}
+        "hints": {"easy": "Flygkrasch", "normal": "Ö", "hard": "Sifferföljd"}
       }
     }
   },
@@ -955,7 +955,7 @@
       "sv": {
         "word": "Twin Peaks",
         "aliases": [],
-        "hints": {"easy": "FBI", "normal": "Körsbärspaj", "hard": "Sicksackgolvet"}
+        "hints": {"easy": "Körsbärspaj", "normal": "Småstad", "hard": "Sicksackgolv"}
       }
     }
   },
@@ -1000,7 +1000,7 @@
       "sv": {
         "word": "Bron",
         "aliases": [],
-        "hints": {"easy": "Polis", "normal": "Norén", "hard": "Gräns"}
+        "hints": {"easy": "Öresund", "normal": "Polisutredning", "hard": "Mittlinje"}
       }
     }
   },
@@ -1030,7 +1030,7 @@
       "sv": {
         "word": "Bonusfamiljen",
         "aliases": [],
-        "hints": {"easy": "Föräldrar", "normal": "Patrik", "hard": "Familjeterapi"}
+        "hints": {"easy": "Familjeterapi", "normal": "Styvbarn", "hard": "Växelboende"}
       }
     }
   },
@@ -1045,7 +1045,7 @@
       "sv": {
         "word": "Squid Game",
         "aliases": [],
-        "hints": {"easy": "Deltagare", "normal": "Träningsoveraller", "hard": "Glas"}
+        "hints": {"easy": "Dödsspel", "normal": "Träningsoveraller", "hard": "Glas"}
       }
     }
   },
@@ -1060,7 +1060,7 @@
       "sv": {
         "word": "Frasier",
         "aliases": [],
-        "hints": {"easy": "Seattle", "normal": "Crane", "hard": "Inredning"}
+        "hints": {"easy": "Radiopsykiater", "normal": "Seattle", "hard": "Inredning"}
       }
     }
   },
@@ -1075,7 +1075,7 @@
       "sv": {
         "word": "Pang i bygget",
         "aliases": [],
-        "hints": {"easy": "Hotell", "normal": "Barcelona", "hard": "Kyparen"}
+        "hints": {"easy": "Hotellägare", "normal": "Kyparen", "hard": "Barcelona"}
       }
     }
   },
@@ -1090,7 +1090,7 @@
       "sv": {
         "word": "Freaks and Geeks",
         "aliases": [],
-        "hints": {"easy": "Syskon", "normal": "Skola", "hard": "Militärjacka"}
+        "hints": {"easy": "Skola", "normal": "Syskon", "hard": "Militärjacka"}
       }
     }
   },
@@ -1105,7 +1105,7 @@
       "sv": {
         "word": "Jag, Claudius",
         "aliases": [],
-        "hints": {"easy": "Kejsare", "normal": "Augustus", "hard": "Stamning"}
+        "hints": {"easy": "Kejsare", "normal": "Intriger", "hard": "Historiker"}
       }
     }
   },
@@ -1135,7 +1135,7 @@
       "sv": {
         "word": "Luke Skywalker",
         "aliases": [],
-        "hints": {"easy": "Jediriddare", "normal": "Tatooine", "hard": "Barndomshemmet"}
+        "hints": {"easy": "Jediriddare", "normal": "Tatooine", "hard": "Bondgård"}
       }
     }
   },
@@ -1180,7 +1180,7 @@
       "sv": {
         "word": "Sarah Connor",
         "aliases": [],
-        "hints": {"easy": "Servitris", "normal": "Motståndsrörelse", "hard": "Sjukhus"}
+        "hints": {"easy": "Robotjagad", "normal": "Motståndsrörelse", "hard": "Servitris"}
       }
     }
   },
@@ -1195,7 +1195,7 @@
       "sv": {
         "word": "Ellen Ripley",
         "aliases": ["Ripley"],
-        "hints": {"easy": "Rymdskepp", "normal": "Jones", "hard": "Lastrobot"}
+        "hints": {"easy": "Xenomorf", "normal": "Lastrobot", "hard": "Skeppskatt"}
       }
     }
   },
@@ -1240,7 +1240,7 @@
       "sv": {
         "word": "Forrest Gump",
         "aliases": [],
-        "hints": {"easy": "Alabama", "normal": "Bordtennis", "hard": "Chokladask"}
+        "hints": {"easy": "Chokladask", "normal": "Bordtennis", "hard": "Alabama"}
       }
     }
   },
@@ -1270,7 +1270,7 @@
       "sv": {
         "word": "Wednesday Addams",
         "aliases": [],
-        "hints": {"easy": "Svartklädd", "normal": "Flätor", "hard": "Cello"}
+        "hints": {"easy": "Flätor", "normal": "Svartklädd", "hard": "Cello"}
       }
     }
   },
@@ -1285,7 +1285,7 @@
       "sv": {
         "word": "Morticia Addams",
         "aliases": [],
-        "hints": {"easy": "Matriark", "normal": "Rosor", "hard": "Stjälkar"}
+        "hints": {"easy": "Matriark", "normal": "Rosor", "hard": "Växthus"}
       }
     }
   },
@@ -1300,7 +1300,7 @@
       "sv": {
         "word": "Pippi Långstrump",
         "aliases": ["Pippi"],
-        "hints": {"easy": "Fräknar", "normal": "Villekulla", "hard": "Apa"}
+        "hints": {"easy": "Villekulla", "normal": "Fräknar", "hard": "Guldmynt"}
       }
     }
   },
@@ -1315,7 +1315,7 @@
       "sv": {
         "word": "Emil i Lönneberga",
         "aliases": ["Emil Svensson"],
-        "hints": {"easy": "Trägubbar", "normal": "Soppskål", "hard": "Flaggstång"}
+        "hints": {"easy": "Soppskål", "normal": "Trägubbar", "hard": "Flaggstång"}
       }
     }
   },
@@ -1330,7 +1330,7 @@
       "sv": {
         "word": "Ronja Rövardotter",
         "aliases": ["Ronja"],
-        "hints": {"easy": "Skog", "normal": "Mattisborgen", "hard": "Vänskap"}
+        "hints": {"easy": "Mattisborgen", "normal": "Skog", "hard": "Vänskap"}
       }
     }
   },
@@ -1345,7 +1345,7 @@
       "sv": {
         "word": "Mary Poppins",
         "aliases": [],
-        "hints": {"easy": "Barnflicka", "normal": "Paraply", "hard": "Kritmålning"}
+        "hints": {"easy": "Paraply", "normal": "Barnflicka", "hard": "Kritmålning"}
       }
     }
   },
@@ -1360,7 +1360,7 @@
       "sv": {
         "word": "Matilda Wormwood",
         "aliases": [],
-        "hints": {"easy": "Bokslukare", "normal": "Telekinesi", "hard": "Krita"}
+        "hints": {"easy": "Telekinesi", "normal": "Bokslukare", "hard": "Krita"}
       }
     }
   },
@@ -1375,7 +1375,7 @@
       "sv": {
         "word": "Clarice Starling",
         "aliases": [],
-        "hints": {"easy": "FBI", "normal": "Försvinnanden", "hard": "Minnen"}
+        "hints": {"easy": "Lamm", "normal": "Beteendeanalys", "hard": "Praktikant"}
       }
     }
   },
@@ -1420,7 +1420,7 @@
       "sv": {
         "word": "Amélie Poulain",
         "aliases": ["Amelie Poulain"],
-        "hints": {"easy": "Parisisk", "normal": "Plåtask", "hard": "Trädgårdstomte"}
+        "hints": {"easy": "Trädgårdstomte", "normal": "Montmartre", "hard": "Plåtask"}
       }
     }
   },
@@ -1435,7 +1435,7 @@
       "sv": {
         "word": "Dana Scully",
         "aliases": [],
-        "hints": {"easy": "FBI", "normal": "Obduktion", "hard": "Kors"}
+        "hints": {"easy": "Obduktion", "normal": "Skeptiker", "hard": "Kors"}
       }
     }
   },
@@ -1450,7 +1450,7 @@
       "sv": {
         "word": "Fox Mulder",
         "aliases": [],
-        "hints": {"easy": "FBI", "normal": "UFO", "hard": "Solrosfröna"}
+        "hints": {"easy": "Utomjordingar", "normal": "Bortförande", "hard": "Solrosfrön"}
       }
     }
   },
@@ -1465,7 +1465,7 @@
       "sv": {
         "word": "Michael Scott",
         "aliases": [],
-        "hints": {"easy": "Pappersbolag", "normal": "Chef", "hard": "Medarbetare"}
+        "hints": {"easy": "Pappersbolag", "normal": "Chef", "hard": "Förhandling"}
       }
     }
   },
@@ -1480,7 +1480,7 @@
       "sv": {
         "word": "Leslie Knope",
         "aliases": [],
-        "hints": {"easy": "Pawnee", "normal": "Högtider", "hard": "Organiserar"}
+        "hints": {"easy": "Pawnee", "normal": "Kommunpolitik", "hard": "Pärmar"}
       }
     }
   },
@@ -1495,7 +1495,7 @@
       "sv": {
         "word": "Sherlock Holmes",
         "aliases": ["Sherlock"],
-        "hints": {"easy": "Deduktion", "normal": "Baker", "hard": "Fiol"}
+        "hints": {"easy": "Deduktion", "normal": "Detektiv", "hard": "Fiol"}
       }
     }
   },
@@ -1525,7 +1525,7 @@
       "sv": {
         "word": "Grogu",
         "aliases": [],
-        "hints": {"easy": "Grön", "normal": "Vagga", "hard": "Kraften"}
+        "hints": {"easy": "Kraften", "normal": "Vagga", "hard": "Grön"}
       }
     }
   },
@@ -1540,7 +1540,7 @@
       "sv": {
         "word": "Filmklappa",
         "aliases": [],
-        "hints": {"easy": "Tagning", "normal": "Inspelning", "hard": "Ljudspåret"}
+        "hints": {"easy": "Tagning", "normal": "Synkning", "hard": "Ljudspår"}
       }
     }
   },
@@ -1555,7 +1555,7 @@
       "sv": {
         "word": "Grön skärm",
         "aliases": ["Greenscreen"],
-        "hints": {"easy": "Enfärgad", "normal": "Programledare", "hard": "Kulör"}
+        "hints": {"easy": "Bakgrundsbyte", "normal": "Enfärgad", "hard": "Programledare"}
       }
     }
   },
@@ -1570,7 +1570,7 @@
       "sv": {
         "word": "Rörelsefångst",
         "aliases": ["Motion capture","Mocap"],
-        "hints": {"easy": "Skådespelare", "normal": "Dräkt", "hard": "Markörer"}
+        "hints": {"easy": "Markörer", "normal": "Dräkt", "hard": "Animation"}
       }
     }
   },
@@ -1585,7 +1585,7 @@
       "sv": {
         "word": "Stop motion",
         "aliases": ["Stop-motion"],
-        "hints": {"easy": "Bildruta", "normal": "Docka", "hard": "Fingeravtryck"}
+        "hints": {"easy": "Dockanimation", "normal": "Bildruta", "hard": "Fingeravtryck"}
       }
     }
   },
@@ -1600,7 +1600,7 @@
       "sv": {
         "word": "Närbild",
         "aliases": [],
-        "hints": {"easy": "Ansikte", "normal": "Reaktion", "hard": "Detalj"}
+        "hints": {"easy": "Ansikte", "normal": "Detalj", "hard": "Reaktion"}
       }
     }
   },
@@ -1630,7 +1630,7 @@
       "sv": {
         "word": "Fågelperspektiv",
         "aliases": [],
-        "hints": {"easy": "Ovanifrån", "normal": "Paraply", "hard": "Golv"}
+        "hints": {"easy": "Ovanifrån", "normal": "Överblick", "hard": "Golv"}
       }
     }
   },
@@ -1660,7 +1660,7 @@
       "sv": {
         "word": "Dollyzoom",
         "aliases": ["Dollyzoomning","Vertigoeffekt"],
-        "hints": {"easy": "Perspektiv", "normal": "Bakgrund", "hard": "Korridor"}
+        "hints": {"easy": "Perspektivskifte", "normal": "Bakgrund", "hard": "Korridor"}
       }
     }
   },
@@ -1675,7 +1675,7 @@
       "sv": {
         "word": "Skärpeförflyttning",
         "aliases": [],
-        "hints": {"easy": "Skärpan", "normal": "Förgrunden", "hard": "Blicken"}
+        "hints": {"easy": "Fokusbyte", "normal": "Förgrunden", "hard": "Blicken"}
       }
     }
   },
@@ -1690,7 +1690,7 @@
       "sv": {
         "word": "Match cut",
         "aliases": [],
-        "hints": {"easy": "Likhet", "normal": "Ben", "hard": "Rymdskepp"}
+        "hints": {"easy": "Bildlikhet", "normal": "Övergång", "hard": "Rymdskepp"}
       }
     }
   },
@@ -1705,7 +1705,7 @@
       "sv": {
         "word": "Hoppklipp",
         "aliases": [],
-        "hints": {"easy": "Tidshopp", "normal": "Bildvinkel", "hard": "Cigarett"}
+        "hints": {"easy": "Tidsglapp", "normal": "Bildvinkel", "hard": "Ryck"}
       }
     }
   },
@@ -1735,7 +1735,7 @@
       "sv": {
         "word": "Långtagning",
         "aliases": [],
-        "hints": {"easy": "Oavbrutet", "normal": "Skådespelare", "hard": "Korridor"}
+        "hints": {"easy": "Oavbrutet", "normal": "Koreografi", "hard": "Korridor"}
       }
     }
   },
@@ -1750,7 +1750,7 @@
       "sv": {
         "word": "Slow motion",
         "aliases": [],
-        "hints": {"easy": "Långsamt", "normal": "Plask", "hard": "Bildfrekvens"}
+        "hints": {"easy": "Långsamt", "normal": "Bildfrekvens", "hard": "Plask"}
       }
     }
   },
@@ -1765,7 +1765,7 @@
       "sv": {
         "word": "Intervallfilmning",
         "aliases": ["Time-lapse"],
-        "hints": {"easy": "Förändring", "normal": "Intervaller", "hard": "Blomning"}
+        "hints": {"easy": "Tidskomprimering", "normal": "Förändring", "hard": "Blomning"}
       }
     }
   },
@@ -1780,7 +1780,7 @@
       "sv": {
         "word": "Undertexter",
         "aliases": [],
-        "hints": {"easy": "Dialog", "normal": "Språk", "hard": "Läsning"}
+        "hints": {"easy": "Översättning", "normal": "Läsning", "hard": "Dialog"}
       }
     }
   },
@@ -1795,7 +1795,7 @@
       "sv": {
         "word": "Dubbning",
         "aliases": [],
-        "hints": {"easy": "Röster", "normal": "Original", "hard": "Läpprörelser"}
+        "hints": {"easy": "Röstbyte", "normal": "Läpprörelser", "hard": "Original"}
       }
     }
   },
@@ -1810,7 +1810,7 @@
       "sv": {
         "word": "Trampljud",
         "aliases": ["Foley"],
-        "hints": {"easy": "Ljudeffekter", "normal": "Studio", "hard": "Nyckelknippa"}
+        "hints": {"easy": "Fotsteg", "normal": "Ljudstudio", "hard": "Nyckelknippa"}
       }
     }
   },
@@ -1825,7 +1825,7 @@
       "sv": {
         "word": "Bildmanus",
         "aliases": ["Storyboard"],
-        "hints": {"easy": "Skisser", "normal": "Inspelning", "hard": "Bildrutor"}
+        "hints": {"easy": "Scenskisser", "normal": "Bildrutor", "hard": "Planering"}
       }
     }
   },
@@ -1840,7 +1840,7 @@
       "sv": {
         "word": "Filmmanus",
         "aliases": [],
-        "hints": {"easy": "Dialog", "normal": "Scenrubriker", "hard": "Rollnamn"}
+        "hints": {"easy": "Scenrubriker", "normal": "Dialog", "hard": "Rollnamn"}
       }
     }
   },
@@ -1870,7 +1870,7 @@
       "sv": {
         "word": "Eftertexter",
         "aliases": [],
-        "hints": {"easy": "Medverkande", "normal": "Arbetslag", "hard": "Publik"}
+        "hints": {"easy": "Rulltext", "normal": "Medverkande", "hard": "Arbetslag"}
       }
     }
   },
@@ -1885,7 +1885,7 @@
       "sv": {
         "word": "Förtexter",
         "aliases": [],
-        "hints": {"easy": "Medverkande", "normal": "Skådespelare", "hard": "Typografi"}
+        "hints": {"easy": "Titelgrafik", "normal": "Skådespelare", "hard": "Typografi"}
       }
     }
   },
@@ -1900,7 +1900,7 @@
       "sv": {
         "word": "Filmtrailer",
         "aliases": ["Trailer"],
-        "hints": {"easy": "Smakprov", "normal": "Premiär", "hard": "Klipp"}
+        "hints": {"easy": "Förhandstitt", "normal": "Smakprov", "hard": "Premiär"}
       }
     }
   },
@@ -1915,7 +1915,7 @@
       "sv": {
         "word": "Scen efter eftertexterna",
         "aliases": [],
-        "hints": {"easy": "Bonusscen", "normal": "Salong", "hard": "Överraskning"}
+        "hints": {"easy": "Bonusscen", "normal": "Efterspel", "hard": "Salong"}
       }
     }
   }

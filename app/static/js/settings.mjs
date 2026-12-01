@@ -2,14 +2,15 @@ import { loadContent, loadManifest } from "./content.mjs";
 import { profileIssues } from "./engine.mjs";
 import { getCustomContent } from "./extras.mjs";
 
-const chaosModes = ["classic", "random", "joker", "undercover", "alliance", "blind"];
+const chaosModes = ["classic", "random", "joker", "undercover", "alliance"];
 const modes = [...chaosModes, "chaos"];
 const retiredRandomModes = ["none", "reverse", "all"];
 const extraRoles = ["spy", "accomplice", "double_agent"];
 const levels = ["familiar", "intermediate", "expert"];
-const extraModes = ["classic", "random", "blind", "alliance"];
+const hintOptions = ["easy", "normal", "hard", "none"];
+const extraModes = ["classic", "random", "alliance"];
 const categoryIcons = {
-    minecraft: "⬢", "clash-royale": "♜", games: "✦", everyday: "▦", technology: "⌘",
+    minecraft: "⬢", fortnite: "☂", "clash-royale": "♜", games: "✦", everyday: "▦", technology: "⌘",
     food: "◒", animals: "❉", nature: "✿", sports: "◉", vehicles: "➤", "film-tv": "▣",
     music: "♫", travel: "✧", occupations: "⚒", "home-school-clothes": "⌂",
 };
@@ -29,10 +30,23 @@ export const DEFAULT_SETTINGS = Object.freeze({
     disabledChaosModes: Object.freeze([]),
 });
 
+function activeChaosProfiles(settings) {
+    return settings.chaos.filter((profile) => !settings.disabledChaosModes.includes(profile.mode));
+}
+
+function profileUsesHints({ mode, extraRole, randomMax }) {
+    if (mode === "undercover" || mode === "none") return false;
+    if (mode === "random") return randomMax !== 0 && (extraRole !== "spy" || randomMax !== 1);
+    return mode !== "classic" || extraRole !== "spy";
+}
+
+function usesHints(settings) {
+    return settings.mode === "chaos" ? activeChaosProfiles(settings).some(profileUsesHints) : profileUsesHints(settings);
+}
+
 export function getRoundSettings(settings) {
-    if (settings.mode !== "chaos") return settings;
-    const chaos = settings.chaos.filter((profile) => !settings.disabledChaosModes.includes(profile.mode));
-    return { ...settings, chaos };
+    const round = settings.mode === "chaos" ? { ...settings, chaos: activeChaosProfiles(settings) } : settings;
+    return usesHints(settings) ? round : { ...round, hint: "none" };
 }
 
 const profileDefaults = { joker: false, extraRole: null, randomMin: null, randomMax: null };
@@ -78,20 +92,25 @@ function readSettings(settings, count) {
     const profiles = Array.isArray(settings.chaos)
         ? settings.chaos.filter((profile) => profile && typeof profile === "object")
         : [];
+    const disabledChaosModes = chosenIds(settings.disabledChaosModes, []);
+    const activeProfiles = profiles.filter((profile) => !disabledChaosModes.includes(readMode(profile.mode)));
+    // Replace a Blind-only pool without reactivating any previously disabled Classic profiles.
+    const migrateBlindPool = mode === "chaos" && activeProfiles.length > 0 && activeProfiles.every(({ mode }) => mode === "blind");
+    const chaos = profiles.filter((profile) => profile.mode !== (migrateBlindPool ? "classic" : "blind"));
     const value = {
         freePlay: true,
         mode,
         ...modifiers,
         language: DEFAULT_SETTINGS.language,
-        hint: choose(settings.hint, ["easy", "normal", "hard"], DEFAULT_SETTINGS.hint),
+        hint: settings.mode === "blind" || migrateBlindPool ? "none" : choose(settings.hint, hintOptions, DEFAULT_SETTINGS.hint),
         subcategories: chosenIds(settings.subcategories, []),
         levels: chosenIds(settings.levels, DEFAULT_SETTINGS.levels).filter((level) => levels.includes(level)),
-        chaos: profiles.map((profile) => ({
-            mode: readMode(profile.mode),
+        chaos: chaos.map((profile) => ({
+            mode: profile.mode === "blind" ? "classic" : readMode(profile.mode),
             ...readModifiers(profile, count, mode === "chaos" ? modifiers : profileDefaults),
             weight: profile.weight,
         })),
-        disabledChaosModes: chosenIds(settings.disabledChaosModes, []).filter((id) => chaosModes.includes(id)),
+        disabledChaosModes: disabledChaosModes.filter((id) => chaosModes.includes(id) && !(migrateBlindPool && id === "classic")),
     };
     if (Array.isArray(settings.categories)) {
         value.categories = chosenIds(settings.categories);
@@ -205,6 +224,7 @@ export function mountSettings(ctx, {
         value = next;
         if (modeChanged) renderMode();
         else if (poolChanged) renderPool();
+        hintInput.hidden = !usesHints(value);
         updateRandomRanges();
         onChange(getSettings());
         if (filtering) void refreshSelection();
@@ -320,7 +340,7 @@ export function mountSettings(ctx, {
     }
 
     function addChaosProfile() {
-        const activeProfiles = getRoundSettings(value).chaos;
+        const activeProfiles = activeChaosProfiles(value);
         const mode = chaosModes.find((id) => !value.chaos.some((profile) => profile.mode === id))
             ?? chaosModes.find((id) => activeProfiles.some((profile) => profile.mode === id))
             ?? "classic";
@@ -334,7 +354,7 @@ export function mountSettings(ctx, {
         profileErrorLists.clear();
         pool.hidden = value.mode !== "chaos";
         if (pool.hidden) return;
-        const included = new Set(getRoundSettings(value).chaos.map((profile) => profile.mode));
+        const included = new Set(activeChaosProfiles(value).map((profile) => profile.mode));
         for (const input of chaosChoices.querySelectorAll('input[name="chaos_mode"]')) {
             input.checked = included.has(input.value);
         }
@@ -539,10 +559,11 @@ export function mountSettings(ctx, {
     }
 
     const modeInput = select("mode", value.mode, modeOptions(), selectMode);
+    const hintInput = select("hint", value.hint, hintOptions.map((id) => [id, t(`settings.hint.${id}`)]),
+        (id) => changeField("hint", id));
+    hintInput.hidden = !usesHints(value);
     const basic = el("div", { class: "settings-grid settings-modes" },
-        el("div", { class: "settings-mode stack" }, modeInput, modeDescription),
-        select("hint", value.hint, ["easy", "normal", "hard"].map((id) => [id, t(`settings.hint.${id}`)]),
-            (id) => changeField("hint", id, { filtering: true })));
+        el("div", { class: "settings-mode stack" }, modeInput, modeDescription), hintInput);
     for (const [mode, name] of modeOptions(chaosModes)) {
         const choice = checkbox(name, false, (checked) => changeChaosMode(mode, checked));
         const input = choice.querySelector("input");
@@ -586,6 +607,7 @@ export function mountSettings(ctx, {
             }
             updateModeOptions();
             updateRandomRanges();
+            hintInput.hidden = !usesHints(value);
             validateSelection();
         },
         destroy,

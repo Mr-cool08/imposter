@@ -1,4 +1,5 @@
 import { createRound } from "./engine.mjs";
+import { createLiveGameReporter } from "./live-games.mjs";
 import { DEFAULT_SETTINGS, getRoundSettings, mountSettings } from "./settings.mjs";
 
 const usedWords = [];
@@ -21,6 +22,7 @@ function rememberWords(result) {
 
 export function mountLocal(ctx) {
     const { root, el, t, button, signal, storage } = ctx;
+    const liveGames = document.body.hasAttribute("data-live-games") ? createLiveGameReporter() : null;
 
     let players = ctx.preferences().rememberNames ? storage.get("localPlayers", []) : [];
     if (!Array.isArray(players)) players = [];
@@ -52,6 +54,7 @@ export function mountLocal(ctx) {
         const nameDraft = root.querySelector("#local-name")?.value ?? "";
         editor?.destroy();
         editor = null;
+        liveGames?.stop();
         round = null;
         roundSelection = null;
         privateOpen = false;
@@ -196,11 +199,17 @@ export function mountLocal(ctx) {
             if (startBlocker(selection)) return;
             settings = { ...editor.getSettings(), freePlay: true };
             void beginRound(selection, setupError, adjustStart);
-        }, { ...test("start"), class: "local-start-button", "aria-describedby": "local-start-help" });
+        }, {
+            ...test("start"), class: "local-start-button",
+            "aria-describedby": liveGames ? "local-start-help local-live-games-notice" : "local-start-help",
+        });
         const setupError = el("p", { class: "error", "aria-live": "polite" });
         const startHelp = el("p", {
             id: "local-start-help", class: "muted", role: "status", "aria-live": "polite", "aria-atomic": "true",
         });
+        const liveGamesNotice = liveGames && el("p", {
+            id: "local-live-games-notice", class: "muted", ...test("live-games-notice"),
+        }, t("local.setup.liveGames"));
 
         function startBlocker(selection) {
             if (players.length < 3) return t("local.players.minimum");
@@ -232,7 +241,7 @@ export function mountLocal(ctx) {
                 el("div", { class: "split" },
                     el("h2", { id: "local-players-title" }, t("local.players.title")), count),
                 roster, playersList, rosterActions), configRoot,
-            el("div", { class: "panel stack local-start-actions" }, setupError, startHelp, start));
+            el("div", { class: "panel stack local-start-actions" }, setupError, startHelp, liveGamesNotice, start));
 
         updatePlayers();
         editor = mountSettings(ctx, {
@@ -278,6 +287,7 @@ export function mountLocal(ctx) {
         privateOpen = false;
         ctx.setRoundActive(true);
         renderRound();
+        liveGames?.start(round.liveStatus());
     }
 
     const cancelRound = button(t("local.cancel.action"), () => {
@@ -465,10 +475,14 @@ export function mountLocal(ctx) {
             return;
         }
         if (round.phase === "reveal") {
+            liveGames?.stop();
             rememberWords(round.publicState().result);
             ctx.setRoundActive(false);
             ctx.feedback("finish");
-        } else ctx.feedback("advance");
+        } else {
+            liveGames?.updatePhase(round.phase);
+            ctx.feedback("advance");
+        }
         renderRound();
     }
 
@@ -480,17 +494,24 @@ export function mountLocal(ctx) {
 
     const concealOnHidden = () => {
         if (document.hidden) concealPrivate();
+        else liveGames?.refresh();
     };
     const concealOnRestore = (event) => {
-        if (event.persisted) concealPrivate();
+        if (!event.persisted) return;
+        concealPrivate();
+        if (round) liveGames?.start(round.liveStatus());
     };
     function refreshSetup() {
         if (root.dataset.localPhase === "setup" && !starting) renderSetup();
     }
 
     window.addEventListener("blur", concealPrivate, { signal });
-    window.addEventListener("pagehide", concealPrivate, { signal });
+    window.addEventListener("pagehide", () => {
+        liveGames?.stop();
+        concealPrivate();
+    }, { signal });
     window.addEventListener("pageshow", concealOnRestore, { signal });
+    if (liveGames) window.addEventListener("online", liveGames.refresh, { signal });
     window.addEventListener("popstate", concealPrivate, { signal, capture: true });
     window.addEventListener("imposter:custom-content", refreshSetup, { signal });
     document.addEventListener("visibilitychange", concealOnHidden, { signal });
@@ -503,6 +524,7 @@ export function mountLocal(ctx) {
     renderSetup();
     return () => {
         editor?.destroy();
+        liveGames?.stop();
         if (round && round.phase !== "reveal") ctx.setRoundActive(false);
         round = null;
     };

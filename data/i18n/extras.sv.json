@@ -77,7 +77,7 @@
   "extras.previewHintLevel": "Ledtrådsnivå",
   "extras.previewCivil": "Civil",
   "extras.previewImposter": "Imposter",
-  "extras.previewBlind": "Blind Imposter",
+  "extras.previewImposterNoHint": "Imposter utan ledtråd",
   "extras.previewJoker": "Joker",
   "extras.previewNoHint": "Kortet saknar ledtråd.",
   "extras.previewWord": "Hemligt ord",

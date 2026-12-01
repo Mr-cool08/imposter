@@ -24,15 +24,17 @@ CONTENT = read_json(FIXTURES / "engine_content.json")
 WORDS = CONTENT["words"]
 PAIRS = CONTENT["pairs"]
 CASES = read_json(FIXTURES / "engine_rounds.json")
-MIXED = {"classic", "random", "alliance", "blind"}
+MIXED = {"classic", "random", "alliance"}
 EXTRAS = (None, "detective", "guardian", "spy", "accomplice", "double_agent")
 OPPOSITION = {"imposter", "spy", "accomplice", "double_agent", "undercover"}
 ACTUAL_IMPOSTERS = {"imposter", "spy"}
 INVALID_SETTINGS_CASES = [
+    ({"mode": "blind"}, "invalid_mode"),
     ({"mode": "chaos"}, "chaos_empty"),
     ({"mode": "chaos", "chaos": [{"mode": "classic", "weight": 0}]}, "chaos_weight"),
     ({"mode": "chaos", "chaos": [{"mode": "classic", "weight": False}]}, "chaos_weight"),
     ({"mode": "chaos", "chaos": [{"mode": "chaos", "weight": 1}]}, "invalid_mode"),
+    ({"mode": "chaos", "chaos": [{"mode": "blind", "weight": 1}]}, "invalid_mode"),
     ({"mode": "chaos", "chaos": [{"mode": "classic", "language": "en", "weight": 1}]}, "invalid_settings"),
     ({"language": "en"}, "invalid_settings"),
     ({"mode": "random", "randomMin": 2, "randomMax": 1}, "invalid_random_range"),
@@ -137,7 +139,7 @@ def test_free_play_random_can_draw_or_fix_every_count(player_count):
             assert role_counts(round)["civil"] == player_count - actual
 
 
-@pytest.mark.parametrize("mode", ("classic", "random", "all", "none", "reverse", "joker", "undercover", "alliance", "blind"))
+@pytest.mark.parametrize("mode", ("classic", "random", "all", "none", "reverse", "joker", "undercover", "alliance"))
 def test_configuration_matrix(mode):
     for count in range(2, 22):
         for settings in matrix_settings(mode, count):
@@ -233,7 +235,7 @@ def check_cards(replay, case):
         role = card["role"]
         if role in {"imposter", "accomplice"}:
             assert card["word"] is None
-            assert (card["hint"] is None) == (played_mode == "blind")
+            assert (card["hint"] is None) == (case["settings"].get("hint") == "none")
             if role == "accomplice":
                 assert len(card["partners"]) == 1
                 assert set(card["partners"]) <= imposters
@@ -589,7 +591,7 @@ def test_javascript_table_play_reveals_only_after_physical_play():
     blueberry, apple, popcorn, _ = [word["id"] for word in WORDS]
     rounds = [
         ({}, (), [blueberry], apple, None, False, "classic", {"civil": 5, "imposter": 1}),
-        ({"mode": "blind"}, (), [apple, popcorn, blueberry], apple, None, True, "blind", {"civil": 5, "imposter": 1}),
+        ({"hint": "none"}, (), [apple, popcorn, blueberry], apple, None, True, "classic", {"civil": 5, "imposter": 1}),
         ({"mode": "undercover"}, (0, 0.8), [], apple, blueberry, False, "undercover", {"civil": 5, "undercover": 1}),
         ({"extraRole": "spy", "joker": True}, (), [], blueberry, apple, False, "classic", {"civil": 4, "spy": 1, "joker": 1}),
         ({"mode": "chaos", "chaos": [{"mode": "classic", "weight": 1}, {"mode": "all", "weight": 1}]},
@@ -645,7 +647,7 @@ def test_javascript_table_play_reveals_only_after_physical_play():
         if mode == "undercover":
             assert Counter(card["word"] for card in initial_cards) == {"Äppelpaj": 5, "Blåbärspaj": 1}
             assert all(card["role"] is None for card in initial_cards)
-        if mode == "blind":
+        if settings.get("hint") == "none":
             assert [card for card in initial_cards if card["role"] == "imposter"] == [
                 {"role": "imposter", "word": None, "hint": None, "partners": []},
             ]
@@ -676,7 +678,7 @@ def test_python_and_javascript_engine_parity():
     configurations = [
         {"settings": settings, "count": count}
         for count in range(2, 22)
-        for mode in ("classic", "random", "all", "none", "reverse", "joker", "undercover", "alliance", "blind")
+        for mode in ("classic", "random", "all", "none", "reverse", "joker", "undercover", "alliance")
         for settings in matrix_settings(mode, count)
     ]
     for case in CASES:

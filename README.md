@@ -34,6 +34,14 @@ python3 -m venv .venv
 
 Öppna [http://localhost:5000](http://localhost:5000). Kopiera `.env.example` till `.env` om du vill ändra `APP_NAME`, `HOST` eller `PORT`.
 
+## Adminsida för pågående omgångar
+
+Ange `ADMIN_USERNAME` och `ADMIN_PASSWORD` i `.env` och starta om appen. Öppna sedan `/admin` och logga in. Vid drift över HTTPS sätter du även `ADMIN_COOKIE_SECURE=true`.
+
+Adminsidan uppdateras automatiskt och visar spelläge, fas, omgångens ord och spelarnas namn, roller och kortinnehåll. Om Chaos eller Random Imposters ger ett annat läge visas både det valda läget och det som spelas. Spelarna får information om rapporteringen innan de startar. Den börjar vid start och upphör när rollerna visas eller omgången avbryts. Om en webbläsare tappar kontakten tas omgången bort efter 90 sekunder.
+
+Adminfunktionen är avstängd tills båda inloggningsuppgifterna har angetts. Aktiva omgångar lagras i serverns arbetsminne. Kör appen med en serverprocess för att se alla omgångar i samma vy.
+
 ## Sparade spelval och egna ordpaket
 
 Inställningar och egna ordpaket sparas i webbläsaren. Spelarnamnen sparas när **Spara spelarnamn** är valt. Öppna **Egna ordpaket** under **Appval** för att exportera egna paket som JSON eller CSV och flytta dem till en annan webbläsare.

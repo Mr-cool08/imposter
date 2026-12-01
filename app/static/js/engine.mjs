@@ -74,6 +74,7 @@ function selectContent(words, pairs, settings) {
   const categories = new Set(settings.categories);
   const subcategories = new Set(settings.subcategories);
   const levels = new Set(settings.levels);
+  const needsHint = settings.hint !== "none";
   const byId = new Map();
   for (const entry of Array.isArray(words) ? words : []) {
     if (!isRecord(entry) || !nonempty(entry.id) || !nonempty(entry.category) || byId.has(entry.id)) continue;
@@ -81,9 +82,9 @@ function selectContent(words, pairs, settings) {
     if (subcategories.size && !subcategories.has(entry.subcategory)) continue;
     if (!levels.has(entry.level)) continue;
     const language = isRecord(entry.languages) ? entry.languages[settings.language] : null;
-    if (!isRecord(language) || !nonempty(language.word) || !isRecord(language.hints)) continue;
-    const hint = language.hints[settings.hint];
-    if (!nonempty(hint)) continue;
+    if (!isRecord(language) || !nonempty(language.word)) continue;
+    const hint = needsHint && isRecord(language.hints) ? language.hints[settings.hint] : null;
+    if (needsHint && !nonempty(hint)) continue;
     byId.set(entry.id, {
       id: entry.id, category: entry.category, word: language.word, hint,
       aliases: Array.isArray(language.aliases)
@@ -414,6 +415,24 @@ class Round {
     return this.#phase;
   }
 
+  liveStatus() {
+    const { roster, profile, selected, chosen, table } = this.#round;
+    if (!table || (this.#phase !== "roles" && this.#phase !== "playing")) return null;
+    return {
+      phase: this.#phase,
+      mode: profile.settings.mode,
+      selectedMode: selected.mode,
+      word: chosen.word.word,
+      pairedWord: chosen.pairedWord?.word ?? null,
+      players: roster.map(({ id, name }) => {
+        const role = this.#role(id);
+        const { role: cardRole, word, hint, partners } = this.#card(id, role);
+        const partnerNames = roster.filter((player) => partners.includes(player.id)).map((player) => player.name);
+        return { name, role, card: { role: cardRole, word, hint, partners: partnerNames } };
+      }),
+    };
+  }
+
   localGuessNominee() {
     if (this.#phase !== "last_guess") return null;
     const { voteWinner } = this.#verdict;
@@ -466,7 +485,7 @@ class Round {
     const card = { role, word: null, hint: null, partners: [] };
     if (mode === "undercover" || (selected.mode === "chaos" && role === "civil")) card.role = null;
     if (role === "imposter" || role === "accomplice") {
-      if (mode !== "blind") card.hint = chosen.word.hint;
+      card.hint = chosen.word.hint;
       if (role === "imposter" && mode === "alliance") {
         card.partners = [...roles.actual].filter(id => id !== playerId);
       } else if (role === "accomplice") {

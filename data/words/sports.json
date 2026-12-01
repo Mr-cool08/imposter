@@ -13,8 +13,8 @@
         "word": "Fotboll",
         "aliases": [],
         "hints": {
-          "easy": "Mål",
-          "normal": "Boll",
+          "easy": "Elvamannalag",
+          "normal": "Mål",
           "hard": "Passning"
         }
       }
@@ -34,8 +34,8 @@
         "word": "Futsal",
         "aliases": [],
         "hints": {
-          "easy": "Inomhus",
-          "normal": "Fem",
+          "easy": "Femmannalag",
+          "normal": "Inomhus",
           "hard": "Sidlinje"
         }
       }
@@ -99,8 +99,8 @@
         "word": "Handboll",
         "aliases": [],
         "hints": {
-          "easy": "Kast",
-          "normal": "Målgård",
+          "easy": "Målgård",
+          "normal": "Kast",
           "hard": "Linjespelare"
         }
       }
@@ -164,7 +164,7 @@
         "word": "Bandy",
         "aliases": [],
         "hints": {
-          "easy": "Is",
+          "easy": "Isplan",
           "normal": "Boll",
           "hard": "Vinter"
         }
@@ -208,7 +208,7 @@
         "hints": {
           "easy": "Fjäderboll",
           "normal": "Racket",
-          "hard": "Lätt"
+          "hard": "Nät"
         }
       }
     }
@@ -229,8 +229,8 @@
           "Pingis"
         ],
         "hints": {
-          "easy": "Pingpong",
-          "normal": "Bord",
+          "easy": "Bordsskiva",
+          "normal": "Nät",
           "hard": "Skruv"
         }
       }
@@ -292,8 +292,8 @@
         "word": "Pickleball",
         "aliases": [],
         "hints": {
-          "easy": "Plastboll",
-          "normal": "Paddel",
+          "easy": "Paddel",
+          "normal": "Plastboll",
           "hard": "Köket"
         }
       }
@@ -399,7 +399,7 @@
         "word": "Brottning",
         "aliases": [],
         "hints": {
-          "easy": "Brottarmatta",
+          "easy": "Nedtagning",
           "normal": "Grepp",
           "hard": "Fall"
         }
@@ -421,8 +421,8 @@
         "aliases": [],
         "hints": {
           "easy": "Kast",
-          "normal": "Judogi",
-          "hard": "Ippon"
+          "normal": "Ippon",
+          "hard": "Fallteknik"
         }
       }
     }
@@ -441,8 +441,8 @@
         "word": "Karate",
         "aliases": [],
         "hints": {
-          "easy": "Sparkar",
-          "normal": "Kata",
+          "easy": "Kata",
+          "normal": "Sparkar",
           "hard": "Dojo"
         }
       }
@@ -462,8 +462,8 @@
         "word": "Taekwondo",
         "aliases": [],
         "hints": {
-          "easy": "Sparkar",
-          "normal": "Korea",
+          "easy": "Korea",
+          "normal": "Sparkar",
           "hard": "Poäng"
         }
       }
@@ -570,7 +570,7 @@
           "Längdåkning"
         ],
         "hints": {
-          "easy": "Skidspår",
+          "easy": "Spår",
           "normal": "Stavar",
           "hard": "Diagonal"
         }
@@ -593,9 +593,9 @@
           "Utförsåkning"
         ],
         "hints": {
-          "easy": "Utför",
-          "normal": "Slalom",
-          "hard": "Portar"
+          "easy": "Slalom",
+          "normal": "Portar",
+          "hard": "Fallinje"
         }
       }
     }
@@ -637,9 +637,9 @@
         "word": "Backhoppning",
         "aliases": [],
         "hints": {
-          "easy": "Hoppbacke",
+          "easy": "Telemark",
           "normal": "Landning",
-          "hard": "Telemark"
+          "hard": "Svävning"
         }
       }
     }
@@ -659,8 +659,8 @@
         "aliases": [],
         "hints": {
           "easy": "Gevär",
-          "normal": "Skidor",
-          "hard": "Straffrunda"
+          "normal": "Straffrunda",
+          "hard": "Pulssänkning"
         }
       }
     }
@@ -726,8 +726,8 @@
           "Sprint"
         ],
         "hints": {
-          "easy": "Hastighet",
-          "normal": "Startblock",
+          "easy": "Startblock",
+          "normal": "Acceleration",
           "hard": "Hundra"
         }
       }
@@ -768,9 +768,9 @@
         "word": "Stavhopp",
         "aliases": [],
         "hints": {
-          "easy": "Stav",
-          "normal": "Matta",
-          "hard": "Ribba"
+          "easy": "Glasfiber",
+          "normal": "Ribba",
+          "hard": "Matta"
         }
       }
     }
@@ -790,8 +790,8 @@
         "aliases": [],
         "hints": {
           "easy": "Ribba",
-          "normal": "Ansats",
-          "hard": "Flop"
+          "normal": "Flop",
+          "hard": "Ansats"
         }
       }
     }
@@ -833,7 +833,7 @@
           "Diskus"
         ],
         "hints": {
-          "easy": "Metallskiva",
+          "easy": "Kastskiva",
           "normal": "Rotation",
           "hard": "Kastcirkel"
         }
@@ -856,8 +856,8 @@
           "Spjut"
         ],
         "hints": {
-          "easy": "Kastfält",
-          "normal": "Spets",
+          "easy": "Spets",
+          "normal": "Kastfält",
           "hard": "Ansats"
         }
       }
@@ -878,8 +878,8 @@
         "aliases": [],
         "hints": {
           "easy": "Metallkula",
-          "normal": "Axel",
-          "hard": "Ring"
+          "normal": "Kastcirkel",
+          "hard": "Axel"
         }
       }
     }
@@ -898,9 +898,9 @@
         "word": "Stafett",
         "aliases": [],
         "hints": {
-          "easy": "Stafettpinne",
-          "normal": "Lag",
-          "hard": "Växling"
+          "easy": "Växling",
+          "normal": "Pinnen",
+          "hard": "Sträckor"
         }
       }
     }
@@ -921,8 +921,8 @@
           "Simning"
         ],
         "hints": {
-          "easy": "Bassäng",
-          "normal": "Crawl",
+          "easy": "Crawl",
+          "normal": "Bassäng",
           "hard": "Vändning"
         }
       }
@@ -943,9 +943,9 @@
         "word": "Vattenpolo",
         "aliases": [],
         "hints": {
-          "easy": "Bassäng",
-          "normal": "Mål",
-          "hard": "Mössor"
+          "easy": "Bassängmål",
+          "normal": "Mössor",
+          "hard": "Utvisning"
         }
       }
     }
@@ -967,8 +967,8 @@
         ],
         "hints": {
           "easy": "Synkronisering",
-          "normal": "Bassäng",
-          "hard": "Koreografi"
+          "normal": "Koreografi",
+          "hard": "Bassäng"
         }
       }
     }
@@ -1029,9 +1029,9 @@
         "word": "Rugby",
         "aliases": [],
         "hints": {
-          "easy": "Oval",
-          "normal": "Tackling",
-          "hard": "Klunga"
+          "easy": "Klunga",
+          "normal": "Oval",
+          "hard": "Tackling"
         }
       }
     }
@@ -1092,9 +1092,9 @@
         "word": "Lacrosse",
         "aliases": [],
         "hints": {
-          "easy": "Klubbor",
-          "normal": "Nät",
-          "hard": "Fånga"
+          "easy": "Håv",
+          "normal": "Klubbor",
+          "hard": "Passning"
         }
       }
     }
@@ -1138,9 +1138,9 @@
           "Blockklättring"
         ],
         "hints": {
-          "easy": "Klättervägg",
-          "normal": "Matta",
-          "hard": "Grepp"
+          "easy": "Repfritt",
+          "normal": "Klättervägg",
+          "hard": "Fingertoppar"
         }
       }
     }
@@ -1184,9 +1184,9 @@
           "Triatlon"
         ],
         "hints": {
-          "easy": "Simning",
-          "normal": "Cykel",
-          "hard": "Växling"
+          "easy": "Grenbyte",
+          "normal": "Cykelsträcka",
+          "hard": "Våtdräkt"
         }
       }
     }
@@ -1226,9 +1226,9 @@
         "word": "Tyngdlyftning",
         "aliases": [],
         "hints": {
-          "easy": "Skivstång",
-          "normal": "Ryck",
-          "hard": "Stöt"
+          "easy": "Ryck",
+          "normal": "Stöt",
+          "hard": "Skivstång"
         }
       }
     }
@@ -1248,8 +1248,8 @@
         "word": "Rullstolsbasket",
         "aliases": [],
         "hints": {
-          "easy": "Korg",
-          "normal": "Hjul",
+          "easy": "Hjul",
+          "normal": "Korg",
           "hard": "Parkett"
         }
       }
@@ -1314,9 +1314,9 @@
         "word": "Dobbskor",
         "aliases": [],
         "hints": {
-          "easy": "Dobbar",
-          "normal": "Gräs",
-          "hard": "Fäste"
+          "easy": "Gräs",
+          "normal": "Fäste",
+          "hard": "Sula"
         }
       }
     }
@@ -1337,7 +1337,7 @@
           "Smalbensskydd"
         ],
         "hints": {
-          "easy": "Underben",
+          "easy": "Smalben",
           "normal": "Tackling",
           "hard": "Strumpor"
         }
@@ -1358,9 +1358,9 @@
         "word": "Tandskydd",
         "aliases": [],
         "hints": {
-          "easy": "Tänder",
-          "normal": "Bett",
-          "hard": "Formgjutet"
+          "easy": "Bett",
+          "normal": "Formgjutet",
+          "hard": "Mun"
         }
       }
     }
@@ -1401,7 +1401,7 @@
         "aliases": [],
         "hints": {
           "easy": "Ögon",
-          "normal": "Bassäng",
+          "normal": "Klor",
           "hard": "Imskydd"
         }
       }
@@ -1490,7 +1490,7 @@
         "hints": {
           "easy": "Växling",
           "normal": "Löpare",
-          "hard": "Pinne"
+          "hard": "Grepp"
         }
       }
     }
@@ -1599,7 +1599,7 @@
         "word": "Klättergrepp",
         "aliases": [],
         "hints": {
-          "easy": "Grepp",
+          "easy": "Handfäste",
           "normal": "Vägg",
           "hard": "Skruvar"
         }
@@ -1643,7 +1643,7 @@
           "Magnesiapåse"
         ],
         "hints": {
-          "easy": "Kalk",
+          "easy": "Magnesium",
           "normal": "Grepp",
           "hard": "Dragsko"
         }
@@ -1710,9 +1710,9 @@
           "Målband"
         ],
         "hints": {
-          "easy": "Mållinje",
-          "normal": "Upplopp",
-          "hard": "Vinnare"
+          "easy": "Upplopp",
+          "normal": "Vinnare",
+          "hard": "Bröstkorg"
         }
       }
     }
@@ -1733,8 +1733,8 @@
           "Simbassänglina"
         ],
         "hints": {
-          "easy": "Bassäng",
-          "normal": "Flytbojar",
+          "easy": "Flytbojar",
+          "normal": "Bassäng",
           "hard": "Vågdämpning"
         }
       }
@@ -1754,8 +1754,8 @@
         "word": "Balansbom",
         "aliases": [],
         "hints": {
-          "easy": "Gymnastik",
-          "normal": "Smal",
+          "easy": "Smal",
+          "normal": "Piruett",
           "hard": "Landning"
         }
       }
@@ -1775,8 +1775,8 @@
         "word": "Barr",
         "aliases": [],
         "hints": {
-          "easy": "Gymnastik",
-          "normal": "Räcken",
+          "easy": "Räcken",
+          "normal": "Armstöd",
           "hard": "Sving"
         }
       }
@@ -1796,8 +1796,8 @@
         "word": "Bygelhäst",
         "aliases": [],
         "hints": {
-          "easy": "Gymnastik",
-          "normal": "Handtag",
+          "easy": "Handtag",
+          "normal": "Gymnastik",
           "hard": "Cirklar"
         }
       }
@@ -1840,9 +1840,9 @@
         "word": "Löparbana",
         "aliases": [],
         "hints": {
-          "easy": "Löpning",
-          "normal": "Oval",
-          "hard": "Banmarkeringar"
+          "easy": "Oval",
+          "normal": "Filindelning",
+          "hard": "Varvtid"
         }
       }
     }
@@ -1882,9 +1882,9 @@
         "word": "Slagbur",
         "aliases": [],
         "hints": {
-          "easy": "Slagträ",
+          "easy": "Kastmaskin",
           "normal": "Nät",
-          "hard": "Kastmaskin"
+          "hard": "Uppvärmning"
         }
       }
     }
@@ -1926,8 +1926,8 @@
           "Green"
         ],
         "hints": {
-          "easy": "Flagga",
-          "normal": "Kortklippt",
+          "easy": "Kortklippt",
+          "normal": "Flagga",
           "hard": "Precision"
         }
       }
@@ -1970,9 +1970,9 @@
         "word": "Offside",
         "aliases": [],
         "hints": {
-          "easy": "Regel",
-          "normal": "Försvarslinje",
-          "hard": "Position"
+          "easy": "Försvarslinje",
+          "normal": "Position",
+          "hard": "Avblåsning"
         }
       }
     }
@@ -1993,9 +1993,9 @@
           "Hörnspark"
         ],
         "hints": {
-          "easy": "Kvartsplan",
-          "normal": "Flagga",
-          "hard": "Inlägg"
+          "easy": "Flagga",
+          "normal": "Inlägg",
+          "hard": "Kvartscirkel"
         }
       }
     }
@@ -2014,8 +2014,8 @@
         "word": "Frispark",
         "aliases": [],
         "hints": {
-          "easy": "Regelbrott",
-          "normal": "Mur",
+          "easy": "Mur",
+          "normal": "Regelbrott",
           "hard": "Domare"
         }
       }
@@ -2037,9 +2037,9 @@
           "Straff"
         ],
         "hints": {
-          "easy": "Straffpunkt",
+          "easy": "Elva",
           "normal": "Målvakt",
-          "hard": "Elva"
+          "hard": "Avstånd"
         }
       }
     }
@@ -2125,9 +2125,9 @@
         "word": "Självmål",
         "aliases": [],
         "hints": {
-          "easy": "Misstag",
+          "easy": "Snedträff",
           "normal": "Försvarare",
-          "hard": "Bakåt"
+          "hard": "Otur"
         }
       }
     }
@@ -2148,8 +2148,8 @@
           "Hållen nolla"
         ],
         "hints": {
-          "easy": "Noll",
-          "normal": "Målvakt",
+          "easy": "Målvakt",
+          "normal": "Räddningar",
           "hard": "Försvar"
         }
       }
@@ -2171,9 +2171,9 @@
           "Assist"
         ],
         "hints": {
-          "easy": "Passning",
+          "easy": "Framspelning",
           "normal": "Lagkamrat",
-          "hard": "Poäng"
+          "hard": "Uppspel"
         }
       }
     }
@@ -2236,9 +2236,9 @@
         "word": "Straffkast",
         "aliases": [],
         "hints": {
-          "easy": "Basket",
+          "easy": "Foul",
           "normal": "Linje",
-          "hard": "Obeivrat"
+          "hard": "Obevakad"
         }
       }
     }
@@ -2278,7 +2278,7 @@
         "word": "Icing",
         "aliases": [],
         "hints": {
-          "easy": "Långpass",
+          "easy": "Rensning",
           "normal": "Mållinje",
           "hard": "Avblåsning"
         }
@@ -2324,8 +2324,8 @@
           "Hole-in-one"
         ],
         "hints": {
-          "easy": "Utslag",
-          "normal": "Direkt",
+          "easy": "Direkt",
+          "normal": "Utslag",
           "hard": "Fullträff"
         }
       }
@@ -2346,7 +2346,7 @@
         "aliases": [],
         "hints": {
           "easy": "Golf",
-          "normal": "Under",
+          "normal": "Par",
           "hard": "Slag"
         }
       }
@@ -2415,9 +2415,9 @@
           "K.O."
         ],
         "hints": {
-          "easy": "Utslagen",
-          "normal": "Räkning",
-          "hard": "Nedslag"
+          "easy": "Räkning",
+          "normal": "Ring",
+          "hard": "Fall"
         }
       }
     }
@@ -2459,8 +2459,8 @@
           "Målfotografering"
         ],
         "hints": {
-          "easy": "Mållinje",
-          "normal": "Kamera",
+          "easy": "Kamera",
+          "normal": "Mållinje",
           "hard": "Marginal"
         }
       }
@@ -2546,8 +2546,8 @@
         "aliases": [],
         "hints": {
           "easy": "Utvisning",
-          "normal": "Domare",
-          "hard": "Regelbrott"
+          "normal": "Förseelse",
+          "hard": "Omklädningsrum"
         }
       }
     }
@@ -2589,9 +2589,9 @@
           "Fotvandring"
         ],
         "hints": {
-          "easy": "Vandringsled",
-          "normal": "Kängor",
-          "hard": "Ryggsäck"
+          "easy": "Kängor",
+          "normal": "Ledmarkering",
+          "hard": "Matsäck"
         }
       }
     }
@@ -2633,8 +2633,8 @@
         "word": "Geocaching",
         "aliases": [],
         "hints": {
-          "easy": "Skatt",
-          "normal": "Koordinater",
+          "easy": "Koordinater",
+          "normal": "Skatt",
           "hard": "Loggbok"
         }
       }
@@ -2654,8 +2654,8 @@
         "word": "Stavgång",
         "aliases": [],
         "hints": {
-          "easy": "Stavar",
-          "normal": "Promenad",
+          "easy": "Promenad",
+          "normal": "Armar",
           "hard": "Diagonal"
         }
       }
@@ -2678,7 +2678,7 @@
         ],
         "hints": {
           "easy": "Balans",
-          "normal": "Lina",
+          "normal": "Spännband",
           "hard": "Ankare"
         }
       }
@@ -2698,9 +2698,9 @@
         "word": "Yoga",
         "aliases": [],
         "hints": {
-          "easy": "Matta",
+          "easy": "Positioner",
           "normal": "Andning",
-          "hard": "Positioner"
+          "hard": "Matta"
         }
       }
     }
@@ -2720,8 +2720,8 @@
         "aliases": [],
         "hints": {
           "easy": "Bål",
-          "normal": "Kontroll",
-          "hard": "Reformer"
+          "normal": "Reformer",
+          "hard": "Kontroll"
         }
       }
     }
@@ -2742,8 +2742,8 @@
           "Calisthenics"
         ],
         "hints": {
-          "easy": "Kroppsvikt",
-          "normal": "Armhävningar",
+          "easy": "Armhävningar",
+          "normal": "Knäböj",
           "hard": "Styrka"
         }
       }
@@ -2765,8 +2765,8 @@
           "HIIT"
         ],
         "hints": {
-          "easy": "Intervaller",
-          "normal": "Intensitet",
+          "easy": "Ruscher",
+          "normal": "Puls",
           "hard": "Vila"
         }
       }
@@ -2942,8 +2942,8 @@
         "word": "Krocket",
         "aliases": [],
         "hints": {
-          "easy": "Klubba",
-          "normal": "Bågar",
+          "easy": "Bågar",
+          "normal": "Klubba",
           "hard": "Gräsmatta"
         }
       }
@@ -2965,9 +2965,9 @@
           "Breaking"
         ],
         "hints": {
-          "easy": "Golv",
-          "normal": "Snurrar",
-          "hard": "Freeze"
+          "easy": "Snurrar",
+          "normal": "Freeze",
+          "hard": "Golv"
         }
       }
     }
@@ -2989,8 +2989,8 @@
         ],
         "hints": {
           "easy": "Rader",
-          "normal": "Steg",
-          "hard": "Country"
+          "normal": "Country",
+          "hard": "Steg"
         }
       }
     }

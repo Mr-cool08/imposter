@@ -21,7 +21,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 HINT_LEVELS = ("easy", "normal", "hard")
 HINT_WORD = re.compile(r"[^\W_]+(?:['’-][^\W_]+)*")
 REQUIRED_CATEGORIES = (
-    "minecraft", "clash-royale", "games", "everyday", "technology", "food",
+    "minecraft", "fortnite", "clash-royale", "games", "everyday", "technology", "food",
     "animals", "nature", "sports", "vehicles", "film-tv", "music", "travel",
     "occupations", "home-school-clothes",
 )

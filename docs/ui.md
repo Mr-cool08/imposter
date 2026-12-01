@@ -8,6 +8,8 @@
 2. Lokalvyn ber en spelare i taget att ta över mobilen. Spelaren trycker för att visa kortet och döljer det innan nästa spelare tar över. Fokusförlust, bakgrundsläge och återställning från webbläsarens snabbcache döljer kortet.
 3. Efter sista kortet visas vem som ger första ledtråden och knappen **Visa roller**. Spelarna kan fortsätta omgången eller bekräfta med **Avslöja roller** för att se ord och roller. Resultatet ger val att spela igen eller återgå till inställningarna.
 
+I spellägen som kan dela ut ledtrådar finns inställningen **Ledtrådens styrka** med valet **Ingen ledtråd**. I Chaos visas inställningen när någon av profilerna kan dela ut ledtrådar.
+
 ## Spelregler
 
 Skalet visar `/#regler` i `#guide-view` och anropar `mountGuide(ctx)` från `app/static/js/guide.mjs` med `ctx.root` satt till `#guide-content`. Guiden skapar rubriker och innehåll där med `ctx.t`, `ctx.el`, `ctx.modeName` och `ctx.roleName`.

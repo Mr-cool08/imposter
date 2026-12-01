@@ -1,13 +1,14 @@
 # Spelpaketens ord och ledtrådar
 
-Minecraft, Clash Royale och Spel har tre svenska ledtrådar på ett ord per begrepp. Lätt anknyter till en tydlig mekanik eller roll. Normal anknyter till en miljö, egenskap eller ett föremål. Svår använder en mer indirekt association. Kunskapsnivån på ordet bedöms separat från ledtrådens styrka. Minecraft och Clash Royale börjar på Mellannivå eftersom orden används i en spelspecifik betydelse. Ett ordpar i `data/pairs/games.json` är spelbart när båda orden matchar de valda underkategorierna och kunskapsnivåerna.
+Minecraft, Clash Royale, Fortnite och Spel har tre svenska ledtrådar på ett ord per begrepp. Lätt anknyter till en tydlig mekanik eller roll. Normal anknyter till en miljö, egenskap eller ett föremål. Svår använder en mer indirekt association. Kunskapsnivån på ordet bedöms separat från ledtrådens styrka. Minecraft och Clash Royale börjar på Mellannivå eftersom orden används i en spelspecifik betydelse. Ett ordpar är spelbart när båda orden matchar de valda underkategorierna och kunskapsnivåerna.
 
 | Paket | Begrepp | Ledtrådar | Ordpar |
 | --- | ---: | ---: | ---: |
 | Minecraft | 176 | 528 | 14 |
 | Clash Royale | 122 | 366 | 12 |
+| Fortnite | 48 | 144 | 15 |
 | Spel | 128 | 384 | 10 |
-| **Totalt** | **426** | **1 278** | **36** |
+| **Totalt** | **474** | **1 422** | **51** |
 
 ## Minecraft
 
@@ -20,6 +21,10 @@ Minecraft Help användes för att skilja biomer från strukturer och kontrollera
 Ordkorten visar Clash Royale-kortens etablerade engelska namn med svenska ledtrådar. Grundkort har en gemensam post över sina varianter. Paketet använder igenkännbara roller, målbeteenden och effekter och utelämnar balansvärden, upplåsningsarenor och tillfälliga lägen. [Clash Royale](https://supercell.com/en/games/clashroyale/) · [Språklistan i svenska App Store](https://apps.apple.com/se/app/clash-royale/id1053012308?platform=ipad#information) · [Champions](https://support.supercell.com/clash-royale/en/articles/champions-10.html) · [Tower Troops](https://support.supercell.com/clash-royale/en/articles/tower-troops-4.html)
 
 Officiella uppdateringar jämfördes för kort med förändrade egenskaper, bland annat Furnace som trupp, omarbetade Goblin Hut och Cannon Cart, Three Musketeers i närstrid och ordningen för skeletten i Graveyard. [Furnace](https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fired-up/) · [Goblin Hut och Cannon Cart](https://supercell.com/en/games/clashroyale/blog/release-notes/may-balance-changes-2/) · [Three Musketeers](https://supercell.com/en/games/clashroyale/blog/news/new-season-when-hogs-fly/) · [Graveyard](https://supercell.com/en/games/clashroyale/blog/release-notes/january-balance-changes-26/) · [Battle Healer, Void och Rune Giant](https://supercell.com/en/games/clashroyale/blog/news/final-august-balance-changes-826/) · [Spirit Empress](https://supercell.com/en/games/clashroyale/blog/release-notes/june-update-2025/) · [Vines](https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-back-to-drool/) · [Minion Giant](https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-minion-academy/)
+
+## Fortnite
+
+Ordkorten använder engelska namn och svenska ledtrådar för spelbegrepp, vapen, föremål, fordon, platser och karaktärer från Battle Royale och Fortnite OG. Begrepp som Battle Bus, Tilted Towers och Peely ingår på standardnivån Välkända. [Battle Royale](https://www.fortnite.com/@epic/battle-royale) · [Fortnite OG](https://www.fortnite.com/news/fortnite-og-drop-back-into-battle-royale-chapter-1?lang=en-US) · [OG-passet](https://www.fortnite.com/news/run-it-back-with-the-og-pass-and-og-shop-in-fortnite-battle-royale?lang=en-US)
 
 ## Spel
 

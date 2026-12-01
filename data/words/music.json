@@ -38,9 +38,9 @@
           "Viola"
         ],
         "hints": {
-          "easy": "Stråke",
-          "normal": "Alt",
-          "hard": "Mellanregister"
+          "easy": "Mellanregister",
+          "normal": "Axelhållning",
+          "hard": "Kammarmusik"
         }
       }
     }
@@ -61,9 +61,9 @@
           "Violoncell"
         ],
         "hints": {
-          "easy": "Stråke",
+          "easy": "Golvstöd",
           "normal": "Knän",
-          "hard": "Golvstöd"
+          "hard": "Basgång"
         }
       }
     }
@@ -84,9 +84,9 @@
           "Ståbas"
         ],
         "hints": {
-          "easy": "Orkester",
-          "normal": "Upprätt",
-          "hard": "Jazz"
+          "easy": "Djupregister",
+          "normal": "Jazz",
+          "hard": "Upprätt"
         }
       }
     }
@@ -105,8 +105,8 @@
         "word": "Akustisk gitarr",
         "aliases": [],
         "hints": {
-          "easy": "Strängar",
-          "normal": "Ljudhål",
+          "easy": "Ljudhål",
+          "normal": "Strängar",
           "hard": "Lägereld"
         }
       }
@@ -126,9 +126,9 @@
         "word": "Elgitarr",
         "aliases": [],
         "hints": {
-          "easy": "Förstärkare",
-          "normal": "Plektrum",
-          "hard": "Distorsion"
+          "easy": "Distorsion",
+          "normal": "Förstärkare",
+          "hard": "Plektrum"
         }
       }
     }
@@ -149,9 +149,9 @@
           "Basgitarr"
         ],
         "hints": {
-          "easy": "Rytm",
-          "normal": "Komp",
-          "hard": "Groove"
+          "easy": "Fyrsträngad",
+          "normal": "Groove",
+          "hard": "Komp"
         }
       }
     }
@@ -173,7 +173,7 @@
         ],
         "hints": {
           "easy": "Hawaii",
-          "normal": "Knäppning",
+          "normal": "Fyrsträngad",
           "hard": "Sopran"
         }
       }
@@ -194,8 +194,8 @@
         "aliases": [],
         "hints": {
           "easy": "Country",
-          "normal": "Musikkår",
-          "hard": "Membran"
+          "normal": "Membran",
+          "hard": "Knäppning"
         }
       }
     }
@@ -235,9 +235,9 @@
         "word": "Harpa",
         "aliases": [],
         "hints": {
-          "easy": "Strängar",
-          "normal": "Ängel",
-          "hard": "Pedal"
+          "easy": "Ängel",
+          "normal": "Pedaler",
+          "hard": "Strängar"
         }
       }
     }
@@ -257,8 +257,8 @@
         "aliases": [],
         "hints": {
           "easy": "Indien",
-          "normal": "Resonans",
-          "hard": "Ravi"
+          "normal": "Ravi",
+          "hard": "Resonans"
         }
       }
     }
@@ -320,7 +320,7 @@
         "aliases": [],
         "hints": {
           "easy": "Medeltiden",
-          "normal": "Päron",
+          "normal": "Päronform",
           "hard": "Hov"
         }
       }
@@ -342,9 +342,9 @@
           "Flöjt"
         ],
         "hints": {
-          "easy": "Tvärs",
+          "easy": "Sidblåst",
           "normal": "Silver",
-          "hard": "Orkester"
+          "hard": "Andningsstöd"
         }
       }
     }
@@ -363,9 +363,9 @@
         "word": "Blockflöjt",
         "aliases": [],
         "hints": {
-          "easy": "Skola",
+          "easy": "Skolmusik",
           "normal": "Trä",
-          "hard": "Fingrar"
+          "hard": "Fingerhål"
         }
       }
     }
@@ -384,8 +384,8 @@
         "word": "Klarinett",
         "aliases": [],
         "hints": {
-          "easy": "Trärör",
-          "normal": "Orkester",
+          "easy": "Enkelrörblad",
+          "normal": "Träblås",
           "hard": "Svart"
         }
       }
@@ -405,9 +405,9 @@
         "word": "Oboe",
         "aliases": [],
         "hints": {
-          "easy": "Dubbelrör",
-          "normal": "Stämton",
-          "hard": "Orkester"
+          "easy": "Stämton",
+          "normal": "Dubbelrör",
+          "hard": "Träblås"
         }
       }
     }
@@ -426,9 +426,9 @@
         "word": "Fagott",
         "aliases": [],
         "hints": {
-          "easy": "Dubbelrör",
-          "normal": "Träblås",
-          "hard": "Låg"
+          "easy": "Baston",
+          "normal": "Dubbelrör",
+          "hard": "Träblås"
         }
       }
     }
@@ -450,7 +450,7 @@
         ],
         "hints": {
           "easy": "Jazz",
-          "normal": "Mässing",
+          "normal": "Storband",
           "hard": "Rörblad"
         }
       }
@@ -471,8 +471,8 @@
         "aliases": [],
         "hints": {
           "easy": "Fanfar",
-          "normal": "Mässing",
-          "hard": "Ventiler"
+          "normal": "Ventiler",
+          "hard": "Ceremoni"
         }
       }
     }
@@ -493,8 +493,8 @@
           "Dragbasun"
         ],
         "hints": {
-          "easy": "Drag",
-          "normal": "Mässing",
+          "easy": "Dragbygel",
+          "normal": "Glissando",
           "hard": "Swing"
         }
       }
@@ -514,9 +514,9 @@
         "word": "Valthorn",
         "aliases": [],
         "hints": {
-          "easy": "Mässing",
-          "normal": "Spiral",
-          "hard": "Jakt"
+          "easy": "Spiral",
+          "normal": "Jakt",
+          "hard": "Mässing"
         }
       }
     }
@@ -535,9 +535,9 @@
         "word": "Tuba",
         "aliases": [],
         "hints": {
-          "easy": "Mässing",
-          "normal": "Djup",
-          "hard": "Orkester"
+          "easy": "Basregister",
+          "normal": "Mässing",
+          "hard": "Parad"
         }
       }
     }
@@ -556,9 +556,9 @@
         "word": "Munspel",
         "aliases": [],
         "hints": {
-          "easy": "Blues",
-          "normal": "Fickformat",
-          "hard": "Mun"
+          "easy": "Fickformat",
+          "normal": "Blues",
+          "hard": "Inandning"
         }
       }
     }
@@ -578,7 +578,7 @@
         "aliases": [],
         "hints": {
           "easy": "Skottland",
-          "normal": "Säck",
+          "normal": "Luftbehållare",
           "hard": "Bordun"
         }
       }
@@ -640,9 +640,9 @@
         "word": "Basklarinett",
         "aliases": [],
         "hints": {
-          "easy": "Träblås",
+          "easy": "Djupklang",
           "normal": "Rörblad",
-          "hard": "Golvpigg"
+          "hard": "Golvstöd"
         }
       }
     }
@@ -704,7 +704,7 @@
         "aliases": [],
         "hints": {
           "easy": "Bälg",
-          "normal": "Drag",
+          "normal": "Knapprader",
           "hard": "Dansbana"
         }
       }
@@ -725,8 +725,8 @@
         "aliases": [],
         "hints": {
           "easy": "Barock",
-          "normal": "Knäppning",
-          "hard": "Cembalist"
+          "normal": "Plektrum",
+          "hard": "Tangenter"
         }
       }
     }
@@ -748,8 +748,8 @@
           "Synth"
         ],
         "hints": {
-          "easy": "Tangentbord",
-          "normal": "Elektronik",
+          "easy": "Elektronik",
+          "normal": "Tangentbord",
           "hard": "Oscillator"
         }
       }
@@ -769,9 +769,9 @@
         "word": "Celesta",
         "aliases": [],
         "hints": {
-          "easy": "Tangenter",
-          "normal": "Klockklang",
-          "hard": "Nötknäpparen"
+          "easy": "Klockklang",
+          "normal": "Nötknäpparen",
+          "hard": "Balett"
         }
       }
     }
@@ -790,9 +790,9 @@
         "word": "Klavikord",
         "aliases": [],
         "hints": {
-          "easy": "Tangenter",
-          "normal": "Metalltunga",
-          "hard": "Svagmäld"
+          "easy": "Metalltunga",
+          "normal": "Svagmäld",
+          "hard": "Hemmabruk"
         }
       }
     }
@@ -813,8 +813,8 @@
           "Trumkit"
         ],
         "hints": {
-          "easy": "Trumpinnar",
-          "normal": "Cymbaler",
+          "easy": "Cymbaler",
+          "normal": "Pedal",
           "hard": "Komp"
         }
       }
@@ -836,8 +836,8 @@
           "Virvel"
         ],
         "hints": {
-          "easy": "Marsch",
-          "normal": "Rassel",
+          "easy": "Rassel",
+          "normal": "Marsch",
           "hard": "Fjäder"
         }
       }
@@ -859,9 +859,9 @@
           "Orkesterpukor"
         ],
         "hints": {
-          "easy": "Pukslag",
-          "normal": "Pedal",
-          "hard": "Orkester"
+          "easy": "Pedal",
+          "normal": "Kittel",
+          "hard": "Skinn"
         }
       }
     }
@@ -884,7 +884,7 @@
         "hints": {
           "easy": "Trumpar",
           "normal": "Kuba",
-          "hard": "Handflator"
+          "hard": "Knän"
         }
       }
     }
@@ -926,7 +926,7 @@
         "word": "Djembe",
         "aliases": [],
         "hints": {
-          "easy": "Handtrumma",
+          "easy": "Bägarform",
           "normal": "Västafrika",
           "hard": "Getskinn"
         }
@@ -948,8 +948,8 @@
         "aliases": [],
         "hints": {
           "easy": "Bjällror",
-          "normal": "Skakning",
-          "hard": "Ring"
+          "normal": "Ring",
+          "hard": "Skakning"
         }
       }
     }
@@ -969,8 +969,8 @@
         "aliases": [],
         "hints": {
           "easy": "Rassel",
-          "normal": "Frön",
-          "hard": "Karibien"
+          "normal": "Karibien",
+          "hard": "Frön"
         }
       }
     }
@@ -1012,7 +1012,7 @@
         "hints": {
           "easy": "Trästavar",
           "normal": "Klubbor",
-          "hard": "Slagverk"
+          "hard": "Skolmusik"
         }
       }
     }
@@ -1031,8 +1031,8 @@
         "word": "Marimba",
         "aliases": [],
         "hints": {
-          "easy": "Trästavar",
-          "normal": "Resonansrör",
+          "easy": "Resonansrör",
+          "normal": "Trästavar",
           "hard": "Klubbor"
         }
       }
@@ -1073,9 +1073,9 @@
         "word": "Klockspel",
         "aliases": [],
         "hints": {
-          "easy": "Metallstavar",
+          "easy": "Metallplattor",
           "normal": "Klubbor",
-          "hard": "Skolklockor"
+          "hard": "Orkester"
         }
       }
     }
@@ -1143,8 +1143,8 @@
         ],
         "hints": {
           "easy": "Elgitarr",
-          "normal": "Band",
-          "hard": "Riff"
+          "normal": "Riff",
+          "hard": "Band"
         }
       }
     }
@@ -1165,8 +1165,8 @@
           "Punk"
         ],
         "hints": {
-          "easy": "Uppror",
-          "normal": "Tuppkam",
+          "easy": "Tuppkam",
+          "normal": "Uppror",
           "hard": "Snabbtempo"
         }
       }
@@ -1186,8 +1186,8 @@
         "word": "Heavy metal",
         "aliases": [],
         "hints": {
-          "easy": "Distorsion",
-          "normal": "Hårdrock",
+          "easy": "Headbanging",
+          "normal": "Distorsion",
           "hard": "Riff"
         }
       }
@@ -1229,8 +1229,8 @@
         "aliases": [],
         "hints": {
           "easy": "Oberoende",
-          "normal": "Gitarr",
-          "hard": "Skivbolag"
+          "normal": "Skivbolag",
+          "hard": "Gitarr"
         }
       }
     }
@@ -1250,8 +1250,8 @@
         "aliases": [],
         "hints": {
           "easy": "Mississippi",
-          "normal": "Sorg",
-          "hard": "Munspel"
+          "normal": "Munspel",
+          "hard": "Sorg"
         }
       }
     }
@@ -1293,9 +1293,9 @@
           "Bop"
         ],
         "hints": {
-          "easy": "Jazz",
-          "normal": "Snabbtempo",
-          "hard": "Parker"
+          "easy": "Snabbjazz",
+          "normal": "Parker",
+          "hard": "Improvisation"
         }
       }
     }
@@ -1337,9 +1337,9 @@
           "Soul"
         ],
         "hints": {
-          "easy": "Känsla",
-          "normal": "Sång",
-          "hard": "Motown"
+          "easy": "Motown",
+          "normal": "Känslosång",
+          "hard": "Körsvar"
         }
       }
     }
@@ -1383,7 +1383,7 @@
           "Disko"
         ],
         "hints": {
-          "easy": "Discokula",
+          "easy": "Glitterkula",
           "normal": "Dansgolv",
           "hard": "Sjuttiotal"
         }
@@ -1404,9 +1404,9 @@
         "word": "Housemusik",
         "aliases": [],
         "hints": {
-          "easy": "Dansgolv",
+          "easy": "Fyrtakt",
           "normal": "Chicago",
-          "hard": "Fyrtakt"
+          "hard": "Klubbmix"
         }
       }
     }
@@ -1427,9 +1427,9 @@
           "Tekno"
         ],
         "hints": {
-          "easy": "Elektronik",
-          "normal": "Detroit",
-          "hard": "Repetitivt"
+          "easy": "Detroit",
+          "normal": "Elektronik",
+          "hard": "Repetition"
         }
       }
     }
@@ -1472,8 +1472,8 @@
         "word": "Dubstep",
         "aliases": [],
         "hints": {
-          "easy": "Bas",
-          "normal": "Wobble",
+          "easy": "Wobble",
+          "normal": "Bas",
           "hard": "London"
         }
       }
@@ -1495,9 +1495,9 @@
           "Ambientmusik"
         ],
         "hints": {
-          "easy": "Atmosfär",
-          "normal": "Bakgrund",
-          "hard": "Ljudlandskap"
+          "easy": "Ljudlandskap",
+          "normal": "Atmosfär",
+          "hard": "Bakgrund"
         }
       }
     }
@@ -1518,9 +1518,9 @@
           "Trancemusik"
         ],
         "hints": {
-          "easy": "Dansgolv",
+          "easy": "Eufori",
           "normal": "Uppbyggnad",
-          "hard": "Eufori"
+          "hard": "Dansgolv"
         }
       }
     }
@@ -1539,9 +1539,9 @@
         "word": "Reggae",
         "aliases": [],
         "hints": {
-          "easy": "Jamaica",
-          "normal": "Baktakt",
-          "hard": "Marley"
+          "easy": "Marley",
+          "normal": "Jamaica",
+          "hard": "Dub"
         }
       }
     }
@@ -1560,9 +1560,9 @@
         "word": "Ska",
         "aliases": [],
         "hints": {
-          "easy": "Jamaica",
-          "normal": "Blås",
-          "hard": "Baktakt"
+          "easy": "Blåssektion",
+          "normal": "Baktakt",
+          "hard": "Jamaica"
         }
       }
     }
@@ -1583,7 +1583,7 @@
           "Hip-hop"
         ],
         "hints": {
-          "easy": "Rapp",
+          "easy": "Rap",
           "normal": "Beats",
           "hard": "Sampling"
         }
@@ -1669,9 +1669,9 @@
         "word": "Opera",
         "aliases": [],
         "hints": {
-          "easy": "Operahus",
-          "normal": "Aria",
-          "hard": "Orkester"
+          "easy": "Aria",
+          "normal": "Sångdrama",
+          "hard": "Scendekor"
         }
       }
     }
@@ -1690,9 +1690,9 @@
         "word": "Salsamusik",
         "aliases": [],
         "hints": {
-          "easy": "Kuba",
-          "normal": "Dans",
-          "hard": "Congas"
+          "easy": "Latindans",
+          "normal": "Congas",
+          "hard": "Clave"
         }
       }
     }
@@ -1732,9 +1732,9 @@
         "word": "Flamenco",
         "aliases": [],
         "hints": {
-          "easy": "Andalusien",
-          "normal": "Kastanjetter",
-          "hard": "Klackar"
+          "easy": "Kastanjetter",
+          "normal": "Klackar",
+          "hard": "Andalusien"
         }
       }
     }
@@ -1755,8 +1755,8 @@
           "Samba"
         ],
         "hints": {
-          "easy": "Brasilien",
-          "normal": "Karneval",
+          "easy": "Karneval",
+          "normal": "Brasilien",
           "hard": "Slagverk"
         }
       }
@@ -1777,8 +1777,8 @@
         "aliases": [],
         "hints": {
           "easy": "Brasilien",
-          "normal": "Gitarr",
-          "hard": "Jobim"
+          "normal": "Jobim",
+          "hard": "Gitarr"
         }
       }
     }
@@ -1798,8 +1798,8 @@
         "aliases": [],
         "hints": {
           "easy": "Nigeria",
-          "normal": "Blås",
-          "hard": "Fela"
+          "normal": "Fela",
+          "hard": "Blåssektion"
         }
       }
     }
@@ -1818,8 +1818,8 @@
         "word": "Polka",
         "aliases": [],
         "hints": {
-          "easy": "Pardans",
-          "normal": "Studsande",
+          "easy": "Studsande",
+          "normal": "Pardans",
           "hard": "Böhmen"
         }
       }
@@ -1882,8 +1882,8 @@
         "aliases": [],
         "hints": {
           "easy": "Nynna",
-          "normal": "Toner",
-          "hard": "Vissla"
+          "normal": "Tonföljd",
+          "hard": "Vissling"
         }
       }
     }
@@ -1965,9 +1965,9 @@
         "word": "Refräng",
         "aliases": [],
         "hints": {
-          "easy": "Upprepning",
-          "normal": "Medsjungning",
-          "hard": "Uppbyggnad"
+          "easy": "Medsjungning",
+          "normal": "Upprepning",
+          "hard": "Låtstruktur"
         }
       }
     }
@@ -2007,9 +2007,9 @@
         "word": "Låtbrygga",
         "aliases": [],
         "hints": {
-          "easy": "Kontrast",
+          "easy": "Mittparti",
           "normal": "Övergång",
-          "hard": "Mittparti"
+          "hard": "Kontrast"
         }
       }
     }
@@ -2028,7 +2028,7 @@
         "word": "Riff",
         "aliases": [],
         "hints": {
-          "easy": "Gitarr",
+          "easy": "Gitarrfigur",
           "normal": "Upprepning",
           "hard": "Signatur"
         }
@@ -2049,9 +2049,9 @@
         "word": "Hook",
         "aliases": [],
         "hints": {
-          "easy": "Medryckande",
-          "normal": "Igenkänning",
-          "hard": "Minnesvärd"
+          "easy": "Fastnar",
+          "normal": "Melodifras",
+          "hard": "Igenkänning"
         }
       }
     }
@@ -2072,9 +2072,9 @@
           "Potpurri"
         ],
         "hints": {
-          "easy": "Blandning",
-          "normal": "Låtbyte",
-          "hard": "Utdrag"
+          "easy": "Låtbyte",
+          "normal": "Utdrag",
+          "hard": "Blandning"
         }
       }
     }
@@ -2094,8 +2094,8 @@
         "aliases": [],
         "hints": {
           "easy": "Två",
-          "normal": "Stämmor",
-          "hard": "Partners"
+          "normal": "Röster",
+          "hard": "Samspel"
         }
       }
     }
@@ -2135,7 +2135,7 @@
         "word": "Solokonsert",
         "aliases": [],
         "hints": {
-          "easy": "Solist",
+          "easy": "Virtuos",
           "normal": "Orkester",
           "hard": "Kadens"
         }
@@ -2198,8 +2198,8 @@
         "word": "Fuga",
         "aliases": [],
         "hints": {
-          "easy": "Stämmor",
-          "normal": "Imitation",
+          "easy": "Imitation",
+          "normal": "Stämmor",
           "hard": "Bach"
         }
       }
@@ -2221,7 +2221,7 @@
         "hints": {
           "easy": "Inledning",
           "normal": "Opera",
-          "hard": "Orkester"
+          "hard": "Salong"
         }
       }
     }
@@ -2242,9 +2242,9 @@
           "Acapella"
         ],
         "hints": {
-          "easy": "Röster",
-          "normal": "Kör",
-          "hard": "Obeledsagat"
+          "easy": "Oackompanjerat",
+          "normal": "Röster",
+          "hard": "Kör"
         }
       }
     }
@@ -2286,9 +2286,9 @@
         "word": "Ackord",
         "aliases": [],
         "hints": {
-          "easy": "Samklang",
-          "normal": "Toner",
-          "hard": "Treklang"
+          "easy": "Treklang",
+          "normal": "Samklang",
+          "hard": "Toner"
         }
       }
     }
@@ -2329,8 +2329,8 @@
         "aliases": [],
         "hints": {
           "easy": "Åtta",
-          "normal": "Tonintervall",
-          "hard": "Dubbelfrekvens"
+          "normal": "Dubbelfrekvens",
+          "hard": "Tonintervall"
         }
       }
     }
@@ -2351,9 +2351,9 @@
           "Halvtonssteg"
         ],
         "hints": {
-          "easy": "Halvsteg",
-          "normal": "Intervall",
-          "hard": "Kromatisk"
+          "easy": "Kromatik",
+          "normal": "Steg",
+          "hard": "Tangenter"
         }
       }
     }
@@ -2372,9 +2372,9 @@
         "word": "Dur",
         "aliases": [],
         "hints": {
-          "easy": "Durtonart",
-          "normal": "Ljust",
-          "hard": "Ters"
+          "easy": "Ljust",
+          "normal": "Ters",
+          "hard": "Treklang"
         }
       }
     }
@@ -2393,9 +2393,9 @@
         "word": "Moll",
         "aliases": [],
         "hints": {
-          "easy": "Molltonart",
-          "normal": "Sorgset",
-          "hard": "Ters"
+          "easy": "Sorgset",
+          "normal": "Ters",
+          "hard": "Grundton"
         }
       }
     }
@@ -2414,9 +2414,9 @@
         "word": "Taktart",
         "aliases": [],
         "hints": {
-          "easy": "Taktslag",
-          "normal": "Notbild",
-          "hard": "Bråktal"
+          "easy": "Bråktal",
+          "normal": "Taktslag",
+          "hard": "Notbild"
         }
       }
     }
@@ -2437,8 +2437,8 @@
           "Synkop"
         ],
         "hints": {
-          "easy": "Baktakt",
-          "normal": "Förskjutning",
+          "easy": "Förskjutning",
+          "normal": "Baktakt",
           "hard": "Betoning"
         }
       }
@@ -2458,9 +2458,9 @@
         "word": "Kontrapunkt",
         "aliases": [],
         "hints": {
-          "easy": "Stämmor",
-          "normal": "Flerstämmighet",
-          "hard": "Självständighet"
+          "easy": "Flerstämmighet",
+          "normal": "Självständighet",
+          "hard": "Imitation"
         }
       }
     }
@@ -2482,8 +2482,8 @@
         ],
         "hints": {
           "easy": "Brutet",
-          "normal": "Ackord",
-          "hard": "Sekvens"
+          "normal": "Tonföljd",
+          "hard": "Fingersättning"
         }
       }
     }
@@ -2503,8 +2503,8 @@
         "aliases": [],
         "hints": {
           "easy": "Starkare",
-          "normal": "Volym",
-          "hard": "Tilltagande"
+          "normal": "Stegring",
+          "hard": "Volym"
         }
       }
     }
@@ -2526,8 +2526,8 @@
         ],
         "hints": {
           "easy": "Svagare",
-          "normal": "Volym",
-          "hard": "Avtagande"
+          "normal": "Nedtoning",
+          "hard": "Dynamik"
         }
       }
     }
@@ -2546,9 +2546,9 @@
         "word": "Staccato",
         "aliases": [],
         "hints": {
-          "easy": "Kort",
+          "easy": "Avhugget",
           "normal": "Punkt",
-          "hard": "Avhugget"
+          "hard": "Mellanrum"
         }
       }
     }
@@ -2569,7 +2569,7 @@
         "hints": {
           "easy": "Sammanbundet",
           "normal": "Båge",
-          "hard": "Mjukt"
+          "hard": "Övergång"
         }
       }
     }
@@ -2635,8 +2635,8 @@
         ],
         "hints": {
           "easy": "Glidning",
-          "normal": "Tonhöjd",
-          "hard": "Svep"
+          "normal": "Svep",
+          "hard": "Tonhöjd"
         }
       }
     }
@@ -2655,7 +2655,7 @@
         "word": "Fermat",
         "aliases": [],
         "hints": {
-          "easy": "Håll",
+          "easy": "Förlängning",
           "normal": "Paus",
           "hard": "Båge"
         }
@@ -2699,9 +2699,9 @@
           "G-klav"
         ],
         "hints": {
-          "easy": "Notsystem",
-          "normal": "Gklav",
-          "hard": "Diskant"
+          "easy": "Fiol",
+          "normal": "Register",
+          "hard": "Notlinje"
         }
       }
     }
@@ -2722,9 +2722,9 @@
           "F-klav"
         ],
         "hints": {
-          "easy": "Notsystem",
-          "normal": "Fklav",
-          "hard": "Djup"
+          "easy": "Cello",
+          "normal": "Punkter",
+          "hard": "Notsystem"
         }
       }
     }
@@ -2745,9 +2745,9 @@
           "Noter"
         ],
         "hints": {
-          "easy": "Partitur",
+          "easy": "Notställ",
           "normal": "Papper",
-          "hard": "Notställ"
+          "hard": "Bladvändning"
         }
       }
     }
@@ -2791,8 +2791,8 @@
           "Soundcheck"
         ],
         "hints": {
-          "easy": "Mikrofon",
-          "normal": "Provlyssning",
+          "easy": "Provlyssning",
+          "normal": "Mikrofon",
           "hard": "Återkoppling"
         }
       }
@@ -2813,7 +2813,7 @@
         "aliases": [],
         "hints": {
           "easy": "Bearbetning",
-          "normal": "Stämmor",
+          "normal": "Ensemble",
           "hard": "Instrumentering"
         }
       }

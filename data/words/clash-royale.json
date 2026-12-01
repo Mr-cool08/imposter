@@ -15,7 +15,7 @@
         "aliases": [],
         "hints": {
           "easy": "Mustasch",
-          "normal": "Svärd",
+          "normal": "Stålhjälm",
           "hard": "Försvar"
         }
       }
@@ -36,9 +36,9 @@
         "word": "Archers",
         "aliases": [],
         "hints": {
-          "easy": "Bågar",
-          "normal": "Pilar",
-          "hard": "Områdesskada"
+          "easy": "Tvillingar",
+          "normal": "Pilbågar",
+          "hard": "Par"
         }
       }
     }
@@ -80,9 +80,9 @@
         "word": "Giant",
         "aliases": [],
         "hints": {
-          "easy": "Knytnävar",
-          "normal": "Stöd",
-          "hard": "Torn"
+          "easy": "Tornjägare",
+          "normal": "Knytnävar",
+          "hard": "Förtrupp"
         }
       }
     }
@@ -104,9 +104,9 @@
           "PEKKA"
         ],
         "hints": {
-          "easy": "Rustning",
-          "normal": "Räckvidd",
-          "hard": "Sving"
+          "easy": "Slagsvärd",
+          "normal": "Rustning",
+          "hard": "Tungvikt"
         }
       }
     }
@@ -126,9 +126,9 @@
         "word": "Minions",
         "aliases": [],
         "hints": {
-          "easy": "Flygare",
-          "normal": "Marktrupper",
-          "hard": "Luftsvärm"
+          "easy": "Luftsvärm",
+          "normal": "Blå",
+          "hard": "Motanfall"
         }
       }
     }
@@ -148,8 +148,8 @@
         "word": "Balloon",
         "aliases": [],
         "hints": {
-          "easy": "Varmluft",
-          "normal": "Bomb",
+          "easy": "Bombkorg",
+          "normal": "Varmluft",
           "hard": "Nedskjutning"
         }
       }
@@ -170,8 +170,8 @@
         "word": "Barbarians",
         "aliases": [],
         "hints": {
-          "easy": "Svärd",
-          "normal": "Mustascher",
+          "easy": "Mustascher",
+          "normal": "Gruppanfall",
           "hard": "Marktrupp"
         }
       }
@@ -192,9 +192,9 @@
         "word": "Valkyrie",
         "aliases": [],
         "hints": {
-          "easy": "Rödhårig",
-          "normal": "Yxa",
-          "hard": "Virvel"
+          "easy": "Yxvirvel",
+          "normal": "Rödhårig",
+          "hard": "Närstrid"
         }
       }
     }
@@ -236,9 +236,9 @@
         "word": "Bomber",
         "aliases": [],
         "hints": {
-          "easy": "Sprängladdningar",
-          "normal": "Svärmar",
-          "hard": "Kast"
+          "easy": "Bombkast",
+          "normal": "Områdesskada",
+          "hard": "Marktrupp"
         }
       }
     }
@@ -258,7 +258,7 @@
         "word": "Musketeer",
         "aliases": [],
         "hints": {
-          "easy": "Krutvapen",
+          "easy": "Musköt",
           "normal": "Prickskytt",
           "hard": "Salvor"
         }
@@ -302,9 +302,9 @@
         "word": "Prince",
         "aliases": [],
         "hints": {
-          "easy": "Ryttare",
-          "normal": "Lans",
-          "hard": "Rusning"
+          "easy": "Lans",
+          "normal": "Rusning",
+          "hard": "Uppfart"
         }
       }
     }
@@ -324,9 +324,9 @@
         "word": "Wizard",
         "aliases": [],
         "hints": {
-          "easy": "Magiker",
-          "normal": "Eld",
-          "hard": "Marktrupper"
+          "easy": "Eldklot",
+          "normal": "Områdesskada",
+          "hard": "Kåpa"
         }
       }
     }
@@ -348,8 +348,8 @@
           "Mini PEKKA"
         ],
         "hints": {
-          "easy": "Horn",
-          "normal": "Pannkakor",
+          "easy": "Pannkakor",
+          "normal": "Horn",
           "hard": "Rustning"
         }
       }
@@ -370,9 +370,9 @@
         "word": "Spear Goblins",
         "aliases": [],
         "hints": {
-          "easy": "Kastvapen",
-          "normal": "Flygare",
-          "hard": "Räckvidd"
+          "easy": "Spjutkast",
+          "normal": "Trio",
+          "hard": "Luftvärn"
         }
       }
     }
@@ -392,7 +392,7 @@
         "word": "Giant Skeleton",
         "aliases": [],
         "hints": {
-          "easy": "Sprängladdning",
+          "easy": "Dödsbomb",
           "normal": "Blåmössa",
           "hard": "Vägspärr"
         }
@@ -414,9 +414,9 @@
         "word": "Hog Rider",
         "aliases": [],
         "hints": {
-          "easy": "Hammare",
-          "normal": "Flod",
-          "hard": "Försvar"
+          "easy": "Flodhopp",
+          "normal": "Hammare",
+          "hard": "Torn"
         }
       }
     }
@@ -436,7 +436,7 @@
         "word": "Minion Giant",
         "aliases": [],
         "hints": {
-          "easy": "Spott",
+          "easy": "Giftspott",
           "normal": "Tornjägare",
           "hard": "Beskjutning"
         }
@@ -458,7 +458,7 @@
         "word": "Ice Wizard",
         "aliases": [],
         "hints": {
-          "easy": "Kyla",
+          "easy": "Nedkylning",
           "normal": "Projektiler",
           "hard": "Fördröjning"
         }
@@ -504,7 +504,7 @@
         "word": "Guards",
         "aliases": [],
         "hints": {
-          "easy": "Benkrigare",
+          "easy": "Dödsskallar",
           "normal": "Sköldar",
           "hard": "Skydd"
         }
@@ -526,9 +526,9 @@
         "word": "Princess",
         "aliases": [],
         "hints": {
-          "easy": "Bågskytte",
+          "easy": "Långskott",
           "normal": "Eldpilar",
-          "hard": "Räckvidd"
+          "hard": "Bro"
         }
       }
     }
@@ -548,9 +548,9 @@
         "word": "Dark Prince",
         "aliases": [],
         "hints": {
-          "easy": "Ryttare",
-          "normal": "Sköld",
-          "hard": "Svep"
+          "easy": "Sköld",
+          "normal": "Sving",
+          "hard": "Rusning"
         }
       }
     }
@@ -570,9 +570,9 @@
         "word": "Three Musketeers",
         "aliases": [],
         "hints": {
-          "easy": "Krutvapen",
-          "normal": "Delning",
-          "hard": "Formation"
+          "easy": "Bajonetter",
+          "normal": "Trio",
+          "hard": "Salvor"
         }
       }
     }
@@ -592,9 +592,9 @@
         "word": "Lava Hound",
         "aliases": [],
         "hints": {
-          "easy": "Stenvarelse",
+          "easy": "Lavavalpar",
           "normal": "Byggnader",
-          "hard": "Ungar"
+          "hard": "Flygare"
         }
       }
     }
@@ -614,8 +614,8 @@
         "word": "Ice Spirit",
         "aliases": [],
         "hints": {
-          "easy": "Hoppare",
-          "normal": "Frysning",
+          "easy": "Frysning",
+          "normal": "Hoppskott",
           "hard": "Andhämtning"
         }
       }
@@ -636,9 +636,9 @@
         "word": "Fire Spirit",
         "aliases": [],
         "hints": {
-          "easy": "Hoppare",
+          "easy": "Eldsprång",
           "normal": "Explosion",
-          "hard": "Lågor"
+          "hard": "Engångsträff"
         }
       }
     }
@@ -658,9 +658,9 @@
         "word": "Miner",
         "aliases": [],
         "hints": {
-          "easy": "Tunnel",
-          "normal": "Spade",
-          "hard": "Gissningslek"
+          "easy": "Spade",
+          "normal": "Tunnel",
+          "hard": "Överraskning"
         }
       }
     }
@@ -702,9 +702,9 @@
         "word": "Bowler",
         "aliases": [],
         "hints": {
-          "easy": "Jätte",
-          "normal": "Klippa",
-          "hard": "Knuff"
+          "easy": "Klotkast",
+          "normal": "Knuff",
+          "hard": "Bana"
         }
       }
     }
@@ -724,8 +724,8 @@
         "word": "Lumberjack",
         "aliases": [],
         "hints": {
-          "easy": "Yxa",
-          "normal": "Raseri",
+          "easy": "Fallraseri",
+          "normal": "Yxa",
           "hard": "Elixir"
         }
       }
@@ -748,7 +748,7 @@
         "hints": {
           "easy": "Murbräcka",
           "normal": "Bärare",
-          "hard": "Stöt"
+          "hard": "Anloppssträcka"
         }
       }
     }
@@ -768,9 +768,9 @@
         "word": "Inferno Dragon",
         "aliases": [],
         "hints": {
-          "easy": "Stråle",
+          "easy": "Eldstråle",
           "normal": "Laddning",
-          "hard": "Avbrott"
+          "hard": "Nollställning"
         }
       }
     }
@@ -790,9 +790,9 @@
         "word": "Ice Golem",
         "aliases": [],
         "hints": {
-          "easy": "Lockbete",
-          "normal": "Kyla",
-          "hard": "Snö"
+          "easy": "Nedkylning",
+          "normal": "Lockbete",
+          "hard": "Tornmål"
         }
       }
     }
@@ -812,9 +812,9 @@
         "word": "Mega Minion",
         "aliases": [],
         "hints": {
-          "easy": "Rustning",
-          "normal": "Luftförsvar",
-          "hard": "Flygare"
+          "easy": "Luftduell",
+          "normal": "Pansar",
+          "hard": "Ensam"
         }
       }
     }
@@ -856,9 +856,9 @@
         "word": "Goblin Gang",
         "aliases": [],
         "hints": {
-          "easy": "Dolkar",
-          "normal": "Spjut",
-          "hard": "Anfallare"
+          "easy": "Blandtrupp",
+          "normal": "Dolkar",
+          "hard": "Övertal"
         }
       }
     }
@@ -878,9 +878,9 @@
         "word": "Electro Wizard",
         "aliases": [],
         "hints": {
-          "easy": "Blixtar",
+          "easy": "Nedslagsblixt",
           "normal": "Avbrott",
-          "hard": "Nedkomst"
+          "hard": "Delad"
         }
       }
     }
@@ -902,9 +902,9 @@
           "E-Barbs"
         ],
         "hints": {
-          "easy": "Svärd",
-          "normal": "Motdrag",
-          "hard": "Elixir"
+          "easy": "Snabbduo",
+          "normal": "Svärd",
+          "hard": "Motanfall"
         }
       }
     }
@@ -924,9 +924,9 @@
         "word": "Hunter",
         "aliases": [],
         "hints": {
-          "easy": "Skägg",
-          "normal": "Hagel",
-          "hard": "Räckvidd"
+          "easy": "Hagelsvärm",
+          "normal": "Skägg",
+          "hard": "Näravstånd"
         }
       }
     }
@@ -946,8 +946,8 @@
         "word": "Executioner",
         "aliases": [],
         "hints": {
-          "easy": "Mask",
-          "normal": "Yxa",
+          "easy": "Bumerangyxa",
+          "normal": "Mask",
           "hard": "Återkomst"
         }
       }
@@ -968,8 +968,8 @@
         "word": "Bandit",
         "aliases": [],
         "hints": {
-          "easy": "Mask",
-          "normal": "Rusning",
+          "easy": "Skyddsrusning",
+          "normal": "Ögonmask",
           "hard": "Avstånd"
         }
       }
@@ -990,9 +990,9 @@
         "word": "Royal Recruits",
         "aliases": [],
         "hints": {
-          "easy": "Soldater",
+          "easy": "Frontlinje",
           "normal": "Sköldar",
-          "hard": "Front"
+          "hard": "Delning"
         }
       }
     }
@@ -1013,8 +1013,8 @@
         "aliases": [],
         "hints": {
           "easy": "Fladdermöss",
-          "normal": "Närkamp",
-          "hard": "Lufttryck"
+          "normal": "Närstrid",
+          "hard": "Vingslag"
         }
       }
     }
@@ -1056,8 +1056,8 @@
         "word": "Ram Rider",
         "aliases": [],
         "hints": {
-          "easy": "Ryttare",
-          "normal": "Snara",
+          "easy": "Snara",
+          "normal": "Vädur",
           "hard": "Jakt"
         }
       }
@@ -1078,8 +1078,8 @@
         "word": "Zappies",
         "aliases": [],
         "hints": {
-          "easy": "Elmaskiner",
-          "normal": "Stötar",
+          "easy": "Stötmaskiner",
+          "normal": "Robottrio",
           "hard": "Pauser"
         }
       }
@@ -1100,9 +1100,9 @@
         "word": "Rascals",
         "aliases": [],
         "hints": {
-          "easy": "Pojke",
+          "easy": "Tuggummi",
           "normal": "Flickor",
-          "hard": "Tuggummi"
+          "hard": "Frontskydd"
         }
       }
     }
@@ -1122,8 +1122,8 @@
         "word": "Cannon Cart",
         "aliases": [],
         "hints": {
-          "easy": "Artilleri",
-          "normal": "Hjul",
+          "easy": "Hjulkanon",
+          "normal": "Sköld",
           "hard": "Faser"
         }
       }
@@ -1146,8 +1146,8 @@
           "MK"
         ],
         "hints": {
-          "easy": "Rustning",
-          "normal": "Landning",
+          "easy": "Nedslag",
+          "normal": "Hopp",
           "hard": "Avstånd"
         }
       }
@@ -1212,8 +1212,8 @@
         "word": "Wall Breakers",
         "aliases": [],
         "hints": {
-          "easy": "Benrangel",
-          "normal": "Explosion",
+          "easy": "Bombduo",
+          "normal": "Tornrusning",
           "hard": "Lockbete"
         }
       }
@@ -1256,9 +1256,9 @@
         "word": "Goblin Giant",
         "aliases": [],
         "hints": {
-          "easy": "Spjut",
-          "normal": "Kastare",
-          "hard": "Rygg"
+          "easy": "Ryggkastare",
+          "normal": "Spjut",
+          "hard": "Eskort"
         }
       }
     }
@@ -1278,9 +1278,9 @@
         "word": "Fisherman",
         "aliases": [],
         "hints": {
-          "easy": "Ankare",
+          "easy": "Dragankare",
           "normal": "Krok",
-          "hard": "Kung"
+          "hard": "Kungstorn"
         }
       }
     }
@@ -1300,9 +1300,9 @@
         "word": "Magic Archer",
         "aliases": [],
         "hints": {
-          "easy": "Projektil",
-          "normal": "Genomslag",
-          "hard": "Linje"
+          "easy": "Genomslag",
+          "normal": "Skottlinje",
+          "hard": "Geometri"
         }
       }
     }
@@ -1322,9 +1322,9 @@
         "word": "Electro Dragon",
         "aliases": [],
         "hints": {
-          "easy": "Flygare",
-          "normal": "Stötar",
-          "hard": "Kedja"
+          "easy": "Kedjeblixt",
+          "normal": "Bedövning",
+          "hard": "Flygare"
         }
       }
     }
@@ -1366,8 +1366,8 @@
         "word": "Elixir Golem",
         "aliases": [],
         "hints": {
-          "easy": "Fronttrupp",
-          "normal": "Resurser",
+          "easy": "Elixirgåva",
+          "normal": "Delning",
           "hard": "Förskott"
         }
       }
@@ -1388,8 +1388,8 @@
         "word": "Battle Healer",
         "aliases": [],
         "hints": {
-          "easy": "Svärd",
-          "normal": "Läkning",
+          "easy": "Läkslag",
+          "normal": "Vingar",
           "hard": "Eskort"
         }
       }
@@ -1411,8 +1411,8 @@
         "aliases": [],
         "hints": {
           "easy": "Benflygare",
-          "normal": "Eld",
-          "hard": "Svärm"
+          "normal": "Eldandedräkt",
+          "hard": "Par"
         }
       }
     }
@@ -1432,8 +1432,8 @@
         "word": "Heal Spirit",
         "aliases": [],
         "hints": {
-          "easy": "Hoppare",
-          "normal": "Läkning",
+          "easy": "Läkpuls",
+          "normal": "Hoppare",
           "hard": "Engångsträff"
         }
       }
@@ -1454,9 +1454,9 @@
         "word": "Electro Spirit",
         "aliases": [],
         "hints": {
-          "easy": "Hoppare",
-          "normal": "Avbrott",
-          "hard": "Kedja"
+          "easy": "Kedjestöt",
+          "normal": "Hoppare",
+          "hard": "Avbrott"
         }
       }
     }
@@ -1476,9 +1476,9 @@
         "word": "Mother Witch",
         "aliases": [],
         "hints": {
-          "easy": "Förvandling",
-          "normal": "Grisar",
-          "hard": "Förbannelse"
+          "easy": "Grisförvandling",
+          "normal": "Förbannelse",
+          "hard": "Svärm"
         }
       }
     }
@@ -1500,8 +1500,8 @@
           "E-Giant"
         ],
         "hints": {
-          "easy": "Stötar",
-          "normal": "Angripare",
+          "easy": "Kontaktstöt",
+          "normal": "Vedergällning",
           "hard": "Avstånd"
         }
       }
@@ -1544,8 +1544,8 @@
         "word": "Goblin Demolisher",
         "aliases": [],
         "hints": {
-          "easy": "Sprängare",
-          "normal": "Explosion",
+          "easy": "Dödsexplosion",
+          "normal": "Tornrusning",
           "hard": "Stubin"
         }
       }
@@ -1566,9 +1566,9 @@
         "word": "Goblin Machine",
         "aliases": [],
         "hints": {
-          "easy": "Pilot",
-          "normal": "Robot",
-          "hard": "Raket"
+          "easy": "Raketrobot",
+          "normal": "Slag",
+          "hard": "Räckvidd"
         }
       }
     }
@@ -1588,7 +1588,7 @@
         "word": "Suspicious Bush",
         "aliases": [],
         "hints": {
-          "easy": "Löv",
+          "easy": "Smygväxt",
           "normal": "Gömsle",
           "hard": "Prassel"
         }
@@ -1610,9 +1610,9 @@
         "word": "Berserker",
         "aliases": [],
         "hints": {
-          "easy": "Närstrid",
-          "normal": "Tempo",
-          "hard": "Svärd"
+          "easy": "Slagtempo",
+          "normal": "Kortsvärd",
+          "hard": "Närstrid"
         }
       }
     }
@@ -1632,7 +1632,7 @@
         "word": "Rune Giant",
         "aliases": [],
         "hints": {
-          "easy": "Krigare",
+          "easy": "Truppbonus",
           "normal": "Förtrollning",
           "hard": "Front"
         }
@@ -1654,9 +1654,9 @@
         "word": "Spirit Empress",
         "aliases": [],
         "hints": {
-          "easy": "Flygare",
-          "normal": "Elixir",
-          "hard": "Val"
+          "easy": "Dubbelgestalt",
+          "normal": "Drakrygg",
+          "hard": "Elixir"
         }
       }
     }
@@ -1676,9 +1676,9 @@
         "word": "Furnace",
         "aliases": [],
         "hints": {
-          "easy": "Eldtrupper",
+          "easy": "Eldandar",
           "normal": "Kittel",
-          "hard": "Glöd"
+          "hard": "Vandrande"
         }
       }
     }
@@ -1698,8 +1698,8 @@
         "word": "Golem",
         "aliases": [],
         "hints": {
-          "easy": "Sten",
-          "normal": "Småsten",
+          "easy": "Stenjätte",
+          "normal": "Delning",
           "hard": "Explosion"
         }
       }
@@ -1720,8 +1720,8 @@
         "word": "Cannon",
         "aliases": [],
         "hints": {
-          "easy": "Krutvapen",
-          "normal": "Försvar",
+          "easy": "Järnkulor",
+          "normal": "Markförsvar",
           "hard": "Placering"
         }
       }
@@ -1742,7 +1742,7 @@
         "word": "Goblin Hut",
         "aliases": [],
         "hints": {
-          "easy": "Spjut",
+          "easy": "Spjutvakt",
           "normal": "Invånare",
           "hard": "Försvar"
         }
@@ -1764,9 +1764,9 @@
         "word": "Mortar",
         "aliases": [],
         "hints": {
-          "easy": "Belägring",
-          "normal": "Flod",
-          "hard": "Mynning"
+          "easy": "Granatbåge",
+          "normal": "Blindzon",
+          "hard": "Belägring"
         }
       }
     }
@@ -1786,7 +1786,7 @@
         "word": "Inferno Tower",
         "aliases": [],
         "hints": {
-          "easy": "Stråle",
+          "easy": "Eldpelare",
           "normal": "Laddning",
           "hard": "Avbrott"
         }
@@ -1808,9 +1808,9 @@
         "word": "Bomb Tower",
         "aliases": [],
         "hints": {
-          "easy": "Sprängladdningar",
-          "normal": "Angripare",
-          "hard": "Försvar"
+          "easy": "Bombregn",
+          "normal": "Dödsexplosion",
+          "hard": "Vägspärr"
         }
       }
     }
@@ -1830,8 +1830,8 @@
         "word": "Barbarian Hut",
         "aliases": [],
         "hints": {
-          "easy": "Mustascher",
-          "normal": "Trupper",
+          "easy": "Trupputsläpp",
+          "normal": "Mustascher",
           "hard": "Spärr"
         }
       }
@@ -1852,9 +1852,9 @@
         "word": "Tesla",
         "aliases": [],
         "hints": {
-          "easy": "Blixtrar",
-          "normal": "Luftförsvar",
-          "hard": "Gömsle"
+          "easy": "Nedfällbar",
+          "normal": "Elstöt",
+          "hard": "Luftvärn"
         }
       }
     }
@@ -1874,8 +1874,8 @@
         "word": "Elixir Collector",
         "aliases": [],
         "hints": {
-          "easy": "Spelresurs",
-          "normal": "Kostnad",
+          "easy": "Resursproduktion",
+          "normal": "Byggnad",
           "hard": "Investering"
         }
       }
@@ -1896,8 +1896,8 @@
         "word": "X-Bow",
         "aliases": [],
         "hints": {
-          "easy": "Belägring",
-          "normal": "Räckvidd",
+          "easy": "Pilsalva",
+          "normal": "Belägring",
           "hard": "Flod"
         }
       }
@@ -1918,9 +1918,9 @@
         "word": "Tombstone",
         "aliases": [],
         "hints": {
-          "easy": "Benkrigare",
-          "normal": "Byggnad",
-          "hard": "Försvar"
+          "easy": "Dödsutsläpp",
+          "normal": "Benkrigare",
+          "hard": "Byggnad"
         }
       }
     }
@@ -1940,9 +1940,9 @@
         "word": "Goblin Cage",
         "aliases": [],
         "hints": {
-          "easy": "Slagskämpe",
-          "normal": "Motanfall",
-          "hard": "Galler"
+          "easy": "Galler",
+          "normal": "Slagskämpe",
+          "hard": "Motanfall"
         }
       }
     }
@@ -1962,9 +1962,9 @@
         "word": "Goblin Drill",
         "aliases": [],
         "hints": {
-          "easy": "Grävning",
-          "normal": "Arena",
-          "hard": "Anfall"
+          "easy": "Markborr",
+          "normal": "Uppdykande",
+          "hard": "Överraskning"
         }
       }
     }
@@ -1984,9 +1984,9 @@
         "word": "Fireball",
         "aliases": [],
         "hints": {
-          "easy": "Projektil",
-          "normal": "Svärm",
-          "hard": "Placering"
+          "easy": "Eldklot",
+          "normal": "Knuff",
+          "hard": "Svärm"
         }
       }
     }
@@ -2006,9 +2006,9 @@
         "word": "Arrows",
         "aliases": [],
         "hints": {
-          "easy": "Projektiler",
-          "normal": "Luftsvärmar",
-          "hard": "Nedslag"
+          "easy": "Pilregn",
+          "normal": "Luftsvärm",
+          "hard": "Täckning"
         }
       }
     }
@@ -2029,7 +2029,7 @@
         "aliases": [],
         "hints": {
           "easy": "Attacktempo",
-          "normal": "Raseri",
+          "normal": "Fartökning",
           "hard": "Sekunder"
         }
       }
@@ -2050,9 +2050,9 @@
         "word": "Rocket",
         "aliases": [],
         "hints": {
-          "easy": "Projektil",
-          "normal": "Rök",
-          "hard": "Restid"
+          "easy": "Rökspår",
+          "normal": "Områdesträff",
+          "hard": "Flygtid"
         }
       }
     }
@@ -2072,8 +2072,8 @@
         "word": "Goblin Barrel",
         "aliases": [],
         "hints": {
-          "easy": "Dolkar",
-          "normal": "Angripare",
+          "easy": "Lufttunna",
+          "normal": "Dolkar",
           "hard": "Landning"
         }
       }
@@ -2094,8 +2094,8 @@
         "word": "Freeze",
         "aliases": [],
         "hints": {
-          "easy": "Formel",
-          "normal": "Torn",
+          "easy": "Stillastående",
+          "normal": "Köldzon",
           "hard": "Överraskning"
         }
       }
@@ -2116,8 +2116,8 @@
         "word": "Mirror",
         "aliases": [],
         "hints": {
-          "easy": "Upprepning",
-          "normal": "Kopia",
+          "easy": "Extraupplaga",
+          "normal": "Elixirtillägg",
           "hard": "Ordning"
         }
       }
@@ -2138,8 +2138,8 @@
         "word": "Lightning",
         "aliases": [],
         "hints": {
-          "easy": "Blixtar",
-          "normal": "Uppladdning",
+          "easy": "Blixtnedslag",
+          "normal": "Trippelträff",
           "hard": "Avbrott"
         }
       }
@@ -2160,8 +2160,8 @@
         "word": "Zap",
         "aliases": [],
         "hints": {
-          "easy": "Elstöt",
-          "normal": "Laddning",
+          "easy": "Snabbstöt",
+          "normal": "Bedövning",
           "hard": "Paus"
         }
       }
@@ -2183,8 +2183,8 @@
         "aliases": [],
         "hints": {
           "easy": "Giftmoln",
-          "normal": "Område",
-          "hard": "Tid"
+          "normal": "Varaktighet",
+          "hard": "Område"
         }
       }
     }
@@ -2204,9 +2204,9 @@
         "word": "Graveyard",
         "aliases": [],
         "hints": {
-          "easy": "Benkrigare",
-          "normal": "Område",
-          "hard": "Uppkomst"
+          "easy": "Skelettvåg",
+          "normal": "Uppkomst",
+          "hard": "Varaktighet"
         }
       }
     }
@@ -2229,8 +2229,8 @@
         ],
         "hints": {
           "easy": "Trästam",
-          "normal": "Anfallare",
-          "hard": "Rullning"
+          "normal": "Rullning",
+          "hard": "Markbana"
         }
       }
     }
@@ -2250,9 +2250,9 @@
         "word": "Tornado",
         "aliases": [],
         "hints": {
-          "easy": "Vindvirvel",
-          "normal": "Kung",
-          "hard": "Samling"
+          "easy": "Ihopdragning",
+          "normal": "Vindvirvel",
+          "hard": "Kungstorn"
         }
       }
     }
@@ -2294,9 +2294,9 @@
         "word": "Earthquake",
         "aliases": [],
         "hints": {
-          "easy": "Markskakning",
-          "normal": "Försvar",
-          "hard": "Lufttrupper"
+          "easy": "Byggnadsskada",
+          "normal": "Markskakning",
+          "hard": "Långsamhet"
         }
       }
     }
@@ -2316,9 +2316,9 @@
         "word": "Barbarian Barrel",
         "aliases": [],
         "hints": {
-          "easy": "Behållare",
-          "normal": "Försvarare",
-          "hard": "Rullningen"
+          "easy": "Tunnrullning",
+          "normal": "Svärdsman",
+          "hard": "Försvar"
         }
       }
     }
@@ -2360,9 +2360,9 @@
         "word": "Royal Delivery",
         "aliases": [],
         "hints": {
-          "easy": "Soldat",
-          "normal": "Landning",
-          "hard": "Försvarspaketet"
+          "easy": "Fallskada",
+          "normal": "Rekryt",
+          "hard": "Egenhalva"
         }
       }
     }
@@ -2382,9 +2382,9 @@
         "word": "Void",
         "aliases": [],
         "hints": {
-          "easy": "Cirkel",
+          "easy": "Ensamträff",
           "normal": "Utspädning",
-          "hard": "Ensam"
+          "hard": "Cirkel"
         }
       }
     }
@@ -2404,8 +2404,8 @@
         "word": "Goblin Curse",
         "aliases": [],
         "hints": {
-          "easy": "Angripare",
-          "normal": "Bräcklig",
+          "easy": "Förvandling",
+          "normal": "Skadeökning",
           "hard": "Ringen"
         }
       }
@@ -2426,8 +2426,8 @@
         "word": "Vines",
         "aliases": [],
         "hints": {
-          "easy": "Växtformel",
-          "normal": "Räckvidd",
+          "easy": "Fastlåsning",
+          "normal": "Växtlighet",
           "hard": "Klunga"
         }
       }
@@ -2448,8 +2448,8 @@
         "word": "Golden Knight",
         "aliases": [],
         "hints": {
-          "easy": "Svärdskämpe",
-          "normal": "Rusning",
+          "easy": "Kedjerusning",
+          "normal": "Pansar",
           "hard": "Framryckning"
         }
       }
@@ -2470,9 +2470,9 @@
         "word": "Skeleton King",
         "aliases": [],
         "hints": {
-          "easy": "Benkrigare",
-          "normal": "Själar",
-          "hard": "Anfall"
+          "easy": "Själar",
+          "normal": "Återkallelse",
+          "hard": "Svärm"
         }
       }
     }
@@ -2514,8 +2514,8 @@
         "word": "Mighty Miner",
         "aliases": [],
         "hints": {
-          "easy": "Borrtrupp",
-          "normal": "Tunnel",
+          "easy": "Stegringsborr",
+          "normal": "Sidbyte",
           "hard": "Bomb"
         }
       }
@@ -2536,8 +2536,8 @@
         "word": "Monk",
         "aliases": [],
         "hints": {
-          "easy": "Projektiler",
-          "normal": "Slag",
+          "easy": "Projektilretur",
+          "normal": "Knuff",
           "hard": "Lugn"
         }
       }
@@ -2558,9 +2558,9 @@
         "word": "Little Prince",
         "aliases": [],
         "hints": {
-          "easy": "Armborst",
-          "normal": "Tempo",
-          "hard": "Förstärkning"
+          "easy": "Livvakt",
+          "normal": "Armborst",
+          "hard": "Tempo"
         }
       }
     }
@@ -2580,9 +2580,9 @@
         "word": "Goblinstein",
         "aliases": [],
         "hints": {
-          "easy": "Monster",
-          "normal": "Laboratorium",
-          "hard": "Blixt"
+          "easy": "Blixtlänk",
+          "normal": "Monster",
+          "hard": "Laboratorium"
         }
       }
     }
@@ -2603,7 +2603,7 @@
         "aliases": [],
         "hints": {
           "easy": "Rökgranat",
-          "normal": "Retirera",
+          "normal": "Bakåthopp",
           "hard": "Hörn"
         }
       }
@@ -2624,9 +2624,9 @@
         "word": "Tower Princess",
         "aliases": [],
         "hints": {
-          "easy": "Bågskytte",
-          "normal": "Försvar",
-          "hard": "Arena"
+          "easy": "Standardtorn",
+          "normal": "Pilbåge",
+          "hard": "Försvar"
         }
       }
     }
@@ -2646,9 +2646,9 @@
         "word": "Cannoneer",
         "aliases": [],
         "hints": {
-          "easy": "Tornförsvar",
-          "normal": "Skott",
-          "hard": "Eldkraft"
+          "easy": "Tungtorn",
+          "normal": "Kanonkulor",
+          "hard": "Skottpaus"
         }
       }
     }
@@ -2668,9 +2668,9 @@
         "word": "Dagger Duchess",
         "aliases": [],
         "hints": {
-          "easy": "Tornförsvar",
+          "easy": "Dolkförråd",
           "normal": "Påfyllning",
-          "hard": "Anfall"
+          "hard": "Skottsalva"
         }
       }
     }
@@ -2690,8 +2690,8 @@
         "word": "Royal Chef",
         "aliases": [],
         "hints": {
-          "easy": "Tornförsvar",
-          "normal": "Pannkaka",
+          "easy": "Pannkaka",
+          "normal": "Nivåhöjning",
           "hard": "Bonus"
         }
       }

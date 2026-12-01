@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sv" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15131b">
+  <title>{{ 'Live-spel' if games is defined else 'Admininloggning' }} · {{ config.APP_NAME }}</title>
+  <link rel="icon" href="{{ url_for('static', filename='icons/icon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+  {% if games is defined %}
+  <script type="module" src="{{ url_for('static', filename='js/admin.mjs') }}"></script>
+  {% endif %}
+</head>
+<body>
+  <a href="#admin-main" class="skip-link">Till innehållet</a>
+  <header class="site-header">
+    <div class="layout site-header__inner">
+      <a class="brand" href="{{ url_for('home') }}">
+        <span class="brand-mark" aria-hidden="true">?</span>
+        <span class="brand__copy">{{ config.APP_NAME }}<span class="brand__slogan">Till spelet</span></span>
+      </a>
+      {% if games is defined %}
+      <form method="post" action="{{ url_for('admin.logout') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <button class="button button--ghost" type="submit">Logga ut</button>
+      </form>
+      {% endif %}
+    </div>
+  </header>
+  <main class="layout app-main" id="admin-main" tabindex="-1">
+    {% if games is defined %}
+    <div class="page-header">
+      <h1>Live-spel</h1>
+    </div>
+    <p id="admin-update-error" class="notice" role="status" hidden></p>
+    <div class="stack" id="admin-games" data-games-url="{{ url_for('admin.games') }}" data-login-url="{{ url_for('admin.dashboard') }}">
+      {% include 'admin_games.html' %}
+    </div>
+    {% else %}
+    <section class="panel stack admin-login" aria-labelledby="admin-heading">
+      <h1 id="admin-heading">Admininloggning</h1>
+      {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      <form class="stack" method="post" action="{{ url_for('admin.login') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <label class="field">
+          Användarnamn
+          <input name="username" autocomplete="username" required>
+        </label>
+        <label class="field">
+          Lösenord
+          <input name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button class="button" type="submit">Logga in</button>
+      </form>
+    </section>
+    {% endif %}
+  </main>
+</body>
+</html>

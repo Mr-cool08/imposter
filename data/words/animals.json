@@ -77,8 +77,8 @@
         "aliases": [],
         "hints": {
           "easy": "pip",
-          "normal": "grönsaker",
-          "hard": "sällskapsdjur"
+          "normal": "hö",
+          "hard": "flockdjur"
         }
       }
     }
@@ -97,7 +97,7 @@
         "word": "Hamster",
         "aliases": [],
         "hints": {
-          "easy": "hjul",
+          "easy": "springhjul",
           "normal": "kindpåsar",
           "hard": "nattaktiv"
         }
@@ -139,9 +139,9 @@
         "word": "Chinchilla",
         "aliases": [],
         "hints": {
-          "easy": "mjuk",
-          "normal": "päls",
-          "hard": "sandbad"
+          "easy": "sandbad",
+          "normal": "mjuk",
+          "hard": "bergssluttning"
         }
       }
     }
@@ -164,8 +164,8 @@
         ],
         "hints": {
           "easy": "gräver",
-          "normal": "sand",
-          "hard": "svans"
+          "normal": "öken",
+          "hard": "gnager"
         }
       }
     }
@@ -184,9 +184,9 @@
         "word": "Tamråtta",
         "aliases": [],
         "hints": {
-          "easy": "gnagare",
-          "normal": "nyfiken",
-          "hard": "klättring"
+          "easy": "långsvansad",
+          "normal": "gnager",
+          "hard": "nyfiken"
         }
       }
     }
@@ -205,8 +205,8 @@
         "word": "Mjölkko",
         "aliases": [],
         "hints": {
-          "easy": "mjölk",
-          "normal": "mule",
+          "easy": "juver",
+          "normal": "bås",
           "hard": "idissla"
         }
       }
@@ -247,7 +247,7 @@
         "word": "Åsna",
         "aliases": [],
         "hints": {
-          "easy": "åsneskri",
+          "easy": "skri",
           "normal": "envis",
           "hard": "packning"
         }
@@ -271,8 +271,8 @@
         ],
         "hints": {
           "easy": "tryne",
-          "normal": "lera",
-          "hard": "knorr"
+          "normal": "knorr",
+          "hard": "lera"
         }
       }
     }
@@ -312,7 +312,7 @@
         "word": "Get",
         "aliases": [],
         "hints": {
-          "easy": "bräker",
+          "easy": "skägg",
           "normal": "horn",
           "hard": "bergssluttning"
         }
@@ -335,7 +335,7 @@
         "hints": {
           "easy": "ull",
           "normal": "andinsk",
-          "hard": "tamdjur"
+          "hard": "betesmark"
         }
       }
     }
@@ -396,9 +396,9 @@
         "word": "Tvåpucklig kamel",
         "aliases": [],
         "hints": {
-          "easy": "pucklar",
+          "easy": "karavan",
           "normal": "stäpp",
-          "hard": "karavan"
+          "hard": "ullig"
         }
       }
     }
@@ -438,8 +438,8 @@
         "word": "Vattenbuffel",
         "aliases": [],
         "hints": {
-          "easy": "horn",
-          "normal": "risfält",
+          "easy": "risfält",
+          "normal": "horn",
           "hard": "dragdjur"
         }
       }
@@ -503,7 +503,7 @@
         "hints": {
           "easy": "ränder",
           "normal": "rovdjur",
-          "hard": "mangrove"
+          "hard": "sumpskog"
         }
       }
     }
@@ -523,8 +523,8 @@
         "aliases": [],
         "hints": {
           "easy": "sprinter",
-          "normal": "fläckar",
-          "hard": "acceleration"
+          "normal": "acceleration",
+          "hard": "fläckar"
         }
       }
     }
@@ -543,9 +543,9 @@
         "word": "Leopard",
         "aliases": [],
         "hints": {
-          "easy": "fläckar",
-          "normal": "klättrare",
-          "hard": "träd"
+          "easy": "trädklättrare",
+          "normal": "rosetter",
+          "hard": "nattjakt"
         }
       }
     }
@@ -564,7 +564,7 @@
         "word": "Jaguar",
         "aliases": [],
         "hints": {
-          "easy": "fläckar",
+          "easy": "rosetter",
           "normal": "Amazonas",
           "hard": "bett"
         }
@@ -587,9 +587,9 @@
           "Bergslejon"
         ],
         "hints": {
-          "easy": "smygjägare",
-          "normal": "ensam",
-          "hard": "berg"
+          "easy": "berg",
+          "normal": "smygjägare",
+          "hard": "ensam"
         }
       }
     }
@@ -610,7 +610,7 @@
         "hints": {
           "easy": "ränder",
           "normal": "savann",
-          "hard": "bräker"
+          "hard": "hjord"
         }
       }
     }
@@ -629,7 +629,7 @@
         "word": "Giraff",
         "aliases": [],
         "hints": {
-          "easy": "långhals",
+          "easy": "långhalsad",
           "normal": "savann",
           "hard": "akacia"
         }
@@ -694,7 +694,7 @@
         "hints": {
           "easy": "bröstdunk",
           "normal": "silverrygg",
-          "hard": "grupp"
+          "hard": "växtätare"
         }
       }
     }
@@ -715,7 +715,7 @@
         "hints": {
           "easy": "redskap",
           "normal": "människoapa",
-          "hard": "termiter"
+          "hard": "insekter"
         }
       }
     }
@@ -780,9 +780,9 @@
           "Räv"
         ],
         "hints": {
-          "easy": "yvig",
-          "normal": "listig",
-          "hard": "gryt"
+          "easy": "listig",
+          "normal": "gryt",
+          "hard": "skymning"
         }
       }
     }
@@ -803,7 +803,7 @@
         "hints": {
           "easy": "ide",
           "normal": "ramar",
-          "hard": "bär"
+          "hard": "blåbär"
         }
       }
     }
@@ -824,7 +824,7 @@
         "hints": {
           "easy": "packis",
           "normal": "vit",
-          "hard": "sälar"
+          "hard": "isolering"
         }
       }
     }
@@ -888,8 +888,8 @@
         "aliases": [],
         "hints": {
           "easy": "stank",
-          "normal": "varningsfärg",
-          "hard": "randig"
+          "normal": "randig",
+          "hard": "nattaktiv"
         }
       }
     }
@@ -950,9 +950,9 @@
         "word": "Ekorre",
         "aliases": [],
         "hints": {
-          "easy": "ekollon",
+          "easy": "nötsamlare",
           "normal": "yvig",
-          "hard": "klättrar"
+          "hard": "trädkronor"
         }
       }
     }
@@ -1013,9 +1013,9 @@
         "word": "Älg",
         "aliases": [],
         "hints": {
-          "easy": "horn",
+          "easy": "skovelhorn",
           "normal": "skogsbryn",
-          "hard": "trafiksäkerhet"
+          "hard": "viltstängsel"
         }
       }
     }
@@ -1035,8 +1035,8 @@
         "aliases": [],
         "hints": {
           "easy": "släde",
-          "normal": "fjäll",
-          "hard": "lav"
+          "normal": "lav",
+          "hard": "fjäll"
         }
       }
     }
@@ -1100,8 +1100,8 @@
         "aliases": [],
         "hints": {
           "easy": "snabel",
-          "normal": "tropik",
-          "hard": "simmare"
+          "normal": "simmare",
+          "hard": "tropik"
         }
       }
     }
@@ -1143,8 +1143,8 @@
           "Myrslok"
         ],
         "hints": {
-          "easy": "tunga",
-          "normal": "termiter",
+          "easy": "termiter",
+          "normal": "tunga",
           "hard": "klor"
         }
       }
@@ -1166,7 +1166,7 @@
         "hints": {
           "easy": "pansar",
           "normal": "gräver",
-          "hard": "skymning"
+          "hard": "insektsjakt"
         }
       }
     }
@@ -1208,7 +1208,7 @@
           "Katta"
         ],
         "hints": {
-          "easy": "svans",
+          "easy": "randig",
           "normal": "Madagaskar",
           "hard": "klättrare"
         }
@@ -1294,8 +1294,8 @@
         "word": "Känguru",
         "aliases": [],
         "hints": {
-          "easy": "pung",
-          "normal": "skutt",
+          "easy": "skutt",
+          "normal": "pung",
           "hard": "bakben"
         }
       }
@@ -1336,9 +1336,9 @@
         "word": "Vombat",
         "aliases": [],
         "hints": {
-          "easy": "grävare",
-          "normal": "pung",
-          "hard": "spillning"
+          "easy": "pung",
+          "normal": "grävare",
+          "hard": "underjordisk"
         }
       }
     }
@@ -1359,8 +1359,8 @@
           "Pungdjävul"
         ],
         "hints": {
-          "easy": "pungdjur",
-          "normal": "skrik",
+          "easy": "skrik",
+          "normal": "pungdjur",
           "hard": "asätare"
         }
       }
@@ -1380,7 +1380,7 @@
         "word": "Näbbdjur",
         "aliases": [],
         "hints": {
-          "easy": "näbb",
+          "easy": "anknäbb",
           "normal": "ägg",
           "hard": "sporre"
         }
@@ -1424,9 +1424,9 @@
           "Opossum"
         ],
         "hints": {
-          "easy": "orörlig",
-          "normal": "pung",
-          "hard": "klättrare"
+          "easy": "pung",
+          "normal": "orörlig",
+          "hard": "asätare"
         }
       }
     }
@@ -1467,8 +1467,8 @@
         "aliases": [],
         "hints": {
           "easy": "ekolod",
-          "normal": "natt",
-          "hard": "flygare"
+          "normal": "flygare",
+          "hard": "natt"
         }
       }
     }
@@ -1490,7 +1490,7 @@
         ],
         "hints": {
           "easy": "hårlös",
-          "normal": "koloni",
+          "normal": "underjordisk",
           "hard": "drottning"
         }
       }
@@ -1512,8 +1512,8 @@
           "Prärieulv"
         ],
         "hints": {
-          "easy": "prärie",
-          "normal": "ylande",
+          "easy": "ylande",
+          "normal": "slättland",
           "hard": "anpassning"
         }
       }
@@ -1559,9 +1559,9 @@
           "Mindre panda"
         ],
         "hints": {
-          "easy": "bambu",
-          "normal": "Himalaya",
-          "hard": "klättrare"
+          "easy": "rostfärgad",
+          "normal": "bambu",
+          "hard": "bergsskog"
         }
       }
     }
@@ -1584,7 +1584,7 @@
         "hints": {
           "easy": "öron",
           "normal": "öken",
-          "hard": "nattaktiv"
+          "hard": "värmeavledning"
         }
       }
     }
@@ -1606,7 +1606,7 @@
         ],
         "hints": {
           "easy": "fläckar",
-          "normal": "flock",
+          "normal": "samjakt",
           "hard": "uthållighet"
         }
       }
@@ -1626,8 +1626,8 @@
         "word": "Järv",
         "aliases": [],
         "hints": {
-          "easy": "mårddjur",
-          "normal": "fjäll",
+          "easy": "fjäll",
+          "normal": "mårddjur",
           "hard": "asätare"
         }
       }
@@ -1647,9 +1647,9 @@
         "word": "Hermelin",
         "aliases": [],
         "hints": {
-          "easy": "snövitt",
-          "normal": "vinterpäls",
-          "hard": "svanstipp"
+          "easy": "vinterpäls",
+          "normal": "svanstipp",
+          "hard": "sommardräkt"
         }
       }
     }
@@ -1691,8 +1691,8 @@
         "word": "Småvessla",
         "aliases": [],
         "hints": {
-          "easy": "mårddjur",
-          "normal": "musjägare",
+          "easy": "musjägare",
+          "normal": "mårddjur",
           "hard": "tunnlar"
         }
       }
@@ -1714,9 +1714,9 @@
           "Skogsmård"
         ],
         "hints": {
-          "easy": "smidig",
+          "easy": "strupfläck",
           "normal": "träd",
-          "hard": "strupfläck"
+          "hard": "smidig"
         }
       }
     }
@@ -1736,8 +1736,8 @@
         "aliases": [],
         "hints": {
           "easy": "armgång",
-          "normal": "regnskog",
-          "hard": "sång"
+          "normal": "sång",
+          "hard": "regnskog"
         }
       }
     }
@@ -1777,9 +1777,9 @@
         "word": "Näsapa",
         "aliases": [],
         "hints": {
-          "easy": "jättenäsa",
-          "normal": "Borneo",
-          "hard": "mangrove"
+          "easy": "Borneo",
+          "normal": "mangrove",
+          "hard": "flock"
         }
       }
     }
@@ -1821,9 +1821,9 @@
           "Aye-aye"
         ],
         "hints": {
-          "easy": "långfinger",
-          "normal": "Madagaskar",
-          "hard": "knacka"
+          "easy": "Madagaskar",
+          "normal": "knackar",
+          "hard": "nattaktiv"
         }
       }
     }
@@ -1866,8 +1866,8 @@
         ],
         "hints": {
           "easy": "migration",
-          "normal": "savann",
-          "hard": "hjord"
+          "normal": "hjord",
+          "hard": "savann"
         }
       }
     }
@@ -1886,8 +1886,8 @@
         "word": "Impala",
         "aliases": [],
         "hints": {
-          "easy": "språng",
-          "normal": "antilop",
+          "easy": "antilop",
+          "normal": "språng",
           "hard": "savann"
         }
       }
@@ -1932,9 +1932,9 @@
           "Stenbock"
         ],
         "hints": {
-          "easy": "bockhorn",
-          "normal": "klättring",
-          "hard": "klippor"
+          "easy": "klippklättrare",
+          "normal": "bockhorn",
+          "hard": "bete"
         }
       }
     }
@@ -1953,9 +1953,9 @@
         "word": "Myskoxe",
         "aliases": [],
         "hints": {
-          "easy": "päls",
+          "easy": "försvarsring",
           "normal": "Arktis",
-          "hard": "försvarsring"
+          "hard": "tätpälsad"
         }
       }
     }
@@ -1976,9 +1976,9 @@
           "Vattensvin"
         ],
         "hints": {
-          "easy": "gnagare",
-          "normal": "vatten",
-          "hard": "flock"
+          "easy": "jättegnagare",
+          "normal": "simmare",
+          "hard": "betar"
         }
       }
     }
@@ -1997,8 +1997,8 @@
         "word": "Präriehund",
         "aliases": [],
         "hints": {
-          "easy": "koloni",
-          "normal": "vissel",
+          "easy": "vissel",
+          "normal": "koloni",
           "hard": "jordhåla"
         }
       }
@@ -2020,9 +2020,9 @@
           "Trädpiggsvin"
         ],
         "hints": {
-          "easy": "taggar",
+          "easy": "taggklädd",
           "normal": "gnagare",
-          "hard": "klättring"
+          "hard": "bark"
         }
       }
     }
@@ -2040,8 +2040,8 @@
         "aliases": [],
         "hints": {
           "easy": "Antarktis",
-          "normal": "fågel",
-          "hard": "äggvärmare"
+          "normal": "äggvärmare",
+          "hard": "koloni"
         }
       }
     }
@@ -2059,8 +2059,8 @@
         "aliases": [],
         "hints": {
           "easy": "ägg",
-          "normal": "snabb",
-          "hard": "bakben"
+          "normal": "löpare",
+          "hard": "savann"
         }
       }
     }
@@ -2077,8 +2077,8 @@
         "word": "Emu",
         "aliases": [],
         "hints": {
-          "easy": "flygoförmögen",
-          "normal": "Australien",
+          "easy": "Australien",
+          "normal": "flygoförmögen",
           "hard": "ägg"
         }
       }
@@ -2116,8 +2116,8 @@
         "aliases": [],
         "hints": {
           "easy": "näbbpåse",
-          "normal": "fiskar",
-          "hard": "skopa"
+          "normal": "skopa",
+          "hard": "fiskstim"
         }
       }
     }
@@ -2134,9 +2134,9 @@
         "word": "Påfågel",
         "aliases": [],
         "hints": {
-          "easy": "praktfjädrar",
-          "normal": "solfjäder",
-          "hard": "ögonfläckar"
+          "easy": "solfjäder",
+          "normal": "ögonfläckar",
+          "hard": "prakt"
         }
       }
     }
@@ -2153,8 +2153,8 @@
         "word": "Knölsvan",
         "aliases": [],
         "hints": {
-          "easy": "vit",
-          "normal": "långhals",
+          "easy": "långhalsad",
+          "normal": "vit",
           "hard": "fräsande"
         }
       }
@@ -2172,8 +2172,8 @@
         "word": "Gräsand",
         "aliases": [],
         "hints": {
-          "easy": "grönhuvud",
-          "normal": "kvack",
+          "easy": "kvack",
+          "normal": "grönhuvad",
           "hard": "damm"
         }
       }
@@ -2229,9 +2229,9 @@
         "word": "Stork",
         "aliases": [],
         "hints": {
-          "easy": "skorsten",
+          "easy": "bebis",
           "normal": "näbbklapper",
-          "hard": "bebis"
+          "hard": "skorsten"
         }
       }
     }
@@ -2267,9 +2267,9 @@
         "word": "Mås",
         "aliases": [],
         "hints": {
-          "easy": "fiskmås",
-          "normal": "skri",
-          "hard": "kust"
+          "easy": "skri",
+          "normal": "kust",
+          "hard": "fiskrens"
         }
       }
     }
@@ -2324,9 +2324,9 @@
         "word": "Skarv",
         "aliases": [],
         "hints": {
-          "easy": "dykare",
-          "normal": "fisk",
-          "hard": "vingvädring"
+          "easy": "vingtorkning",
+          "normal": "dykare",
+          "hard": "koloni"
         }
       }
     }
@@ -2343,8 +2343,8 @@
         "word": "Berguv",
         "aliases": [],
         "hints": {
-          "easy": "örontofsar",
-          "normal": "uggla",
+          "easy": "uggla",
+          "normal": "örontofsar",
           "hard": "natt"
         }
       }
@@ -2457,8 +2457,8 @@
         "word": "Korp",
         "aliases": [],
         "hints": {
-          "easy": "svart",
-          "normal": "kraxar",
+          "easy": "kraxar",
+          "normal": "svart",
           "hard": "mytologi"
         }
       }
@@ -2533,7 +2533,7 @@
         "word": "Gök",
         "aliases": [],
         "hints": {
-          "easy": "gucku",
+          "easy": "gol",
           "normal": "boparasit",
           "hard": "vårtecken"
         }
@@ -2552,8 +2552,8 @@
         "word": "Kolibri",
         "aliases": [],
         "hints": {
-          "easy": "nektar",
-          "normal": "hovrar",
+          "easy": "hovrar",
+          "normal": "nektar",
           "hard": "vingslag"
         }
       }
@@ -2593,8 +2593,8 @@
         "aliases": [],
         "hints": {
           "easy": "papegoja",
-          "normal": "nyfiken",
-          "hard": "fjäll"
+          "normal": "fjäll",
+          "hard": "nyfiken"
         }
       }
     }
@@ -2611,9 +2611,9 @@
         "word": "Blåval",
         "aliases": [],
         "hints": {
-          "easy": "jättelik",
+          "easy": "störst",
           "normal": "krill",
-          "hard": "hav"
+          "hard": "vandring"
         }
       }
     }
@@ -2670,8 +2670,8 @@
           "Öresvin"
         ],
         "hints": {
-          "easy": "ekolokalisering",
-          "normal": "lekfull",
+          "easy": "akrobatik",
+          "normal": "ekolod",
           "hard": "vattenyta"
         }
       }
@@ -2691,7 +2691,7 @@
         "hints": {
           "easy": "djupdykare",
           "normal": "bläckfisk",
-          "hard": "djupdyk"
+          "hard": "tandval"
         }
       }
     }
@@ -2727,7 +2727,7 @@
         "word": "Vitval",
         "aliases": [],
         "hints": {
-          "easy": "vit",
+          "easy": "snövit",
           "normal": "vissling",
           "hard": "arktisk"
         }
@@ -2765,9 +2765,9 @@
         "word": "Knubbsäl",
         "aliases": [],
         "hints": {
-          "easy": "kobb",
-          "normal": "kust",
-          "hard": "fisk"
+          "easy": "fläckig",
+          "normal": "kobb",
+          "hard": "fiskstim"
         }
       }
     }
@@ -2784,8 +2784,8 @@
         "word": "Manat",
         "aliases": [],
         "hints": {
-          "easy": "sjöko",
-          "normal": "sjögräs",
+          "easy": "sjögräs",
+          "normal": "fenor",
           "hard": "långsam"
         }
       }
@@ -2803,9 +2803,9 @@
         "word": "Tumlare",
         "aliases": [],
         "hints": {
-          "easy": "skygg",
-          "normal": "ekolod",
-          "hard": "kustnära"
+          "easy": "ekolod",
+          "normal": "kustnära",
+          "hard": "skygg"
         }
       }
     }
@@ -2842,7 +2842,7 @@
         "aliases": [],
         "hints": {
           "easy": "sidögon",
-          "normal": "fenor",
+          "normal": "bredhuvad",
           "hard": "grupp"
         }
       }
@@ -2861,8 +2861,8 @@
         "aliases": [],
         "hints": {
           "easy": "rocka",
-          "normal": "plankton",
-          "hard": "glidflykt"
+          "normal": "glidflykt",
+          "hard": "plankton"
         }
       }
     }
@@ -2901,8 +2901,8 @@
         "aliases": [],
         "hints": {
           "easy": "klippskreva",
-          "normal": "tänder",
-          "hard": "gömställe"
+          "normal": "vasstandad",
+          "hard": "slingrar"
         }
       }
     }
@@ -2919,9 +2919,9 @@
         "word": "Gädda",
         "aliases": [],
         "hints": {
-          "easy": "gäddhugg",
-          "normal": "vasstandad",
-          "hard": "vass"
+          "easy": "vasstandad",
+          "normal": "vass",
+          "hard": "bakhåll"
         }
       }
     }
@@ -2938,8 +2938,8 @@
         "word": "Abborre",
         "aliases": [],
         "hints": {
-          "easy": "ränder",
-          "normal": "taggfena",
+          "easy": "taggfena",
+          "normal": "ränder",
           "hard": "insjö"
         }
       }
@@ -2976,7 +2976,7 @@
         "word": "Segelfisk",
         "aliases": [],
         "hints": {
-          "easy": "ryggfena",
+          "easy": "solfjäder",
           "normal": "hastighet",
           "hard": "tropikerna"
         }
@@ -2995,8 +2995,8 @@
         "word": "Clownfisk",
         "aliases": [],
         "hints": {
-          "easy": "orange",
-          "normal": "anemon",
+          "easy": "anemon",
+          "normal": "orange",
           "hard": "symbios"
         }
       }
@@ -3014,8 +3014,8 @@
         "word": "Sjöhäst",
         "aliases": [],
         "hints": {
-          "easy": "gripsvans",
-          "normal": "yngelpåse",
+          "easy": "yngelpåse",
+          "normal": "gripsvans",
           "hard": "lodrät"
         }
       }
@@ -3033,7 +3033,7 @@
         "word": "Klumpfisk",
         "aliases": [],
         "hints": {
-          "easy": "platt",
+          "easy": "skivformad",
           "normal": "jättelik",
           "hard": "vattenyta"
         }
@@ -3052,8 +3052,8 @@
         "word": "Vanlig åttaarmad bläckfisk",
         "aliases": [],
         "hints": {
-          "easy": "armar",
-          "normal": "sugkoppar",
+          "easy": "sugkoppar",
+          "normal": "armar",
           "hard": "kamouflage"
         }
       }
@@ -3071,8 +3071,8 @@
         "word": "Jättebläckfisk",
         "aliases": [],
         "hints": {
-          "easy": "tentakler",
-          "normal": "djuphav",
+          "easy": "djuphav",
+          "normal": "tentakler",
           "hard": "ögon"
         }
       }
@@ -3090,9 +3090,9 @@
         "word": "Sepiabläckfisk",
         "aliases": [],
         "hints": {
-          "easy": "bläck",
-          "normal": "kamouflage",
-          "hard": "skal"
+          "easy": "kamouflage",
+          "normal": "skal",
+          "hard": "bottenliv"
         }
       }
     }
@@ -3109,9 +3109,9 @@
         "word": "Öronmanet",
         "aliases": [],
         "hints": {
-          "easy": "manet",
+          "easy": "ringar",
           "normal": "genomskinlig",
-          "hard": "ringar"
+          "hard": "kustvatten"
         }
       }
     }
@@ -3186,8 +3186,8 @@
         "aliases": [],
         "hints": {
           "easy": "käkar",
-          "normal": "bakhåll",
-          "hard": "flodbank"
+          "normal": "flodbank",
+          "hard": "bakhåll"
         }
       }
     }
@@ -3245,8 +3245,8 @@
         "aliases": [],
         "hints": {
           "easy": "jätteskal",
-          "normal": "långsam",
-          "hard": "ögrupp"
+          "normal": "ögrupp",
+          "hard": "betesdjur"
         }
       }
     }
@@ -3264,8 +3264,8 @@
         "aliases": [],
         "hints": {
           "easy": "jätteödla",
-          "normal": "gift",
-          "hard": "ögrupp"
+          "normal": "ögrupp",
+          "hard": "gift"
         }
       }
     }
@@ -3322,9 +3322,9 @@
           "Gecko"
         ],
         "hints": {
-          "easy": "klättring",
+          "easy": "väggklättrare",
           "normal": "trampdynor",
-          "hard": "vägg"
+          "hard": "tak"
         }
       }
     }
@@ -3420,7 +3420,7 @@
         "aliases": [],
         "hints": {
           "easy": "jätteorm",
-          "normal": "vatten",
+          "normal": "våtmark",
           "hard": "kvävning"
         }
       }
@@ -3438,9 +3438,9 @@
         "word": "Nätpyton",
         "aliases": [],
         "hints": {
-          "easy": "nätmönster",
-          "normal": "längd",
-          "hard": "slingrar"
+          "easy": "längd",
+          "normal": "mönstrad",
+          "hard": "bakhåll"
         }
       }
     }
@@ -3458,7 +3458,7 @@
         "aliases": [],
         "hints": {
           "easy": "kvack",
-          "normal": "grodyngel",
+          "normal": "yngel",
           "hard": "damm"
         }
       }
@@ -3515,8 +3515,8 @@
         "aliases": [],
         "hints": {
           "easy": "ryggkam",
-          "normal": "småvatten",
-          "hard": "lekdräkt"
+          "normal": "lekdräkt",
+          "hard": "småvatten"
         }
       }
     }
@@ -3533,9 +3533,9 @@
         "word": "Grottolm",
         "aliases": [],
         "hints": {
-          "easy": "grottor",
+          "easy": "blind",
           "normal": "blek",
-          "hard": "blind"
+          "hard": "grundvatten"
         }
       }
     }
@@ -3552,8 +3552,8 @@
         "word": "Honungsbi",
         "aliases": [],
         "hints": {
-          "easy": "nektar",
-          "normal": "kupa",
+          "easy": "kupa",
+          "normal": "nektar",
           "hard": "pollinerar"
         }
       }
@@ -3610,8 +3610,8 @@
         "aliases": [],
         "hints": {
           "easy": "jättelik",
-          "normal": "surr",
-          "hard": "trädholk"
+          "normal": "bo",
+          "hard": "surr"
         }
       }
     }
@@ -3647,9 +3647,9 @@
         "word": "Bladskärarmyra",
         "aliases": [],
         "hints": {
-          "easy": "blad",
-          "normal": "svamp",
-          "hard": "kolonier"
+          "easy": "svampodling",
+          "normal": "kolonier",
+          "hard": "tropik"
         }
       }
     }
@@ -3685,8 +3685,8 @@
         "word": "Husfluga",
         "aliases": [],
         "hints": {
-          "easy": "surr",
-          "normal": "flugsmälla",
+          "easy": "flugsmälla",
+          "normal": "surr",
           "hard": "fasettögon"
         }
       }
@@ -3781,7 +3781,7 @@
         "aliases": [],
         "hints": {
           "easy": "jättevingar",
-          "normal": "nattfjäril",
+          "normal": "nattaktiv",
           "hard": "kokong"
         }
       }
@@ -3819,8 +3819,8 @@
         "aliases": [],
         "hints": {
           "easy": "hornkäkar",
-          "normal": "ek",
-          "hard": "skalbagge"
+          "normal": "skalbagge",
+          "hard": "murken"
         }
       }
     }
@@ -3838,8 +3838,8 @@
         "aliases": [],
         "hints": {
           "easy": "tång",
-          "normal": "nattaktiv",
-          "hard": "fukt"
+          "normal": "fukt",
+          "hard": "sprickor"
         }
       }
     }
@@ -3875,9 +3875,9 @@
         "word": "Fältsyrsa",
         "aliases": [],
         "hints": {
-          "easy": "syrsa",
-          "normal": "spelar",
-          "hard": "skymning"
+          "easy": "spelar",
+          "normal": "äng",
+          "hard": "torräng"
         }
       }
     }
@@ -3894,9 +3894,9 @@
         "word": "Bönsyrsa",
         "aliases": [],
         "hints": {
-          "easy": "böneställning",
-          "normal": "rovdjur",
-          "hard": "framben"
+          "easy": "fångstben",
+          "normal": "bakhåll",
+          "hard": "kamouflage"
         }
       }
     }
@@ -3914,8 +3914,8 @@
         "aliases": [],
         "hints": {
           "easy": "hårig",
-          "normal": "spindel",
-          "hard": "håla"
+          "normal": "håla",
+          "hard": "byte"
         }
       }
     }
@@ -3951,8 +3951,8 @@
         "word": "Korsspindel",
         "aliases": [],
         "hints": {
-          "easy": "korsmönster",
-          "normal": "nät",
+          "easy": "hjulnät",
+          "normal": "teckning",
           "hard": "trädgård"
         }
       }
@@ -3989,9 +3989,9 @@
         "word": "Trädgårdssnäcka",
         "aliases": [],
         "hints": {
-          "easy": "snäcka",
-          "normal": "skal",
-          "hard": "ränder"
+          "easy": "skal",
+          "normal": "ränder",
+          "hard": "fukt"
         }
       }
     }
@@ -4027,9 +4027,9 @@
         "word": "Gråsugga",
         "aliases": [],
         "hints": {
-          "easy": "källare",
-          "normal": "fuktigt",
-          "hard": "kräftdjur"
+          "easy": "kräftdjur",
+          "normal": "källare",
+          "hard": "fuktigt"
         }
       }
     }

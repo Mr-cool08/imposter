@@ -13,8 +13,8 @@
         "word": "Skolryggsäck",
         "aliases": [],
         "hints": {
-          "easy": "axelrem",
-          "normal": "läroböcker",
+          "easy": "läroböcker",
+          "normal": "axelrem",
           "hard": "packning"
         }
       }
@@ -76,9 +76,9 @@
         "word": "Pennvässare",
         "aliases": [],
         "hints": {
-          "easy": "blyerts",
+          "easy": "spetsning",
           "normal": "spån",
-          "hard": "spets"
+          "hard": "blyerts"
         }
       }
     }
@@ -97,8 +97,8 @@
         "word": "Skolkrita",
         "aliases": [],
         "hints": {
-          "easy": "damm",
-          "normal": "tavla",
+          "easy": "tavla",
+          "normal": "damm",
           "hard": "knarr"
         }
       }
@@ -181,7 +181,7 @@
         "word": "Gradskiva",
         "aliases": [],
         "hints": {
-          "easy": "vinkel",
+          "easy": "grader",
           "normal": "halvcirkel",
           "hard": "mätning"
         }
@@ -202,8 +202,8 @@
         "word": "Rittriangel",
         "aliases": [],
         "hints": {
-          "easy": "geometri",
-          "normal": "rätvinklig",
+          "easy": "rätvinklig",
+          "normal": "geometri",
           "hard": "ritning"
         }
       }
@@ -267,7 +267,7 @@
         "hints": {
           "easy": "kvadrater",
           "normal": "koordinater",
-          "hard": "axlar"
+          "hard": "layout"
         }
       }
     }
@@ -350,8 +350,8 @@
         "aliases": [],
         "hints": {
           "easy": "grundämnen",
-          "normal": "grupper",
-          "hard": "atomnummer"
+          "normal": "atomnummer",
+          "hard": "grupper"
         }
       }
     }
@@ -370,9 +370,9 @@
         "word": "Jordglob",
         "aliases": [],
         "hints": {
-          "easy": "jordklot",
-          "normal": "kontinenter",
-          "hard": "rotation"
+          "easy": "kontinenter",
+          "normal": "rotation",
+          "hard": "stativ"
         }
       }
     }
@@ -391,8 +391,8 @@
         "word": "Väggkarta",
         "aliases": [],
         "hints": {
-          "easy": "geografi",
-          "normal": "länder",
+          "easy": "klassrum",
+          "normal": "geografi",
           "hard": "upphängning"
         }
       }
@@ -454,9 +454,9 @@
         "word": "Glasbägare",
         "aliases": [],
         "hints": {
-          "easy": "vätska",
-          "normal": "pip",
-          "hard": "blandning"
+          "easy": "hällpip",
+          "normal": "blandning",
+          "hard": "vätska"
         }
       }
     }
@@ -539,8 +539,8 @@
         "aliases": [],
         "hints": {
           "easy": "surhet",
-          "normal": "färgskala",
-          "hard": "indikator"
+          "normal": "indikator",
+          "hard": "färgskala"
         }
       }
     }
@@ -601,8 +601,8 @@
         "word": "Räknekuber",
         "aliases": [],
         "hints": {
-          "easy": "räkning",
-          "normal": "byggklossar",
+          "easy": "block",
+          "normal": "räkning",
           "hard": "grupper"
         }
       }
@@ -622,8 +622,8 @@
         "word": "Bråkcirklar",
         "aliases": [],
         "hints": {
-          "easy": "delar",
-          "normal": "tårtbitar",
+          "easy": "tårtbitar",
+          "normal": "delar",
           "hard": "helhet"
         }
       }
@@ -706,8 +706,8 @@
         "word": "Klassfoto",
         "aliases": [],
         "hints": {
-          "easy": "elever",
-          "normal": "uppställning",
+          "easy": "uppställning",
+          "normal": "elever",
           "hard": "minne"
         }
       }
@@ -748,9 +748,9 @@
         "word": "Betygsbesked",
         "aliases": [],
         "hints": {
-          "easy": "resultat",
+          "easy": "omdöme",
           "normal": "termin",
-          "hard": "omdöme"
+          "hard": "resultat"
         }
       }
     }
@@ -832,9 +832,9 @@
         "word": "Skjorta",
         "aliases": [],
         "hints": {
-          "easy": "knappar",
-          "normal": "krage",
-          "hard": "manschetter"
+          "easy": "krage",
+          "normal": "knappar",
+          "hard": "slips"
         }
       }
     }
@@ -853,9 +853,9 @@
         "word": "Blus",
         "aliases": [],
         "hints": {
-          "easy": "topp",
-          "normal": "tyg",
-          "hard": "drapering"
+          "easy": "damöverdel",
+          "normal": "drapering",
+          "hard": "tyg"
         }
       }
     }
@@ -876,7 +876,7 @@
         "hints": {
           "easy": "ärmlös",
           "normal": "träning",
-          "hard": "sommar"
+          "hard": "värme"
         }
       }
     }
@@ -895,9 +895,9 @@
         "word": "Pikétröja",
         "aliases": [],
         "hints": {
-          "easy": "krage",
+          "easy": "tennis",
           "normal": "knappslå",
-          "hard": "tennis"
+          "hard": "krage"
         }
       }
     }
@@ -937,9 +937,9 @@
         "word": "Collegetröja",
         "aliases": [],
         "hints": {
-          "easy": "fleece",
-          "normal": "ribbkant",
-          "hard": "ledig"
+          "easy": "muddar",
+          "normal": "fritid",
+          "hard": "mjuk"
         }
       }
     }
@@ -958,9 +958,9 @@
         "word": "Kofta",
         "aliases": [],
         "hints": {
-          "easy": "stickad",
-          "normal": "knäppning",
-          "hard": "lager"
+          "easy": "knäppning",
+          "normal": "stickad",
+          "hard": "ytterplagg"
         }
       }
     }
@@ -980,8 +980,8 @@
         "aliases": [],
         "hints": {
           "easy": "högkrage",
-          "normal": "hals",
-          "hard": "vikning"
+          "normal": "vikning",
+          "hard": "vinterplagg"
         }
       }
     }
@@ -1022,8 +1022,8 @@
         "aliases": [],
         "hints": {
           "easy": "vattentät",
-          "normal": "luva",
-          "hard": "skyfall"
+          "normal": "skyfall",
+          "hard": "luva"
         }
       }
     }
@@ -1043,8 +1043,8 @@
         "aliases": [],
         "hints": {
           "easy": "fjädrar",
-          "normal": "vinter",
-          "hard": "isolering"
+          "normal": "isolering",
+          "hard": "vinter"
         }
       }
     }
@@ -1063,9 +1063,9 @@
         "word": "Trenchcoat",
         "aliases": [],
         "hints": {
-          "easy": "bälte",
-          "normal": "dubbelknäppt",
-          "hard": "stormklaff"
+          "easy": "dubbelknäppt",
+          "normal": "bälte",
+          "hard": "regn"
         }
       }
     }
@@ -1105,8 +1105,8 @@
         "word": "Kostymväst",
         "aliases": [],
         "hints": {
-          "easy": "kostym",
-          "normal": "ärmlös",
+          "easy": "ärmlös",
+          "normal": "tredelad",
           "hard": "knappar"
         }
       }
@@ -1149,9 +1149,9 @@
           "Laboratorierock"
         ],
         "hints": {
-          "easy": "vit",
+          "easy": "experiment",
           "normal": "skydd",
-          "hard": "experiment"
+          "hard": "vit"
         }
       }
     }
@@ -1170,9 +1170,9 @@
         "word": "Hängselbyxor",
         "aliases": [],
         "hints": {
-          "easy": "hängslen",
+          "easy": "bröstficka",
           "normal": "snickare",
-          "hard": "bröstficka"
+          "hard": "arbetsplagg"
         }
       }
     }
@@ -1255,8 +1255,8 @@
         "aliases": [],
         "hints": {
           "easy": "resår",
-          "normal": "ledigt",
-          "hard": "snörning"
+          "normal": "snörning",
+          "hard": "helg"
         }
       }
     }
@@ -1297,8 +1297,8 @@
         "aliases": [],
         "hints": {
           "easy": "kortbenad",
-          "normal": "sommar",
-          "hard": "knän"
+          "normal": "knän",
+          "hard": "strandpromenad"
         }
       }
     }
@@ -1319,7 +1319,7 @@
         "hints": {
           "easy": "skotsk",
           "normal": "tartan",
-          "hard": "veck"
+          "hard": "högtidsdräkt"
         }
       }
     }
@@ -1338,9 +1338,9 @@
         "word": "Veckad kjol",
         "aliases": [],
         "hints": {
-          "easy": "veck",
+          "easy": "pressning",
           "normal": "svaj",
-          "hard": "pressning"
+          "hard": "skolfest"
         }
       }
     }
@@ -1362,7 +1362,7 @@
         ],
         "hints": {
           "easy": "gala",
-          "normal": "lång",
+          "normal": "golvlång",
           "hard": "fest"
         }
       }
@@ -1382,9 +1382,9 @@
         "word": "Hängselklänning",
         "aliases": [],
         "hints": {
-          "easy": "ärmlös",
-          "normal": "lager",
-          "hard": "hängslen"
+          "easy": "axelband",
+          "normal": "ärmlös",
+          "hard": "överdel"
         }
       }
     }
@@ -1403,9 +1403,9 @@
         "word": "Strumpbyxor",
         "aliases": [],
         "hints": {
-          "easy": "nylonstrumpor",
-          "normal": "stretch",
-          "hard": "finmaskig"
+          "easy": "tights",
+          "normal": "finmaskig",
+          "hard": "stretch"
         }
       }
     }
@@ -1446,8 +1446,8 @@
         "aliases": [],
         "hints": {
           "easy": "underkläder",
-          "normal": "resår",
-          "hard": "lösa"
+          "normal": "lös",
+          "hard": "resår"
         }
       }
     }
@@ -1508,9 +1508,9 @@
         "word": "Pyjamas",
         "aliases": [],
         "hints": {
-          "easy": "säng",
-          "normal": "mys",
-          "hard": "natt"
+          "easy": "natt",
+          "normal": "säng",
+          "hard": "mys"
         }
       }
     }
@@ -1530,8 +1530,8 @@
         "aliases": [],
         "hints": {
           "easy": "sovplagg",
-          "normal": "lös",
-          "hard": "natt"
+          "normal": "ledigt",
+          "hard": "lakan"
         }
       }
     }
@@ -1550,9 +1550,9 @@
         "word": "Badrock",
         "aliases": [],
         "hints": {
-          "easy": "morgonrock",
+          "easy": "frotté",
           "normal": "bälte",
-          "hard": "frotté"
+          "hard": "bastu"
         }
       }
     }
@@ -1571,9 +1571,9 @@
         "word": "Baddräkt",
         "aliases": [],
         "hints": {
-          "easy": "simning",
-          "normal": "hel",
-          "hard": "bassäng"
+          "easy": "heldräkt",
+          "normal": "simning",
+          "hard": "klor"
         }
       }
     }
@@ -1614,8 +1614,8 @@
         "aliases": [],
         "hints": {
           "easy": "simning",
-          "normal": "resår",
-          "hard": "strand"
+          "normal": "badhus",
+          "hard": "resår"
         }
       }
     }
@@ -1655,8 +1655,8 @@
         "word": "Sari",
         "aliases": [],
         "hints": {
-          "easy": "drapering",
-          "normal": "Indien",
+          "easy": "Indien",
+          "normal": "drapering",
           "hard": "veck"
         }
       }
@@ -1719,8 +1719,8 @@
         "aliases": [],
         "hints": {
           "easy": "skärm",
-          "normal": "sol",
-          "hard": "baseball"
+          "normal": "baseball",
+          "hard": "skugga"
         }
       }
     }
@@ -1739,9 +1739,9 @@
         "word": "Stickad mössa",
         "aliases": [],
         "hints": {
-          "easy": "stickad",
-          "normal": "vinter",
-          "hard": "öron"
+          "easy": "garn",
+          "normal": "öron",
+          "hard": "vinterkyla"
         }
       }
     }
@@ -1760,9 +1760,9 @@
         "word": "Basker",
         "aliases": [],
         "hints": {
-          "easy": "rund",
-          "normal": "platt",
-          "hard": "filt"
+          "easy": "filt",
+          "normal": "rund",
+          "hard": "ateljé"
         }
       }
     }
@@ -1781,8 +1781,8 @@
         "word": "Fiskarhatt",
         "aliases": [],
         "hints": {
-          "easy": "brätte",
-          "normal": "fisketur",
+          "easy": "nedåtlutande",
+          "normal": "brätte",
           "hard": "sol"
         }
       }
@@ -1823,8 +1823,8 @@
         "word": "Tumvantar",
         "aliases": [],
         "hints": {
-          "easy": "tumme",
-          "normal": "vinter",
+          "easy": "fyrfingerfack",
+          "normal": "kyla",
           "hard": "värme"
         }
       }
@@ -1844,9 +1844,9 @@
         "word": "Fingervantar",
         "aliases": [],
         "hints": {
-          "easy": "fingrar",
+          "easy": "finmotorik",
           "normal": "kyla",
-          "hard": "handflata"
+          "hard": "fodrad"
         }
       }
     }
@@ -1865,9 +1865,9 @@
         "word": "Halsduk",
         "aliases": [],
         "hints": {
-          "easy": "hals",
-          "normal": "vinter",
-          "hard": "vind"
+          "easy": "halsvärme",
+          "normal": "vind",
+          "hard": "ytterplagg"
         }
       }
     }
@@ -1886,8 +1886,8 @@
         "word": "Slips",
         "aliases": [],
         "hints": {
-          "easy": "krage",
-          "normal": "knut",
+          "easy": "knut",
+          "normal": "krage",
           "hard": "kostym"
         }
       }
@@ -1971,7 +1971,7 @@
         "aliases": [],
         "hints": {
           "easy": "skjortärm",
-          "normal": "manschett",
+          "normal": "dubbelmanschett",
           "hard": "metall"
         }
       }
@@ -1992,8 +1992,8 @@
         "aliases": [],
         "hints": {
           "easy": "nål",
-          "normal": "smycke",
-          "hard": "slag"
+          "normal": "slag",
+          "hard": "smycke"
         }
       }
     }
@@ -2012,9 +2012,9 @@
         "word": "Halsband med hänge",
         "aliases": [],
         "hints": {
-          "easy": "halssmycke",
+          "easy": "berlock",
           "normal": "kedja",
-          "hard": "medaljong"
+          "hard": "utsmyckning"
         }
       }
     }
@@ -2034,7 +2034,7 @@
         "aliases": [],
         "hints": {
           "easy": "örsnibb",
-          "normal": "lås",
+          "normal": "stiftlås",
           "hard": "diskret"
         }
       }
@@ -2076,8 +2076,8 @@
         "aliases": [],
         "hints": {
           "easy": "sigill",
-          "normal": "vapen",
-          "hard": "gravyr"
+          "normal": "gravyr",
+          "hard": "släkt"
         }
       }
     }
@@ -2118,8 +2118,8 @@
         "aliases": [],
         "hints": {
           "easy": "knyta",
-          "normal": "öglor",
-          "hard": "snörning"
+          "normal": "öljetter",
+          "hard": "öglor"
         }
       }
     }
@@ -2139,8 +2139,8 @@
         "aliases": [],
         "hints": {
           "easy": "vattenpöl",
-          "normal": "vattentät",
-          "hard": "lera"
+          "normal": "lera",
+          "hard": "vattentät"
         }
       }
     }
@@ -2224,9 +2224,9 @@
         "word": "Loafers",
         "aliases": [],
         "hints": {
-          "easy": "instick",
-          "normal": "ovandel",
-          "hard": "läder"
+          "easy": "slip-on",
+          "normal": "läder",
+          "hard": "ovandel"
         }
       }
     }
@@ -2245,9 +2245,9 @@
         "word": "Ballerinaskor",
         "aliases": [],
         "hints": {
-          "easy": "platt",
-          "normal": "rundad",
-          "hard": "dans"
+          "easy": "dansinspirerad",
+          "normal": "platt",
+          "hard": "rundad"
         }
       }
     }
@@ -2287,9 +2287,9 @@
         "word": "Handväska",
         "aliases": [],
         "hints": {
-          "easy": "axel",
-          "normal": "innehåll",
-          "hard": "nycklar"
+          "easy": "axelrem",
+          "normal": "nycklar",
+          "hard": "innehåll"
         }
       }
     }
@@ -2539,9 +2539,9 @@
         "word": "Vind",
         "aliases": [],
         "hints": {
-          "easy": "takbjälkar",
-          "normal": "förvaring",
-          "hard": "taklucka"
+          "easy": "taklucka",
+          "normal": "takbjälkar",
+          "hard": "förvaring"
         }
       }
     }
@@ -2581,8 +2581,8 @@
         "word": "Pannrum",
         "aliases": [],
         "hints": {
-          "easy": "uppvärmning",
-          "normal": "värmepanna",
+          "easy": "värmepanna",
+          "normal": "uppvärmning",
           "hard": "rör"
         }
       }
@@ -2646,9 +2646,9 @@
         "word": "Groventré",
         "aliases": [],
         "hints": {
-          "easy": "leriga",
-          "normal": "stövlar",
-          "hard": "förrum"
+          "easy": "stövlar",
+          "normal": "lera",
+          "hard": "avskrapning"
         }
       }
     }
@@ -2689,8 +2689,8 @@
         "aliases": [],
         "hints": {
           "easy": "leksaker",
-          "normal": "lek",
-          "hard": "golvyta"
+          "normal": "golvyta",
+          "hard": "stök"
         }
       }
     }
@@ -2730,9 +2730,9 @@
         "word": "Klassrum",
         "aliases": [],
         "hints": {
-          "easy": "elever",
-          "normal": "lektioner",
-          "hard": "skolbänkar"
+          "easy": "lektioner",
+          "normal": "skolbänkar",
+          "hard": "elever"
         }
       }
     }
@@ -2753,7 +2753,7 @@
           "Personalrum"
         ],
         "hints": {
-          "easy": "lärare",
+          "easy": "personal",
           "normal": "rast",
           "hard": "kaffe"
         }
@@ -2776,7 +2776,7 @@
           "Rektorns kontor"
         ],
         "hints": {
-          "easy": "rektor",
+          "easy": "skolledning",
           "normal": "samtal",
           "hard": "beslut"
         }
@@ -2798,8 +2798,8 @@
         "aliases": [],
         "hints": {
           "easy": "lån",
-          "normal": "böcker",
-          "hard": "tystnad"
+          "normal": "tystnad",
+          "hard": "hyllor"
         }
       }
     }
@@ -2841,8 +2841,8 @@
         "word": "Gymnastiksal",
         "aliases": [],
         "hints": {
-          "easy": "idrott",
-          "normal": "ribbstolar",
+          "easy": "ribbstolar",
+          "normal": "idrott",
           "hard": "boll"
         }
       }
@@ -2862,9 +2862,9 @@
         "word": "Omklädningsrum",
         "aliases": [],
         "hints": {
-          "easy": "bänkar",
-          "normal": "klädbyte",
-          "hard": "skåp"
+          "easy": "klädbyte",
+          "normal": "skåp",
+          "hard": "bänkar"
         }
       }
     }
@@ -2988,9 +2988,9 @@
         "word": "Datorsal",
         "aliases": [],
         "hints": {
-          "easy": "datorer",
-          "normal": "skärmar",
-          "hard": "inloggning"
+          "easy": "inloggning",
+          "normal": "tangentbord",
+          "hard": "sittplatser"
         }
       }
     }
@@ -3074,7 +3074,7 @@
         "hints": {
           "easy": "mjukhet",
           "normal": "doft",
-          "hard": "slutsköljning"
+          "hard": "dosering"
         }
       }
     }
@@ -3094,8 +3094,8 @@
         "aliases": [],
         "hints": {
           "easy": "förbehandling",
-          "normal": "spill",
-          "hard": "gnuggning"
+          "normal": "gnuggning",
+          "hard": "spill"
         }
       }
     }
@@ -3135,9 +3135,9 @@
         "word": "Torktumlare",
         "aliases": [],
         "hints": {
-          "easy": "trumma",
-          "normal": "ludd",
-          "hard": "värme"
+          "easy": "ludd",
+          "normal": "trumma",
+          "hard": "varmluft"
         }
       }
     }
@@ -3198,8 +3198,8 @@
         "word": "Tvättlina",
         "aliases": [],
         "hints": {
-          "easy": "lina",
-          "normal": "nypor",
+          "easy": "nypor",
+          "normal": "upphängning",
           "hard": "vind"
         }
       }
@@ -3242,9 +3242,9 @@
         "word": "Strykjärn",
         "aliases": [],
         "hints": {
-          "easy": "värme",
-          "normal": "veck",
-          "hard": "ånga"
+          "easy": "släta",
+          "normal": "ånga",
+          "hard": "textilvård"
         }
       }
     }
@@ -3263,9 +3263,9 @@
         "word": "Strykbräda",
         "aliases": [],
         "hints": {
-          "easy": "ställning",
-          "normal": "veck",
-          "hard": "fällbar"
+          "easy": "fällbar",
+          "normal": "pressning",
+          "hard": "överdrag"
         }
       }
     }
@@ -3307,9 +3307,9 @@
           "Tvättpåse i nät"
         ],
         "hints": {
-          "easy": "nät",
+          "easy": "fintvätt",
           "normal": "dragkedja",
-          "hard": "fintvätt"
+          "hard": "sortering"
         }
       }
     }
@@ -3329,8 +3329,8 @@
         "aliases": [],
         "hints": {
           "easy": "missfärgning",
-          "normal": "överföring",
-          "hard": "infångning"
+          "normal": "kulörtvätt",
+          "hard": "överföring"
         }
       }
     }
@@ -3396,8 +3396,8 @@
         "aliases": [],
         "hints": {
           "easy": "ånga",
-          "normal": "hängande",
-          "hard": "veck"
+          "normal": "veck",
+          "hard": "hängande"
         }
       }
     }
@@ -3438,8 +3438,8 @@
         "aliases": [],
         "hints": {
           "easy": "borst",
-          "normal": "läder",
-          "hard": "damm"
+          "normal": "putsning",
+          "hard": "söm"
         }
       }
     }
@@ -3458,9 +3458,9 @@
         "word": "Skokräm",
         "aliases": [],
         "hints": {
-          "easy": "glans",
-          "normal": "läder",
-          "hard": "polering"
+          "easy": "läderglans",
+          "normal": "polering",
+          "hard": "färg"
         }
       }
     }
@@ -3481,7 +3481,7 @@
         "hints": {
           "easy": "läst",
           "normal": "form",
-          "hard": "veck"
+          "hard": "skrynklor"
         }
       }
     }
@@ -3500,8 +3500,8 @@
         "word": "Klädgalge",
         "aliases": [],
         "hints": {
-          "easy": "axlar",
-          "normal": "krok",
+          "easy": "krok",
+          "normal": "axlar",
           "hard": "garderob"
         }
       }
@@ -3521,9 +3521,9 @@
         "word": "Torkboll",
         "aliases": [],
         "hints": {
-          "easy": "ull",
-          "normal": "studs",
-          "hard": "separation"
+          "easy": "separation",
+          "normal": "ull",
+          "hard": "studs"
         }
       }
     }
@@ -3611,8 +3611,8 @@
         ],
         "hints": {
           "easy": "sopa",
-          "normal": "borst",
-          "hard": "skaft"
+          "normal": "skaft",
+          "hard": "förråd"
         }
       }
     }
@@ -3635,7 +3635,7 @@
         ],
         "hints": {
           "easy": "smulor",
-          "normal": "skyffla",
+          "normal": "uppsamling",
           "hard": "skräp"
         }
       }
@@ -3659,8 +3659,8 @@
         ],
         "hints": {
           "easy": "golvtvätt",
-          "normal": "blött",
-          "hard": "hink"
+          "normal": "hink",
+          "hard": "vridning"
         }
       }
     }
@@ -3681,8 +3681,8 @@
         "aliases": [],
         "hints": {
           "easy": "fjädrar",
-          "normal": "damm",
-          "hard": "hylla"
+          "normal": "hylla",
+          "hard": "lättstädning"
         }
       }
     }
@@ -3702,9 +3702,9 @@
         "word": "Skurborste",
         "aliases": [],
         "hints": {
-          "easy": "borst",
-          "normal": "skrubb",
-          "hard": "envis"
+          "easy": "skrubbning",
+          "normal": "golv",
+          "hard": "tryck"
         }
       }
     }
@@ -3724,9 +3724,9 @@
         "word": "Dammsugare",
         "aliases": [],
         "hints": {
-          "easy": "sug",
-          "normal": "slang",
-          "hard": "munstycke"
+          "easy": "slang",
+          "normal": "munstycke",
+          "hard": "brummande"
         }
       }
     }
@@ -3746,7 +3746,7 @@
         "word": "Dammsugarpåse",
         "aliases": [],
         "hints": {
-          "easy": "damm",
+          "easy": "uppsamling",
           "normal": "filter",
           "hard": "byte"
         }
@@ -3771,8 +3771,8 @@
         ],
         "hints": {
           "easy": "gummiblad",
-          "normal": "fönster",
-          "hard": "ränder"
+          "normal": "ränder",
+          "hard": "putsning"
         }
       }
     }
@@ -3794,7 +3794,7 @@
           "wc-borste"
         ],
         "hints": {
-          "easy": "toalett",
+          "easy": "klosett",
           "normal": "skål",
           "hard": "hygien"
         }
@@ -3818,9 +3818,9 @@
           "mikrofibertrasa"
         ],
         "hints": {
-          "easy": "repfri",
-          "normal": "damm",
-          "hard": "fibrer"
+          "easy": "fintrådig",
+          "normal": "repfri",
+          "hard": "damm"
         }
       }
     }
@@ -3867,8 +3867,8 @@
         ],
         "hints": {
           "easy": "handskydd",
-          "normal": "vatten",
-          "hard": "städning"
+          "normal": "städning",
+          "hard": "vatten"
         }
       }
     }
@@ -3912,7 +3912,7 @@
         "word": "Pedalhink",
         "aliases": [],
         "hints": {
-          "easy": "fotpedal",
+          "easy": "fotöppning",
           "normal": "lock",
           "hard": "skräp"
         }
@@ -3935,7 +3935,7 @@
         "aliases": [],
         "hints": {
           "easy": "sugkopp",
-          "normal": "stopp",
+          "normal": "avloppsstopp",
           "hard": "pumpning"
         }
       }
@@ -3958,9 +3958,9 @@
           "fönsterputs"
         ],
         "hints": {
-          "easy": "fönster",
+          "easy": "ränder",
           "normal": "spray",
-          "hard": "ränder"
+          "hard": "speglar"
         }
       }
     }
@@ -3980,9 +3980,9 @@
         "word": "Avkalkningsmedel",
         "aliases": [],
         "hints": {
-          "easy": "kalk",
+          "easy": "beläggning",
           "normal": "vinäger",
-          "hard": "beläggning"
+          "hard": "vattenkokare"
         }
       }
     }
@@ -4004,8 +4004,8 @@
           "möbelputs"
         ],
         "hints": {
-          "easy": "trä",
-          "normal": "glans",
+          "easy": "glans",
+          "normal": "trä",
           "hard": "torkning"
         }
       }
@@ -4028,9 +4028,9 @@
           "diskmedel"
         ],
         "hints": {
-          "easy": "disk",
+          "easy": "fettlösning",
           "normal": "skum",
-          "hard": "fett"
+          "hard": "svamp"
         }
       }
     }
@@ -4052,9 +4052,9 @@
           "disktablett"
         ],
         "hints": {
-          "easy": "dos",
-          "normal": "disk",
-          "hard": "kapsel"
+          "easy": "dosbit",
+          "normal": "diskning",
+          "hard": "upplösning"
         }
       }
     }
@@ -4076,9 +4076,9 @@
           "luktspray"
         ],
         "hints": {
-          "easy": "lukt",
-          "normal": "doft",
-          "hard": "dimma"
+          "easy": "rumsdoft",
+          "normal": "dimma",
+          "hard": "lukt"
         }
       }
     }
@@ -4098,9 +4098,9 @@
         "word": "Hushållspapper",
         "aliases": [],
         "hints": {
-          "easy": "spill",
-          "normal": "uppsugning",
-          "hard": "köksrulle"
+          "easy": "uppsugning",
+          "normal": "spill",
+          "hard": "avrivning"
         }
       }
     }
@@ -4191,8 +4191,8 @@
         "aliases": [],
         "hints": {
           "easy": "frotté",
-          "normal": "torka",
-          "hard": "dusch"
+          "normal": "dusch",
+          "hard": "fukt"
         }
       }
     }
@@ -4212,9 +4212,9 @@
         "word": "Tvättlapp",
         "aliases": [],
         "hints": {
-          "easy": "tvättning",
+          "easy": "ansiktstvätt",
           "normal": "fukt",
-          "hard": "ansikte"
+          "hard": "hygien"
         }
       }
     }
@@ -4330,9 +4330,9 @@
           "tvålkaka"
         ],
         "hints": {
-          "easy": "lödder",
-          "normal": "handtvätt",
-          "hard": "form"
+          "easy": "handtvätt",
+          "normal": "lödder",
+          "hard": "hal"
         }
       }
     }
@@ -4354,9 +4354,9 @@
           "duschgel"
         ],
         "hints": {
-          "easy": "lödder",
+          "easy": "kroppstvätt",
           "normal": "flaska",
-          "hard": "kropp"
+          "hard": "parfym"
         }
       }
     }
@@ -4376,9 +4376,9 @@
         "word": "Schampo",
         "aliases": [],
         "hints": {
-          "easy": "hår",
-          "normal": "lödder",
-          "hard": "hårbotten"
+          "easy": "hårtvätt",
+          "normal": "hårbotten",
+          "hard": "lödder"
         }
       }
     }
@@ -4400,7 +4400,7 @@
           "hårbalsam"
         ],
         "hints": {
-          "easy": "tovigt",
+          "easy": "utredning",
           "normal": "mjukhet",
           "hard": "sköljning"
         }
@@ -4466,9 +4466,9 @@
         "word": "Tandtråd",
         "aliases": [],
         "hints": {
-          "easy": "tråd",
+          "easy": "mellanrum",
           "normal": "tandkött",
-          "hard": "mellanrum"
+          "hard": "vaxad"
         }
       }
     }
@@ -4513,7 +4513,7 @@
         "aliases": [],
         "hints": {
           "easy": "tandglipa",
-          "normal": "tandkött",
+          "normal": "borsthuvud",
           "hard": "cylinder"
         }
       }
@@ -4536,8 +4536,8 @@
           "tops"
         ],
         "hints": {
-          "easy": "bomull",
-          "normal": "topp",
+          "easy": "vadd",
+          "normal": "öron",
           "hard": "kosmetik"
         }
       }
