@@ -674,6 +674,85 @@ def test_javascript_table_play_reveals_only_after_physical_play():
         assert all(result[field] is None for field in ("winnerTeam", "voteWinner", "eliminated", "protected", "guess"))
 
 
+def test_javascript_table_voting_keeps_ballots_private_and_counts_each_player_once():
+    roster = players(4)
+    ids = [player["id"] for player in roster]
+    steps = [
+        (["act", "p1", "start_voting", {}, NOW], "wrong_phase"),
+        *((["act", player_id, "ack_role", {}, NOW], True) for player_id in ids),
+        (["act", "p1", "start_voting", {}, NOW], True),
+        (["act", "p1", "vote", {"targetId": "p1"}, NOW], "invalid_target"),
+        (["act", "p1", "vote", {"targetId": "p2"}, NOW], True),
+        (["act", "p1", "vote", {"targetId": "p3"}, NOW], "already_done"),
+        (["act", "p2", "reveal_roles", {}, NOW], "wrong_phase"),
+        (["act", "p2", "vote", {"targetId": "p3"}, NOW], True),
+        (["act", "p3", "vote", {"targetId": "p4"}, NOW], True),
+        (["act", "p4", "vote", {"targetId": "p1"}, NOW], True),
+    ]
+    frames = replay_javascript([{
+        "players": roster, "settings": {}, "rolls": [], "now": NOW, "flow": "table",
+        "events": [event for event, _ in steps],
+    }])["rounds"][0]["frames"]
+
+    for frame, (_, expected) in zip(frames[1:], steps, strict=True):
+        assert frame["outcome"] == ({"code": expected, "issues": []} if isinstance(expected, str) else expected)
+
+    voting = frames[len(ids) + 2:-1]
+    assert [frame["public"]["completed"] for frame in voting] == [0, 0, 1, 1, 1, 2, 3]
+    for frame in voting:
+        public = frame["public"]
+        assert public["phase"] == "voting" and public["options"] == ids
+        assert public["result"] is None
+        assert all(view["card"] is None and not view["canGuess"] for view in frame["private"].values())
+
+    final = frames[-1]
+    assert final["public"]["phase"] == "reveal"
+    result = final["public"]["result"]
+    assert result["voteTotals"] == dict.fromkeys(ids, 1)
+    assert list(result["voteTotals"]) == ids
+    assert result["votes"] == {} and all(view["voted"] for view in final["private"].values())
+    assert result["voteWinner"] is None and result["eliminated"] is None
+    assert result["winnerTeam"] == "impostors" and result["reason"] == "imposter_survived"
+    assert result["cardContents"] == {
+        player_id: {key: view["card"][key] for key in ("word", "hint")}
+        for player_id, view in frames[0]["private"].items()
+    }
+
+
+@pytest.mark.parametrize(("settings", "rolls", "played_mode", "winner_team"), [
+    ({"mode": "chaos", "chaos": [{"mode": "classic", "weight": 1}, {"mode": "all", "weight": 1}]},
+     [0], "classic", "impostors"),
+    ({"mode": "chaos", "chaos": [{"mode": "classic", "weight": 1}, {"mode": "all", "weight": 1}]},
+     [0.9], "all", "all"),
+    ({"mode": "random", "freePlay": True}, [0], "none", "none"),
+    ({"mode": "random", "freePlay": True}, [0.9], "all", "all"),
+])
+def test_javascript_table_voting_hides_draw_while_offering_group_options(settings, rolls, played_mode, winner_team):
+    roster = players(4)
+    ids = [player["id"] for player in roster]
+    events = [
+        *(["act", player_id, "ack_role", {}, NOW] for player_id in ids),
+        ["act", "p1", "start_voting", {}, NOW],
+        *(["act", player_id, "vote", {"targetId": target}, NOW]
+          for player_id, target in zip(ids, ("@all", "p1", "@all", "@all"), strict=True)),
+    ]
+    frames = replay_javascript([{
+        "players": roster, "settings": settings, "rolls": rolls, "now": NOW, "flow": "table", "events": events,
+    }])["rounds"][0]["frames"]
+
+    for frame in frames[len(ids) + 1:-1]:
+        public = frame["public"]
+        assert public["mode"] == settings["mode"] and public["result"] is None
+        assert public["options"] == [*ids, "@all", "@none"]
+
+    result = frames[-1]["public"]["result"]
+    assert result["mode"] == played_mode and result["winnerTeam"] == winner_team
+    assert result["voteWinner"] == "@all" and result["eliminated"] is None
+    assert result["voteTotals"] == {"p1": 1, "@all": 3}
+    assert list(result["voteTotals"]) == ["p1", "@all"]
+    assert result["votes"] == {}
+
+
 def test_python_and_javascript_engine_parity():
     configurations = [
         {"settings": settings, "count": count}

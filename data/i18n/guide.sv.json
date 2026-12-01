@@ -8,7 +8,7 @@
   "guide.steps.cards.title": "Visa privata rollkort",
   "guide.steps.cards.text": "Skicka runt mobilen. Läs ditt eget kort och dölj det innan du lämnar vidare. Kortet kan visa ett ord, en ledtråd eller bara din roll.",
   "guide.steps.reveal.title": "Spela och avslöja",
-  "guide.steps.reveal.text": "När det sista kortet döljs visar spelet vem som börjar. Ni kan sedan turas om att ge korta ledtrådar och försöka lista ut vem som bluffar. När ni är klara trycker ni på Visa roller och sedan Avslöja roller.",
+  "guide.steps.reveal.text": "När det sista kortet döljs visar spelet vem som börjar. Turas om att ge korta ledtrådar och diskutera vem som bluffar. Välj sedan Starta omröstning och skicka runt mobilen så att alla kan rösta i hemlighet. När alla har röstat visas röstetalen, vinnarna, orden och rollerna. Ni kan också välja Visa roller för att hoppa över omröstningen.",
   "guide.modes.title": "Spellägen",
   "guide.mode.classic": "De civila delar på samma hemliga ord. Ni väljer om impostern får en ledtråd eller bara ser sin roll. De civila försöker hitta impostern, som försöker smälta in.",
   "guide.mode.random": "Välj ett min- och maxantal från 0 till antalet spelare. Samma tal i båda fälten ger ett fast antal. Utöver specialfallen nedan blir det en blandning av civila och imposters. Extra roller kan begränsa intervallet. Upplägget visas vid avslöjandet.",

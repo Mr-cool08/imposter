@@ -6,7 +6,7 @@ const COMMON_SETTINGS = [
 const PHASE_ACTIONS = new Map([
   ["ack_role", "roles"], ["clue", "clues"], ["ability", "abilities"],
   ["end_discussion", "discussion"], ["vote", "voting"], ["guess", "last_guess"],
-  ["reveal_roles", "playing"],
+  ["start_voting", "playing"], ["reveal_roles", "playing"],
 ]);
 const FINISHED_PHASES = new Set(["reveal", "aborted"]);
 
@@ -395,6 +395,7 @@ class Round {
   #firstClueGiverId = null;
   #abilityReady = new Set();
   #votes = new Map();
+  #voteTotals = new Map();
   #investigations = new Map();
   #protection = null;
   #clueIndex = 0;
@@ -417,9 +418,9 @@ class Round {
 
   liveStatus() {
     const { roster, profile, selected, chosen, table } = this.#round;
-    if (!table || (this.#phase !== "roles" && this.#phase !== "playing")) return null;
+    if (!table || !["roles", "playing", "voting"].includes(this.#phase)) return null;
     return {
-      phase: this.#phase,
+      phase: this.#phase === "voting" ? "playing" : this.#phase,
       mode: profile.settings.mode,
       selectedMode: selected.mode,
       word: chosen.word.word,
@@ -441,7 +442,7 @@ class Round {
   }
 
   publicState() {
-    const { id, selected, roster, ids, order, groupOptions, table } = this.#round;
+    const { id, selected, roster, order, table } = this.#round;
     const { mode, clueStyle, clueRounds, discussionSeconds } = selected;
     const phase = this.#phase;
     const completed = { roles: this.#roleReady.size, abilities: this.#abilityReady.size, voting: this.#votes.size };
@@ -452,7 +453,7 @@ class Round {
       currentPlayerId: phase === "clues" ? order[this.#clueIndex % order.length] : null,
       ...(table ? { firstClueGiverId: this.#firstClueGiverId } : {}),
       clues: this.#clues.map(clue => ({ ...clue })), completed: completed[phase] ?? 0,
-      options: phase === "voting" ? [...ids, ...groupOptions] : [],
+      options: phase === "voting" ? [...this.#voteTotals.keys()] : [],
       paused: this.#paused, deadline: this.#deadline, remainingMs: this.#remainingMs,
       result: this.#result === null ? null : structuredClone(this.#result),
     };
@@ -532,6 +533,7 @@ class Round {
         this.#ability(playerId, role, data.targetId ?? null, now);
         break;
       case "end_discussion":
+      case "start_voting":
         this.#startVoting();
         break;
       case "vote":
@@ -622,31 +624,38 @@ class Round {
   }
 
   #startVoting() {
+    const { ids, groupOptions } = this.#round;
+    // Keep the tally in ballot option order before any votes are cast.
+    for (const target of [...ids, ...groupOptions]) this.#voteTotals.set(target, 0);
     this.#phase = "voting";
     this.#deadline = null;
   }
 
   #vote(playerId, target, now) {
-    const { ids, groupOptions } = this.#round;
+    const { ids, table } = this.#round;
     if (this.#votes.has(playerId)) throw new EngineError("already_done");
-    if (target === playerId || (!ids.includes(target) && !groupOptions.includes(target))) {
+    if (target === playerId || !this.#voteTotals.has(target)) {
       throw new EngineError("invalid_target");
     }
-    this.#votes.set(playerId, target);
+    // Table rounds retain only confirmation status for individual players.
+    this.#votes.set(playerId, table ? null : target);
+    this.#voteTotals.set(target, this.#voteTotals.get(target) + 1);
     if (this.#votes.size === ids.length) this.#closeVoting(now);
   }
 
   #closeVoting(now) {
-    const totals = new Map();
-    for (const target of this.#votes.values()) totals.set(target, (totals.get(target) ?? 0) + 1);
-    const maxVotes = Math.max(...totals.values());
-    const leaders = [...totals].filter(([, total]) => total === maxVotes);
+    const maxVotes = Math.max(...this.#voteTotals.values());
+    const leaders = [...this.#voteTotals].filter(([, total]) => total === maxVotes);
     const voteWinner = leaders.length === 1 ? leaders[0][0] : null;
-    const { profile, roles, rules, neutralGuess } = this.#round;
+    const { profile, roles, rules, neutralGuess, table } = this.#round;
     const protectedPlayer = voteWinner === this.#protection ? this.#protection : null;
     const eliminated = roles.assignments.has(voteWinner) && protectedPlayer === null ? voteWinner : null;
     const [winnerTeam, reason] = this.#voteOutcome(voteWinner, eliminated, profile.settings.mode);
     this.#verdict = { voteWinner, eliminated, protected: protectedPlayer, winnerTeam, reason };
+    if (table) {
+      this.#reveal();
+      return;
+    }
     if (profile.settings.lastGuess && roles.actual.has(eliminated)) this.#guessPlayer = eliminated;
     if (this.#guessPlayer !== null || neutralGuess) {
       this.#phase = "last_guess";
@@ -695,29 +704,32 @@ class Round {
   }
 
   #revealDetails() {
-    const { id, selected, profile, chosen, roles } = this.#round;
-    return {
+    const { id, selected, profile, chosen, roles, table } = this.#round;
+    const details = {
       id, mode: profile.settings.mode, selectedMode: selected.mode, wordId: chosen.word.id,
       word: chosen.word.word, pairedWordId: chosen.pairedWord?.id ?? null,
       pairedWord: chosen.pairedWord?.word ?? null, category: chosen.word.category,
       reused: chosen.reused, roles: Object.fromEntries(roles.assignments),
     };
+    if (table) {
+      details.cardContents = Object.fromEntries(Array.from(roles.assignments, ([playerId, role]) => {
+        const { word, hint } = this.#card(playerId, role);
+        return [playerId, { word, hint }];
+      }));
+    }
+    return details;
   }
 
   #revealTable() {
-    const cardContents = Object.fromEntries(Array.from(this.#round.roles.assignments, ([playerId, role]) => {
-      const { word, hint } = this.#card(playerId, role);
-      return [playerId, { word, hint }];
-    }));
     this.#result = {
-      ...this.#revealDetails(), cardContents, votes: {}, voteWinner: null, eliminated: null, protected: null,
+      ...this.#revealDetails(), votes: {}, voteWinner: null, eliminated: null, protected: null,
       winners: [], winnerTeam: null, reason: "roles_revealed", guess: null, points: {},
     };
     this.#finish("reveal");
   }
 
   #reveal() {
-    const { ids, roles, rules } = this.#round;
+    const { ids, roles, rules, table } = this.#round;
     const { voteWinner, eliminated, protected: protectedPlayer } = this.#verdict;
     let { winnerTeam, reason } = this.#verdict;
     if (this.#guess !== null) {
@@ -744,10 +756,13 @@ class Round {
     const winnerPoints = winnerTeam === "joker" ? rules.jokerPoints : rules.teamPoints;
     this.#result = {
       ...this.#revealDetails(),
-      votes: Object.fromEntries(ids.map(playerId => [playerId, this.#votes.get(playerId)])),
+      votes: table ? {} : Object.fromEntries(ids.map(playerId => [playerId, this.#votes.get(playerId)])),
       voteWinner, eliminated, protected: protectedPlayer, winners, winnerTeam, reason, guess: this.#guess,
       points: Object.fromEntries(ids.map(playerId => [playerId, winnersSet.has(playerId) ? winnerPoints : 0])),
     };
+    if (table) {
+      this.#result.voteTotals = Object.fromEntries([...this.#voteTotals].filter(([, total]) => total > 0));
+    }
     this.#finish("reveal");
   }
 }

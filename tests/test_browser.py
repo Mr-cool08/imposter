@@ -1,4 +1,4 @@
-"""Browser journeys from setup to private cards and shared reveal."""
+"""Browser journeys from setup through private cards, voting, and shared reveal."""
 
 import json
 import os
@@ -77,8 +77,8 @@ def expect_no_horizontal_scroll(page):
     assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
 
 
-def expect_no_app_managed_round(page):
-    removed_controls = page.get_by_test_id(re.compile(r"local-(clue-next|end-discussion|lock-vote)$"))
+def expect_no_clue_timer_controls(page):
+    removed_controls = page.get_by_test_id(re.compile(r"local-(clue-next|end-discussion)$"))
     playwright_api.expect(removed_controls).to_have_count(0)
     playwright_api.expect(page.get_by_role("timer")).to_have_count(0)
 
@@ -107,7 +107,8 @@ def test_start_page_and_public_apis(app_url, chromium, device):
         playwright_api.expect(page.get_by_test_id("local-player-name")).to_be_visible()
         playwright_api.expect(page.get_by_test_id("local-start")).to_be_disabled()
         playwright_api.expect(page.get_by_text("Onlinespel", exact=True)).to_have_count(0)
-        expect_no_app_managed_round(page)
+        expect_no_clue_timer_controls(page)
+        playwright_api.expect(page.get_by_test_id("local-start-voting")).to_have_count(0)
         assert page.request.get(f"{app_url}/healthz").ok
         catalog = page.request.get(f"{app_url}/api/content/manifest").json()
         assert {entry["id"] for entry in catalog["categories"]} >= {"minecraft", "clash-royale"}
@@ -379,6 +380,7 @@ def read_private_cards(page, names, *, check_privacy=False):
     handoff = page.get_by_test_id("local-handoff")
     private_content = page.get_by_test_id("local-private-content")
     reveal = page.get_by_test_id("local-show-roles")
+    start_voting = page.get_by_test_id("local-start-voting")
     first_clue_giver = page.get_by_test_id("local-first-clue-giver")
     cards = []
     other_tab = None
@@ -393,6 +395,7 @@ def read_private_cards(page, names, *, check_privacy=False):
         expect(handoff.get_by_role("heading", level=1)).to_contain_text(name)
         expect(private_content).to_have_count(0)
         expect(reveal).to_have_count(0)
+        expect(start_voting).to_have_count(0)
         expect(first_clue_giver).to_have_count(0)
         page.get_by_test_id("local-show-private").click()
         expect(private_content).to_be_visible()
@@ -423,6 +426,8 @@ def read_private_cards(page, names, *, check_privacy=False):
         expect(private_content).to_have_count(0)
     expect(reveal).to_be_visible()
     expect(reveal).to_have_accessible_name("Visa roller")
+    expect(start_voting).to_be_visible()
+    expect(start_voting).to_have_accessible_name("Starta omröstning")
     expect(first_clue_giver).to_be_visible()
     assert first_clue_giver.inner_text() in {f"{name} börjar" for name in names}
     return cards, reveal
@@ -467,6 +472,9 @@ def confirm_reveal(page, reveal, *, check_cancel=False):
     expect(result).to_be_visible()
     expect(dialog).not_to_be_visible()
     expect(first_clue_giver).to_have_count(0)
+    expect(page.get_by_test_id("local-vote-handoff")).to_have_count(0)
+    expect(page.get_by_test_id("local-private-vote")).to_have_count(0)
+    expect(page.get_by_test_id("local-vote-result")).to_have_count(0)
     return result
 
 
@@ -782,7 +790,7 @@ def test_private_handoff_updates_the_focused_button_description(app_url, chromiu
 
 
 @pytest.mark.parametrize("hint_level", ["normal", "none"])
-def test_mobile_local_game_after_reload(app_url, chromium, hint_level):
+def test_mobile_local_game_after_reload_can_skip_voting(app_url, chromium, hint_level):
     browser, mobile = chromium
     context = browser.new_context(base_url=app_url, **mobile)
     page = context.new_page()
@@ -824,7 +832,7 @@ def test_mobile_local_game_after_reload(app_url, chromium, hint_level):
         word, matches = Counter(value for _, _, value in cards).most_common(1)[0]
         assert matches == 2
 
-        expect_no_app_managed_round(page)
+        expect_no_clue_timer_controls(page)
         result = confirm_reveal(page, reveal, check_cancel=True)
         expect(result.get_by_text(word, exact=True).first).to_be_visible()
         expect(result.get_by_role("columnheader", name="Ord eller ledtråd", exact=True)).to_be_visible()
@@ -838,10 +846,157 @@ def test_mobile_local_game_after_reload(app_url, chromium, hint_level):
                     value = f"Ledtråd – {value}"
             expect_player_result(result, name, role, value)
         expect(page.get_by_test_id("local-next-round")).to_be_enabled()
-        expect_no_app_managed_round(page)
+        expect_no_clue_timer_controls(page)
         expect_no_horizontal_scroll(page)
     finally:
         context.close()
+
+
+def open_private_vote(page, name, options):
+    expect = playwright_api.expect
+    handoff = page.get_by_test_id("local-vote-handoff")
+    vote = page.get_by_test_id("local-private-vote")
+    show = page.get_by_test_id("local-show-vote")
+    expect(handoff.get_by_role("heading", level=1)).to_have_text(f"Lämna mobilen till {name}.")
+    expect(vote).to_have_count(0)
+    expect(page.get_by_role("radio")).to_have_count(0)
+    expect(page.get_by_test_id("local-private-content")).to_have_count(0)
+    expect(page.get_by_test_id("local-result")).to_have_count(0)
+    expect(show).to_have_accessible_name("Visa min röstvy")
+    show.click()
+
+    expect(vote.get_by_role("heading", name="Din röst", exact=True)).to_be_visible()
+    expect(vote.get_by_role("radio")).to_have_count(len(options))
+    for option in options:
+        expect(vote.get_by_role("radio", name=option, exact=True)).not_to_be_checked()
+    confirm = vote.get_by_test_id("local-confirm-vote")
+    expect(confirm).to_have_accessible_name("Bekräfta röst")
+    expect(confirm).to_be_disabled()
+    expect_no_horizontal_scroll(page)
+    return vote, confirm
+
+
+def cast_private_vote(page, name, options, target):
+    vote, confirm = open_private_vote(page, name, options)
+    vote.get_by_role("radio", name=target, exact=True).check()
+    confirm.click()
+    playwright_api.expect(vote).to_have_count(0)
+
+
+def expect_vote_total(summary, option, total):
+    option_header = summary.page.get_by_role("rowheader", name=option, exact=True)
+    row = summary.get_by_role("row").filter(has=option_header)
+    playwright_api.expect(row.get_by_role("cell", name=str(total), exact=True)).to_be_visible()
+
+
+def test_mobile_secret_vote_handoffs_and_group_result(app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    names = ["Anna", "Bo", "Cia"]
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        page.goto(app_url)
+        add_players(page, names)
+        page.get_by_test_id("local-start").click()
+        cards, reveal = read_private_cards(page, names)
+        imposter, = (name for name, role, _ in cards if role == "Imposter")
+        civils = [name for name in names if name != imposter]
+        start_voting = page.get_by_test_id("local-start-voting")
+        start_voting.click()
+
+        expect(reveal).to_have_count(0)
+        expect(start_voting).to_have_count(0)
+        first_voter = names[0]
+        vote, confirm = open_private_vote(page, first_voter, names[1:])
+        vote.get_by_role("radio", name=names[1], exact=True).check()
+        expect(confirm).to_be_enabled()
+        page.get_by_role("link", name="Spelregler", exact=True).click()
+        expect(page.get_by_test_id("rules-guide")).to_be_visible()
+        expect(vote).to_have_count(0)
+        page.get_by_role("link", name="Tillbaka till spelet", exact=True).click()
+
+        for name in names:
+            options = [option for option in names if option != name]
+            target = civils[0] if name == imposter else imposter
+            cast_private_vote(page, name, options, target)
+
+        result = page.get_by_test_id("local-result")
+        expect(result).to_be_visible()
+        expect(page.get_by_test_id("local-vote-handoff")).to_have_count(0)
+        expect(page.get_by_role("radio")).to_have_count(0)
+        summary = result.get_by_test_id("local-vote-result")
+        expect(summary.get_by_role("heading", name="Omröstningsresultat", exact=True)).to_be_visible()
+        expect(summary.get_by_text(f"Flest röster fick {imposter}.", exact=True)).to_be_visible()
+        expect(summary.get_by_text("De civila vinner.", exact=True)).to_be_visible()
+        expect(summary.get_by_role("columnheader")).to_have_text(["Röstalternativ", "Röster"])
+        expect_vote_total(summary, imposter, 2)
+        expect_vote_total(summary, civils[0], 1)
+
+        roles = result.get_by_role("table").filter(
+            has=page.get_by_role("columnheader", name="Roll", exact=True)
+        )
+        expect(roles.get_by_role("columnheader")).to_have_text(["Spelare", "Roll", "Ord eller ledtråd"])
+        for name, role, value in cards:
+            expect_player_result(roles, name, role, f"Ledtråd – {value}" if name == imposter else value)
+        expect(result.locator(".local-result-words .local-card-value")).to_have_text(
+            next(value for name, _, value in cards if name in civils)
+        )
+        expect_no_horizontal_scroll(page)
+
+
+def test_mobile_secret_vote_tie_uses_round_winner_rules(app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    names = ["Anna", "Bo", "Cia"]
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        page.goto(app_url)
+        add_players(page, names)
+        page.get_by_test_id("local-start").click()
+        read_private_cards(page, names)
+        page.get_by_test_id("local-start-voting").click()
+
+        for name, target in zip(names, ["Bo", "Cia", "Anna"], strict=True):
+            cast_private_vote(page, name, [option for option in names if option != name], target)
+
+        summary = page.get_by_test_id("local-vote-result")
+        expect(summary.get_by_text("Det blev lika om förstaplatsen.", exact=True)).to_be_visible()
+        expect(summary.get_by_text("Imposters vinner.", exact=True)).to_be_visible()
+        for name in names:
+            expect_vote_total(summary, name, 1)
+
+
+@pytest.mark.parametrize(("settings", "resolved_mode"), [
+    ({"mode": "random", "randomMin": 0, "randomMax": 0}, "Ingen är imposter"),
+    ({
+        "mode": "chaos",
+        "chaos": [{"mode": "random", "weight": 1, "randomMin": 3, "randomMax": 3}],
+    }, "Alla är imposters"),
+], ids=["random-none", "chaos-all"])
+def test_secret_vote_ballot_does_not_identify_resolved_mode(app_url, chromium, settings, resolved_mode):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    names = ["Anna", "Bo", "Cia"]
+    group_options = ["Alla är imposters", "Ingen är imposter"]
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        page.add_init_script(f'localStorage.setItem("imposter:localSettings", JSON.stringify({json.dumps(settings)}))')
+        page.goto(app_url)
+        add_players(page, names)
+        page.get_by_test_id("local-start").click()
+        read_private_cards(page, names)
+        page.get_by_test_id("local-start-voting").click()
+
+        for name in names:
+            options = [option for option in names if option != name] + group_options
+            cast_private_vote(page, name, options, resolved_mode)
+
+        result = page.get_by_test_id("local-result")
+        mode = result.get_by_text("Spelat läge", exact=True)
+        expect(mode.locator("xpath=following-sibling::dd[1]")).to_have_text(resolved_mode)
+        summary = result.get_by_test_id("local-vote-result")
+        expect(summary.get_by_text("Alla spelare vinner.", exact=True)).to_be_visible()
+        expect_vote_total(summary, resolved_mode, len(names))
 
 
 def test_undercover_uses_indistinguishable_cards_and_reveals_both_words(app_url, chromium):
@@ -863,7 +1018,7 @@ def test_undercover_uses_indistinguishable_cards_and_reveals_both_words(app_url,
         for name, _, word in cards:
             role = "Undercover" if word_counts[word] == 1 else "Civil"
             expect_player_result(result, name, role, word)
-        expect_no_app_managed_round(page)
+        expect_no_clue_timer_controls(page)
     finally:
         context.close()
 

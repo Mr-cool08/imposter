@@ -16,12 +16,15 @@ Testerna använder tillgängliga rubriker, namn och formulärfält samt identifi
 | Spelregler | Direktlänk till `/#regler`, spelsteg, spellägen, roller och tillbaka till spelet |
 | Spelinställningar | Namnfält, lägg till spelare, val av läge och starta utdelning |
 | Privat rollkort | Namn på den som ska få mobilen, visa kort, kortinnehåll, dölj kort |
-| Fritt spel | Visa handlingen för att avslöja roller först efter sista kortet |
-| Avslöjande | Hemligt ord, roller per spelare och möjlighet till nästa omgång |
+| Fritt spel | Starta omröstning och Visa roller efter sista kortet |
+| Privat omröstning | Namn på den som ska få mobilen, öppna röstvyn, välj alternativ och bekräfta rösten |
+| Avslöjande | Hemliga ord, roller per spelare och möjlighet till nästa omgång. Efter omröstning visas även röstetal, vinnare och eventuell delad förstaplats |
 
 ## Avgränsning
 
 Sviten provar den svenska startvyn i dator- och mobilemulering, temabytet och hela spelflödet. Fokus flyttas till en annan webbläsarflik under ett öppet rollkort. Sviten testar också Undercover, där spelarna får likadana kort och båda orden visas först vid gemensamt avslöjande.
+
+Omröstningstesterna kontrollerar att röstvyn döljs när mobilen skickas vidare eller spelaren öppnar spelreglerna, och att varje röstvy börjar utan ett valt alternativ. Sviten täcker samlade röstetal och vinnare, delad förstaplats och direkt avslöjande när gruppen väljer Visa roller. Röstvyerna för Chaos och Random Imposters testas med samma gruppalternativ för olika lottade utfall.
 
 Starttestet laddar äldre sparade språkval och kontrollerar att spelet öppnas på svenska utan språkval och att en omgång går att starta.
 

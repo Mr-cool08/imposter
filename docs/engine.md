@@ -6,9 +6,13 @@ Imposter Party spelas på en gemensam mobil. JavaScriptmodulen `app/static/js/en
 
 1. Välj spelare och inställningar. Lägg till `freePlay: true`, validera med `profileIssues(settings, playerCount, words, pairs, rules)` och starta med `createRound(players, settings, words, pairs, rules, {used, flow: "table"})`.
 2. Lämna mobilen till en spelare i taget. Vyn hämtar spelarens kort med `privateState(id).card` vid ett aktivt tryck och döljer det före `act(id, "ack_role")`. Efter sista kortet går omgången från `roles` till `playing`.
-3. Gruppen spelar runt bordet och väljer själv ordning, diskussion och när spelet är slut. Knappen för avslöjande anropar `act(id, "reveal_roles")`. Därefter visar `publicState().result` rollerna, huvudord och eventuellt parord samt läget som drogs i Chaos. `result.cardContents` innehåller ett objekt med `word` och `hint` per spelar-ID. Värdena motsvarar spelarens privata kort.
+3. Efter diskussionen kan gruppen välja att starta omröstningen med `act(id, "start_voting")` eller avslöja rollerna direkt med `act(id, "reveal_roles")`. Båda handlingarna kräver fasen `playing`.
+4. I fasen `voting` innehåller `publicState().options` spelar-ID:n och eventuella gruppalternativ. Mobilen skickas runt i spelarlistans ordning. Vyn döljer den aktuella spelarens eget ID och bekräftar valet med `act(id, "vote", {targetId})`. `publicState().completed` räknar de låsta rösterna. Varje spelare kan rösta en gång.
+5. Efter sista rösten går mobilflödet direkt till `reveal`. `result.voteTotals` innehåller antalet röster per röstalternativ som fick minst en röst. Motorn beräknar `voteWinner` och `winnerTeam` enligt spelreglerna. `voteWinner` är `null` vid delad förstaplats. `result.votes` är tomt eftersom motorn bara sparar om varje spelare har röstat samt röstetalen för gruppen.
 
-`reveal_roles` fungerar först i `playing`. Mellan korten och avslöjandet har `privateState(id).card` värdet `null` och `publicState().result` värdet `null`. Resultatet har samma allmänna form som nedan med `reason: "roles_revealed"`, `winners: []`, `votes: {}`, `points: {}` och `null` för `winnerTeam`, `voteWinner`, `eliminated`, `protected` och `guess`. Spara ord-ID för att undvika upprepning i nästa omgång.
+Under `playing` och `voting` har `privateState(id).card` och `publicState().result` värdet `null`. Vid avslöjandet innehåller `result` rollerna, huvudordet, eventuellt parord och det spelade läget i Chaos och Random Imposters. `result.cardContents` innehåller kortets `word` och `hint` per spelar-ID. Spara ord-ID för att undvika upprepning i nästa omgång.
+
+Direkt avslöjande ger `reason: "roles_revealed"`, `winners: []`, `votes: {}`, `points: {}` och `null` för `winnerTeam`, `voteWinner`, `eliminated`, `protected` och `guess`.
 
 ## Start och validering i båda motorerna
 
@@ -73,7 +77,7 @@ Python `private_state(player_id)` och JS `privateState(playerId)` ger en spelare
 `result` har `{id, mode, selectedMode, wordId, word, pairedWordId, pairedWord, category, reused, roles, votes, voteWinner, eliminated, protected, winners, winnerTeam, reason, guess, points}`.
 
 - `mode` är det spelade läget, även i Chaos. `selectedMode` är det valda öppna läget eller `chaos`. `wordId`, `word` och `category` gäller huvudordet. `pairedWordId` och `pairedWord` anges i Undercover och vid Spy, annars `null`.
-- `roles`, `votes` och `points` är objekt med spelar-ID som nycklar. `roles` innehåller de faktiska rollerna. `votes` mappar till spelar-ID, `@all` eller `@none`. `points` innehåller poängökningen för varje spelare.
+- `roles`, `votes` och `points` är objekt med spelar-ID som nycklar. `roles` innehåller de faktiska rollerna. I referensflödet mappar `votes` till spelar-ID, `@all` eller `@none`. `points` innehåller poängökningen för varje spelare.
 - `voteWinner` är vinnande ID eller gruppalternativ och `null` vid delad förstaplats. `eliminated` är utröstad spelares ID eller `null`. `protected` är spelar-ID när ett skydd faktiskt blockerade en utröstning, annars `null`.
 - `winners` är vinnarnas ID:n i spelarlistans ordning. `winnerTeam` är `civils`, `impostors`, `joker`, `all` eller `none`. `reason` är `joker_eliminated`, `all_correct`, `all_missed`, `none_correct`, `none_missed`, `reverse_civil_eliminated`, `reverse_civil_survived`, `undercover_eliminated`, `undercover_survived`, `imposter_eliminated`, `imposter_survived`, `guess_correct`, `guess_wrong` eller `guess_timeout`. Skydd och delad förstaplats kan utläsas från resultatfälten ovan.
 - `guess` är `null` eller `{playerId, text, correct}`. `text` är `null` om tiden löpte ut eller spelaren avstod. `correct` är boolesk.
@@ -98,7 +102,7 @@ Om minst en profil i Chaos kan ge sista gissning använder referensflödet samma
 
 JS-referensflödets metod `localGuessNominee()` returnerar det unikt högst röstade spelar-ID:t före skydd och rollregler under `last_guess`. Vid lika röster eller gruppval används den första spelaren i ledtrådsordningen. Utanför fasen returnerar metoden `null`.
 
-Gruppalternativ visas bara när röstfasen öppnar i referensflödet. Öppet `all` eller `none` lägger till sitt eget alternativ. Chaos och Random med `freePlay: true` erbjuder båda alternativ när ett av lägena är möjligt inom poolens profiler eller valda intervall. Ett unikt gruppval räknas aldrig som att någon person blivit utröstad.
+Gruppalternativ visas i båda flödena när röstfasen öppnar. Öppet `all` eller `none` lägger till sitt eget alternativ. Chaos och Random med `freePlay: true` erbjuder båda alternativen när ett av lägena är möjligt inom poolens profiler eller valda intervall. Ett unikt gruppval räknas aldrig som att någon person blivit utröstad.
 
 ## Felkoder
 

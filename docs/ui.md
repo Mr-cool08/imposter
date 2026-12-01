@@ -6,7 +6,9 @@
 
 1. `mountSettings(ctx, {root, settings, playerCount, onChange, onSelection})` visar läge, ordmaterial och val av roller. `getSelection()` ger `{words, pairs, issues, loading, error}`. Första rollkortet öppnas först när spelarna och urvalet har validerats.
 2. Lokalvyn ber en spelare i taget att ta över mobilen. Spelaren trycker för att visa kortet och döljer det innan nästa spelare tar över. Fokusförlust, bakgrundsläge och återställning från webbläsarens snabbcache döljer kortet.
-3. Efter sista kortet visas vem som ger första ledtråden och knappen **Visa roller**. Spelarna kan fortsätta omgången eller bekräfta med **Avslöja roller** för att se ord och roller. Resultatet ger val att spela igen eller återgå till inställningarna.
+3. Efter sista kortet visas vem som ger första ledtråden. Efter diskussionen kan gruppen välja **Starta omröstning** eller **Visa roller**. Det senare valet öppnar en bekräftelse inför avslöjandet.
+4. Vid omröstning öppnar varje spelare sin egen röstvy och bekräftar ett val innan mobilen lämnas vidare. En öppen röstvy döljs när spelaren lämnar sidan eller tappar fokus. Då får samma spelare öppna vyn igen och göra sitt val på nytt.
+5. Efter sista rösten visas de samlade röstetalen, eventuell delad förstaplats och omgångens vinnare. Båda vägarna till avslöjandet visar ord, roller och faktiskt spelläge och ger val att spela igen eller återgå till inställningarna.
 
 I spellägen som kan dela ut ledtrådar finns inställningen **Ledtrådens styrka** med valet **Ingen ledtråd**. I Chaos visas inställningen när någon av profilerna kan dela ut ledtrådar.
 

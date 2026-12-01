@@ -4,7 +4,7 @@
 
 1. Lägg till spelare och välj spelläge, kategorier och roller.
 2. Skicka runt mobilen. Varje spelare visar sitt privata kort och döljer det innan mobilen lämnas vidare.
-3. Spela tillsammans. Tryck **Visa roller** när gruppen är klar för att se ordet och vem som hade vilken roll. Undercover visar båda orden och Chaos visar det dragna läget.
+3. Ge ledtrådar och diskutera. Välj **Starta omröstning** och skicka runt mobilen så att alla kan rösta i hemlighet. När alla har röstat visas röstetalen, vinnarna, orden och rollerna. Välj **Visa roller** om ni vill gå direkt till avslöjandet. Undercover visar båda orden och Chaos visar det dragna läget.
 
 Ni bestämmer själva hur ni ger ledtrådar, diskuterar och avslutar omgången.
 

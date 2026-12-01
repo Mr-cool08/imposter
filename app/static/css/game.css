@@ -132,6 +132,41 @@
 
 .local-private-content .button { justify-self: start; }
 
+.local-vote-choices {
+  padding: 0;
+  border: 0;
+}
+
+.local-vote-choices legend {
+  margin-bottom: .6rem;
+  padding: 0;
+}
+
+.local-vote-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .55rem;
+}
+
+.local-vote-option {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 3rem;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .68rem;
+  background: var(--subtle);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.local-vote-option:has(:checked) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--raised));
+}
+
 .local-card-value {
   font-size: clamp(1.65rem, 6vw, 3.25rem);
   font-weight: 880;
@@ -260,7 +295,13 @@
 .local-result-actions { gap: .55rem; }
 .local-result-actions .button { flex: 1 1 max-content; }
 
+.local-vote-result h2,
 .local-result-roles h2 { font-size: clamp(1.35rem, 3.5vw, 1.9rem); }
+.local-vote-winner { font-size: 1.12rem; font-weight: 800; }
+.local-vote-result tbody th { color: var(--ink); font-weight: 750; }
+.local-vote-result :is(th, td):last-child { text-align: end; }
+.local-vote-result tbody tr:last-child > * { border-bottom: 0; }
+
 .local-result-table { table-layout: fixed; }
 .local-result-table thead th { font-size: .81rem; }
 .local-result-table thead th:nth-child(1) { width: 27%; }
@@ -320,6 +361,7 @@
 }
 
 @media (max-width: 39.99rem) {
+  .local-playing-actions,
   .local-handoff-copy .button,
   .local-playing-copy .button,
   .local-private-content .button { width: 100%; }

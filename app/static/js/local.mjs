@@ -318,11 +318,12 @@ export function mountLocal(ctx) {
         delete root.dataset.testid;
 
         let focusControl;
-        if (state.phase === "roles") focusControl = renderPrivate(stage, state);
+        const handoff = state.phase === "roles" || state.phase === "voting";
+        if (handoff) focusControl = renderPrivate(stage, state);
         else if (state.phase === "playing") renderPlaying(stage, state);
         else renderResult(stage, state);
 
-        if (state.phase === "roles" || state.phase === "playing") stage.append(cancelRound, cancelConfirmation);
+        if (handoff || state.phase === "playing") stage.append(cancelRound, cancelConfirmation);
         if (error) stage.append(paragraph(error, "error"));
         root.replaceChildren(stage);
         if (focus && !document.hidden && document.hasFocus()) {
@@ -332,31 +333,38 @@ export function mountLocal(ctx) {
     }
 
     function renderPrivate(stage, state) {
+        const voting = state.phase === "voting";
         const { id, name } = state.players[state.completed];
         const position = { step: state.completed + 1, count: state.players.length };
         const progress = el("div", { class: "local-handoff-progress" },
-            paragraph(t("local.private.step", position), "local-phase-label"),
+            paragraph(t(voting ? "local.vote.step" : "local.private.step", position), "local-phase-label"),
             el("div", { class: "local-handoff-track", "aria-hidden": "true" }, state.players.map((_, index) =>
                 el("span", { "data-step": index < state.completed ? "done" : index === state.completed ? "current" : "upcoming" }))));
-        const content = el("div", { class: "hand-off panel stack", ...test("handoff") }, progress);
+        const content = el("div", { class: "hand-off panel stack", ...test(voting ? "vote-handoff" : "handoff") }, progress);
         const title = el("h1", { tabindex: "-1" }, t("local.private.pass", { name }));
         stage.append(content);
 
         if (!privateOpen) {
             const description = el("span", { id: "local-handoff-description", hidden: true },
-                t("local.private.description", { name, ...position }));
-            const open = button(t("local.private.show"), () => {
+                t(voting ? "local.vote.description" : "local.private.description", { name, ...position }));
+            const open = button(t(voting ? "local.vote.show" : "local.private.show"), () => {
                 if (document.hidden || !document.hasFocus()) return;
                 privateOpen = true;
                 renderRound();
                 ctx.feedback("reveal");
-            }, { "aria-describedby": description.id, ...test("show-private") });
+            }, { "aria-describedby": description.id, ...test(voting ? "show-vote" : "show-private") });
             content.append(el("div", { class: "local-handoff-body" },
-                el("div", { class: "local-handoff-art", "aria-hidden": "true" }, el("span", {}, "?")),
+                el("div", { class: "local-handoff-art", "aria-hidden": "true" }, el("span", {}, voting ? "✓" : "?")),
                 el("div", { class: "stack local-handoff-copy" }, title, paragraph(t("local.private.ready")), open, description)));
             return open;
         }
 
+        const opened = el("div", { class: "local-handoff-open stack" }, title);
+        content.append(opened);
+        return voting ? renderBallot(opened, state, id) : renderCard(opened, state, id);
+    }
+
+    function renderCard(content, state, id) {
         const card = round.privateState(id).card;
         const role = el("h2", { tabindex: "-1" }, card.role ? ctx.roleName(card.role) : t("local.card.word"));
         const field = card.word ? "word" : card.hint ? "hint" : "note";
@@ -369,18 +377,52 @@ export function mountLocal(ctx) {
             const partners = state.players.filter((player) => card.partners.includes(player.id));
             fields.append(el("dt", {}, t("local.card.partners")), el("dd", {}, partners.map((player) => player.name).join(", ")));
         }
-        content.append(el("div", { class: "local-handoff-open stack" }, title,
-            el("div", { class: "local-private-content stack", ...test("private-content") }, role, fields,
-                button(t("local.card.hide"), () => advance(id, "ack_role"), test("hide-card")))));
+        content.append(el("div", { class: "local-private-content stack", ...test("private-content") }, role, fields,
+            button(t("local.card.hide"), () => advance(id, "ack_role"), test("hide-card"))));
         return role;
+    }
+
+    function voteOptionName(state, targetId) {
+        const player = state.players.find(({ id }) => id === targetId);
+        if (player) return player.name;
+        const name = ctx.modeName(targetId.slice(1));
+        return state.players.some((entry) => entry.name === name) ? t("local.vote.groupOption", { name }) : name;
+    }
+
+    function renderBallot(content, state, voterId) {
+        const title = el("h2", { tabindex: "-1" }, t("local.vote.title"));
+        const choices = el("fieldset", { class: "local-vote-choices" },
+            el("legend", {}, t("local.vote.choose")),
+            el("div", { class: "local-vote-options" }, state.options.filter((id) => id !== voterId).map((id) =>
+                el("label", { class: "local-vote-option" },
+                    el("input", { type: "radio", name: "target", value: id, required: true }),
+                    el("span", {}, voteOptionName(state, id))))));
+        const confirm = button(t("local.vote.confirm"), null, {
+            type: "submit", disabled: true, ...test("confirm-vote"),
+        });
+        content.append(el("form", {
+            class: "local-private-content stack",
+            autocomplete: "off",
+            ...test("private-vote"),
+            onChange: () => { confirm.disabled = !choices.querySelector(":checked"); },
+            onSubmit: (event) => {
+                event.preventDefault();
+                const target = choices.querySelector(":checked");
+                if (target) advance(voterId, "vote", { targetId: target.value });
+            },
+        }, title, choices, confirm));
+        return title;
     }
 
     function renderPlaying(stage, state) {
         const starter = state.players.find(({ id }) => id === state.firstClueGiverId);
+        const startVoting = button(t("local.playing.vote"), () => {
+            advance(state.players[0].id, "start_voting");
+        }, test("start-voting"));
         const showRoles = button(t("local.playing.show"), () => {
             showRoles.focus();
             confirmation.showModal();
-        }, { "aria-haspopup": "dialog", ...test("show-roles") });
+        }, { variant: "secondary", "aria-haspopup": "dialog", ...test("show-roles") });
         const confirmation = el("dialog", {
             class: "panel local-round-dialog",
             "aria-labelledby": "local-reveal-question",
@@ -402,7 +444,25 @@ export function mountLocal(ctx) {
                 el("header", { class: "page-header" },
                     el("h1", { tabindex: "-1", ...test("first-clue-giver") }, t("local.playing.starter", { name: starter.name })),
                     paragraph(t("local.playing.prompt"))),
-                showRoles), confirmation));
+                el("div", { class: "cluster local-playing-actions" }, startVoting, showRoles)), confirmation));
+    }
+
+    function renderVoteResult(state) {
+        const { voteTotals, voteWinner, winnerTeam } = state.result;
+        const outcome = voteWinner === null
+            ? t("local.vote.tie")
+            : t("local.vote.most", { name: voteOptionName(state, voteWinner) });
+        const rows = Object.entries(voteTotals).sort(([, a], [, b]) => b - a).map(([id, count]) =>
+            el("tr", {}, el("th", { scope: "row" }, voteOptionName(state, id)), el("td", {}, count)));
+        return el("section", { class: "panel stack local-vote-result", ...test("vote-result") },
+            el("h2", {}, t("local.vote.result")),
+            el("p", { class: "local-vote-winner" }, t("local.vote.winner." + winnerTeam)),
+            paragraph(outcome),
+            el("table", { "aria-label": t("local.vote.result") },
+                el("thead", {}, el("tr", {},
+                    el("th", { scope: "col" }, t("local.vote.option")),
+                    el("th", { scope: "col" }, t("local.vote.count")))),
+                el("tbody", {}, rows)));
     }
 
     function renderResult(stage, state) {
@@ -442,7 +502,9 @@ export function mountLocal(ctx) {
             if (starting) replayError.textContent = t("local.setup.loading");
         }), test("next-round"));
         stage.setAttribute("data-testid", "local-result");
-        stage.append(heading(t("local.result.title")),
+        stage.append(heading(t("local.result.title")));
+        if (result.voteTotals) stage.append(renderVoteResult(state));
+        stage.append(
             el("section", { class: "panel stack local-result-reveal" }, words,
                 result.reused ? paragraph(t("local.result.reused")) : ""),
             el("div", { class: "stack local-result-actions" },
@@ -457,15 +519,15 @@ export function mountLocal(ctx) {
         renderRound({ focus: false });
     }
 
-    function advance(id, action) {
-        if (signal.aborted || (action === "ack_role" && !privateOpen)) return;
+    function advance(id, action, data) {
+        if (signal.aborted || ((action === "ack_role" || action === "vote") && !privateOpen)) return;
         if (privateOpen) {
             privateOpen = false;
             root.querySelector(".local-private-content")?.remove();
         }
 
         try {
-            round.act(id, action);
+            round.act(id, action, data);
         } catch {
             renderRound({ error: t("local.error.action") });
             return;
@@ -480,7 +542,7 @@ export function mountLocal(ctx) {
             ctx.setRoundActive(false);
             ctx.feedback("finish");
         } else {
-            liveGames?.updatePhase(round.phase);
+            liveGames?.updatePhase(round.phase === "voting" ? "playing" : round.phase);
             ctx.feedback("advance");
         }
         renderRound();
