@@ -16,7 +16,7 @@
         "hints": {
           "easy": "Mustasch",
           "normal": "Stålhjälm",
-          "hard": "Försvar"
+          "hard": "Putsduk"
         }
       }
     }
@@ -38,7 +38,7 @@
         "hints": {
           "easy": "Tvillingar",
           "normal": "Pilbågar",
-          "hard": "Par"
+          "hard": "Bredd"
         }
       }
     }
@@ -60,7 +60,7 @@
         "hints": {
           "easy": "Dolkar",
           "normal": "Närstrid",
-          "hard": "Stick"
+          "hard": "Omringning"
         }
       }
     }
@@ -82,7 +82,7 @@
         "hints": {
           "easy": "Tornjägare",
           "normal": "Knytnävar",
-          "hard": "Förtrupp"
+          "hard": "Skottfält"
         }
       }
     }
@@ -106,7 +106,7 @@
         "hints": {
           "easy": "Slagsvärd",
           "normal": "Rustning",
-          "hard": "Tungvikt"
+          "hard": "Pollinering"
         }
       }
     }
@@ -128,7 +128,7 @@
         "hints": {
           "easy": "Luftsvärm",
           "normal": "Blå",
-          "hard": "Motanfall"
+          "hard": "Skuggspel"
         }
       }
     }
@@ -150,7 +150,7 @@
         "hints": {
           "easy": "Bombkorg",
           "normal": "Varmluft",
-          "hard": "Nedskjutning"
+          "hard": "Vindstilla"
         }
       }
     }
@@ -172,7 +172,7 @@
         "hints": {
           "easy": "Mustascher",
           "normal": "Gruppanfall",
-          "hard": "Marktrupp"
+          "hard": "Utgruppering"
         }
       }
     }
@@ -194,7 +194,7 @@
         "hints": {
           "easy": "Yxvirvel",
           "normal": "Rödhårig",
-          "hard": "Närstrid"
+          "hard": "Mittpunkt"
         }
       }
     }
@@ -216,7 +216,7 @@
         "hints": {
           "easy": "Benrangel",
           "normal": "Småsvärd",
-          "hard": "Trollformel"
+          "hard": "Dammkorn"
         }
       }
     }
@@ -238,7 +238,7 @@
         "hints": {
           "easy": "Bombkast",
           "normal": "Områdesskada",
-          "hard": "Marktrupp"
+          "hard": "Ögonmått"
         }
       }
     }
@@ -260,7 +260,7 @@
         "hints": {
           "easy": "Musköt",
           "normal": "Prickskytt",
-          "hard": "Salvor"
+          "hard": "Baklinje"
         }
       }
     }
@@ -282,7 +282,7 @@
         "hints": {
           "easy": "Eldandedräkt",
           "normal": "Flygare",
-          "hard": "Svärm"
+          "hard": "Vaggsång"
         }
       }
     }
@@ -304,7 +304,7 @@
         "hints": {
           "easy": "Lans",
           "normal": "Rusning",
-          "hard": "Uppfart"
+          "hard": "Spärrlinje"
         }
       }
     }
@@ -326,7 +326,7 @@
         "hints": {
           "easy": "Eldklot",
           "normal": "Områdesskada",
-          "hard": "Kåpa"
+          "hard": "Svedja"
         }
       }
     }
@@ -350,7 +350,7 @@
         "hints": {
           "easy": "Pannkakor",
           "normal": "Horn",
-          "hard": "Rustning"
+          "hard": "Skrammel"
         }
       }
     }
@@ -372,7 +372,7 @@
         "hints": {
           "easy": "Spjutkast",
           "normal": "Trio",
-          "hard": "Luftvärn"
+          "hard": "Spetsvinkel"
         }
       }
     }
@@ -394,7 +394,7 @@
         "hints": {
           "easy": "Dödsbomb",
           "normal": "Blåmössa",
-          "hard": "Vägspärr"
+          "hard": "Utrymning"
         }
       }
     }
@@ -416,7 +416,7 @@
         "hints": {
           "easy": "Flodhopp",
           "normal": "Hammare",
-          "hard": "Torn"
+          "hard": "Vallgrav"
         }
       }
     }
@@ -438,7 +438,7 @@
         "hints": {
           "easy": "Giftspott",
           "normal": "Tornjägare",
-          "hard": "Beskjutning"
+          "hard": "Sanering"
         }
       }
     }
@@ -460,7 +460,7 @@
         "hints": {
           "easy": "Nedkylning",
           "normal": "Projektiler",
-          "hard": "Fördröjning"
+          "hard": "Väntsal"
         }
       }
     }
@@ -484,7 +484,7 @@
         "hints": {
           "easy": "Handkanon",
           "normal": "Torn",
-          "hard": "Placering"
+          "hard": "Kajkant"
         }
       }
     }
@@ -506,7 +506,7 @@
         "hints": {
           "easy": "Dödsskallar",
           "normal": "Sköldar",
-          "hard": "Skydd"
+          "hard": "Slitlager"
         }
       }
     }
@@ -528,7 +528,7 @@
         "hints": {
           "easy": "Långskott",
           "normal": "Eldpilar",
-          "hard": "Bro"
+          "hard": "Horisont"
         }
       }
     }
@@ -550,7 +550,7 @@
         "hints": {
           "easy": "Sköld",
           "normal": "Sving",
-          "hard": "Rusning"
+          "hard": "Andraskikt"
         }
       }
     }
@@ -572,7 +572,7 @@
         "hints": {
           "easy": "Bajonetter",
           "normal": "Trio",
-          "hard": "Salvor"
+          "hard": "Korseld"
         }
       }
     }
@@ -594,7 +594,7 @@
         "hints": {
           "easy": "Lavavalpar",
           "normal": "Byggnader",
-          "hard": "Flygare"
+          "hard": "Avknoppning"
         }
       }
     }
@@ -616,7 +616,7 @@
         "hints": {
           "easy": "Frysning",
           "normal": "Hoppskott",
-          "hard": "Andhämtning"
+          "hard": "Tidslucka"
         }
       }
     }
@@ -638,7 +638,7 @@
         "hints": {
           "easy": "Eldsprång",
           "normal": "Explosion",
-          "hard": "Engångsträff"
+          "hard": "Kassation"
         }
       }
     }
@@ -660,7 +660,7 @@
         "hints": {
           "easy": "Spade",
           "normal": "Tunnel",
-          "hard": "Överraskning"
+          "hard": "Omdirigering"
         }
       }
     }
@@ -682,7 +682,7 @@
         "hints": {
           "easy": "Åskskott",
           "normal": "Laddning",
-          "hard": "Nollställning"
+          "hard": "Tomgång"
         }
       }
     }
@@ -704,7 +704,7 @@
         "hints": {
           "easy": "Klotkast",
           "normal": "Knuff",
-          "hard": "Bana"
+          "hard": "Linjedomare"
         }
       }
     }
@@ -726,7 +726,7 @@
         "hints": {
           "easy": "Fallraseri",
           "normal": "Yxa",
-          "hard": "Elixir"
+          "hard": "Arvskifte"
         }
       }
     }
@@ -748,7 +748,7 @@
         "hints": {
           "easy": "Murbräcka",
           "normal": "Bärare",
-          "hard": "Anloppssträcka"
+          "hard": "Löparbana"
         }
       }
     }
@@ -770,7 +770,7 @@
         "hints": {
           "easy": "Eldstråle",
           "normal": "Laddning",
-          "hard": "Nollställning"
+          "hard": "Tröskelvärde"
         }
       }
     }
@@ -792,7 +792,7 @@
         "hints": {
           "easy": "Nedkylning",
           "normal": "Lockbete",
-          "hard": "Tornmål"
+          "hard": "Eftersläpning"
         }
       }
     }
@@ -814,7 +814,7 @@
         "hints": {
           "easy": "Luftduell",
           "normal": "Pansar",
-          "hard": "Ensam"
+          "hard": "Plåtslageri"
         }
       }
     }
@@ -836,7 +836,7 @@
         "hints": {
           "easy": "Blåsrör",
           "normal": "Prickskytt",
-          "hard": "Munstycke"
+          "hard": "Lungvolym"
         }
       }
     }
@@ -858,7 +858,7 @@
         "hints": {
           "easy": "Blandtrupp",
           "normal": "Dolkar",
-          "hard": "Övertal"
+          "hard": "Rollfördelning"
         }
       }
     }
@@ -880,7 +880,7 @@
         "hints": {
           "easy": "Nedslagsblixt",
           "normal": "Avbrott",
-          "hard": "Delad"
+          "hard": "Förgreningspunkt"
         }
       }
     }
@@ -904,7 +904,7 @@
         "hints": {
           "easy": "Snabbduo",
           "normal": "Svärd",
-          "hard": "Motanfall"
+          "hard": "Tidspress"
         }
       }
     }
@@ -926,7 +926,7 @@
         "hints": {
           "easy": "Hagelsvärm",
           "normal": "Skägg",
-          "hard": "Näravstånd"
+          "hard": "Tratt"
         }
       }
     }
@@ -948,7 +948,7 @@
         "hints": {
           "easy": "Bumerangyxa",
           "normal": "Mask",
-          "hard": "Återkomst"
+          "hard": "Returadress"
         }
       }
     }
@@ -970,7 +970,7 @@
         "hints": {
           "easy": "Skyddsrusning",
           "normal": "Ögonmask",
-          "hard": "Avstånd"
+          "hard": "Blindfläck"
         }
       }
     }
@@ -992,7 +992,7 @@
         "hints": {
           "easy": "Frontlinje",
           "normal": "Sköldar",
-          "hard": "Delning"
+          "hard": "Skiljevägg"
         }
       }
     }
@@ -1014,7 +1014,7 @@
         "hints": {
           "easy": "Fladdermöss",
           "normal": "Närstrid",
-          "hard": "Vingslag"
+          "hard": "Vindskupa"
         }
       }
     }
@@ -1036,7 +1036,7 @@
         "hints": {
           "easy": "Osynlig",
           "normal": "Svärd",
-          "hard": "Flod"
+          "hard": "Genomfart"
         }
       }
     }
@@ -1058,7 +1058,7 @@
         "hints": {
           "easy": "Snara",
           "normal": "Vädur",
-          "hard": "Jakt"
+          "hard": "Draghjälp"
         }
       }
     }
@@ -1080,7 +1080,7 @@
         "hints": {
           "easy": "Stötmaskiner",
           "normal": "Robottrio",
-          "hard": "Pauser"
+          "hard": "Taktbrott"
         }
       }
     }
@@ -1102,7 +1102,7 @@
         "hints": {
           "easy": "Tuggummi",
           "normal": "Flickor",
-          "hard": "Frontskydd"
+          "hard": "Skolgård"
         }
       }
     }
@@ -1124,7 +1124,7 @@
         "hints": {
           "easy": "Hjulkanon",
           "normal": "Sköld",
-          "hard": "Faser"
+          "hard": "Ytterhölje"
         }
       }
     }
@@ -1148,7 +1148,7 @@
         "hints": {
           "easy": "Nedslag",
           "normal": "Hopp",
-          "hard": "Avstånd"
+          "hard": "Snöbollseffekt"
         }
       }
     }
@@ -1170,7 +1170,7 @@
         "hints": {
           "easy": "Ballonger",
           "normal": "Ben",
-          "hard": "Nedslag"
+          "hard": "Lastnät"
         }
       }
     }
@@ -1192,7 +1192,7 @@
         "hints": {
           "easy": "Propeller",
           "normal": "Eldunderstöd",
-          "hard": "Räckvidd"
+          "hard": "Motvind"
         }
       }
     }
@@ -1214,7 +1214,7 @@
         "hints": {
           "easy": "Bombduo",
           "normal": "Tornrusning",
-          "hard": "Lockbete"
+          "hard": "Sidogata"
         }
       }
     }
@@ -1236,7 +1236,7 @@
         "hints": {
           "easy": "Grisar",
           "normal": "Delning",
-          "hard": "Områdesskada"
+          "hard": "Betesmark"
         }
       }
     }
@@ -1258,7 +1258,7 @@
         "hints": {
           "easy": "Ryggkastare",
           "normal": "Spjut",
-          "hard": "Eskort"
+          "hard": "Bärsele"
         }
       }
     }
@@ -1280,7 +1280,7 @@
         "hints": {
           "easy": "Dragankare",
           "normal": "Krok",
-          "hard": "Kungstorn"
+          "hard": "Parkering"
         }
       }
     }
@@ -1302,7 +1302,7 @@
         "hints": {
           "easy": "Genomslag",
           "normal": "Skottlinje",
-          "hard": "Geometri"
+          "hard": "Rätlinjal"
         }
       }
     }
@@ -1324,7 +1324,7 @@
         "hints": {
           "easy": "Kedjeblixt",
           "normal": "Bedövning",
-          "hard": "Flygare"
+          "hard": "Mellanhand"
         }
       }
     }
@@ -1346,7 +1346,7 @@
         "hints": {
           "easy": "Rekyl",
           "normal": "Projektil",
-          "hard": "Kungstorn"
+          "hard": "Sidosteg"
         }
       }
     }
@@ -1368,7 +1368,7 @@
         "hints": {
           "easy": "Elixirgåva",
           "normal": "Delning",
-          "hard": "Förskott"
+          "hard": "Kreditnota"
         }
       }
     }
@@ -1390,7 +1390,7 @@
         "hints": {
           "easy": "Läkslag",
           "normal": "Vingar",
-          "hard": "Eskort"
+          "hard": "Närvaro"
         }
       }
     }
@@ -1412,7 +1412,7 @@
         "hints": {
           "easy": "Benflygare",
           "normal": "Eldandedräkt",
-          "hard": "Par"
+          "hard": "Dubbelbokning"
         }
       }
     }
@@ -1434,7 +1434,7 @@
         "hints": {
           "easy": "Läkpuls",
           "normal": "Hoppare",
-          "hard": "Engångsträff"
+          "hard": "Andrum"
         }
       }
     }
@@ -1456,7 +1456,7 @@
         "hints": {
           "easy": "Kedjestöt",
           "normal": "Hoppare",
-          "hard": "Avbrott"
+          "hard": "Kretslopp"
         }
       }
     }
@@ -1478,7 +1478,7 @@
         "hints": {
           "easy": "Grisförvandling",
           "normal": "Förbannelse",
-          "hard": "Svärm"
+          "hard": "Smittspårning"
         }
       }
     }
@@ -1502,7 +1502,7 @@
         "hints": {
           "easy": "Kontaktstöt",
           "normal": "Vedergällning",
-          "hard": "Avstånd"
+          "hard": "Armlängd"
         }
       }
     }
@@ -1524,7 +1524,7 @@
         "hints": {
           "easy": "Eldfågel",
           "normal": "Ägg",
-          "hard": "Luftstrid"
+          "hard": "Eftervärme"
         }
       }
     }
@@ -1546,7 +1546,7 @@
         "hints": {
           "easy": "Dödsexplosion",
           "normal": "Tornrusning",
-          "hard": "Stubin"
+          "hard": "Säkerhetsavstånd"
         }
       }
     }
@@ -1568,7 +1568,7 @@
         "hints": {
           "easy": "Raketrobot",
           "normal": "Slag",
-          "hard": "Räckvidd"
+          "hard": "Serviceverkstad"
         }
       }
     }
@@ -1590,7 +1590,7 @@
         "hints": {
           "easy": "Smygväxt",
           "normal": "Gömsle",
-          "hard": "Prassel"
+          "hard": "Rabatt"
         }
       }
     }
@@ -1612,7 +1612,7 @@
         "hints": {
           "easy": "Slagtempo",
           "normal": "Kortsvärd",
-          "hard": "Närstrid"
+          "hard": "Metronom"
         }
       }
     }
@@ -1634,7 +1634,7 @@
         "hints": {
           "easy": "Truppbonus",
           "normal": "Förtrollning",
-          "hard": "Front"
+          "hard": "Förmånsrätt"
         }
       }
     }
@@ -1656,7 +1656,7 @@
         "hints": {
           "easy": "Dubbelgestalt",
           "normal": "Drakrygg",
-          "hard": "Elixir"
+          "hard": "Dubbelbiljett"
         }
       }
     }
@@ -1678,7 +1678,7 @@
         "hints": {
           "easy": "Eldandar",
           "normal": "Kittel",
-          "hard": "Vandrande"
+          "hard": "Värmeläckage"
         }
       }
     }
@@ -1700,7 +1700,7 @@
         "hints": {
           "easy": "Stenjätte",
           "normal": "Delning",
-          "hard": "Explosion"
+          "hard": "Bergskred"
         }
       }
     }
@@ -1722,7 +1722,7 @@
         "hints": {
           "easy": "Järnkulor",
           "normal": "Markförsvar",
-          "hard": "Placering"
+          "hard": "Mittlinje"
         }
       }
     }
@@ -1744,7 +1744,7 @@
         "hints": {
           "easy": "Spjutvakt",
           "normal": "Invånare",
-          "hard": "Försvar"
+          "hard": "Portgång"
         }
       }
     }
@@ -1766,7 +1766,7 @@
         "hints": {
           "easy": "Granatbåge",
           "normal": "Blindzon",
-          "hard": "Belägring"
+          "hard": "Mellanrum"
         }
       }
     }
@@ -1788,7 +1788,7 @@
         "hints": {
           "easy": "Eldpelare",
           "normal": "Laddning",
-          "hard": "Avbrott"
+          "hard": "Spänningsfall"
         }
       }
     }
@@ -1810,7 +1810,7 @@
         "hints": {
           "easy": "Bombregn",
           "normal": "Dödsexplosion",
-          "hard": "Vägspärr"
+          "hard": "Avspärrning"
         }
       }
     }
@@ -1832,7 +1832,7 @@
         "hints": {
           "easy": "Trupputsläpp",
           "normal": "Mustascher",
-          "hard": "Spärr"
+          "hard": "Växelpass"
         }
       }
     }
@@ -1854,7 +1854,7 @@
         "hints": {
           "easy": "Nedfällbar",
           "normal": "Elstöt",
-          "hard": "Luftvärn"
+          "hard": "Schaktlucka"
         }
       }
     }
@@ -1876,7 +1876,7 @@
         "hints": {
           "easy": "Resursproduktion",
           "normal": "Byggnad",
-          "hard": "Investering"
+          "hard": "Räntebärande"
         }
       }
     }
@@ -1898,7 +1898,7 @@
         "hints": {
           "easy": "Pilsalva",
           "normal": "Belägring",
-          "hard": "Flod"
+          "hard": "Linjeföring"
         }
       }
     }
@@ -1920,7 +1920,7 @@
         "hints": {
           "easy": "Dödsutsläpp",
           "normal": "Benkrigare",
-          "hard": "Byggnad"
+          "hard": "Vallning"
         }
       }
     }
@@ -1942,7 +1942,7 @@
         "hints": {
           "easy": "Galler",
           "normal": "Slagskämpe",
-          "hard": "Motanfall"
+          "hard": "Frigång"
         }
       }
     }
@@ -1964,7 +1964,7 @@
         "hints": {
           "easy": "Markborr",
           "normal": "Uppdykande",
-          "hard": "Överraskning"
+          "hard": "Marklov"
         }
       }
     }
@@ -1986,7 +1986,7 @@
         "hints": {
           "easy": "Eldklot",
           "normal": "Knuff",
-          "hard": "Svärm"
+          "hard": "Glödbädd"
         }
       }
     }
@@ -2008,7 +2008,7 @@
         "hints": {
           "easy": "Pilregn",
           "normal": "Luftsvärm",
-          "hard": "Täckning"
+          "hard": "Gardin"
         }
       }
     }
@@ -2030,7 +2030,7 @@
         "hints": {
           "easy": "Attacktempo",
           "normal": "Fartökning",
-          "hard": "Sekunder"
+          "hard": "Kadens"
         }
       }
     }
@@ -2052,7 +2052,7 @@
         "hints": {
           "easy": "Rökspår",
           "normal": "Områdesträff",
-          "hard": "Flygtid"
+          "hard": "Korrigering"
         }
       }
     }
@@ -2074,7 +2074,7 @@
         "hints": {
           "easy": "Lufttunna",
           "normal": "Dolkar",
-          "hard": "Landning"
+          "hard": "Fraktgods"
         }
       }
     }
@@ -2096,7 +2096,7 @@
         "hints": {
           "easy": "Stillastående",
           "normal": "Köldzon",
-          "hard": "Överraskning"
+          "hard": "Ögonblicksbild"
         }
       }
     }
@@ -2118,7 +2118,7 @@
         "hints": {
           "easy": "Extraupplaga",
           "normal": "Elixirtillägg",
-          "hard": "Ordning"
+          "hard": "Kostnadspåslag"
         }
       }
     }
@@ -2140,7 +2140,7 @@
         "hints": {
           "easy": "Blixtnedslag",
           "normal": "Trippelträff",
-          "hard": "Avbrott"
+          "hard": "Treklang"
         }
       }
     }
@@ -2162,7 +2162,7 @@
         "hints": {
           "easy": "Snabbstöt",
           "normal": "Bedövning",
-          "hard": "Paus"
+          "hard": "Startsignal"
         }
       }
     }
@@ -2184,7 +2184,7 @@
         "hints": {
           "easy": "Giftmoln",
           "normal": "Varaktighet",
-          "hard": "Område"
+          "hard": "Efterdropp"
         }
       }
     }
@@ -2206,7 +2206,7 @@
         "hints": {
           "easy": "Skelettvåg",
           "normal": "Uppkomst",
-          "hard": "Varaktighet"
+          "hard": "Slumpvandring"
         }
       }
     }
@@ -2230,7 +2230,7 @@
         "hints": {
           "easy": "Trästam",
           "normal": "Rullning",
-          "hard": "Markbana"
+          "hard": "Avverkning"
         }
       }
     }
@@ -2252,7 +2252,7 @@
         "hints": {
           "easy": "Ihopdragning",
           "normal": "Vindvirvel",
-          "hard": "Kungstorn"
+          "hard": "Sidoförflyttning"
         }
       }
     }
@@ -2274,7 +2274,7 @@
         "hints": {
           "easy": "Dubbelgångare",
           "normal": "Skörhet",
-          "hard": "Svep"
+          "hard": "Spegling"
         }
       }
     }
@@ -2296,7 +2296,7 @@
         "hints": {
           "easy": "Byggnadsskada",
           "normal": "Markskakning",
-          "hard": "Långsamhet"
+          "hard": "Fogmassa"
         }
       }
     }
@@ -2318,7 +2318,7 @@
         "hints": {
           "easy": "Tunnrullning",
           "normal": "Svärdsman",
-          "hard": "Försvar"
+          "hard": "Emballage"
         }
       }
     }
@@ -2340,7 +2340,7 @@
         "hints": {
           "easy": "Snöklump",
           "normal": "Knuff",
-          "hard": "Nedslag"
+          "hard": "Fotfäste"
         }
       }
     }
@@ -2362,7 +2362,7 @@
         "hints": {
           "easy": "Fallskada",
           "normal": "Rekryt",
-          "hard": "Egenhalva"
+          "hard": "Mottagarsida"
         }
       }
     }
@@ -2384,7 +2384,7 @@
         "hints": {
           "easy": "Ensamträff",
           "normal": "Utspädning",
-          "hard": "Cirkel"
+          "hard": "Trängsel"
         }
       }
     }
@@ -2406,7 +2406,7 @@
         "hints": {
           "easy": "Förvandling",
           "normal": "Skadeökning",
-          "hard": "Ringen"
+          "hard": "Omskolning"
         }
       }
     }
@@ -2428,7 +2428,7 @@
         "hints": {
           "easy": "Fastlåsning",
           "normal": "Växtlighet",
-          "hard": "Klunga"
+          "hard": "Grenverk"
         }
       }
     }
@@ -2450,7 +2450,7 @@
         "hints": {
           "easy": "Kedjerusning",
           "normal": "Pansar",
-          "hard": "Framryckning"
+          "hard": "Mellanstation"
         }
       }
     }
@@ -2472,7 +2472,7 @@
         "hints": {
           "easy": "Själar",
           "normal": "Återkallelse",
-          "hard": "Svärm"
+          "hard": "Hopsamling"
         }
       }
     }
@@ -2494,7 +2494,7 @@
         "hints": {
           "easy": "Armborst",
           "normal": "Osynlighet",
-          "hard": "Takt"
+          "hard": "Siktlinje"
         }
       }
     }
@@ -2516,7 +2516,7 @@
         "hints": {
           "easy": "Stegringsborr",
           "normal": "Sidbyte",
-          "hard": "Bomb"
+          "hard": "Filbyte"
         }
       }
     }
@@ -2538,7 +2538,7 @@
         "hints": {
           "easy": "Projektilretur",
           "normal": "Knuff",
-          "hard": "Lugn"
+          "hard": "Reflex"
         }
       }
     }
@@ -2560,7 +2560,7 @@
         "hints": {
           "easy": "Livvakt",
           "normal": "Armborst",
-          "hard": "Tempo"
+          "hard": "Förmyndare"
         }
       }
     }
@@ -2582,7 +2582,7 @@
         "hints": {
           "easy": "Blixtlänk",
           "normal": "Monster",
-          "hard": "Laboratorium"
+          "hard": "Avledning"
         }
       }
     }
@@ -2604,7 +2604,7 @@
         "hints": {
           "easy": "Rökgranat",
           "normal": "Bakåthopp",
-          "hard": "Hörn"
+          "hard": "Återtåg"
         }
       }
     }
@@ -2626,7 +2626,7 @@
         "hints": {
           "easy": "Standardtorn",
           "normal": "Pilbåge",
-          "hard": "Försvar"
+          "hard": "Grundutrustning"
         }
       }
     }
@@ -2648,7 +2648,7 @@
         "hints": {
           "easy": "Tungtorn",
           "normal": "Kanonkulor",
-          "hard": "Skottpaus"
+          "hard": "Rytmlucka"
         }
       }
     }
@@ -2670,7 +2670,7 @@
         "hints": {
           "easy": "Dolkförråd",
           "normal": "Påfyllning",
-          "hard": "Skottsalva"
+          "hard": "Lagerbrist"
         }
       }
     }
@@ -2692,7 +2692,7 @@
         "hints": {
           "easy": "Pannkaka",
           "normal": "Nivåhöjning",
-          "hard": "Bonus"
+          "hard": "Påtår"
         }
       }
     }

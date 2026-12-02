@@ -15,7 +15,7 @@
         "hints": {
           "easy": "Trådar",
           "normal": "Pressning",
-          "hard": "Kallformning"
+          "hard": "Mikroskarv"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "Vägguttag",
           "normal": "Infällning",
-          "hard": "Centrumavstånd"
+          "hard": "Spackel"
         }
       }
     }
@@ -57,7 +57,7 @@
         "hints": {
           "easy": "Metallövergång",
           "normal": "Aluminium",
-          "hard": "Elektrolyt"
+          "hard": "Fuktspärr"
         }
       }
     }
@@ -80,7 +80,7 @@
         "hints": {
           "easy": "Samla",
           "normal": "Spärrhake",
-          "hard": "Hygroskopi"
+          "hard": "Krypning"
         }
       }
     }
@@ -99,7 +99,7 @@
         "hints": {
           "easy": "Strömskillnad",
           "normal": "Skyddszon",
-          "hard": "Magnetiseringsström"
+          "hard": "Driftsättning"
         }
       }
     }
@@ -122,7 +122,7 @@
         "hints": {
           "easy": "Vred",
           "normal": "Fasstyrning",
-          "hard": "Hållström"
+          "hard": "Teaterkuliss"
         }
       }
     }
@@ -145,7 +145,7 @@
         "hints": {
           "easy": "Kabeldragning",
           "normal": "Installationsrör",
-          "hard": "Böjstyvhet"
+          "hard": "Glidmedel"
         }
       }
     }
@@ -166,7 +166,7 @@
         "hints": {
           "easy": "Kvadrater",
           "normal": "Skyddsklass",
-          "hard": "Enkelfel"
+          "hard": "Reservbarriär"
         }
       }
     }
@@ -190,7 +190,7 @@
         "hints": {
           "easy": "Gruppsäkringar",
           "normal": "Gruppförteckning",
-          "hard": "Modulbredd"
+          "hard": "Ombyggnad"
         }
       }
     }
@@ -213,7 +213,7 @@
         "hints": {
           "easy": "Barfota",
           "normal": "Termostat",
-          "hard": "Värmetröghet"
+          "hard": "Klinker"
         }
       }
     }
@@ -234,7 +234,7 @@
         "hints": {
           "easy": "Kilowattimme",
           "normal": "Förbrukning",
-          "hard": "Kvadrant"
+          "hard": "Avräkning"
         }
       }
     }
@@ -257,7 +257,7 @@
         "hints": {
           "easy": "Tejprulle",
           "normal": "Isolering",
-          "hard": "Mjukgörare"
+          "hard": "Klisterkant"
         }
       }
     }
@@ -278,7 +278,7 @@
         "hints": {
           "easy": "Kabelskärm",
           "normal": "Chassikontakt",
-          "hard": "Induktans"
+          "hard": "Tätyta"
         }
       }
     }
@@ -301,7 +301,7 @@
         "hints": {
           "easy": "Trefas",
           "normal": "Rotationsriktning",
-          "hard": "Permutation"
+          "hard": "Pumphjul"
         }
       }
     }
@@ -320,7 +320,7 @@
         "hints": {
           "easy": "Blinkning",
           "normal": "Spänningsvariation",
-          "hard": "Demodulering"
+          "hard": "Matningskurva"
         }
       }
     }
@@ -341,7 +341,7 @@
         "hints": {
           "easy": "Lågresistans",
           "normal": "Milliohm",
-          "hard": "Termospänning"
+          "hard": "Kompensation"
         }
       }
     }
@@ -362,7 +362,7 @@
         "hints": {
           "easy": "Urladdning",
           "normal": "Elektroder",
-          "hard": "Avjonisering"
+          "hard": "Metallånga"
         }
       }
     }
@@ -383,7 +383,7 @@
         "hints": {
           "easy": "Mätterminal",
           "normal": "Ytläckage",
-          "hard": "Smutsfilm"
+          "hard": "Skärmyta"
         }
       }
     }
@@ -404,7 +404,7 @@
         "hints": {
           "easy": "Avstängning",
           "normal": "Matning",
-          "hard": "Impulstålighet"
+          "hard": "Servicebrytpunkt"
         }
       }
     }
@@ -423,7 +423,7 @@
         "hints": {
           "easy": "Larm",
           "normal": "IT-nät",
-          "hard": "Läckkapacitans"
+          "hard": "Skiftbyte"
         }
       }
     }
@@ -446,7 +446,7 @@
         "hints": {
           "easy": "Megohm",
           "normal": "Provspänning",
-          "hard": "Absorptionsström"
+          "hard": "Avklingning"
         }
       }
     }
@@ -467,7 +467,7 @@
         "hints": {
           "easy": "Testknapp",
           "normal": "Läckström",
-          "hard": "Amperevarv"
+          "hard": "Returslinga"
         }
       }
     }
@@ -488,7 +488,7 @@
         "hints": {
           "easy": "Likström",
           "normal": "Laddstation",
-          "hard": "Mättnad"
+          "hard": "Kärnflöde"
         }
       }
     }
@@ -511,7 +511,7 @@
         "hints": {
           "easy": "Sladdgömma",
           "normal": "Lock",
-          "hard": "Skiljevägg"
+          "hard": "Städbarhet"
         }
       }
     }
@@ -532,7 +532,7 @@
         "hints": {
           "easy": "Klippa",
           "normal": "Ledarbunt",
-          "hard": "Skjuvbrott"
+          "hard": "Eggslitage"
         }
       }
     }
@@ -553,7 +553,7 @@
         "hints": {
           "easy": "Anslutning",
           "normal": "Bult",
-          "hard": "Anliggningsyta"
+          "hard": "Oxidfilm"
         }
       }
     }
@@ -574,7 +574,7 @@
         "hints": {
           "easy": "Kabelbärare",
           "normal": "Förläggning",
-          "hard": "Grupperingsfaktor"
+          "hard": "Efterdragning"
         }
       }
     }
@@ -597,7 +597,7 @@
         "hints": {
           "easy": "Upprullad",
           "normal": "Handtag",
-          "hard": "Kopparförluster"
+          "hard": "Varmgång"
         }
       }
     }
@@ -616,7 +616,7 @@
         "hints": {
           "easy": "Spänningskurva",
           "normal": "Tyristor",
-          "hard": "Nätreaktans"
+          "hard": "Överlapp"
         }
       }
     }
@@ -639,7 +639,7 @@
         "hints": {
           "easy": "Summer",
           "normal": "Förbindelse",
-          "hard": "Mätledningsresistans"
+          "hard": "Felsökningskedja"
         }
       }
     }
@@ -662,7 +662,7 @@
         "hints": {
           "easy": "Förgrening",
           "normal": "Doslock",
-          "hard": "Membrangenomföring"
+          "hard": "Åtkomlighet"
         }
       }
     }
@@ -683,7 +683,7 @@
         "hints": {
           "easy": "Ledarskarv",
           "normal": "Fjäderkraft",
-          "hard": "Kallflytning"
+          "hard": "Kontakttryck"
         }
       }
     }
@@ -704,7 +704,7 @@
         "hints": {
           "easy": "Gnista",
           "normal": "Lågohmig",
-          "hard": "Elektrodynamik"
+          "hard": "Nätstyvhet"
         }
       }
     }
@@ -723,7 +723,7 @@
         "hints": {
           "easy": "Avstånd",
           "normal": "Isolatoryta",
-          "hard": "Daggbildning"
+          "hard": "Kondens"
         }
       }
     }
@@ -744,7 +744,7 @@
         "hints": {
           "easy": "Isolering",
           "normal": "Hölje",
-          "hard": "Filterkapacitans"
+          "hard": "Korrosionsgrop"
         }
       }
     }
@@ -765,7 +765,7 @@
         "hints": {
           "easy": "Batteri",
           "normal": "Polaritet",
-          "hard": "Kommutator"
+          "hard": "Kompass"
         }
       }
     }
@@ -786,7 +786,7 @@
         "hints": {
           "easy": "Ytterhölje",
           "normal": "Kabelskärm",
-          "hard": "Korrosion"
+          "hard": "Jordsond"
         }
       }
     }
@@ -805,7 +805,7 @@
         "hints": {
           "easy": "Frekvenskomponent",
           "normal": "Spektrallinje",
-          "hard": "Likspänningsrippel"
+          "hard": "Pulståg"
         }
       }
     }
@@ -826,7 +826,7 @@
         "hints": {
           "easy": "Spänningsbegränsning",
           "normal": "Zinkoxid",
-          "hard": "Korngräns"
+          "hard": "Keramikkorn"
         }
       }
     }
@@ -845,7 +845,7 @@
         "hints": {
           "easy": "Summaström",
           "normal": "Jordretur",
-          "hard": "Deltalindning"
+          "hard": "Cirkulationsväg"
         }
       }
     }
@@ -868,7 +868,7 @@
         "hints": {
           "easy": "Elcentral",
           "normal": "Neutralledare",
-          "hard": "Nollföljd"
+          "hard": "Bleck"
         }
       }
     }
@@ -889,7 +889,7 @@
         "hints": {
           "easy": "Överhettning",
           "normal": "Märkström",
-          "hard": "Joulevärme"
+          "hard": "Samtidighet"
         }
       }
     }
@@ -910,7 +910,7 @@
         "hints": {
           "easy": "Åska",
           "normal": "Transienter",
-          "hard": "Ledningsinduktans"
+          "hard": "Restnivå"
         }
       }
     }
@@ -933,7 +933,7 @@
         "hints": {
           "easy": "Distorsion",
           "normal": "Grundfrekvens",
-          "hard": "Neutralbelastning"
+          "hard": "Transformatorvärme"
         }
       }
     }
@@ -956,7 +956,7 @@
         "hints": {
           "easy": "Skyddsledare",
           "normal": "Neutralfunktion",
-          "hard": "Strömdelning"
+          "hard": "Vagabondering"
         }
       }
     }
@@ -979,7 +979,7 @@
         "hints": {
           "easy": "Kombiskydd",
           "normal": "Felström",
-          "hard": "Bimetall"
+          "hard": "Selektivitet"
         }
       }
     }
@@ -1000,7 +1000,7 @@
         "hints": {
           "easy": "Jordfel",
           "normal": "Avstämning",
-          "hard": "Parallellmotstånd"
+          "hard": "Restkomponent"
         }
       }
     }
@@ -1021,7 +1021,7 @@
         "hints": {
           "easy": "Barnsäkerhet",
           "normal": "Luckor",
-          "hard": "Fjäderretur"
+          "hard": "Proppinsats"
         }
       }
     }
@@ -1042,7 +1042,7 @@
         "hints": {
           "easy": "Isolationsprov",
           "normal": "Minutvärden",
-          "hard": "Dipoler"
+          "hard": "Tidskvot"
         }
       }
     }
@@ -1063,7 +1063,7 @@
         "hints": {
           "easy": "Förbindning",
           "normal": "Jordningsskena",
-          "hard": "Armering"
+          "hard": "Badrum"
         }
       }
     }
@@ -1082,7 +1082,7 @@
         "hints": {
           "easy": "Faskompensering",
           "normal": "Övertonsförstärkning",
-          "hard": "Kortslutningseffekt"
+          "hard": "Nätimpedans"
         }
       }
     }
@@ -1101,7 +1101,7 @@
         "hints": {
           "easy": "Felriktning",
           "normal": "Nollpunktsspänning",
-          "hard": "Basvinkel"
+          "hard": "Fasreferens"
         }
       }
     }
@@ -1122,7 +1122,7 @@
         "hints": {
           "easy": "Ringform",
           "normal": "Läckfält",
-          "hard": "Kortslutningsvarv"
+          "hard": "Infästningsbult"
         }
       }
     }
@@ -1143,7 +1143,7 @@
         "hints": {
           "easy": "Strömgivare",
           "normal": "Luftkärna",
-          "hard": "Likkomponent"
+          "hard": "Integrering"
         }
       }
     }
@@ -1166,7 +1166,7 @@
         "hints": {
           "easy": "Avisolera",
           "normal": "Isolerhölje",
-          "hard": "Brottanvisning"
+          "hard": "Eggprofil"
         }
       }
     }
@@ -1189,7 +1189,7 @@
         "hints": {
           "easy": "Förlängning",
           "normal": "Sladduttag",
-          "hard": "Slingimpedans"
+          "hard": "Spänningsmarginal"
         }
       }
     }
@@ -1210,7 +1210,7 @@
         "hints": {
           "easy": "Gulgrön",
           "normal": "Hölje",
-          "hard": "Beröringsspänning"
+          "hard": "Felkrets"
         }
       }
     }
@@ -1233,7 +1233,7 @@
         "hints": {
           "easy": "Underspänning",
           "normal": "Kortvarig",
-          "hard": "Hållspänning"
+          "hard": "Kontaktorsläpp"
         }
       }
     }
@@ -1254,7 +1254,7 @@
         "hints": {
           "easy": "Spänningsförlust",
           "normal": "Resistans",
-          "hard": "Reaktans"
+          "hard": "Räckvidd"
         }
       }
     }
@@ -1275,7 +1275,7 @@
         "hints": {
           "easy": "Fasobalans",
           "normal": "Minusföljd",
-          "hard": "Bromsmoment"
+          "hard": "Rotorförlust"
         }
       }
     }
@@ -1298,7 +1298,7 @@
         "hints": {
           "easy": "Motorstart",
           "normal": "Strömtopp",
-          "hard": "Remanens"
+          "hard": "Tröghetsmassa"
         }
       }
     }
@@ -1319,7 +1319,7 @@
         "hints": {
           "easy": "Kontakt",
           "normal": "Stift",
-          "hard": "Böjprovning"
+          "hard": "Sladdvinkel"
         }
       }
     }
@@ -1342,7 +1342,7 @@
         "hints": {
           "easy": "Mörker",
           "normal": "Nätfel",
-          "hard": "Dödtid"
+          "hard": "Återstart"
         }
       }
     }
@@ -1365,7 +1365,7 @@
         "hints": {
           "easy": "Lampknapp",
           "normal": "Frånslag",
-          "hard": "Materialvandring"
+          "hard": "Bågsläckning"
         }
       }
     }
@@ -1386,7 +1386,7 @@
         "hints": {
           "easy": "Isolationsförluster",
           "normal": "Fasvinkel",
-          "hard": "Vattenträd"
+          "hard": "Fukthistorik"
         }
       }
     }
@@ -1409,7 +1409,7 @@
         "hints": {
           "easy": "PEN-ledare",
           "normal": "Fyrledarsystem",
-          "hard": "Vattenledning"
+          "hard": "Delningspunkt"
         }
       }
     }
@@ -1430,7 +1430,7 @@
         "hints": {
           "easy": "Spänningsspik",
           "normal": "Kopplingsförlopp",
-          "hard": "Vågimpedans"
+          "hard": "Reflexion"
         }
       }
     }
@@ -1451,7 +1451,7 @@
         "hints": {
           "easy": "Hallbelysning",
           "normal": "Mellantrådar",
-          "hard": "Paritet"
+          "hard": "Hotellrum"
         }
       }
     }
@@ -1472,7 +1472,7 @@
         "hints": {
           "easy": "Industrimotor",
           "normal": "Stjärnkoppling",
-          "hard": "Symmetrikomponenter"
+          "hard": "Symmetri"
         }
       }
     }
@@ -1493,7 +1493,7 @@
         "hints": {
           "easy": "Frånkoppling",
           "normal": "Slingimpedans",
-          "hard": "Temperaturkorrektion"
+          "hard": "Ledardimension"
         }
       }
     }
@@ -1516,7 +1516,7 @@
         "hints": {
           "easy": "Väggkontakt",
           "normal": "Uttagsbrunn",
-          "hard": "Kontakttryck"
+          "hard": "Möblering"
         }
       }
     }
@@ -1537,7 +1537,7 @@
         "hints": {
           "easy": "Eluttag",
           "normal": "Sinus",
-          "hard": "Strömförträngning"
+          "hard": "Mjukjärn"
         }
       }
     }

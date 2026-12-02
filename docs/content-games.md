@@ -1,6 +1,6 @@
 # Spelpaketens ord och ledtrådar
 
-Minecraft, Clash Royale, Fortnite och Spel har tre svenska ledtrådar på ett ord per begrepp. Lätt anknyter till en tydlig mekanik eller roll. Normal anknyter till en miljö, egenskap eller ett föremål. Svår använder en mer indirekt association. Kunskapsnivån på ordet bedöms separat från ledtrådens styrka. Minecraft och Clash Royale börjar på Mellannivå eftersom orden används i en spelspecifik betydelse. Ett ordpar är spelbart när båda orden matchar de valda underkategorierna och kunskapsnivåerna.
+Minecraft, Clash Royale, Fortnite och Spel har tre svenska ledtrådar på ett ord per begrepp. Lätt anknyter till en tydlig mekanik eller roll. Normal anknyter till en miljö, egenskap eller ett föremål. Svår använder en oväntad detalj eller situation som är svår att koppla till svaret även för den som känner till spelet. Kunskapsnivån på ordet bedöms separat från ledtrådens styrka. Minecraft och Clash Royale börjar på Mellannivå eftersom orden används i en spelspecifik betydelse. Ett ordpar är spelbart när båda orden matchar de valda underkategorierna och kunskapsnivåerna.
 
 | Paket | Begrepp | Ledtrådar | Ordpar |
 | --- | ---: | ---: | ---: |

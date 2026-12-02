@@ -15,7 +15,7 @@
         "hints": {
           "easy": "Elvamannalag",
           "normal": "Mål",
-          "hard": "Passning"
+          "hard": "Slantsingling"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "Femmannalag",
           "normal": "Inomhus",
-          "hard": "Sidlinje"
+          "hard": "Sulgummi"
         }
       }
     }
@@ -59,7 +59,7 @@
         "hints": {
           "easy": "Korg",
           "normal": "Studs",
-          "hard": "Parkett"
+          "hard": "Akryl"
         }
       }
     }
@@ -80,7 +80,7 @@
         "hints": {
           "easy": "Nät",
           "normal": "Smash",
-          "hard": "Fingerslag"
+          "hard": "Fingertejp"
         }
       }
     }
@@ -101,7 +101,7 @@
         "hints": {
           "easy": "Målgård",
           "normal": "Kast",
-          "hard": "Linjespelare"
+          "hard": "Golvfläck"
         }
       }
     }
@@ -123,7 +123,7 @@
         "hints": {
           "easy": "Puck",
           "normal": "Skridskor",
-          "hard": "Sarg"
+          "hard": "Reservglas"
         }
       }
     }
@@ -144,7 +144,7 @@
         "hints": {
           "easy": "Plastboll",
           "normal": "Klubba",
-          "hard": "Idrottshall"
+          "hard": "Bladbyte"
         }
       }
     }
@@ -166,7 +166,7 @@
         "hints": {
           "easy": "Isplan",
           "normal": "Boll",
-          "hard": "Vinter"
+          "hard": "Iskvalitet"
         }
       }
     }
@@ -187,7 +187,7 @@
         "hints": {
           "easy": "Racket",
           "normal": "Serve",
-          "hard": "Baslinje"
+          "hard": "Solskärm"
         }
       }
     }
@@ -208,7 +208,7 @@
         "hints": {
           "easy": "Fjäderboll",
           "normal": "Racket",
-          "hard": "Nät"
+          "hard": "Dragkänslighet"
         }
       }
     }
@@ -231,7 +231,7 @@
         "hints": {
           "easy": "Bordsskiva",
           "normal": "Nät",
-          "hard": "Skruv"
+          "hard": "Flerbollsövning"
         }
       }
     }
@@ -252,7 +252,7 @@
         "hints": {
           "easy": "Vägg",
           "normal": "Racket",
-          "hard": "Hörn"
+          "hard": "Kondensfläck"
         }
       }
     }
@@ -273,7 +273,7 @@
         "hints": {
           "easy": "Glasvägg",
           "normal": "Dubbel",
-          "hard": "Perforering"
+          "hard": "Sandkorn"
         }
       }
     }
@@ -294,7 +294,7 @@
         "hints": {
           "easy": "Paddel",
           "normal": "Plastboll",
-          "hard": "Köket"
+          "hard": "Ljudklagomål"
         }
       }
     }
@@ -315,7 +315,7 @@
         "hints": {
           "easy": "Klubbor",
           "normal": "Hål",
-          "hard": "Fairway"
+          "hard": "Skoskrapa"
         }
       }
     }
@@ -338,7 +338,7 @@
         "hints": {
           "easy": "Frisbee",
           "normal": "Kedjor",
-          "hard": "Kast"
+          "hard": "Grenverk"
         }
       }
     }
@@ -359,7 +359,7 @@
         "hints": {
           "easy": "Pilar",
           "normal": "Tavla",
-          "hard": "Sträng"
+          "hard": "Underarmsmärke"
         }
       }
     }
@@ -380,7 +380,7 @@
         "hints": {
           "easy": "Florett",
           "normal": "Mask",
-          "hard": "Parad"
+          "hard": "Kontaktdon"
         }
       }
     }
@@ -401,7 +401,7 @@
         "hints": {
           "easy": "Nedtagning",
           "normal": "Grepp",
-          "hard": "Fall"
+          "hard": "Öronform"
         }
       }
     }
@@ -422,7 +422,7 @@
         "hints": {
           "easy": "Kast",
           "normal": "Ippon",
-          "hard": "Fallteknik"
+          "hard": "Tygslitage"
         }
       }
     }
@@ -443,7 +443,7 @@
         "hints": {
           "easy": "Kata",
           "normal": "Sparkar",
-          "hard": "Dojo"
+          "hard": "Kontaktnivå"
         }
       }
     }
@@ -464,7 +464,7 @@
         "hints": {
           "easy": "Korea",
           "normal": "Sparkar",
-          "hard": "Poäng"
+          "hard": "Bålväst"
         }
       }
     }
@@ -485,7 +485,7 @@
         "hints": {
           "easy": "Handskar",
           "normal": "Ring",
-          "hard": "Rond"
+          "hard": "Näsblod"
         }
       }
     }
@@ -507,7 +507,7 @@
         "hints": {
           "easy": "Stenar",
           "normal": "Sopning",
-          "hard": "Bo"
+          "hard": "Sulbyte"
         }
       }
     }
@@ -528,7 +528,7 @@
         "hints": {
           "easy": "Piruett",
           "normal": "Skridskor",
-          "hard": "Program"
+          "hard": "Musikklippning"
         }
       }
     }
@@ -549,7 +549,7 @@
         "hints": {
           "easy": "Skridskor",
           "normal": "Varv",
-          "hard": "Oval"
+          "hard": "Parindelning"
         }
       }
     }
@@ -572,7 +572,7 @@
         "hints": {
           "easy": "Spår",
           "normal": "Stavar",
-          "hard": "Diagonal"
+          "hard": "Väderprognos"
         }
       }
     }
@@ -595,7 +595,7 @@
         "hints": {
           "easy": "Slalom",
           "normal": "Portar",
-          "hard": "Fallinje"
+          "hard": "Solskorpa"
         }
       }
     }
@@ -618,7 +618,7 @@
         "hints": {
           "easy": "Bräda",
           "normal": "Backe",
-          "hard": "Sidledes"
+          "hard": "Handledsskada"
         }
       }
     }
@@ -639,7 +639,7 @@
         "hints": {
           "easy": "Telemark",
           "normal": "Landning",
-          "hard": "Svävning"
+          "hard": "Vindkompensation"
         }
       }
     }
@@ -660,7 +660,7 @@
         "hints": {
           "easy": "Gevär",
           "normal": "Straffrunda",
-          "hard": "Pulssänkning"
+          "hard": "Siktbild"
         }
       }
     }
@@ -681,7 +681,7 @@
         "hints": {
           "easy": "Karta",
           "normal": "Kompass",
-          "hard": "Kontroll"
+          "hard": "Våtmark"
         }
       }
     }
@@ -704,7 +704,7 @@
         "hints": {
           "easy": "Långdistans",
           "normal": "Löpning",
-          "hard": "Aten"
+          "hard": "Hudskav"
         }
       }
     }
@@ -728,7 +728,7 @@
         "hints": {
           "easy": "Startblock",
           "normal": "Acceleration",
-          "hard": "Hundra"
+          "hard": "Vindmätare"
         }
       }
     }
@@ -749,7 +749,7 @@
         "hints": {
           "easy": "Hinder",
           "normal": "Bana",
-          "hard": "Rytm"
+          "hard": "Stegräkning"
         }
       }
     }
@@ -770,7 +770,7 @@
         "hints": {
           "easy": "Glasfiber",
           "normal": "Ribba",
-          "hard": "Matta"
+          "hard": "Grepphöjd"
         }
       }
     }
@@ -791,7 +791,7 @@
         "hints": {
           "easy": "Ribba",
           "normal": "Flop",
-          "hard": "Ansats"
+          "hard": "Kurvsteg"
         }
       }
     }
@@ -812,7 +812,7 @@
         "hints": {
           "easy": "Sandgrop",
           "normal": "Avstamp",
-          "hard": "Planka"
+          "hard": "Krattning"
         }
       }
     }
@@ -835,7 +835,7 @@
         "hints": {
           "easy": "Kastskiva",
           "normal": "Rotation",
-          "hard": "Kastcirkel"
+          "hard": "Sidonät"
         }
       }
     }
@@ -858,7 +858,7 @@
         "hints": {
           "easy": "Spets",
           "normal": "Kastfält",
-          "hard": "Ansats"
+          "hard": "Vindfång"
         }
       }
     }
@@ -879,7 +879,7 @@
         "hints": {
           "easy": "Metallkula",
           "normal": "Kastcirkel",
-          "hard": "Axel"
+          "hard": "Handkrita"
         }
       }
     }
@@ -900,7 +900,7 @@
         "hints": {
           "easy": "Växling",
           "normal": "Pinnen",
-          "hard": "Sträckor"
+          "hard": "Överlapp"
         }
       }
     }
@@ -923,7 +923,7 @@
         "hints": {
           "easy": "Crawl",
           "normal": "Bassäng",
-          "hard": "Vändning"
+          "hard": "Kakelstreck"
         }
       }
     }
@@ -945,7 +945,7 @@
         "hints": {
           "easy": "Bassängmål",
           "normal": "Mössor",
-          "hard": "Utvisning"
+          "hard": "Axelbesvär"
         }
       }
     }
@@ -968,7 +968,7 @@
         "hints": {
           "easy": "Synkronisering",
           "normal": "Koreografi",
-          "hard": "Bassäng"
+          "hard": "Hårgelé"
         }
       }
     }
@@ -989,7 +989,7 @@
         "hints": {
           "easy": "Svikt",
           "normal": "Volt",
-          "hard": "Nedslag"
+          "hard": "Sämskskinn"
         }
       }
     }
@@ -1010,7 +1010,7 @@
         "hints": {
           "easy": "Åror",
           "normal": "Båt",
-          "hard": "Takthållning"
+          "hard": "Bladfärg"
         }
       }
     }
@@ -1031,7 +1031,7 @@
         "hints": {
           "easy": "Klunga",
           "normal": "Oval",
-          "hard": "Tackling"
+          "hard": "Lerskvätt"
         }
       }
     }
@@ -1052,7 +1052,7 @@
         "hints": {
           "easy": "Slagträ",
           "normal": "Baser",
-          "hard": "Inning"
+          "hard": "Tuggummi"
         }
       }
     }
@@ -1073,7 +1073,7 @@
         "hints": {
           "easy": "Underhandskast",
           "normal": "Slagträ",
-          "hard": "Kastcirkel"
+          "hard": "Dammoln"
         }
       }
     }
@@ -1094,7 +1094,7 @@
         "hints": {
           "easy": "Håv",
           "normal": "Klubbor",
-          "hard": "Passning"
+          "hard": "Snörspänning"
         }
       }
     }
@@ -1117,7 +1117,7 @@
         "hints": {
           "easy": "Redskap",
           "normal": "Volt",
-          "hard": "Landning"
+          "hard": "Handledslinda"
         }
       }
     }
@@ -1140,7 +1140,7 @@
         "hints": {
           "easy": "Repfritt",
           "normal": "Klättervägg",
-          "hard": "Fingertoppar"
+          "hard": "Pudermoln"
         }
       }
     }
@@ -1163,7 +1163,7 @@
         "hints": {
           "easy": "Vågor",
           "normal": "Bräda",
-          "hard": "Paddla"
+          "hard": "Saltutfällning"
         }
       }
     }
@@ -1186,7 +1186,7 @@
         "hints": {
           "easy": "Grenbyte",
           "normal": "Cykelsträcka",
-          "hard": "Våtdräkt"
+          "hard": "Ankelband"
         }
       }
     }
@@ -1207,7 +1207,7 @@
         "hints": {
           "easy": "Marklyft",
           "normal": "Knäböj",
-          "hard": "Bänk"
+          "hard": "Höftveck"
         }
       }
     }
@@ -1228,7 +1228,7 @@
         "hints": {
           "easy": "Ryck",
           "normal": "Stöt",
-          "hard": "Skivstång"
+          "hard": "Tumgrepp"
         }
       }
     }
@@ -1250,7 +1250,7 @@
         "hints": {
           "easy": "Hjul",
           "normal": "Korg",
-          "hard": "Parkett"
+          "hard": "Ekerskydd"
         }
       }
     }
@@ -1272,7 +1272,7 @@
         "hints": {
           "easy": "Bjällra",
           "normal": "Ögonbindel",
-          "hard": "Försvar"
+          "hard": "Rumsakustik"
         }
       }
     }
@@ -1295,7 +1295,7 @@
         "hints": {
           "easy": "Klot",
           "normal": "Grus",
-          "hard": "Lille"
+          "hard": "Måttband"
         }
       }
     }
@@ -1316,7 +1316,7 @@
         "hints": {
           "easy": "Gräs",
           "normal": "Fäste",
-          "hard": "Sula"
+          "hard": "Lerskrapa"
         }
       }
     }
@@ -1339,7 +1339,7 @@
         "hints": {
           "easy": "Smalben",
           "normal": "Tackling",
-          "hard": "Strumpor"
+          "hard": "Kardborre"
         }
       }
     }
@@ -1360,7 +1360,7 @@
         "hints": {
           "easy": "Bett",
           "normal": "Formgjutet",
-          "hard": "Mun"
+          "hard": "Kokvatten"
         }
       }
     }
@@ -1381,7 +1381,7 @@
         "hints": {
           "easy": "Slag",
           "normal": "Vaddering",
-          "hard": "Ring"
+          "hard": "Handsvett"
         }
       }
     }
@@ -1402,7 +1402,7 @@
         "hints": {
           "easy": "Ögon",
           "normal": "Klor",
-          "hard": "Imskydd"
+          "hard": "Ögonmärken"
         }
       }
     }
@@ -1423,7 +1423,7 @@
         "hints": {
           "easy": "Snö",
           "normal": "Sikt",
-          "hard": "Reflexer"
+          "hard": "Linsbyte"
         }
       }
     }
@@ -1446,7 +1446,7 @@
         "hints": {
           "easy": "Hår",
           "normal": "Silikon",
-          "hard": "Motstånd"
+          "hard": "Kanttryck"
         }
       }
     }
@@ -1467,7 +1467,7 @@
         "hints": {
           "easy": "Sprinter",
           "normal": "Avstamp",
-          "hard": "Acceleration"
+          "hard": "Baninfästning"
         }
       }
     }
@@ -1490,7 +1490,7 @@
         "hints": {
           "easy": "Växling",
           "normal": "Löpare",
-          "hard": "Grepp"
+          "hard": "Väntetid"
         }
       }
     }
@@ -1513,7 +1513,7 @@
         "hints": {
           "easy": "Hockey",
           "normal": "Gummi",
-          "hard": "Skiva"
+          "hard": "Studsdämpning"
         }
       }
     }
@@ -1536,7 +1536,7 @@
         "hints": {
           "easy": "Sopning",
           "normal": "Is",
-          "hard": "Friktion"
+          "hard": "Banfinish"
         }
       }
     }
@@ -1559,7 +1559,7 @@
         "hints": {
           "easy": "Badminton",
           "normal": "Fjädrar",
-          "hard": "Kork"
+          "hard": "Luftbroms"
         }
       }
     }
@@ -1580,7 +1580,7 @@
         "hints": {
           "easy": "Spänning",
           "normal": "Träffyta",
-          "hard": "Flätning"
+          "hard": "Tonhöjd"
         }
       }
     }
@@ -1601,7 +1601,7 @@
         "hints": {
           "easy": "Handfäste",
           "normal": "Vägg",
-          "hard": "Skruvar"
+          "hard": "Textur"
         }
       }
     }
@@ -1622,7 +1622,7 @@
         "hints": {
           "easy": "Säkring",
           "normal": "Midja",
-          "hard": "Spännen"
+          "hard": "Lårrem"
         }
       }
     }
@@ -1645,7 +1645,7 @@
         "hints": {
           "easy": "Magnesium",
           "normal": "Grepp",
-          "hard": "Dragsko"
+          "hard": "Spillpuder"
         }
       }
     }
@@ -1668,7 +1668,7 @@
         "hints": {
           "easy": "Utslag",
           "normal": "Boll",
-          "hard": "Upphöjning"
+          "hard": "Flisbildning"
         }
       }
     }
@@ -1689,7 +1689,7 @@
         "hints": {
           "easy": "Maskor",
           "normal": "Skott",
-          "hard": "Stolpar"
+          "hard": "Dämpning"
         }
       }
     }
@@ -1712,7 +1712,7 @@
         "hints": {
           "easy": "Upplopp",
           "normal": "Vinnare",
-          "hard": "Bröstkorg"
+          "hard": "Engångsbruk"
         }
       }
     }
@@ -1735,7 +1735,7 @@
         "hints": {
           "easy": "Flytbojar",
           "normal": "Bassäng",
-          "hard": "Vågdämpning"
+          "hard": "Vågskugga"
         }
       }
     }
@@ -1756,7 +1756,7 @@
         "hints": {
           "easy": "Smal",
           "normal": "Piruett",
-          "hard": "Landning"
+          "hard": "Nervdarr"
         }
       }
     }
@@ -1777,7 +1777,7 @@
         "hints": {
           "easy": "Räcken",
           "normal": "Armstöd",
-          "hard": "Sving"
+          "hard": "Handflata"
         }
       }
     }
@@ -1798,7 +1798,7 @@
         "hints": {
           "easy": "Handtag",
           "normal": "Gymnastik",
-          "hard": "Cirklar"
+          "hard": "Fotsamling"
         }
       }
     }
@@ -1821,7 +1821,7 @@
         "hints": {
           "easy": "Skridskor",
           "normal": "Sarg",
-          "hard": "Kyla"
+          "hard": "Kylslinga"
         }
       }
     }
@@ -1842,7 +1842,7 @@
         "hints": {
           "easy": "Oval",
           "normal": "Filindelning",
-          "hard": "Varvtid"
+          "hard": "Granulat"
         }
       }
     }
@@ -1863,7 +1863,7 @@
         "hints": {
           "easy": "Cykling",
           "normal": "Oval",
-          "hard": "Dosering"
+          "hard": "Sidolast"
         }
       }
     }
@@ -1884,7 +1884,7 @@
         "hints": {
           "easy": "Kastmaskin",
           "normal": "Nät",
-          "hard": "Uppvärmning"
+          "hard": "Golvmatta"
         }
       }
     }
@@ -1905,7 +1905,7 @@
         "hints": {
           "easy": "Skateboard",
           "normal": "Ramper",
-          "hard": "Betong"
+          "hard": "Vaxfläck"
         }
       }
     }
@@ -1928,7 +1928,7 @@
         "hints": {
           "easy": "Kortklippt",
           "normal": "Flagga",
-          "hard": "Precision"
+          "hard": "Daggbildning"
         }
       }
     }
@@ -1951,7 +1951,7 @@
         "hints": {
           "easy": "Fotarbete",
           "normal": "Rutor",
-          "hard": "Snabbhet"
+          "hard": "Fotsättning"
         }
       }
     }
@@ -1972,7 +1972,7 @@
         "hints": {
           "easy": "Försvarslinje",
           "normal": "Position",
-          "hard": "Avblåsning"
+          "hard": "Frysbild"
         }
       }
     }
@@ -1995,7 +1995,7 @@
         "hints": {
           "easy": "Flagga",
           "normal": "Inlägg",
-          "hard": "Kvartscirkel"
+          "hard": "Vindskruv"
         }
       }
     }
@@ -2016,7 +2016,7 @@
         "hints": {
           "easy": "Mur",
           "normal": "Regelbrott",
-          "hard": "Domare"
+          "hard": "Skenlöpning"
         }
       }
     }
@@ -2039,7 +2039,7 @@
         "hints": {
           "easy": "Elva",
           "normal": "Målvakt",
-          "hard": "Avstånd"
+          "hard": "Blickfint"
         }
       }
     }
@@ -2060,7 +2060,7 @@
         "hints": {
           "easy": "Sidlinje",
           "normal": "Händer",
-          "hard": "Omstart"
+          "hard": "Markkontakt"
         }
       }
     }
@@ -2083,7 +2083,7 @@
         "hints": {
           "easy": "Ben",
           "normal": "Dribbling",
-          "hard": "Förnedring"
+          "hard": "Felsteg"
         }
       }
     }
@@ -2106,7 +2106,7 @@
         "hints": {
           "easy": "Tre",
           "normal": "Mål",
-          "hard": "Match"
+          "hard": "Autografer"
         }
       }
     }
@@ -2127,7 +2127,7 @@
         "hints": {
           "easy": "Snedträff",
           "normal": "Försvarare",
-          "hard": "Otur"
+          "hard": "Bollstyrning"
         }
       }
     }
@@ -2150,7 +2150,7 @@
         "hints": {
           "easy": "Målvakt",
           "normal": "Räddningar",
-          "hard": "Försvar"
+          "hard": "Statistik"
         }
       }
     }
@@ -2173,7 +2173,7 @@
         "hints": {
           "easy": "Framspelning",
           "normal": "Lagkamrat",
-          "hard": "Uppspel"
+          "hard": "Spelöppning"
         }
       }
     }
@@ -2196,7 +2196,7 @@
         "hints": {
           "easy": "Underarmar",
           "normal": "Volleyboll",
-          "hard": "Mottagning"
+          "hard": "Handledsvinkel"
         }
       }
     }
@@ -2217,7 +2217,7 @@
         "hints": {
           "easy": "Korg",
           "normal": "Hopp",
-          "hard": "Ring"
+          "hard": "Golvlandning"
         }
       }
     }
@@ -2238,7 +2238,7 @@
         "hints": {
           "easy": "Foul",
           "normal": "Linje",
-          "hard": "Obevakad"
+          "hard": "Förberedelsetid"
         }
       }
     }
@@ -2259,7 +2259,7 @@
         "hints": {
           "easy": "Nedsläpp",
           "normal": "Puck",
-          "hard": "Cirkel"
+          "hard": "Vingposition"
         }
       }
     }
@@ -2280,7 +2280,7 @@
         "hints": {
           "easy": "Rensning",
           "normal": "Mållinje",
-          "hard": "Avblåsning"
+          "hard": "Bytesförbud"
         }
       }
     }
@@ -2303,7 +2303,7 @@
         "hints": {
           "easy": "Utvisning",
           "normal": "Fler",
-          "hard": "Speciallag"
+          "hard": "Boxformation"
         }
       }
     }
@@ -2326,7 +2326,7 @@
         "hints": {
           "easy": "Direkt",
           "normal": "Utslag",
-          "hard": "Fullträff"
+          "hard": "Restaurangnota"
         }
       }
     }
@@ -2347,7 +2347,7 @@
         "hints": {
           "easy": "Golf",
           "normal": "Par",
-          "hard": "Slag"
+          "hard": "Poängkort"
         }
       }
     }
@@ -2370,7 +2370,7 @@
         "hints": {
           "easy": "Skiljespel",
           "normal": "Tennis",
-          "hard": "Poäng"
+          "hard": "Sidbyte"
         }
       }
     }
@@ -2393,7 +2393,7 @@
         "hints": {
           "easy": "Paus",
           "normal": "Coach",
-          "hard": "Taktik"
+          "hard": "Vattenflaska"
         }
       }
     }
@@ -2417,7 +2417,7 @@
         "hints": {
           "easy": "Räkning",
           "normal": "Ring",
-          "hard": "Fall"
+          "hard": "Synkontroll"
         }
       }
     }
@@ -2438,7 +2438,7 @@
         "hints": {
           "easy": "Förtid",
           "normal": "Reaktion",
-          "hard": "Diskvalificering"
+          "hard": "Trycksensor"
         }
       }
     }
@@ -2461,7 +2461,7 @@
         "hints": {
           "easy": "Kamera",
           "normal": "Mållinje",
-          "hard": "Marginal"
+          "hard": "Tidsremsa"
         }
       }
     }
@@ -2484,7 +2484,7 @@
         "hints": {
           "easy": "Rekord",
           "normal": "Prestation",
-          "hard": "Förbättring"
+          "hard": "Träningsdagbok"
         }
       }
     }
@@ -2505,7 +2505,7 @@
         "hints": {
           "easy": "Oavgjort",
           "normal": "Minuter",
-          "hard": "Avgörande"
+          "hard": "Utmattning"
         }
       }
     }
@@ -2526,7 +2526,7 @@
         "hints": {
           "easy": "Varning",
           "normal": "Domare",
-          "hard": "Regelbrott"
+          "hard": "Anteckningsblock"
         }
       }
     }
@@ -2547,7 +2547,7 @@
         "hints": {
           "easy": "Utvisning",
           "normal": "Förseelse",
-          "hard": "Omklädningsrum"
+          "hard": "Omgruppering"
         }
       }
     }
@@ -2568,7 +2568,7 @@
         "hints": {
           "easy": "Läktare",
           "normal": "Banderoll",
-          "hard": "Koreografi"
+          "hard": "Pappersrulle"
         }
       }
     }
@@ -2591,7 +2591,7 @@
         "hints": {
           "easy": "Kängor",
           "normal": "Ledmarkering",
-          "hard": "Matsäck"
+          "hard": "Skavsår"
         }
       }
     }
@@ -2614,7 +2614,7 @@
         "hints": {
           "easy": "Tält",
           "normal": "Sovsäck",
-          "hard": "Lägereld"
+          "hard": "Marklutning"
         }
       }
     }
@@ -2635,7 +2635,7 @@
         "hints": {
           "easy": "Koordinater",
           "normal": "Skatt",
-          "hard": "Loggbok"
+          "hard": "Oansenlighet"
         }
       }
     }
@@ -2656,7 +2656,7 @@
         "hints": {
           "easy": "Promenad",
           "normal": "Armar",
-          "hard": "Diagonal"
+          "hard": "Handledsrem"
         }
       }
     }
@@ -2679,7 +2679,7 @@
         "hints": {
           "easy": "Balans",
           "normal": "Spännband",
-          "hard": "Ankare"
+          "hard": "Barkskydd"
         }
       }
     }
@@ -2700,7 +2700,7 @@
         "hints": {
           "easy": "Positioner",
           "normal": "Andning",
-          "hard": "Matta"
+          "hard": "Tåspridning"
         }
       }
     }
@@ -2721,7 +2721,7 @@
         "hints": {
           "easy": "Bål",
           "normal": "Reformer",
-          "hard": "Kontroll"
+          "hard": "Bäckenvinkel"
         }
       }
     }
@@ -2744,7 +2744,7 @@
         "hints": {
           "easy": "Armhävningar",
           "normal": "Knäböj",
-          "hard": "Styrka"
+          "hard": "Hävstång"
         }
       }
     }
@@ -2767,7 +2767,7 @@
         "hints": {
           "easy": "Ruscher",
           "normal": "Puls",
-          "hard": "Vila"
+          "hard": "Syreskuld"
         }
       }
     }
@@ -2788,7 +2788,7 @@
         "hints": {
           "easy": "Stationer",
           "normal": "Varv",
-          "hard": "Timer"
+          "hard": "Förflyttning"
         }
       }
     }
@@ -2812,7 +2812,7 @@
         "hints": {
           "easy": "Rullskridskor",
           "normal": "Hjul",
-          "hard": "Asfalt"
+          "hard": "Knäskrap"
         }
       }
     }
@@ -2836,7 +2836,7 @@
         "hints": {
           "easy": "Isvak",
           "normal": "Kallt",
-          "hard": "Dopp"
+          "hard": "Ombytesrock"
         }
       }
     }
@@ -2857,7 +2857,7 @@
         "hints": {
           "easy": "Andningsrör",
           "normal": "Yta",
-          "hard": "Cyklop"
+          "hard": "Salthinna"
         }
       }
     }
@@ -2881,7 +2881,7 @@
         "hints": {
           "easy": "Lufttank",
           "normal": "Regulator",
-          "hard": "Djup"
+          "hard": "Säkerhetsstopp"
         }
       }
     }
@@ -2902,7 +2902,7 @@
         "hints": {
           "easy": "Vajer",
           "normal": "Klippa",
-          "hard": "Karbinhake"
+          "hard": "Falldämpare"
         }
       }
     }
@@ -2923,7 +2923,7 @@
         "hints": {
           "easy": "Kantareller",
           "normal": "Korg",
-          "hard": "Skog"
+          "hard": "Rensbricka"
         }
       }
     }
@@ -2944,7 +2944,7 @@
         "hints": {
           "easy": "Bågar",
           "normal": "Klubba",
-          "hard": "Gräsmatta"
+          "hard": "Märkpinnar"
         }
       }
     }
@@ -2967,7 +2967,7 @@
         "hints": {
           "easy": "Snurrar",
           "normal": "Freeze",
-          "hard": "Golv"
+          "hard": "Nackstretch"
         }
       }
     }
@@ -2990,7 +2990,7 @@
         "hints": {
           "easy": "Rader",
           "normal": "Country",
-          "hard": "Steg"
+          "hard": "Riktningsbyte"
         }
       }
     }

@@ -15,7 +15,7 @@
         "hints": {
           "easy": "Stockholm",
           "normal": "Midsommar",
-          "hard": "Älgar"
+          "hard": "Tvättstuga"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "Oslo",
           "normal": "Fjord",
-          "hard": "Brunost"
+          "hard": "Stughelg"
         }
       }
     }
@@ -57,7 +57,7 @@
         "hints": {
           "easy": "Helsingfors",
           "normal": "Bastu",
-          "hard": "Mumintroll"
+          "hard": "Diskbänk"
         }
       }
     }
@@ -78,7 +78,7 @@
         "hints": {
           "easy": "Köpenhamn",
           "normal": "Lego",
-          "hard": "Hygge"
+          "hard": "Rågskiva"
         }
       }
     }
@@ -99,7 +99,7 @@
         "hints": {
           "easy": "Reykjavik",
           "normal": "Gejsrar",
-          "hard": "Vulkaner"
+          "hard": "Svavellukt"
         }
       }
     }
@@ -123,7 +123,7 @@
         "hints": {
           "easy": "London",
           "normal": "Kungahus",
-          "hard": "Pund"
+          "hard": "Köbildning"
         }
       }
     }
@@ -144,7 +144,7 @@
         "hints": {
           "easy": "Dublin",
           "normal": "Klöver",
-          "hard": "Harpa"
+          "hard": "Torvrök"
         }
       }
     }
@@ -165,7 +165,7 @@
         "hints": {
           "easy": "Paris",
           "normal": "Baguetter",
-          "hard": "Trikolor"
+          "hard": "Måltidsordning"
         }
       }
     }
@@ -186,7 +186,7 @@
         "hints": {
           "easy": "Madrid",
           "normal": "Tapas",
-          "hard": "Kastanjetter"
+          "hard": "Kvällsservering"
         }
       }
     }
@@ -207,7 +207,7 @@
         "hints": {
           "easy": "Lissabon",
           "normal": "Fado",
-          "hard": "Sardiner"
+          "hard": "Kakelglasyr"
         }
       }
     }
@@ -228,7 +228,7 @@
         "hints": {
           "easy": "Rom",
           "normal": "Pizza",
-          "hard": "Halvö"
+          "hard": "Tvättlinor"
         }
       }
     }
@@ -249,7 +249,7 @@
         "hints": {
           "easy": "Aten",
           "normal": "Feta",
-          "hard": "Oliver"
+          "hard": "Vitkalkning"
         }
       }
     }
@@ -270,7 +270,7 @@
         "hints": {
           "easy": "Warszawa",
           "normal": "Pierogi",
-          "hard": "Wisła"
+          "hard": "Bärplockning"
         }
       }
     }
@@ -291,7 +291,7 @@
         "hints": {
           "easy": "Berlin",
           "normal": "Autobahn",
-          "hard": "Kringlor"
+          "hard": "Pantautomat"
         }
       }
     }
@@ -312,7 +312,7 @@
         "hints": {
           "easy": "Zürich",
           "normal": "Choklad",
-          "hard": "Neutralitet"
+          "hard": "Kugghjul"
         }
       }
     }
@@ -333,7 +333,7 @@
         "hints": {
           "easy": "Wien",
           "normal": "Schnitzel",
-          "hard": "Vals"
+          "hard": "Kaksmulor"
         }
       }
     }
@@ -354,7 +354,7 @@
         "hints": {
           "easy": "Amsterdam",
           "normal": "Tulpaner",
-          "hard": "Vallar"
+          "hard": "Pumphus"
         }
       }
     }
@@ -375,7 +375,7 @@
         "hints": {
           "easy": "Dubrovnik",
           "normal": "Zagreb",
-          "hard": "Övärld"
+          "hard": "Kalkstensgränd"
         }
       }
     }
@@ -396,7 +396,7 @@
         "hints": {
           "easy": "Tbilisi",
           "normal": "Kaukasus",
-          "hard": "Ostbröd"
+          "hard": "Lerkärl"
         }
       }
     }
@@ -417,7 +417,7 @@
         "hints": {
           "easy": "Pyramider",
           "normal": "Kairo",
-          "hard": "Nilen"
+          "hard": "Containertrafik"
         }
       }
     }
@@ -438,7 +438,7 @@
         "hints": {
           "easy": "Marrakech",
           "normal": "Atlasbergen",
-          "hard": "Kryddmarknad"
+          "hard": "Garveri"
         }
       }
     }
@@ -459,7 +459,7 @@
         "hints": {
           "easy": "Injera",
           "normal": "Kaffebönor",
-          "hard": "Högland"
+          "hard": "Kalenderblad"
         }
       }
     }
@@ -480,7 +480,7 @@
         "hints": {
           "easy": "Nairobi",
           "normal": "Safari",
-          "hard": "Masajer"
+          "hard": "Träningsläger"
         }
       }
     }
@@ -501,7 +501,7 @@
         "hints": {
           "easy": "Kilimanjaro",
           "normal": "Zanzibar",
-          "hard": "Gnu"
+          "hard": "Kryddnejlika"
         }
       }
     }
@@ -522,7 +522,7 @@
         "hints": {
           "easy": "Mandela",
           "normal": "Johannesburg",
-          "hard": "Proteor"
+          "hard": "Bordsduk"
         }
       }
     }
@@ -543,7 +543,7 @@
         "hints": {
           "easy": "Lönnlöv",
           "normal": "Ottawa",
-          "hard": "Ishockey"
+          "hard": "Sockerkok"
         }
       }
     }
@@ -566,7 +566,7 @@
         "hints": {
           "easy": "Frihetsgudinnan",
           "normal": "Hollywood",
-          "hard": "Dollar"
+          "hard": "Påfyllning"
         }
       }
     }
@@ -587,7 +587,7 @@
         "hints": {
           "easy": "Tacos",
           "normal": "Mariachi",
-          "hard": "Kaktusar"
+          "hard": "Kalkvatten"
         }
       }
     }
@@ -608,7 +608,7 @@
         "hints": {
           "easy": "Samba",
           "normal": "Karneval",
-          "hard": "Amazonas"
+          "hard": "Sötvattensfisk"
         }
       }
     }
@@ -629,7 +629,7 @@
         "hints": {
           "easy": "Tango",
           "normal": "Pampas",
-          "hard": "Mate"
+          "hard": "Grillglöd"
         }
       }
     }
@@ -650,7 +650,7 @@
         "hints": {
           "easy": "Santiago",
           "normal": "Atacama",
-          "hard": "Anderna"
+          "hard": "Stjärnkatalog"
         }
       }
     }
@@ -671,7 +671,7 @@
         "hints": {
           "easy": "Lima",
           "normal": "Inka",
-          "hard": "Lamor"
+          "hard": "Knölar"
         }
       }
     }
@@ -692,7 +692,7 @@
         "hints": {
           "easy": "Tokyo",
           "normal": "Sushi",
-          "hard": "Körsbärsblomning"
+          "hard": "Punktlighet"
         }
       }
     }
@@ -713,7 +713,7 @@
         "hints": {
           "easy": "Seoul",
           "normal": "Kimchi",
-          "hard": "Taekwondo"
+          "hard": "Jäsningskruka"
         }
       }
     }
@@ -734,7 +734,7 @@
         "hints": {
           "easy": "Bollywood",
           "normal": "Curry",
-          "hard": "Monsun"
+          "hard": "Metallbricka"
         }
       }
     }
@@ -755,7 +755,7 @@
         "hints": {
           "easy": "Katmandu",
           "normal": "Everest",
-          "hard": "Himalaya"
+          "hard": "Höjdsjuka"
         }
       }
     }
@@ -776,7 +776,7 @@
         "hints": {
           "easy": "Bangkok",
           "normal": "Tempel",
-          "hard": "Elefanter"
+          "hard": "Vattenstänk"
         }
       }
     }
@@ -797,7 +797,7 @@
         "hints": {
           "easy": "Hanoi",
           "normal": "Pho",
-          "hard": "Mekong"
+          "hard": "Kaffefilter"
         }
       }
     }
@@ -818,7 +818,7 @@
         "hints": {
           "easy": "Känguru",
           "normal": "Sydney",
-          "hard": "Eukalyptus"
+          "hard": "Stängsel"
         }
       }
     }
@@ -839,7 +839,7 @@
         "hints": {
           "easy": "Kiwi",
           "normal": "Maori",
-          "hard": "Får"
+          "hard": "Filmplats"
         }
       }
     }
@@ -860,7 +860,7 @@
         "hints": {
           "easy": "Enklav",
           "normal": "Maseru",
-          "hard": "Bergsland"
+          "hard": "Yllefilt"
         }
       }
     }
@@ -883,7 +883,7 @@
         "hints": {
           "easy": "Mbabane",
           "normal": "Monarki",
-          "hard": "Inland"
+          "hard": "Vassknippe"
         }
       }
     }
@@ -904,7 +904,7 @@
         "hints": {
           "easy": "Riksdagen",
           "normal": "Tunnelbana",
-          "hard": "Skärgård"
+          "hard": "Bergvägg"
         }
       }
     }
@@ -925,7 +925,7 @@
         "hints": {
           "easy": "Liseberg",
           "normal": "Spårvagn",
-          "hard": "Hamn"
+          "hard": "Regnställ"
         }
       }
     }
@@ -946,7 +946,7 @@
         "hints": {
           "easy": "Öresund",
           "normal": "Skåne",
-          "hard": "Skyskrapa"
+          "hard": "Pendlarkort"
         }
       }
     }
@@ -967,7 +967,7 @@
         "hints": {
           "easy": "Tivoli",
           "normal": "Sjöjungfru",
-          "hard": "Cykelstad"
+          "hard": "Barnkärra"
         }
       }
     }
@@ -988,7 +988,7 @@
         "hints": {
           "easy": "Norge",
           "normal": "Holmenkollen",
-          "hard": "Fjord"
+          "hard": "Takpromenad"
         }
       }
     }
@@ -1009,7 +1009,7 @@
         "hints": {
           "easy": "Finland",
           "normal": "Sveaborg",
-          "hard": "Domkyrka"
+          "hard": "Läsalkov"
         }
       }
     }
@@ -1032,7 +1032,7 @@
         "hints": {
           "easy": "Island",
           "normal": "Hallgrímskirkja",
-          "hard": "Geotermisk"
+          "hard": "Radiator"
         }
       }
     }
@@ -1053,7 +1053,7 @@
         "hints": {
           "easy": "England",
           "normal": "Themsen",
-          "hard": "Tunnelbana"
+          "hard": "Biljettspärr"
         }
       }
     }
@@ -1074,7 +1074,7 @@
         "hints": {
           "easy": "Eiffeltornet",
           "normal": "Frankrike",
-          "hard": "Seine"
+          "hard": "Takfönster"
         }
       }
     }
@@ -1095,7 +1095,7 @@
         "hints": {
           "easy": "Colosseum",
           "normal": "Italien",
-          "hard": "Tibern"
+          "hard": "Brunnsmynt"
         }
       }
     }
@@ -1116,7 +1116,7 @@
         "hints": {
           "easy": "Gondol",
           "normal": "Kanaler",
-          "hard": "Maskerad"
+          "hard": "Gummistövel"
         }
       }
     }
@@ -1137,7 +1137,7 @@
         "hints": {
           "easy": "Gaudí",
           "normal": "Katalonien",
-          "hard": "Mosaik"
+          "hard": "Pelarskugga"
         }
       }
     }
@@ -1158,7 +1158,7 @@
         "hints": {
           "easy": "Portugal",
           "normal": "Fado",
-          "hard": "Spårvagnar"
+          "hard": "Backkrön"
         }
       }
     }
@@ -1179,7 +1179,7 @@
         "hints": {
           "easy": "Nederländerna",
           "normal": "Kanaler",
-          "hard": "Cyklar"
+          "hard": "Snedfasad"
         }
       }
     }
@@ -1200,7 +1200,7 @@
         "hints": {
           "easy": "Muren",
           "normal": "Tyskland",
-          "hard": "Björn"
+          "hard": "Byggkran"
         }
       }
     }
@@ -1221,7 +1221,7 @@
         "hints": {
           "easy": "Österrike",
           "normal": "Vals",
-          "hard": "Kaféer"
+          "hard": "Tidningsställ"
         }
       }
     }
@@ -1242,7 +1242,7 @@
         "hints": {
           "easy": "Karlsbron",
           "normal": "Tjeckien",
-          "hard": "Astronomi"
+          "hard": "Dockteater"
         }
       }
     }
@@ -1263,7 +1263,7 @@
         "hints": {
           "easy": "Bosporen",
           "normal": "Kontinenter",
-          "hard": "Minareter"
+          "hard": "Tefat"
         }
       }
     }
@@ -1284,7 +1284,7 @@
         "hints": {
           "easy": "Egypten",
           "normal": "Nilen",
-          "hard": "Giza"
+          "hard": "Tutning"
         }
       }
     }
@@ -1307,7 +1307,7 @@
         "hints": {
           "easy": "Marocko",
           "normal": "Souk",
-          "hard": "Gränder"
+          "hard": "Skuggväv"
         }
       }
     }
@@ -1328,7 +1328,7 @@
         "hints": {
           "easy": "Taffelberget",
           "normal": "Sydafrika",
-          "hard": "Hamnstad"
+          "hard": "Vingård"
         }
       }
     }
@@ -1349,7 +1349,7 @@
         "hints": {
           "easy": "Kenya",
           "normal": "Nationalpark",
-          "hard": "Safari"
+          "hard": "Konferensdelegat"
         }
       }
     }
@@ -1372,7 +1372,7 @@
         "hints": {
           "easy": "Manhattan",
           "normal": "Broadway",
-          "hard": "Taxi"
+          "hard": "Brandtrappa"
         }
       }
     }
@@ -1393,7 +1393,7 @@
         "hints": {
           "easy": "Kabelspårvagnar",
           "normal": "Kalifornien",
-          "hard": "Dimma"
+          "hard": "Jordbävningsövning"
         }
       }
     }
@@ -1416,7 +1416,7 @@
         "hints": {
           "easy": "Québec",
           "normal": "Franskspråkig",
-          "hard": "Bagels"
+          "hard": "Vintertunnel"
         }
       }
     }
@@ -1439,7 +1439,7 @@
         "hints": {
           "easy": "Azteker",
           "normal": "Huvudstad",
-          "hard": "Högplatå"
+          "hard": "Grundsättning"
         }
       }
     }
@@ -1460,7 +1460,7 @@
         "hints": {
           "easy": "Kuba",
           "normal": "Veteranbilar",
-          "hard": "Malecón"
+          "hard": "Reservdelar"
         }
       }
     }
@@ -1483,7 +1483,7 @@
         "hints": {
           "easy": "Karneval",
           "normal": "Copacabana",
-          "hard": "Linbana"
+          "hard": "Utsiktskö"
         }
       }
     }
@@ -1504,7 +1504,7 @@
         "hints": {
           "easy": "Argentina",
           "normal": "Tango",
-          "hard": "Hamn"
+          "hard": "Antikmarknad"
         }
       }
     }
@@ -1525,7 +1525,7 @@
         "hints": {
           "easy": "Peru",
           "normal": "Stillahavskust",
-          "hard": "Ceviche"
+          "hard": "Gråväder"
         }
       }
     }
@@ -1548,7 +1548,7 @@
         "hints": {
           "easy": "Inka",
           "normal": "Anderna",
-          "hard": "Högland"
+          "hard": "Acklimatisering"
         }
       }
     }
@@ -1569,7 +1569,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "Shibuya",
-          "hard": "Pendeltåg"
+          "hard": "Utgångsnummer"
         }
       }
     }
@@ -1590,7 +1590,7 @@
         "hints": {
           "easy": "Geisha",
           "normal": "Helgedomar",
-          "hard": "Trädgårdar"
+          "hard": "Träsandaler"
         }
       }
     }
@@ -1611,7 +1611,7 @@
         "hints": {
           "easy": "Sydkorea",
           "normal": "Palats",
-          "hard": "Han"
+          "hard": "Källargalleria"
         }
       }
     }
@@ -1632,7 +1632,7 @@
         "hints": {
           "easy": "Thailand",
           "normal": "Gatumat",
-          "hard": "Trafikstockning"
+          "hard": "Mopedhjälm"
         }
       }
     }
@@ -1653,7 +1653,7 @@
         "hints": {
           "easy": "Vietnam",
           "normal": "Huvudstad",
-          "hard": "Sjö"
+          "hard": "Äggskum"
         }
       }
     }
@@ -1674,7 +1674,7 @@
         "hints": {
           "easy": "Stadsstat",
           "normal": "Lejon",
-          "hard": "Trädgårdar"
+          "hard": "Avfuktning"
         }
       }
     }
@@ -1695,7 +1695,7 @@
         "hints": {
           "easy": "Segeltak",
           "normal": "Australien",
-          "hard": "Hamnbro"
+          "hard": "Badmössa"
         }
       }
     }
@@ -1716,7 +1716,7 @@
         "hints": {
           "easy": "Segling",
           "normal": "Vulkaner",
-          "hard": "Hamnar"
+          "hard": "Färjependel"
         }
       }
     }
@@ -1737,7 +1737,7 @@
         "hints": {
           "easy": "Ecuador",
           "normal": "Ekvatorn",
-          "hard": "Anderna"
+          "hard": "Solskydd"
         }
       }
     }
@@ -1760,7 +1760,7 @@
         "hints": {
           "easy": "Vietnam",
           "normal": "Lyktor",
-          "hard": "Skräddare"
+          "hard": "Fållning"
         }
       }
     }
@@ -1781,7 +1781,7 @@
         "hints": {
           "easy": "Laos",
           "normal": "Mekong",
-          "hard": "Tempel"
+          "hard": "Almoseskål"
         }
       }
     }
@@ -1802,7 +1802,7 @@
         "hints": {
           "easy": "Paris",
           "normal": "Järn",
-          "hard": "Världsutställning"
+          "hard": "Värmeutvidgning"
         }
       }
     }
@@ -1825,7 +1825,7 @@
         "hints": {
           "easy": "Napoleon",
           "normal": "Paris",
-          "hard": "Parad"
+          "hard": "Rondellkö"
         }
       }
     }
@@ -1846,7 +1846,7 @@
         "hints": {
           "easy": "Gladiatorer",
           "normal": "Amfiteater",
-          "hard": "Ruin"
+          "hard": "Fallucka"
         }
       }
     }
@@ -1869,7 +1869,7 @@
         "hints": {
           "easy": "Sned",
           "normal": "Italien",
-          "hard": "Klockor"
+          "hard": "Undergrund"
         }
       }
     }
@@ -1892,7 +1892,7 @@
         "hints": {
           "easy": "Gaudí",
           "normal": "Barcelona",
-          "hard": "Basilikabygge"
+          "hard": "Morgonljus"
         }
       }
     }
@@ -1913,7 +1913,7 @@
         "hints": {
           "easy": "Granada",
           "normal": "Morisk",
-          "hard": "Innergård"
+          "hard": "Vattenspegel"
         }
       }
     }
@@ -1934,7 +1934,7 @@
         "hints": {
           "easy": "Klocka",
           "normal": "Westminster",
-          "hard": "Parlament"
+          "hard": "Urverksolja"
         }
       }
     }
@@ -1955,7 +1955,7 @@
         "hints": {
           "easy": "Klaffbro",
           "normal": "London",
-          "hard": "Themsen"
+          "hard": "Motvikt"
         }
       }
     }
@@ -1976,7 +1976,7 @@
         "hints": {
           "easy": "Stencirkel",
           "normal": "England",
-          "hard": "Solstånd"
+          "hard": "Skugglängd"
         }
       }
     }
@@ -1999,7 +1999,7 @@
         "hints": {
           "easy": "Kloster",
           "normal": "Tidvatten",
-          "hard": "Normandie"
+          "hard": "Våtmark"
         }
       }
     }
@@ -2020,7 +2020,7 @@
         "hints": {
           "easy": "Akropolis",
           "normal": "Aten",
-          "hard": "Pelare"
+          "hard": "Kurvatur"
         }
       }
     }
@@ -2043,7 +2043,7 @@
         "hints": {
           "easy": "Faraoner",
           "normal": "Egypten",
-          "hard": "Gravkammare"
+          "hard": "Mätlina"
         }
       }
     }
@@ -2066,7 +2066,7 @@
         "hints": {
           "easy": "Lejonkropp",
           "normal": "Egypten",
-          "hard": "Kalksten"
+          "hard": "Reparationsbruk"
         }
       }
     }
@@ -2087,7 +2087,7 @@
         "hints": {
           "easy": "Platå",
           "normal": "Linbana",
-          "hard": "Afrika"
+          "hard": "Molnkappa"
         }
       }
     }
@@ -2108,7 +2108,7 @@
         "hints": {
           "easy": "Zambezi",
           "normal": "Kaskader",
-          "hard": "Vattenstänk"
+          "hard": "Regnbågsdimma"
         }
       }
     }
@@ -2129,7 +2129,7 @@
         "hints": {
           "easy": "Ramses",
           "normal": "Klipptempel",
-          "hard": "Förflyttning"
+          "hard": "Räddningskampanj"
         }
       }
     }
@@ -2150,7 +2150,7 @@
         "hints": {
           "easy": "Fackla",
           "normal": "Manhattan",
-          "hard": "Koppar"
+          "hard": "Oxidskikt"
         }
       }
     }
@@ -2173,7 +2173,7 @@
         "hints": {
           "easy": "Orange",
           "normal": "Hängbro",
-          "hard": "Sund"
+          "hard": "Sidvind"
         }
       }
     }
@@ -2196,7 +2196,7 @@
         "hints": {
           "easy": "Manhattan",
           "normal": "Hängbro",
-          "hard": "Neogotik"
+          "hard": "Gondolgång"
         }
       }
     }
@@ -2217,7 +2217,7 @@
         "hints": {
           "easy": "Ravin",
           "normal": "Arizona",
-          "hard": "Floderosion"
+          "hard": "Lagerföljd"
         }
       }
     }
@@ -2240,7 +2240,7 @@
         "hints": {
           "easy": "Maya",
           "normal": "Pyramid",
-          "hard": "Yucatán"
+          "hard": "Eko"
         }
       }
     }
@@ -2261,7 +2261,7 @@
         "hints": {
           "easy": "Inka",
           "normal": "Peru",
-          "hard": "Bergskam"
+          "hard": "Stenterrass"
         }
       }
     }
@@ -2284,7 +2284,7 @@
         "hints": {
           "easy": "Armar",
           "normal": "Bergstopp",
-          "hard": "Täljsten"
+          "hard": "Blixtrisk"
         }
       }
     }
@@ -2305,7 +2305,7 @@
         "hints": {
           "easy": "Indien",
           "normal": "Marmor",
-          "hard": "Mausoleum"
+          "hard": "Symmetriaxel"
         }
       }
     }
@@ -2328,7 +2328,7 @@
         "hints": {
           "easy": "Befästning",
           "normal": "Vakttorn",
-          "hard": "Bergsrygg"
+          "hard": "Murbruk"
         }
       }
     }
@@ -2349,7 +2349,7 @@
         "hints": {
           "easy": "Kambodja",
           "normal": "Tempel",
-          "hard": "Vallgrav"
+          "hard": "Relief"
         }
       }
     }
@@ -2370,7 +2370,7 @@
         "hints": {
           "easy": "Klippstad",
           "normal": "Jordanien",
-          "hard": "Sandsten"
+          "hard": "Vattenränna"
         }
       }
     }
@@ -2391,7 +2391,7 @@
         "hints": {
           "easy": "Dubai",
           "normal": "Skyskrapa",
-          "hard": "Höjd"
+          "hard": "Tryckzon"
         }
       }
     }
@@ -2414,7 +2414,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "Häger",
-          "hard": "Murar"
+          "hard": "Försvarsgränd"
         }
       }
     }
@@ -2435,7 +2435,7 @@
         "hints": {
           "easy": "Buddhism",
           "normal": "Java",
-          "hard": "Stupa"
+          "hard": "Rundvandring"
         }
       }
     }
@@ -2458,7 +2458,7 @@
         "hints": {
           "easy": "Segel",
           "normal": "Hamn",
-          "hard": "Scen"
+          "hard": "Kakelplatta"
         }
       }
     }
@@ -2481,7 +2481,7 @@
         "hints": {
           "easy": "Australien",
           "normal": "Rödfärgad",
-          "hard": "Sandsten"
+          "hard": "Skiftning"
         }
       }
     }
@@ -2502,7 +2502,7 @@
         "hints": {
           "easy": "Koraller",
           "normal": "Australien",
-          "hard": "Dykning"
+          "hard": "Blekning"
         }
       }
     }
@@ -2525,7 +2525,7 @@
         "hints": {
           "easy": "Luxor",
           "normal": "Pelarsal",
-          "hard": "Amon"
+          "hard": "Axialitet"
         }
       }
     }
@@ -2548,7 +2548,7 @@
         "hints": {
           "easy": "Gränskontroll",
           "normal": "Stämplar",
-          "hard": "Legitimation"
+          "hard": "Plastficka"
         }
       }
     }
@@ -2571,7 +2571,7 @@
         "hints": {
           "easy": "Inresetillstånd",
           "normal": "Ambassad",
-          "hard": "Giltighet"
+          "hard": "Ansökningsfoto"
         }
       }
     }
@@ -2592,7 +2592,7 @@
         "hints": {
           "easy": "Ombordstigning",
           "normal": "Gate",
-          "hard": "Platsnummer"
+          "hard": "Sätesrad"
         }
       }
     }
@@ -2613,7 +2613,7 @@
         "hints": {
           "easy": "Järnväg",
           "normal": "Resperiod",
-          "hard": "Giltighet"
+          "hard": "Rabattsats"
         }
       }
     }
@@ -2634,7 +2634,7 @@
         "hints": {
           "easy": "Hyrbil",
           "normal": "Behörighet",
-          "hard": "Översättning"
+          "hard": "Polisdagbok"
         }
       }
     }
@@ -2655,7 +2655,7 @@
         "hints": {
           "easy": "Varulista",
           "normal": "Införsel",
-          "hard": "Gränskontroll"
+          "hard": "Stickprov"
         }
       }
     }
@@ -2676,7 +2676,7 @@
         "hints": {
           "easy": "Vårdkostnader",
           "normal": "Ersättning",
-          "hard": "Utlandsvistelse"
+          "hard": "Larmcentral"
         }
       }
     }
@@ -2699,7 +2699,7 @@
         "hints": {
           "easy": "Kontaktuppgifter",
           "normal": "Handtag",
-          "hard": "Förväxling"
+          "hard": "Lösöre"
         }
       }
     }
@@ -2722,7 +2722,7 @@
         "hints": {
           "easy": "Streckkod",
           "normal": "Incheckning",
-          "hard": "Spårning"
+          "hard": "Etikettrulle"
         }
       }
     }
@@ -2743,7 +2743,7 @@
         "hints": {
           "easy": "Packning",
           "normal": "Hjul",
-          "hard": "Draghandtag"
+          "hard": "Handledsvinkel"
         }
       }
     }
@@ -2766,7 +2766,7 @@
         "hints": {
           "easy": "Galge",
           "normal": "Veck",
-          "hard": "Förvaring"
+          "hard": "Axelbredd"
         }
       }
     }
@@ -2787,7 +2787,7 @@
         "hints": {
           "easy": "Sorteringsfack",
           "normal": "Packning",
-          "hard": "Dragkedja"
+          "hard": "Vikmönster"
         }
       }
     }
@@ -2808,7 +2808,7 @@
         "hints": {
           "easy": "Nackstöd",
           "normal": "Hästsko",
-          "hard": "Sömn"
+          "hard": "Tvättråd"
         }
       }
     }
@@ -2829,7 +2829,7 @@
         "hints": {
           "easy": "Sevärdheter",
           "normal": "Tips",
-          "hard": "Resmål"
+          "hard": "Sakregister"
         }
       }
     }
@@ -2850,7 +2850,7 @@
         "hints": {
           "easy": "Gator",
           "normal": "Orientering",
-          "hard": "Kvarter"
+          "hard": "Teckenförklaring"
         }
       }
     }
@@ -2871,7 +2871,7 @@
         "hints": {
           "easy": "Fraser",
           "normal": "Översättning",
-          "hard": "Turist"
+          "hard": "Uttalsnyckel"
         }
       }
     }
@@ -2894,7 +2894,7 @@
         "hints": {
           "easy": "Dörrlås",
           "normal": "Magnetremsa",
-          "hard": "Reception"
+          "hard": "Strömsparläge"
         }
       }
     }
@@ -2915,7 +2915,7 @@
         "hints": {
           "easy": "Ostört",
           "normal": "Dörrhandtag",
-          "hard": "Städning"
+          "hard": "Dagsömn"
         }
       }
     }
@@ -2938,7 +2938,7 @@
         "hints": {
           "easy": "Sifferkod",
           "normal": "Stöldskydd",
-          "hard": "Dragkedja"
+          "hard": "Sammanlänkning"
         }
       }
     }

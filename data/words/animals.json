@@ -15,7 +15,7 @@
         "hints": {
           "easy": "skall",
           "normal": "koppel",
-          "hard": "lydnad"
+          "hard": "ytterdörr"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "spinnande",
           "normal": "morrhår",
-          "hard": "fönsterbräda"
+          "hard": "solfläck"
         }
       }
     }
@@ -57,7 +57,7 @@
         "hints": {
           "easy": "morot",
           "normal": "skutt",
-          "hard": "gnaga"
+          "hard": "jordvall"
         }
       }
     }
@@ -78,7 +78,7 @@
         "hints": {
           "easy": "pip",
           "normal": "hö",
-          "hard": "flockdjur"
+          "hard": "paprika"
         }
       }
     }
@@ -99,7 +99,7 @@
         "hints": {
           "easy": "springhjul",
           "normal": "kindpåsar",
-          "hard": "nattaktiv"
+          "hard": "proviant"
         }
       }
     }
@@ -120,7 +120,7 @@
         "hints": {
           "easy": "tunnlar",
           "normal": "lekfull",
-          "hard": "snabbhet"
+          "hard": "tvättkorg"
         }
       }
     }
@@ -141,7 +141,7 @@
         "hints": {
           "easy": "sandbad",
           "normal": "mjuk",
-          "hard": "bergssluttning"
+          "hard": "vulkanaska"
         }
       }
     }
@@ -165,7 +165,7 @@
         "hints": {
           "easy": "gräver",
           "normal": "öken",
-          "hard": "gnager"
+          "hard": "papphylsa"
         }
       }
     }
@@ -186,7 +186,7 @@
         "hints": {
           "easy": "långsvansad",
           "normal": "gnager",
-          "hard": "nyfiken"
+          "hard": "problemlåda"
         }
       }
     }
@@ -207,7 +207,7 @@
         "hints": {
           "easy": "juver",
           "normal": "bås",
-          "hard": "idissla"
+          "hard": "betonggång"
         }
       }
     }
@@ -228,7 +228,7 @@
         "hints": {
           "easy": "sadel",
           "normal": "hovar",
-          "hard": "man"
+          "hard": "gummimatta"
         }
       }
     }
@@ -249,7 +249,7 @@
         "hints": {
           "easy": "skri",
           "normal": "envis",
-          "hard": "packning"
+          "hard": "brunnsvinda"
         }
       }
     }
@@ -272,7 +272,7 @@
         "hints": {
           "easy": "tryne",
           "normal": "knorr",
-          "hard": "lera"
+          "hard": "ekdunge"
         }
       }
     }
@@ -293,7 +293,7 @@
         "hints": {
           "easy": "ull",
           "normal": "flock",
-          "hard": "betesmark"
+          "hard": "färgkrita"
         }
       }
     }
@@ -314,7 +314,7 @@
         "hints": {
           "easy": "skägg",
           "normal": "horn",
-          "hard": "bergssluttning"
+          "hard": "slyröjning"
         }
       }
     }
@@ -335,7 +335,7 @@
         "hints": {
           "easy": "ull",
           "normal": "andinsk",
-          "hard": "betesmark"
+          "hard": "handspole"
         }
       }
     }
@@ -356,7 +356,7 @@
         "hints": {
           "easy": "spottar",
           "normal": "Anderna",
-          "hard": "lastdjur"
+          "hard": "terrass"
         }
       }
     }
@@ -377,7 +377,7 @@
         "hints": {
           "easy": "puckel",
           "normal": "öken",
-          "hard": "vattenbrist"
+          "hard": "sanddis"
         }
       }
     }
@@ -398,7 +398,7 @@
         "hints": {
           "easy": "karavan",
           "normal": "stäpp",
-          "hard": "ullig"
+          "hard": "filtstövel"
         }
       }
     }
@@ -419,7 +419,7 @@
         "hints": {
           "easy": "Tibet",
           "normal": "ragg",
-          "hard": "högland"
+          "hard": "smörte"
         }
       }
     }
@@ -440,7 +440,7 @@
         "hints": {
           "easy": "risfält",
           "normal": "horn",
-          "hard": "dragdjur"
+          "hard": "lerteg"
         }
       }
     }
@@ -461,7 +461,7 @@
         "hints": {
           "easy": "snabel",
           "normal": "betar",
-          "hard": "hjord"
+          "hard": "saltjord"
         }
       }
     }
@@ -482,7 +482,7 @@
         "hints": {
           "easy": "man",
           "normal": "vrål",
-          "hard": "flock"
+          "hard": "skuggträd"
         }
       }
     }
@@ -503,7 +503,7 @@
         "hints": {
           "easy": "ränder",
           "normal": "rovdjur",
-          "hard": "sumpskog"
+          "hard": "mangroverot"
         }
       }
     }
@@ -524,7 +524,7 @@
         "hints": {
           "easy": "sprinter",
           "normal": "acceleration",
-          "hard": "fläckar"
+          "hard": "dagpass"
         }
       }
     }
@@ -545,7 +545,7 @@
         "hints": {
           "easy": "trädklättrare",
           "normal": "rosetter",
-          "hard": "nattjakt"
+          "hard": "grenfäste"
         }
       }
     }
@@ -566,7 +566,7 @@
         "hints": {
           "easy": "rosetter",
           "normal": "Amazonas",
-          "hard": "bett"
+          "hard": "flodfåra"
         }
       }
     }
@@ -589,7 +589,7 @@
         "hints": {
           "easy": "berg",
           "normal": "smygjägare",
-          "hard": "ensam"
+          "hard": "stängselpassage"
         }
       }
     }
@@ -610,7 +610,7 @@
         "hints": {
           "easy": "ränder",
           "normal": "savann",
-          "hard": "hjord"
+          "hard": "stickfluga"
         }
       }
     }
@@ -631,7 +631,7 @@
         "hints": {
           "easy": "långhalsad",
           "normal": "savann",
-          "hard": "akacia"
+          "hard": "blodtryck"
         }
       }
     }
@@ -652,7 +652,7 @@
         "hints": {
           "easy": "horn",
           "normal": "pansar",
-          "hard": "hotad"
+          "hard": "dammbad"
         }
       }
     }
@@ -673,7 +673,7 @@
         "hints": {
           "easy": "gap",
           "normal": "flod",
-          "hard": "revir"
+          "hard": "solskydd"
         }
       }
     }
@@ -694,7 +694,7 @@
         "hints": {
           "easy": "bröstdunk",
           "normal": "silverrygg",
-          "hard": "växtätare"
+          "hard": "brännässla"
         }
       }
     }
@@ -715,7 +715,7 @@
         "hints": {
           "easy": "redskap",
           "normal": "människoapa",
-          "hard": "insekter"
+          "hard": "vattenpöl"
         }
       }
     }
@@ -736,7 +736,7 @@
         "hints": {
           "easy": "rödbrun",
           "normal": "trädkronor",
-          "hard": "ensam"
+          "hard": "regnskydd"
         }
       }
     }
@@ -759,7 +759,7 @@
         "hints": {
           "easy": "ylande",
           "normal": "flock",
-          "hard": "spår"
+          "hard": "spårsnö"
         }
       }
     }
@@ -782,7 +782,7 @@
         "hints": {
           "easy": "listig",
           "normal": "gryt",
-          "hard": "skymning"
+          "hard": "vägren"
         }
       }
     }
@@ -803,7 +803,7 @@
         "hints": {
           "easy": "ide",
           "normal": "ramar",
-          "hard": "blåbär"
+          "hard": "myrstack"
         }
       }
     }
@@ -824,7 +824,7 @@
         "hints": {
           "easy": "packis",
           "normal": "vit",
-          "hard": "isolering"
+          "hard": "andningshål"
         }
       }
     }
@@ -847,7 +847,7 @@
         "hints": {
           "easy": "bambu",
           "normal": "svartvit",
-          "hard": "klättrar"
+          "hard": "handled"
         }
       }
     }
@@ -868,7 +868,7 @@
         "hints": {
           "easy": "ögonmask",
           "normal": "tassar",
-          "hard": "soptunna"
+          "hard": "vattenfat"
         }
       }
     }
@@ -889,7 +889,7 @@
         "hints": {
           "easy": "stank",
           "normal": "randig",
-          "hard": "nattaktiv"
+          "hard": "klädbyte"
         }
       }
     }
@@ -910,7 +910,7 @@
         "hints": {
           "easy": "gryt",
           "normal": "svartvit",
-          "hard": "nattaktiv"
+          "hard": "latrin"
         }
       }
     }
@@ -931,7 +931,7 @@
         "hints": {
           "easy": "taggar",
           "normal": "boll",
-          "hard": "kompost"
+          "hard": "staketglipa"
         }
       }
     }
@@ -952,7 +952,7 @@
         "hints": {
           "easy": "nötsamlare",
           "normal": "yvig",
-          "hard": "trädkronor"
+          "hard": "glömska"
         }
       }
     }
@@ -973,7 +973,7 @@
         "hints": {
           "easy": "damm",
           "normal": "framtänder",
-          "hard": "gnaga"
+          "hard": "rotväta"
         }
       }
     }
@@ -994,7 +994,7 @@
         "hints": {
           "easy": "kid",
           "normal": "skog",
-          "hard": "språng"
+          "hard": "höskörd"
         }
       }
     }
@@ -1015,7 +1015,7 @@
         "hints": {
           "easy": "skovelhorn",
           "normal": "skogsbryn",
-          "hard": "viltstängsel"
+          "hard": "vägsalt"
         }
       }
     }
@@ -1036,7 +1036,7 @@
         "hints": {
           "easy": "släde",
           "normal": "lav",
-          "hard": "fjäll"
+          "hard": "snödjup"
         }
       }
     }
@@ -1057,7 +1057,7 @@
         "hints": {
           "easy": "språng",
           "normal": "åker",
-          "hard": "vinterpäls"
+          "hard": "spårkorsning"
         }
       }
     }
@@ -1080,7 +1080,7 @@
         "hints": {
           "easy": "prärie",
           "normal": "flock",
-          "hard": "bog"
+          "hard": "dammoln"
         }
       }
     }
@@ -1101,7 +1101,7 @@
         "hints": {
           "easy": "snabel",
           "normal": "simmare",
-          "hard": "tropik"
+          "hard": "vattenbad"
         }
       }
     }
@@ -1122,7 +1122,7 @@
         "hints": {
           "easy": "långsam",
           "normal": "hänger",
-          "hard": "trädkrona"
+          "hard": "pälsalger"
         }
       }
     }
@@ -1145,7 +1145,7 @@
         "hints": {
           "easy": "termiter",
           "normal": "tunga",
-          "hard": "klor"
+          "hard": "jordskorpa"
         }
       }
     }
@@ -1166,7 +1166,7 @@
         "hints": {
           "easy": "pansar",
           "normal": "gräver",
-          "hard": "insektsjakt"
+          "hard": "vägren"
         }
       }
     }
@@ -1187,7 +1187,7 @@
         "hints": {
           "easy": "spejare",
           "normal": "koloni",
-          "hard": "gräver"
+          "hard": "vaktbyte"
         }
       }
     }
@@ -1210,7 +1210,7 @@
         "hints": {
           "easy": "randig",
           "normal": "Madagaskar",
-          "hard": "klättrare"
+          "hard": "solbad"
         }
       }
     }
@@ -1231,7 +1231,7 @@
         "hints": {
           "easy": "nos",
           "normal": "flock",
-          "hard": "marklevande"
+          "hard": "bergshylla"
         }
       }
     }
@@ -1254,7 +1254,7 @@
         "hints": {
           "easy": "skratt",
           "normal": "käkar",
-          "hard": "klan"
+          "hard": "benmjöl"
         }
       }
     }
@@ -1275,7 +1275,7 @@
         "hints": {
           "easy": "asätare",
           "normal": "revir",
-          "hard": "skymning"
+          "hard": "nattpass"
         }
       }
     }
@@ -1296,7 +1296,7 @@
         "hints": {
           "easy": "skutt",
           "normal": "pung",
-          "hard": "bakben"
+          "hard": "balanspunkt"
         }
       }
     }
@@ -1317,7 +1317,7 @@
         "hints": {
           "easy": "eukalyptus",
           "normal": "pung",
-          "hard": "sömn"
+          "hard": "giftblad"
         }
       }
     }
@@ -1338,7 +1338,7 @@
         "hints": {
           "easy": "pung",
           "normal": "grävare",
-          "hard": "underjordisk"
+          "hard": "familjehåla"
         }
       }
     }
@@ -1361,7 +1361,7 @@
         "hints": {
           "easy": "skrik",
           "normal": "pungdjur",
-          "hard": "asätare"
+          "hard": "kadaverdoft"
         }
       }
     }
@@ -1382,7 +1382,7 @@
         "hints": {
           "easy": "anknäbb",
           "normal": "ägg",
-          "hard": "sporre"
+          "hard": "bottenlera"
         }
       }
     }
@@ -1403,7 +1403,7 @@
         "hints": {
           "easy": "taggar",
           "normal": "ägg",
-          "hard": "tunga"
+          "hard": "myrjord"
         }
       }
     }
@@ -1426,7 +1426,7 @@
         "hints": {
           "easy": "pung",
           "normal": "orörlig",
-          "hard": "asätare"
+          "hard": "skådespel"
         }
       }
     }
@@ -1447,7 +1447,7 @@
         "hints": {
           "easy": "jordhög",
           "normal": "tunnlar",
-          "hard": "syn"
+          "hard": "vissna"
         }
       }
     }
@@ -1468,7 +1468,7 @@
         "hints": {
           "easy": "ekolod",
           "normal": "flygare",
-          "hard": "natt"
+          "hard": "vindslucka"
         }
       }
     }
@@ -1491,7 +1491,7 @@
         "hints": {
           "easy": "hårlös",
           "normal": "underjordisk",
-          "hard": "drottning"
+          "hard": "drottningbyte"
         }
       }
     }
@@ -1514,7 +1514,7 @@
         "hints": {
           "easy": "ylande",
           "normal": "slättland",
-          "hard": "anpassning"
+          "hard": "förstad"
         }
       }
     }
@@ -1537,7 +1537,7 @@
         "hints": {
           "easy": "örontofsar",
           "normal": "katt",
-          "hard": "tassavtryck"
+          "hard": "skare"
         }
       }
     }
@@ -1561,7 +1561,7 @@
         "hints": {
           "easy": "rostfärgad",
           "normal": "bambu",
-          "hard": "bergsskog"
+          "hard": "dimbälte"
         }
       }
     }
@@ -1584,7 +1584,7 @@
         "hints": {
           "easy": "öron",
           "normal": "öken",
-          "hard": "värmeavledning"
+          "hard": "hålrum"
         }
       }
     }
@@ -1607,7 +1607,7 @@
         "hints": {
           "easy": "fläckar",
           "normal": "samjakt",
-          "hard": "uthållighet"
+          "hard": "hälsningsritual"
         }
       }
     }
@@ -1628,7 +1628,7 @@
         "hints": {
           "easy": "fjäll",
           "normal": "mårddjur",
-          "hard": "asätare"
+          "hard": "snöförråd"
         }
       }
     }
@@ -1649,7 +1649,7 @@
         "hints": {
           "easy": "vinterpäls",
           "normal": "svanstipp",
-          "hard": "sommardräkt"
+          "hard": "kamouflageskifte"
         }
       }
     }
@@ -1672,7 +1672,7 @@
         "hints": {
           "easy": "päls",
           "normal": "vatten",
-          "hard": "invasiv"
+          "hard": "hönsnät"
         }
       }
     }
@@ -1693,7 +1693,7 @@
         "hints": {
           "easy": "musjägare",
           "normal": "mårddjur",
-          "hard": "tunnlar"
+          "hard": "sorkgång"
         }
       }
     }
@@ -1716,7 +1716,7 @@
         "hints": {
           "easy": "strupfläck",
           "normal": "träd",
-          "hard": "smidig"
+          "hard": "vindskiva"
         }
       }
     }
@@ -1737,7 +1737,7 @@
         "hints": {
           "easy": "armgång",
           "normal": "sång",
-          "hard": "regnskog"
+          "hard": "gryning"
         }
       }
     }
@@ -1758,7 +1758,7 @@
         "hints": {
           "easy": "ansiktsfärger",
           "normal": "regnskog",
-          "hard": "aggression"
+          "hard": "rangordning"
         }
       }
     }
@@ -1779,7 +1779,7 @@
         "hints": {
           "easy": "Borneo",
           "normal": "mangrove",
-          "hard": "flock"
+          "hard": "flodkrök"
         }
       }
     }
@@ -1800,7 +1800,7 @@
         "hints": {
           "easy": "redskap",
           "normal": "tropisk",
-          "hard": "nyfiken"
+          "hard": "städ"
         }
       }
     }
@@ -1823,7 +1823,7 @@
         "hints": {
           "easy": "Madagaskar",
           "normal": "knackar",
-          "hard": "nattaktiv"
+          "hard": "hålträd"
         }
       }
     }
@@ -1844,7 +1844,7 @@
         "hints": {
           "easy": "benränder",
           "normal": "djungel",
-          "hard": "släktskap"
+          "hard": "ridstig"
         }
       }
     }
@@ -1867,7 +1867,7 @@
         "hints": {
           "easy": "migration",
           "normal": "hjord",
-          "hard": "savann"
+          "hard": "åskmoln"
         }
       }
     }
@@ -1888,7 +1888,7 @@
         "hints": {
           "easy": "antilop",
           "normal": "språng",
-          "hard": "savann"
+          "hard": "häckhopp"
         }
       }
     }
@@ -1911,7 +1911,7 @@
         "hints": {
           "easy": "näsa",
           "normal": "stäpp",
-          "hard": "flytt"
+          "hard": "dammfilter"
         }
       }
     }
@@ -1934,7 +1934,7 @@
         "hints": {
           "easy": "klippklättrare",
           "normal": "bockhorn",
-          "hard": "bete"
+          "hard": "stödyta"
         }
       }
     }
@@ -1955,7 +1955,7 @@
         "hints": {
           "easy": "försvarsring",
           "normal": "Arktis",
-          "hard": "tätpälsad"
+          "hard": "underull"
         }
       }
     }
@@ -1978,7 +1978,7 @@
         "hints": {
           "easy": "jättegnagare",
           "normal": "simmare",
-          "hard": "betar"
+          "hard": "vassbälte"
         }
       }
     }
@@ -1999,7 +1999,7 @@
         "hints": {
           "easy": "vissel",
           "normal": "koloni",
-          "hard": "jordhåla"
+          "hard": "luftväxling"
         }
       }
     }
@@ -2022,7 +2022,7 @@
         "hints": {
           "easy": "taggklädd",
           "normal": "gnagare",
-          "hard": "bark"
+          "hard": "grenbark"
         }
       }
     }
@@ -2041,7 +2041,7 @@
         "hints": {
           "easy": "Antarktis",
           "normal": "äggvärmare",
-          "hard": "koloni"
+          "hard": "platsbyte"
         }
       }
     }
@@ -2060,7 +2060,7 @@
         "hints": {
           "easy": "ägg",
           "normal": "löpare",
-          "hard": "savann"
+          "hard": "vattenhål"
         }
       }
     }
@@ -2079,7 +2079,7 @@
         "hints": {
           "easy": "Australien",
           "normal": "flygoförmögen",
-          "hard": "ägg"
+          "hard": "stängsel"
         }
       }
     }
@@ -2098,7 +2098,7 @@
         "hints": {
           "easy": "rosa",
           "normal": "balans",
-          "hard": "filtrerar"
+          "hard": "saltlake"
         }
       }
     }
@@ -2117,7 +2117,7 @@
         "hints": {
           "easy": "näbbpåse",
           "normal": "skopa",
-          "hard": "fiskstim"
+          "hard": "vattenlinje"
         }
       }
     }
@@ -2136,7 +2136,7 @@
         "hints": {
           "easy": "solfjäder",
           "normal": "ögonfläckar",
-          "hard": "prakt"
+          "hard": "parningsspel"
         }
       }
     }
@@ -2155,7 +2155,7 @@
         "hints": {
           "easy": "långhalsad",
           "normal": "vit",
-          "hard": "fräsande"
+          "hard": "vassröjning"
         }
       }
     }
@@ -2174,7 +2174,7 @@
         "hints": {
           "easy": "kvack",
           "normal": "grönhuvad",
-          "hard": "damm"
+          "hard": "brödsmulor"
         }
       }
     }
@@ -2193,7 +2193,7 @@
         "hints": {
           "easy": "kackel",
           "normal": "flyttfågel",
-          "hard": "stamform"
+          "hard": "sädspill"
         }
       }
     }
@@ -2212,7 +2212,7 @@
         "hints": {
           "easy": "vadare",
           "normal": "fiskare",
-          "hard": "stillhet"
+          "hard": "vänteläge"
         }
       }
     }
@@ -2231,7 +2231,7 @@
         "hints": {
           "easy": "bebis",
           "normal": "näbbklapper",
-          "hard": "skorsten"
+          "hard": "takås"
         }
       }
     }
@@ -2250,7 +2250,7 @@
         "hints": {
           "easy": "dans",
           "normal": "flyttfågel",
-          "hard": "vingspann"
+          "hard": "rastplats"
         }
       }
     }
@@ -2269,7 +2269,7 @@
         "hints": {
           "easy": "skri",
           "normal": "kust",
-          "hard": "fiskrens"
+          "hard": "soptömning"
         }
       }
     }
@@ -2288,7 +2288,7 @@
         "hints": {
           "easy": "papegojnäbb",
           "normal": "klippor",
-          "hard": "sill"
+          "hard": "jordgång"
         }
       }
     }
@@ -2307,7 +2307,7 @@
         "hints": {
           "easy": "vingspann",
           "normal": "ocean",
-          "hard": "glider"
+          "hard": "motvind"
         }
       }
     }
@@ -2326,7 +2326,7 @@
         "hints": {
           "easy": "vingtorkning",
           "normal": "dykare",
-          "hard": "koloni"
+          "hard": "guano"
         }
       }
     }
@@ -2345,7 +2345,7 @@
         "hints": {
           "easy": "uggla",
           "normal": "örontofsar",
-          "hard": "natt"
+          "hard": "stenbrott"
         }
       }
     }
@@ -2364,7 +2364,7 @@
         "hints": {
           "easy": "vit",
           "normal": "tundra",
-          "hard": "lämlar"
+          "hard": "bytesår"
         }
       }
     }
@@ -2383,7 +2383,7 @@
         "hints": {
           "easy": "rovfågel",
           "normal": "klippor",
-          "hard": "klor"
+          "hard": "hangvind"
         }
       }
     }
@@ -2402,7 +2402,7 @@
         "hints": {
           "easy": "störtdykning",
           "normal": "hastighet",
-          "hard": "skyskrapor"
+          "hard": "byggkran"
         }
       }
     }
@@ -2421,7 +2421,7 @@
         "hints": {
           "easy": "trummar",
           "normal": "träd",
-          "hard": "rödfläck"
+          "hard": "telefonstolpe"
         }
       }
     }
@@ -2440,7 +2440,7 @@
         "hints": {
           "easy": "svartvit",
           "normal": "långsvans",
-          "hard": "skrän"
+          "hard": "glänta"
         }
       }
     }
@@ -2459,7 +2459,7 @@
         "hints": {
           "easy": "kraxar",
           "normal": "svart",
-          "hard": "mytologi"
+          "hard": "spegeltest"
         }
       }
     }
@@ -2478,7 +2478,7 @@
         "hints": {
           "easy": "småfågel",
           "normal": "stad",
-          "hard": "smulor"
+          "hard": "takpanna"
         }
       }
     }
@@ -2497,7 +2497,7 @@
         "hints": {
           "easy": "rödbröst",
           "normal": "vinter",
-          "hard": "trädgård"
+          "hard": "utlopp"
         }
       }
     }
@@ -2516,7 +2516,7 @@
         "hints": {
           "easy": "blå",
           "normal": "dyker",
-          "hard": "åkant"
+          "hard": "bobrink"
         }
       }
     }
@@ -2535,7 +2535,7 @@
         "hints": {
           "easy": "gol",
           "normal": "boparasit",
-          "hard": "vårtecken"
+          "hard": "kullstorlek"
         }
       }
     }
@@ -2554,7 +2554,7 @@
         "hints": {
           "easy": "hovrar",
           "normal": "nektar",
-          "hard": "vingslag"
+          "hard": "energiutgift"
         }
       }
     }
@@ -2575,7 +2575,7 @@
         "hints": {
           "easy": "flygoförmögen",
           "normal": "papegoja",
-          "hard": "nattlig"
+          "hard": "lekplats"
         }
       }
     }
@@ -2594,7 +2594,7 @@
         "hints": {
           "easy": "papegoja",
           "normal": "fjäll",
-          "hard": "nyfiken"
+          "hard": "gummilist"
         }
       }
     }
@@ -2613,7 +2613,7 @@
         "hints": {
           "easy": "störst",
           "normal": "krill",
-          "hard": "vandring"
+          "hard": "hörselräckvidd"
         }
       }
     }
@@ -2632,7 +2632,7 @@
         "hints": {
           "easy": "sång",
           "normal": "hopp",
-          "hard": "fenor"
+          "hard": "bubbelnät"
         }
       }
     }
@@ -2651,7 +2651,7 @@
         "hints": {
           "easy": "svartvit",
           "normal": "ryggfena",
-          "hard": "samjakt"
+          "hard": "iskant"
         }
       }
     }
@@ -2672,7 +2672,7 @@
         "hints": {
           "easy": "akrobatik",
           "normal": "ekolod",
-          "hard": "vattenyta"
+          "hard": "samarbete"
         }
       }
     }
@@ -2691,7 +2691,7 @@
         "hints": {
           "easy": "djupdykare",
           "normal": "bläckfisk",
-          "hard": "tandval"
+          "hard": "gulbrun"
         }
       }
     }
@@ -2710,7 +2710,7 @@
         "hints": {
           "easy": "enhörning",
           "normal": "bete",
-          "hard": "Arktis"
+          "hard": "flytläge"
         }
       }
     }
@@ -2729,7 +2729,7 @@
         "hints": {
           "easy": "snövit",
           "normal": "vissling",
-          "hard": "arktisk"
+          "hard": "ekokammare"
         }
       }
     }
@@ -2748,7 +2748,7 @@
         "hints": {
           "easy": "betar",
           "normal": "morrhår",
-          "hard": "isflak"
+          "hard": "bottendjur"
         }
       }
     }
@@ -2767,7 +2767,7 @@
         "hints": {
           "easy": "fläckig",
           "normal": "kobb",
-          "hard": "fiskstim"
+          "hard": "grynnor"
         }
       }
     }
@@ -2786,7 +2786,7 @@
         "hints": {
           "easy": "sjögräs",
           "normal": "fenor",
-          "hard": "långsam"
+          "hard": "propellerskada"
         }
       }
     }
@@ -2805,7 +2805,7 @@
         "hints": {
           "easy": "ekolod",
           "normal": "kustnära",
-          "hard": "skygg"
+          "hard": "bifångst"
         }
       }
     }
@@ -2824,7 +2824,7 @@
         "hints": {
           "easy": "rovfisk",
           "normal": "tänder",
-          "hard": "yta"
+          "hard": "sälkoloni"
         }
       }
     }
@@ -2843,7 +2843,7 @@
         "hints": {
           "easy": "sidögon",
           "normal": "bredhuvad",
-          "hard": "grupp"
+          "hard": "strömfront"
         }
       }
     }
@@ -2862,7 +2862,7 @@
         "hints": {
           "easy": "rocka",
           "normal": "glidflykt",
-          "hard": "plankton"
+          "hard": "putsarstation"
         }
       }
     }
@@ -2883,7 +2883,7 @@
         "hints": {
           "easy": "urladdning",
           "normal": "Amazonas",
-          "hard": "grumlig"
+          "hard": "gyttja"
         }
       }
     }
@@ -2902,7 +2902,7 @@
         "hints": {
           "easy": "klippskreva",
           "normal": "vasstandad",
-          "hard": "slingrar"
+          "hard": "käkpar"
         }
       }
     }
@@ -2921,7 +2921,7 @@
         "hints": {
           "easy": "vasstandad",
           "normal": "vass",
-          "hard": "bakhåll"
+          "hard": "metrev"
         }
       }
     }
@@ -2940,7 +2940,7 @@
         "hints": {
           "easy": "taggfena",
           "normal": "ränder",
-          "hard": "insjö"
+          "hard": "stekpanna"
         }
       }
     }
@@ -2959,7 +2959,7 @@
         "hints": {
           "easy": "värja",
           "normal": "spets",
-          "hard": "snabb"
+          "hard": "födosök"
         }
       }
     }
@@ -2978,7 +2978,7 @@
         "hints": {
           "easy": "solfjäder",
           "normal": "hastighet",
-          "hard": "tropikerna"
+          "hard": "ytjakt"
         }
       }
     }
@@ -2997,7 +2997,7 @@
         "hints": {
           "easy": "anemon",
           "normal": "orange",
-          "hard": "symbios"
+          "hard": "nässelgift"
         }
       }
     }
@@ -3016,7 +3016,7 @@
         "hints": {
           "easy": "yngelpåse",
           "normal": "gripsvans",
-          "hard": "lodrät"
+          "hard": "uppvaktning"
         }
       }
     }
@@ -3035,7 +3035,7 @@
         "hints": {
           "easy": "skivformad",
           "normal": "jättelik",
-          "hard": "vattenyta"
+          "hard": "solbad"
         }
       }
     }
@@ -3054,7 +3054,7 @@
         "hints": {
           "easy": "sugkoppar",
           "normal": "armar",
-          "hard": "kamouflage"
+          "hard": "burklock"
         }
       }
     }
@@ -3073,7 +3073,7 @@
         "hints": {
           "easy": "djuphav",
           "normal": "tentakler",
-          "hard": "ögon"
+          "hard": "ögonlins"
         }
       }
     }
@@ -3092,7 +3092,7 @@
         "hints": {
           "easy": "kamouflage",
           "normal": "skal",
-          "hard": "bottenliv"
+          "hard": "flytkalk"
         }
       }
     }
@@ -3111,7 +3111,7 @@
         "hints": {
           "easy": "ringar",
           "normal": "genomskinlig",
-          "hard": "kustvatten"
+          "hard": "strandvall"
         }
       }
     }
@@ -3130,7 +3130,7 @@
         "hints": {
           "easy": "femarmad",
           "normal": "havsbotten",
-          "hard": "återskapar"
+          "hard": "stenlyft"
         }
       }
     }
@@ -3149,7 +3149,7 @@
         "hints": {
           "easy": "taggar",
           "normal": "klot",
-          "hard": "tång"
+          "hard": "betsår"
         }
       }
     }
@@ -3168,7 +3168,7 @@
         "hints": {
           "easy": "avlång",
           "normal": "havsbotten",
-          "hard": "bottenslam"
+          "hard": "filtrat"
         }
       }
     }
@@ -3187,7 +3187,7 @@
         "hints": {
           "easy": "käkar",
           "normal": "flodbank",
-          "hard": "bakhåll"
+          "hard": "sandbank"
         }
       }
     }
@@ -3208,7 +3208,7 @@
         "hints": {
           "easy": "träsk",
           "normal": "trubbnos",
-          "hard": "reptil"
+          "hard": "nattkyla"
         }
       }
     }
@@ -3227,7 +3227,7 @@
         "hints": {
           "easy": "skal",
           "normal": "simfenor",
-          "hard": "strand"
+          "hard": "kläckningsvärme"
         }
       }
     }
@@ -3246,7 +3246,7 @@
         "hints": {
           "easy": "jätteskal",
           "normal": "ögrupp",
-          "hard": "betesdjur"
+          "hard": "mellanmål"
         }
       }
     }
@@ -3265,7 +3265,7 @@
         "hints": {
           "easy": "jätteödla",
           "normal": "ögrupp",
-          "hard": "gift"
+          "hard": "solplats"
         }
       }
     }
@@ -3284,7 +3284,7 @@
         "hints": {
           "easy": "ryggkam",
           "normal": "trädkrona",
-          "hard": "växtätare"
+          "hard": "grenbrott"
         }
       }
     }
@@ -3303,7 +3303,7 @@
         "hints": {
           "easy": "färgskifte",
           "normal": "tunga",
-          "hard": "ögon"
+          "hard": "djupseende"
         }
       }
     }
@@ -3324,7 +3324,7 @@
         "hints": {
           "easy": "väggklättrare",
           "normal": "trampdynor",
-          "hard": "tak"
+          "hard": "dragprov"
         }
       }
     }
@@ -3343,7 +3343,7 @@
         "hints": {
           "easy": "sicksack",
           "normal": "gift",
-          "hard": "skogsbryn"
+          "hard": "vårsol"
         }
       }
     }
@@ -3364,7 +3364,7 @@
         "hints": {
           "easy": "nackfläck",
           "normal": "simmar",
-          "hard": "ofarlig"
+          "hard": "kompostvärme"
         }
       }
     }
@@ -3383,7 +3383,7 @@
         "hints": {
           "easy": "huva",
           "normal": "gift",
-          "hard": "ormjakt"
+          "hard": "lövhög"
         }
       }
     }
@@ -3402,7 +3402,7 @@
         "hints": {
           "easy": "skallra",
           "normal": "öken",
-          "hard": "varning"
+          "hard": "avståndsbedömning"
         }
       }
     }
@@ -3421,7 +3421,7 @@
         "hints": {
           "easy": "jätteorm",
           "normal": "våtmark",
-          "hard": "kvävning"
+          "hard": "ytandning"
         }
       }
     }
@@ -3440,7 +3440,7 @@
         "hints": {
           "easy": "längd",
           "normal": "mönstrad",
-          "hard": "bakhåll"
+          "hard": "skinnbyte"
         }
       }
     }
@@ -3459,7 +3459,7 @@
         "hints": {
           "easy": "kvack",
           "normal": "yngel",
-          "hard": "damm"
+          "hard": "amplexus"
         }
       }
     }
@@ -3478,7 +3478,7 @@
         "hints": {
           "easy": "vårtor",
           "normal": "groddjur",
-          "hard": "kryper"
+          "hard": "vandringsnatt"
         }
       }
     }
@@ -3497,7 +3497,7 @@
         "hints": {
           "easy": "svartgul",
           "normal": "fuktig",
-          "hard": "gift"
+          "hard": "lövmatta"
         }
       }
     }
@@ -3516,7 +3516,7 @@
         "hints": {
           "easy": "ryggkam",
           "normal": "lekdräkt",
-          "hard": "småvatten"
+          "hard": "fiskfri"
         }
       }
     }
@@ -3535,7 +3535,7 @@
         "hints": {
           "easy": "blind",
           "normal": "blek",
-          "hard": "grundvatten"
+          "hard": "svältperiod"
         }
       }
     }
@@ -3554,7 +3554,7 @@
         "hints": {
           "easy": "kupa",
           "normal": "nektar",
-          "hard": "pollinerar"
+          "hard": "vinkelmått"
         }
       }
     }
@@ -3573,7 +3573,7 @@
         "hints": {
           "easy": "luddig",
           "normal": "surr",
-          "hard": "pollinerar"
+          "hard": "tomat"
         }
       }
     }
@@ -3592,7 +3592,7 @@
         "hints": {
           "easy": "stick",
           "normal": "midja",
-          "hard": "picknick"
+          "hard": "fruktsaft"
         }
       }
     }
@@ -3611,7 +3611,7 @@
         "hints": {
           "easy": "jättelik",
           "normal": "bo",
-          "hard": "surr"
+          "hard": "hålstam"
         }
       }
     }
@@ -3630,7 +3630,7 @@
         "hints": {
           "easy": "stack",
           "normal": "barrskog",
-          "hard": "arbetsdelning"
+          "hard": "honungsdagg"
         }
       }
     }
@@ -3649,7 +3649,7 @@
         "hints": {
           "easy": "svampodling",
           "normal": "kolonier",
-          "hard": "tropik"
+          "hard": "kompostbruk"
         }
       }
     }
@@ -3668,7 +3668,7 @@
         "hints": {
           "easy": "bett",
           "normal": "surr",
-          "hard": "sommarkväll"
+          "hard": "fönsternät"
         }
       }
     }
@@ -3687,7 +3687,7 @@
         "hints": {
           "easy": "flugsmälla",
           "normal": "surr",
-          "hard": "fasettögon"
+          "hard": "diskbänk"
         }
       }
     }
@@ -3706,7 +3706,7 @@
         "hints": {
           "easy": "flygakrobat",
           "normal": "damm",
-          "hard": "fasettögon"
+          "hard": "luftförsvar"
         }
       }
     }
@@ -3725,7 +3725,7 @@
         "hints": {
           "easy": "kortlivad",
           "normal": "svärm",
-          "hard": "vatten"
+          "hard": "larvskinn"
         }
       }
     }
@@ -3744,7 +3744,7 @@
         "hints": {
           "easy": "orange",
           "normal": "migration",
-          "hard": "sidenört"
+          "hard": "vinterklunga"
         }
       }
     }
@@ -3763,7 +3763,7 @@
         "hints": {
           "easy": "ögonfläckar",
           "normal": "vingar",
-          "hard": "nässlor"
+          "hard": "bladsaft"
         }
       }
     }
@@ -3782,7 +3782,7 @@
         "hints": {
           "easy": "jättevingar",
           "normal": "nattaktiv",
-          "hard": "kokong"
+          "hard": "silkestråd"
         }
       }
     }
@@ -3801,7 +3801,7 @@
         "hints": {
           "easy": "prickar",
           "normal": "rödfärg",
-          "hard": "bladlöss"
+          "hard": "larvskörd"
         }
       }
     }
@@ -3820,7 +3820,7 @@
         "hints": {
           "easy": "hornkäkar",
           "normal": "skalbagge",
-          "hard": "murken"
+          "hard": "mulm"
         }
       }
     }
@@ -3839,7 +3839,7 @@
         "hints": {
           "easy": "tång",
           "normal": "fukt",
-          "hard": "sprickor"
+          "hard": "krukfat"
         }
       }
     }
@@ -3858,7 +3858,7 @@
         "hints": {
           "easy": "gräver",
           "normal": "jord",
-          "hard": "framben"
+          "hard": "grästuvor"
         }
       }
     }
@@ -3877,7 +3877,7 @@
         "hints": {
           "easy": "spelar",
           "normal": "äng",
-          "hard": "torräng"
+          "hard": "lyssningspost"
         }
       }
     }
@@ -3896,7 +3896,7 @@
         "hints": {
           "easy": "fångstben",
           "normal": "bakhåll",
-          "hard": "kamouflage"
+          "hard": "huvudvridning"
         }
       }
     }
@@ -3915,7 +3915,7 @@
         "hints": {
           "easy": "hårig",
           "normal": "håla",
-          "hard": "byte"
+          "hard": "hårmoln"
         }
       }
     }
@@ -3934,7 +3934,7 @@
         "hints": {
           "easy": "timglas",
           "normal": "gift",
-          "hard": "nät"
+          "hard": "hanval"
         }
       }
     }
@@ -3953,7 +3953,7 @@
         "hints": {
           "easy": "hjulnät",
           "normal": "teckning",
-          "hard": "trädgård"
+          "hard": "daggdroppe"
         }
       }
     }
@@ -3972,7 +3972,7 @@
         "hints": {
           "easy": "jord",
           "normal": "slingrar",
-          "hard": "fukt"
+          "hard": "nattdrag"
         }
       }
     }
@@ -3991,7 +3991,7 @@
         "hints": {
           "easy": "skal",
           "normal": "ränder",
-          "hard": "fukt"
+          "hard": "kalkgrus"
         }
       }
     }
@@ -4010,7 +4010,7 @@
         "hints": {
           "easy": "fläckar",
           "normal": "slem",
-          "hard": "parning"
+          "hard": "frihängande"
         }
       }
     }
@@ -4029,7 +4029,7 @@
         "hints": {
           "easy": "kräftdjur",
           "normal": "källare",
-          "hard": "fuktigt"
+          "hard": "lövförna"
         }
       }
     }

@@ -17,7 +17,7 @@
         "hints": {
           "easy": "Stråke",
           "normal": "Haka",
-          "hard": "Kvartett"
+          "hard": "Hartsdamm"
         }
       }
     }
@@ -40,7 +40,7 @@
         "hints": {
           "easy": "Mellanregister",
           "normal": "Axelhållning",
-          "hard": "Kammarmusik"
+          "hard": "Röstföring"
         }
       }
     }
@@ -63,7 +63,7 @@
         "hints": {
           "easy": "Golvstöd",
           "normal": "Knän",
-          "hard": "Basgång"
+          "hard": "Gummifot"
         }
       }
     }
@@ -86,7 +86,7 @@
         "hints": {
           "easy": "Djupregister",
           "normal": "Jazz",
-          "hard": "Upprätt"
+          "hard": "Dörrbredd"
         }
       }
     }
@@ -107,7 +107,7 @@
         "hints": {
           "easy": "Ljudhål",
           "normal": "Strängar",
-          "hard": "Lägereld"
+          "hard": "Fuktkontroll"
         }
       }
     }
@@ -128,7 +128,7 @@
         "hints": {
           "easy": "Distorsion",
           "normal": "Förstärkare",
-          "hard": "Plektrum"
+          "hard": "Jordslinga"
         }
       }
     }
@@ -151,7 +151,7 @@
         "hints": {
           "easy": "Fyrsträngad",
           "normal": "Groove",
-          "hard": "Komp"
+          "hard": "Strängdämpning"
         }
       }
     }
@@ -174,7 +174,7 @@
         "hints": {
           "easy": "Hawaii",
           "normal": "Fyrsträngad",
-          "hard": "Sopran"
+          "hard": "Fisklina"
         }
       }
     }
@@ -195,7 +195,7 @@
         "hints": {
           "easy": "Country",
           "normal": "Membran",
-          "hard": "Knäppning"
+          "hard": "Sarg"
         }
       }
     }
@@ -216,7 +216,7 @@
         "hints": {
           "easy": "Grekland",
           "normal": "Plektrum",
-          "hard": "Folkmusik"
+          "hard": "Strängkör"
         }
       }
     }
@@ -237,7 +237,7 @@
         "hints": {
           "easy": "Ängel",
           "normal": "Pedaler",
-          "hard": "Strängar"
+          "hard": "Lastlucka"
         }
       }
     }
@@ -258,7 +258,7 @@
         "hints": {
           "easy": "Indien",
           "normal": "Ravi",
-          "hard": "Resonans"
+          "hard": "Medklang"
         }
       }
     }
@@ -279,7 +279,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "Cittra",
-          "hard": "Siden"
+          "hard": "Stallflyttning"
         }
       }
     }
@@ -300,7 +300,7 @@
         "hints": {
           "easy": "Triangelformad",
           "normal": "Ryssland",
-          "hard": "Folkmusik"
+          "hard": "Spelmanslag"
         }
       }
     }
@@ -321,7 +321,7 @@
         "hints": {
           "easy": "Medeltiden",
           "normal": "Päronform",
-          "hard": "Hov"
+          "hard": "Tabulatur"
         }
       }
     }
@@ -344,7 +344,7 @@
         "hints": {
           "easy": "Sidblåst",
           "normal": "Silver",
-          "hard": "Andningsstöd"
+          "hard": "Kondens"
         }
       }
     }
@@ -365,7 +365,7 @@
         "hints": {
           "easy": "Skolmusik",
           "normal": "Trä",
-          "hard": "Fingerhål"
+          "hard": "Gaffelgrepp"
         }
       }
     }
@@ -386,7 +386,7 @@
         "hints": {
           "easy": "Enkelrörblad",
           "normal": "Träblås",
-          "hard": "Svart"
+          "hard": "Registersprång"
         }
       }
     }
@@ -407,7 +407,7 @@
         "hints": {
           "easy": "Stämton",
           "normal": "Dubbelrör",
-          "hard": "Träblås"
+          "hard": "Vattenglas"
         }
       }
     }
@@ -428,7 +428,7 @@
         "hints": {
           "easy": "Baston",
           "normal": "Dubbelrör",
-          "hard": "Träblås"
+          "hard": "Tumspak"
         }
       }
     }
@@ -451,7 +451,7 @@
         "hints": {
           "easy": "Jazz",
           "normal": "Storband",
-          "hard": "Rörblad"
+          "hard": "Remkrok"
         }
       }
     }
@@ -472,7 +472,7 @@
         "hints": {
           "easy": "Fanfar",
           "normal": "Ventiler",
-          "hard": "Ceremoni"
+          "hard": "Vattenklaff"
         }
       }
     }
@@ -495,7 +495,7 @@
         "hints": {
           "easy": "Dragbygel",
           "normal": "Glissando",
-          "hard": "Swing"
+          "hard": "Sprayflaska"
         }
       }
     }
@@ -516,7 +516,7 @@
         "hints": {
           "easy": "Spiral",
           "normal": "Jakt",
-          "hard": "Mässing"
+          "hard": "Handflata"
         }
       }
     }
@@ -537,7 +537,7 @@
         "hints": {
           "easy": "Basregister",
           "normal": "Mässing",
-          "hard": "Parad"
+          "hard": "Munvinkel"
         }
       }
     }
@@ -558,7 +558,7 @@
         "hints": {
           "easy": "Fickformat",
           "normal": "Blues",
-          "hard": "Inandning"
+          "hard": "Jackficka"
         }
       }
     }
@@ -579,7 +579,7 @@
         "hints": {
           "easy": "Skottland",
           "normal": "Luftbehållare",
-          "hard": "Bordun"
+          "hard": "Tryckutjämning"
         }
       }
     }
@@ -600,7 +600,7 @@
         "hints": {
           "easy": "Australien",
           "normal": "Eukalyptus",
-          "hard": "Cirkelandning"
+          "hard": "Reservluft"
         }
       }
     }
@@ -621,7 +621,7 @@
         "hints": {
           "easy": "Lerflöjt",
           "normal": "Fingerhål",
-          "hard": "Zelda"
+          "hard": "Bränning"
         }
       }
     }
@@ -642,7 +642,7 @@
         "hints": {
           "easy": "Djupklang",
           "normal": "Rörblad",
-          "hard": "Golvstöd"
+          "hard": "Bärrem"
         }
       }
     }
@@ -663,7 +663,7 @@
         "hints": {
           "easy": "Tangenter",
           "normal": "Hammare",
-          "hard": "Konsert"
+          "hard": "Trappavsats"
         }
       }
     }
@@ -684,7 +684,7 @@
         "hints": {
           "easy": "Kyrka",
           "normal": "Pedaler",
-          "hard": "Läktare"
+          "hard": "Uppvärmning"
         }
       }
     }
@@ -705,7 +705,7 @@
         "hints": {
           "easy": "Bälg",
           "normal": "Knapprader",
-          "hard": "Dansbana"
+          "hard": "Axelvärk"
         }
       }
     }
@@ -726,7 +726,7 @@
         "hints": {
           "easy": "Barock",
           "normal": "Plektrum",
-          "hard": "Tangenter"
+          "hard": "Fågelpenna"
         }
       }
     }
@@ -750,7 +750,7 @@
         "hints": {
           "easy": "Elektronik",
           "normal": "Tangentbord",
-          "hard": "Oscillator"
+          "hard": "Kabelhärva"
         }
       }
     }
@@ -771,7 +771,7 @@
         "hints": {
           "easy": "Klockklang",
           "normal": "Nötknäpparen",
-          "hard": "Balett"
+          "hard": "Dämpfilt"
         }
       }
     }
@@ -792,7 +792,7 @@
         "hints": {
           "easy": "Metalltunga",
           "normal": "Svagmäld",
-          "hard": "Hemmabruk"
+          "hard": "Eftertryck"
         }
       }
     }
@@ -815,7 +815,7 @@
         "hints": {
           "easy": "Cymbaler",
           "normal": "Pedal",
-          "hard": "Komp"
+          "hard": "Hörselskydd"
         }
       }
     }
@@ -838,7 +838,7 @@
         "hints": {
           "easy": "Rassel",
           "normal": "Marsch",
-          "hard": "Fjäder"
+          "hard": "Anspänning"
         }
       }
     }
@@ -861,7 +861,7 @@
         "hints": {
           "easy": "Pedal",
           "normal": "Kittel",
-          "hard": "Skinn"
+          "hard": "Temperaturkänslighet"
         }
       }
     }
@@ -884,7 +884,7 @@
         "hints": {
           "easy": "Trumpar",
           "normal": "Kuba",
-          "hard": "Knän"
+          "hard": "Storleksskillnad"
         }
       }
     }
@@ -907,7 +907,7 @@
         "hints": {
           "easy": "Handtrummor",
           "normal": "Kuba",
-          "hard": "Stående"
+          "hard": "Handlov"
         }
       }
     }
@@ -928,7 +928,7 @@
         "hints": {
           "easy": "Bägarform",
           "normal": "Västafrika",
-          "hard": "Getskinn"
+          "hard": "Repknut"
         }
       }
     }
@@ -949,7 +949,7 @@
         "hints": {
           "easy": "Bjällror",
           "normal": "Ring",
-          "hard": "Skakning"
+          "hard": "Tumrulle"
         }
       }
     }
@@ -970,7 +970,7 @@
         "hints": {
           "easy": "Rassel",
           "normal": "Karibien",
-          "hard": "Frön"
+          "hard": "Fördröjning"
         }
       }
     }
@@ -991,7 +991,7 @@
         "hints": {
           "easy": "Flamenco",
           "normal": "Knäppning",
-          "hard": "Fingrar"
+          "hard": "Ögla"
         }
       }
     }
@@ -1012,7 +1012,7 @@
         "hints": {
           "easy": "Trästavar",
           "normal": "Klubbor",
-          "hard": "Skolmusik"
+          "hard": "Ådring"
         }
       }
     }
@@ -1033,7 +1033,7 @@
         "hints": {
           "easy": "Resonansrör",
           "normal": "Trästavar",
-          "hard": "Klubbor"
+          "hard": "Upphängning"
         }
       }
     }
@@ -1054,7 +1054,7 @@
         "hints": {
           "easy": "Metallstavar",
           "normal": "Motor",
-          "hard": "Pedal"
+          "hard": "Fladder"
         }
       }
     }
@@ -1075,7 +1075,7 @@
         "hints": {
           "easy": "Metallplattor",
           "normal": "Klubbor",
-          "hard": "Orkester"
+          "hard": "Genomslag"
         }
       }
     }
@@ -1098,7 +1098,7 @@
         "hints": {
           "easy": "Trälåda",
           "normal": "Slagverk",
-          "hard": "Sittande"
+          "hard": "Fraktlåda"
         }
       }
     }
@@ -1121,7 +1121,7 @@
         "hints": {
           "easy": "Topplista",
           "normal": "Refräng",
-          "hard": "Radio"
+          "hard": "Sändningstid"
         }
       }
     }
@@ -1144,7 +1144,7 @@
         "hints": {
           "easy": "Elgitarr",
           "normal": "Riff",
-          "hard": "Band"
+          "hard": "Lastbil"
         }
       }
     }
@@ -1167,7 +1167,7 @@
         "hints": {
           "easy": "Tuppkam",
           "normal": "Uppror",
-          "hard": "Snabbtempo"
+          "hard": "Källarlokal"
         }
       }
     }
@@ -1188,7 +1188,7 @@
         "hints": {
           "easy": "Headbanging",
           "normal": "Distorsion",
-          "hard": "Riff"
+          "hard": "Öronproppar"
         }
       }
     }
@@ -1209,7 +1209,7 @@
         "hints": {
           "easy": "Seattle",
           "normal": "Flanell",
-          "hard": "Nittiotal"
+          "hard": "Secondhand"
         }
       }
     }
@@ -1230,7 +1230,7 @@
         "hints": {
           "easy": "Oberoende",
           "normal": "Skivbolag",
-          "hard": "Gitarr"
+          "hard": "Heminspelning"
         }
       }
     }
@@ -1251,7 +1251,7 @@
         "hints": {
           "easy": "Mississippi",
           "normal": "Munspel",
-          "hard": "Sorg"
+          "hard": "Godståg"
         }
       }
     }
@@ -1272,7 +1272,7 @@
         "hints": {
           "easy": "Improvisation",
           "normal": "Saxofon",
-          "hard": "Synkop"
+          "hard": "Eftertakt"
         }
       }
     }
@@ -1295,7 +1295,7 @@
         "hints": {
           "easy": "Snabbjazz",
           "normal": "Parker",
-          "hard": "Improvisation"
+          "hard": "Efterfest"
         }
       }
     }
@@ -1316,7 +1316,7 @@
         "hints": {
           "easy": "Storband",
           "normal": "Dansgolv",
-          "hard": "Trettiotal"
+          "hard": "Sula"
         }
       }
     }
@@ -1339,7 +1339,7 @@
         "hints": {
           "easy": "Motown",
           "normal": "Känslosång",
-          "hard": "Körsvar"
+          "hard": "Frasering"
         }
       }
     }
@@ -1362,7 +1362,7 @@
         "hints": {
           "easy": "Groove",
           "normal": "Elbas",
-          "hard": "Synkop"
+          "hard": "Handled"
         }
       }
     }
@@ -1385,7 +1385,7 @@
         "hints": {
           "easy": "Glitterkula",
           "normal": "Dansgolv",
-          "hard": "Sjuttiotal"
+          "hard": "Rullskridskor"
         }
       }
     }
@@ -1406,7 +1406,7 @@
         "hints": {
           "easy": "Fyrtakt",
           "normal": "Chicago",
-          "hard": "Klubbmix"
+          "hard": "Överbländning"
         }
       }
     }
@@ -1429,7 +1429,7 @@
         "hints": {
           "easy": "Detroit",
           "normal": "Elektronik",
-          "hard": "Repetition"
+          "hard": "Industrilokal"
         }
       }
     }
@@ -1453,7 +1453,7 @@
         "hints": {
           "easy": "Breakbeat",
           "normal": "Snabbtempo",
-          "hard": "Klubbar"
+          "hard": "Återspolning"
         }
       }
     }
@@ -1474,7 +1474,7 @@
         "hints": {
           "easy": "Wobble",
           "normal": "Bas",
-          "hard": "London"
+          "hard": "Halvfart"
         }
       }
     }
@@ -1497,7 +1497,7 @@
         "hints": {
           "easy": "Ljudlandskap",
           "normal": "Atmosfär",
-          "hard": "Bakgrund"
+          "hard": "Rumsbrus"
         }
       }
     }
@@ -1520,7 +1520,7 @@
         "hints": {
           "easy": "Eufori",
           "normal": "Uppbyggnad",
-          "hard": "Dansgolv"
+          "hard": "Förväntan"
         }
       }
     }
@@ -1541,7 +1541,7 @@
         "hints": {
           "easy": "Marley",
           "normal": "Jamaica",
-          "hard": "Dub"
+          "hard": "Baksida"
         }
       }
     }
@@ -1562,7 +1562,7 @@
         "hints": {
           "easy": "Blåssektion",
           "normal": "Baktakt",
-          "hard": "Jamaica"
+          "hard": "Gatufest"
         }
       }
     }
@@ -1585,7 +1585,7 @@
         "hints": {
           "easy": "Rap",
           "normal": "Beats",
-          "hard": "Sampling"
+          "hard": "Färgsprej"
         }
       }
     }
@@ -1608,7 +1608,7 @@
         "hints": {
           "easy": "Nashville",
           "normal": "Cowboy",
-          "hard": "Stålsträngar"
+          "hard": "Diner"
         }
       }
     }
@@ -1629,7 +1629,7 @@
         "hints": {
           "easy": "Banjo",
           "normal": "Mandolin",
-          "hard": "Appalacherna"
+          "hard": "Veranda"
         }
       }
     }
@@ -1650,7 +1650,7 @@
         "hints": {
           "easy": "Kyrkokör",
           "normal": "Gudstjänst",
-          "hard": "Handklapp"
+          "hard": "Bänkrad"
         }
       }
     }
@@ -1671,7 +1671,7 @@
         "hints": {
           "easy": "Aria",
           "normal": "Sångdrama",
-          "hard": "Scendekor"
+          "hard": "Textremsa"
         }
       }
     }
@@ -1692,7 +1692,7 @@
         "hints": {
           "easy": "Latindans",
           "normal": "Congas",
-          "hard": "Clave"
+          "hard": "Riktningsbyte"
         }
       }
     }
@@ -1713,7 +1713,7 @@
         "hints": {
           "easy": "Argentina",
           "normal": "Pardans",
-          "hard": "Bandoneon"
+          "hard": "Viktbyte"
         }
       }
     }
@@ -1734,7 +1734,7 @@
         "hints": {
           "easy": "Kastanjetter",
           "normal": "Klackar",
-          "hard": "Andalusien"
+          "hard": "Trägolv"
         }
       }
     }
@@ -1757,7 +1757,7 @@
         "hints": {
           "easy": "Karneval",
           "normal": "Brasilien",
-          "hard": "Slagverk"
+          "hard": "Läktarbiljett"
         }
       }
     }
@@ -1778,7 +1778,7 @@
         "hints": {
           "easy": "Brasilien",
           "normal": "Jobim",
-          "hard": "Gitarr"
+          "hard": "Visksång"
         }
       }
     }
@@ -1799,7 +1799,7 @@
         "hints": {
           "easy": "Nigeria",
           "normal": "Fela",
-          "hard": "Blåssektion"
+          "hard": "Speltid"
         }
       }
     }
@@ -1820,7 +1820,7 @@
         "hints": {
           "easy": "Studsande",
           "normal": "Pardans",
-          "hard": "Böhmen"
+          "hard": "Sidsteg"
         }
       }
     }
@@ -1841,7 +1841,7 @@
         "hints": {
           "easy": "Bach",
           "normal": "Cembalo",
-          "hard": "Ornamentik"
+          "hard": "Guldram"
         }
       }
     }
@@ -1862,7 +1862,7 @@
         "hints": {
           "easy": "Munkar",
           "normal": "Enstämmigt",
-          "hard": "Latin"
+          "hard": "Långhus"
         }
       }
     }
@@ -1883,7 +1883,7 @@
         "hints": {
           "easy": "Nynna",
           "normal": "Tonföljd",
-          "hard": "Vissling"
+          "hard": "Minneslucka"
         }
       }
     }
@@ -1904,7 +1904,7 @@
         "hints": {
           "easy": "Takt",
           "normal": "Klappa",
-          "hard": "Mönster"
+          "hard": "Gångmönster"
         }
       }
     }
@@ -1925,7 +1925,7 @@
         "hints": {
           "easy": "Samklang",
           "normal": "Stämmor",
-          "hard": "Balans"
+          "hard": "Överton"
         }
       }
     }
@@ -1946,7 +1946,7 @@
         "hints": {
           "easy": "Hastighet",
           "normal": "Metronom",
-          "hard": "Pulsslag"
+          "hard": "Flås"
         }
       }
     }
@@ -1967,7 +1967,7 @@
         "hints": {
           "easy": "Medsjungning",
           "normal": "Upprepning",
-          "hard": "Låtstruktur"
+          "hard": "Förväntan"
         }
       }
     }
@@ -1988,7 +1988,7 @@
         "hints": {
           "easy": "Strofer",
           "normal": "Text",
-          "hard": "Berättelse"
+          "hard": "Perspektivvändning"
         }
       }
     }
@@ -2009,7 +2009,7 @@
         "hints": {
           "easy": "Mittparti",
           "normal": "Övergång",
-          "hard": "Kontrast"
+          "hard": "Sidospår"
         }
       }
     }
@@ -2030,7 +2030,7 @@
         "hints": {
           "easy": "Gitarrfigur",
           "normal": "Upprepning",
-          "hard": "Signatur"
+          "hard": "Rundgång"
         }
       }
     }
@@ -2051,7 +2051,7 @@
         "hints": {
           "easy": "Fastnar",
           "normal": "Melodifras",
-          "hard": "Igenkänning"
+          "hard": "Reklampaus"
         }
       }
     }
@@ -2074,7 +2074,7 @@
         "hints": {
           "easy": "Låtbyte",
           "normal": "Utdrag",
-          "hard": "Blandning"
+          "hard": "Rekapitulation"
         }
       }
     }
@@ -2095,7 +2095,7 @@
         "hints": {
           "easy": "Två",
           "normal": "Röster",
-          "hard": "Samspel"
+          "hard": "Växelverkan"
         }
       }
     }
@@ -2116,7 +2116,7 @@
         "hints": {
           "easy": "Fyra",
           "normal": "Ensemble",
-          "hard": "Kammarmusik"
+          "hard": "Stolskarta"
         }
       }
     }
@@ -2137,7 +2137,7 @@
         "hints": {
           "easy": "Virtuos",
           "normal": "Orkester",
-          "hard": "Kadens"
+          "hard": "Scenkant"
         }
       }
     }
@@ -2158,7 +2158,7 @@
         "hints": {
           "easy": "Orkester",
           "normal": "Satser",
-          "hard": "Dirigent"
+          "hard": "Nummerordning"
         }
       }
     }
@@ -2179,7 +2179,7 @@
         "hints": {
           "easy": "Satser",
           "normal": "Instrumental",
-          "hard": "Exposition"
+          "hard": "Återtagning"
         }
       }
     }
@@ -2200,7 +2200,7 @@
         "hints": {
           "easy": "Imitation",
           "normal": "Stämmor",
-          "hard": "Bach"
+          "hard": "Täthetsökning"
         }
       }
     }
@@ -2221,7 +2221,7 @@
         "hints": {
           "easy": "Inledning",
           "normal": "Opera",
-          "hard": "Salong"
+          "hard": "Förväntanssorl"
         }
       }
     }
@@ -2244,7 +2244,7 @@
         "hints": {
           "easy": "Oackompanjerat",
           "normal": "Röster",
-          "hard": "Kör"
+          "hard": "Inandning"
         }
       }
     }
@@ -2267,7 +2267,7 @@
         "hints": {
           "easy": "Spontant",
           "normal": "Jazz",
-          "hard": "Fritt"
+          "hard": "Risktagande"
         }
       }
     }
@@ -2288,7 +2288,7 @@
         "hints": {
           "easy": "Treklang",
           "normal": "Samklang",
-          "hard": "Toner"
+          "hard": "Greppbräda"
         }
       }
     }
@@ -2309,7 +2309,7 @@
         "hints": {
           "easy": "Tonföljd",
           "normal": "Steg",
-          "hard": "Do"
+          "hard": "Ledton"
         }
       }
     }
@@ -2330,7 +2330,7 @@
         "hints": {
           "easy": "Åtta",
           "normal": "Dubbelfrekvens",
-          "hard": "Tonintervall"
+          "hard": "Registerbyte"
         }
       }
     }
@@ -2353,7 +2353,7 @@
         "hints": {
           "easy": "Kromatik",
           "normal": "Steg",
-          "hard": "Tangenter"
+          "hard": "Pianostämning"
         }
       }
     }
@@ -2374,7 +2374,7 @@
         "hints": {
           "easy": "Ljust",
           "normal": "Ters",
-          "hard": "Treklang"
+          "hard": "Avslutskänsla"
         }
       }
     }
@@ -2395,7 +2395,7 @@
         "hints": {
           "easy": "Sorgset",
           "normal": "Ters",
-          "hard": "Grundton"
+          "hard": "Färgskiftning"
         }
       }
     }
@@ -2416,7 +2416,7 @@
         "hints": {
           "easy": "Bråktal",
           "normal": "Taktslag",
-          "hard": "Notbild"
+          "hard": "Danssteg"
         }
       }
     }
@@ -2439,7 +2439,7 @@
         "hints": {
           "easy": "Förskjutning",
           "normal": "Baktakt",
-          "hard": "Betoning"
+          "hard": "Snedsteg"
         }
       }
     }
@@ -2460,7 +2460,7 @@
         "hints": {
           "easy": "Flerstämmighet",
           "normal": "Självständighet",
-          "hard": "Imitation"
+          "hard": "Röstkorsning"
         }
       }
     }
@@ -2483,7 +2483,7 @@
         "hints": {
           "easy": "Brutet",
           "normal": "Tonföljd",
-          "hard": "Fingersättning"
+          "hard": "Handställning"
         }
       }
     }
@@ -2504,7 +2504,7 @@
         "hints": {
           "easy": "Starkare",
           "normal": "Stegring",
-          "hard": "Volym"
+          "hard": "Spänningsfält"
         }
       }
     }
@@ -2527,7 +2527,7 @@
         "hints": {
           "easy": "Svagare",
           "normal": "Nedtoning",
-          "hard": "Dynamik"
+          "hard": "Tillbakadragning"
         }
       }
     }
@@ -2548,7 +2548,7 @@
         "hints": {
           "easy": "Avhugget",
           "normal": "Punkt",
-          "hard": "Mellanrum"
+          "hard": "Luftspalt"
         }
       }
     }
@@ -2569,7 +2569,7 @@
         "hints": {
           "easy": "Sammanbundet",
           "normal": "Båge",
-          "hard": "Övergång"
+          "hard": "Fingerskifte"
         }
       }
     }
@@ -2592,7 +2592,7 @@
         "hints": {
           "easy": "Knäppning",
           "normal": "Strängar",
-          "hard": "Fingrar"
+          "hard": "Fingerblåsa"
         }
       }
     }
@@ -2613,7 +2613,7 @@
         "hints": {
           "easy": "Svaj",
           "normal": "Tonhöjd",
-          "hard": "Svängning"
+          "hard": "Handledsrörelse"
         }
       }
     }
@@ -2636,7 +2636,7 @@
         "hints": {
           "easy": "Glidning",
           "normal": "Svep",
-          "hard": "Tonhöjd"
+          "hard": "Fingerfriktion"
         }
       }
     }
@@ -2657,7 +2657,7 @@
         "hints": {
           "easy": "Förlängning",
           "normal": "Paus",
-          "hard": "Båge"
+          "hard": "Blicksignal"
         }
       }
     }
@@ -2678,7 +2678,7 @@
         "hints": {
           "easy": "Takthållare",
           "normal": "Klick",
-          "hard": "Tempo"
+          "hard": "Urverk"
         }
       }
     }
@@ -2701,7 +2701,7 @@
         "hints": {
           "easy": "Fiol",
           "normal": "Register",
-          "hard": "Notlinje"
+          "hard": "Referenston"
         }
       }
     }
@@ -2724,7 +2724,7 @@
         "hints": {
           "easy": "Cello",
           "normal": "Punkter",
-          "hard": "Notsystem"
+          "hard": "Referenspunkt"
         }
       }
     }
@@ -2747,7 +2747,7 @@
         "hints": {
           "easy": "Notställ",
           "normal": "Papper",
-          "hard": "Bladvändning"
+          "hard": "Blyertsstreck"
         }
       }
     }
@@ -2770,7 +2770,7 @@
         "hints": {
           "easy": "Övning",
           "normal": "Genomdrag",
-          "hard": "Samspel"
+          "hard": "Sektionsarbete"
         }
       }
     }
@@ -2793,7 +2793,7 @@
         "hints": {
           "easy": "Provlyssning",
           "normal": "Mikrofon",
-          "hard": "Återkoppling"
+          "hard": "Hörnreflex"
         }
       }
     }
@@ -2814,7 +2814,7 @@
         "hints": {
           "easy": "Bearbetning",
           "normal": "Ensemble",
-          "hard": "Instrumentering"
+          "hard": "Omfördelning"
         }
       }
     }

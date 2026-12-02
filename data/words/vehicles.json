@@ -15,7 +15,7 @@
         "hints": {
           "easy": "Bagagelucka",
           "normal": "Fyrdörrad",
-          "hard": "Kaross"
+          "hard": "Taxameter"
         }
       }
     }
@@ -38,7 +38,7 @@
         "hints": {
           "easy": "Lastutrymme",
           "normal": "Baklucka",
-          "hard": "Familj"
+          "hard": "Hundhår"
         }
       }
     }
@@ -61,7 +61,7 @@
         "hints": {
           "easy": "Sufflett",
           "normal": "Sol",
-          "hard": "Sommar"
+          "hard": "Nackdrag"
         }
       }
     }
@@ -82,7 +82,7 @@
         "hints": {
           "easy": "Flak",
           "normal": "Last",
-          "hard": "Hytt"
+          "hard": "Presenningsögla"
         }
       }
     }
@@ -103,7 +103,7 @@
         "hints": {
           "easy": "Chaufför",
           "normal": "Förlängd",
-          "hard": "Gala"
+          "hard": "Kristallglas"
         }
       }
     }
@@ -124,7 +124,7 @@
         "hints": {
           "easy": "Terräng",
           "normal": "Markfrigång",
-          "hard": "Högbyggd"
+          "hard": "Parkeringsruta"
         }
       }
     }
@@ -145,7 +145,7 @@
         "hints": {
           "easy": "Dubbelspår",
           "normal": "Stabilitet",
-          "hard": "Stadskörning"
+          "hard": "Stillastående"
         }
       }
     }
@@ -168,7 +168,7 @@
         "hints": {
           "easy": "Dragspel",
           "normal": "Svängradie",
-          "hard": "Stadstrafik"
+          "hard": "Golvplatta"
         }
       }
     }
@@ -191,7 +191,7 @@
         "hints": {
           "easy": "Övervåning",
           "normal": "Trappa",
-          "hard": "London"
+          "hard": "Trädkrona"
         }
       }
     }
@@ -212,7 +212,7 @@
         "hints": {
           "easy": "Smågrupp",
           "normal": "Skyttel",
-          "hard": "Sittplatser"
+          "hard": "Lagväska"
         }
       }
     }
@@ -233,7 +233,7 @@
         "hints": {
           "easy": "Boendedel",
           "normal": "Camping",
-          "hard": "Säng"
+          "hard": "Gråvatten"
         }
       }
     }
@@ -254,7 +254,7 @@
         "hints": {
           "easy": "Camping",
           "normal": "Dragkrok",
-          "hard": "Uppställning"
+          "hard": "Stödkloss"
         }
       }
     }
@@ -275,7 +275,7 @@
         "hints": {
           "easy": "Akutvård",
           "normal": "Bår",
-          "hard": "Blåljus"
+          "hard": "Överlämning"
         }
       }
     }
@@ -296,7 +296,7 @@
         "hints": {
           "easy": "Släckning",
           "normal": "Slang",
-          "hard": "Larm"
+          "hard": "Insatsledning"
         }
       }
     }
@@ -317,7 +317,7 @@
         "hints": {
           "easy": "Avfall",
           "normal": "Komprimering",
-          "hard": "Morgonrunda"
+          "hard": "Backsignal"
         }
       }
     }
@@ -338,7 +338,7 @@
         "hints": {
           "easy": "Vinsch",
           "normal": "Haveri",
-          "hard": "Vägren"
+          "hard": "Verkstadsport"
         }
       }
     }
@@ -359,7 +359,7 @@
         "hints": {
           "easy": "Kista",
           "normal": "Begravning",
-          "hard": "Procession"
+          "hard": "Kondoleans"
         }
       }
     }
@@ -380,7 +380,7 @@
         "hints": {
           "easy": "Trumma",
           "normal": "Rotation",
-          "hard": "Byggplats"
+          "hard": "Brukstid"
         }
       }
     }
@@ -401,7 +401,7 @@
         "hints": {
           "easy": "Cistern",
           "normal": "Bränsle",
-          "hard": "Leverans"
+          "hard": "Skvalp"
         }
       }
     }
@@ -424,7 +424,7 @@
         "hints": {
           "easy": "Borstar",
           "normal": "Trottoar",
-          "hard": "Damm"
+          "hard": "Vattendimma"
         }
       }
     }
@@ -445,7 +445,7 @@
         "hints": {
           "easy": "Snöröjning",
           "normal": "Vägblad",
-          "hard": "Vinter"
+          "hard": "Kanttryck"
         }
       }
     }
@@ -466,7 +466,7 @@
         "hints": {
           "easy": "Trimning",
           "normal": "Hastighetsgräns",
-          "hard": "Pendling"
+          "hard": "Hakrem"
         }
       }
     }
@@ -489,7 +489,7 @@
         "hints": {
           "easy": "Trampa",
           "normal": "Sightseeing",
-          "hard": "Passagerare"
+          "hard": "Dricks"
         }
       }
     }
@@ -510,7 +510,7 @@
         "hints": {
           "easy": "Terräng",
           "normal": "Grensle",
-          "hard": "Sadel"
+          "hard": "Spårvidd"
         }
       }
     }
@@ -531,7 +531,7 @@
         "hints": {
           "easy": "Tippflak",
           "normal": "Tömning",
-          "hard": "Hydraulik"
+          "hard": "Stabilitetsmarginal"
         }
       }
     }
@@ -552,7 +552,7 @@
         "hints": {
           "easy": "Mast",
           "normal": "Vind",
-          "hard": "Kryssning"
+          "hard": "Sidolutning"
         }
       }
     }
@@ -573,7 +573,7 @@
         "hints": {
           "easy": "Åror",
           "normal": "Årtullar",
-          "hard": "Sjö"
+          "hard": "Blåsor"
         }
       }
     }
@@ -597,7 +597,7 @@
         "hints": {
           "easy": "Enkelpaddel",
           "normal": "Knästående",
-          "hard": "Öppen"
+          "hard": "Landpassage"
         }
       }
     }
@@ -618,7 +618,7 @@
         "hints": {
           "easy": "Sittbrunn",
           "normal": "Dubbelpaddel",
-          "hard": "Kapell"
+          "hard": "Självräddning"
         }
       }
     }
@@ -639,7 +639,7 @@
         "hints": {
           "easy": "Överfart",
           "normal": "Passagerare",
-          "hard": "Tidtabell"
+          "hard": "Köfil"
         }
       }
     }
@@ -660,7 +660,7 @@
         "hints": {
           "easy": "Atlant",
           "normal": "Tidtabell",
-          "hard": "Hytter"
+          "hard": "Klädkod"
         }
       }
     }
@@ -681,7 +681,7 @@
         "hints": {
           "easy": "Containrar",
           "normal": "Staplar",
-          "hard": "Hamnkran"
+          "hard": "Tidslucka"
         }
       }
     }
@@ -704,7 +704,7 @@
         "hints": {
           "easy": "Fordonslast",
           "normal": "Ramp",
-          "hard": "Ombordkörning"
+          "hard": "Stoppkloss"
         }
       }
     }
@@ -725,7 +725,7 @@
         "hints": {
           "easy": "Råolja",
           "normal": "Tankrum",
-          "hard": "Skrov"
+          "hard": "Brandskum"
         }
       }
     }
@@ -746,7 +746,7 @@
         "hints": {
           "easy": "Spannmål",
           "normal": "Lastlucka",
-          "hard": "Lossning"
+          "hard": "Dammexplosion"
         }
       }
     }
@@ -767,7 +767,7 @@
         "hints": {
           "easy": "Hamnassistans",
           "normal": "Släplina",
-          "hard": "Dragkraft"
+          "hard": "Vändbassäng"
         }
       }
     }
@@ -788,7 +788,7 @@
         "hints": {
           "easy": "Isränna",
           "normal": "Polarvatten",
-          "hard": "Förstärkt"
+          "hard": "Skakningar"
         }
       }
     }
@@ -809,7 +809,7 @@
         "hints": {
           "easy": "Bottensediment",
           "normal": "Farled",
-          "hard": "Djup"
+          "hard": "Grumling"
         }
       }
     }
@@ -830,7 +830,7 @@
         "hints": {
           "easy": "Släpnät",
           "normal": "Fiske",
-          "hard": "Vinsch"
+          "hard": "Bifångst"
         }
       }
     }
@@ -851,7 +851,7 @@
         "hints": {
           "easy": "Sjöräddning",
           "normal": "Evakuering",
-          "hard": "Dävert"
+          "hard": "Sjögång"
         }
       }
     }
@@ -872,7 +872,7 @@
         "hints": {
           "easy": "Periskop",
           "normal": "Undervatten",
-          "hard": "Dykning"
+          "hard": "Kondens"
         }
       }
     }
@@ -893,7 +893,7 @@
         "hints": {
           "easy": "Havsbotten",
           "normal": "Tryckskrov",
-          "hard": "Provtagning"
+          "hard": "Mörkergräns"
         }
       }
     }
@@ -916,7 +916,7 @@
         "hints": {
           "easy": "Skovelhjul",
           "normal": "Ånga",
-          "hard": "Flod"
+          "hard": "Brännved"
         }
       }
     }
@@ -937,7 +937,7 @@
         "hints": {
           "easy": "Luftkudde",
           "normal": "Kjol",
-          "hard": "Amfibisk"
+          "hard": "Grusmoln"
         }
       }
     }
@@ -958,7 +958,7 @@
         "hints": {
           "easy": "Vattenvingar",
           "normal": "Lyftkraft",
-          "hard": "Motstånd"
+          "hard": "Starttröskel"
         }
       }
     }
@@ -979,7 +979,7 @@
         "hints": {
           "easy": "Stång",
           "normal": "Flatbottnad",
-          "hard": "Sommarutflykt"
+          "hard": "Vassrugge"
         }
       }
     }
@@ -1000,7 +1000,7 @@
         "hints": {
           "easy": "Lastdäck",
           "normal": "Dragfartyg",
-          "hard": "Kanal"
+          "hard": "Lågvatten"
         }
       }
     }
@@ -1021,7 +1021,7 @@
         "hints": {
           "easy": "Flytelement",
           "normal": "Stabil",
-          "hard": "Soldäck"
+          "hard": "Badstege"
         }
       }
     }
@@ -1042,7 +1042,7 @@
         "hints": {
           "easy": "Sidoflottör",
           "normal": "Paddling",
-          "hard": "Balans"
+          "hard": "Sidvind"
         }
       }
     }
@@ -1063,7 +1063,7 @@
         "hints": {
           "easy": "Uppblåsbar",
           "normal": "Pump",
-          "hard": "Reservfarkost"
+          "hard": "Punktering"
         }
       }
     }
@@ -1084,7 +1084,7 @@
         "hints": {
           "easy": "Rotor",
           "normal": "Hovra",
-          "hard": "Vertikalt"
+          "hard": "Dammvirvel"
         }
       }
     }
@@ -1107,7 +1107,7 @@
         "hints": {
           "easy": "Flygkabin",
           "normal": "Ombordstigning",
-          "hard": "Flygplats"
+          "hard": "Öronlock"
         }
       }
     }
@@ -1130,7 +1130,7 @@
         "hints": {
           "easy": "Gods",
           "normal": "Pallar",
-          "hard": "Lastning"
+          "hard": "Tyngdpunkt"
         }
       }
     }
@@ -1151,7 +1151,7 @@
         "hints": {
           "easy": "Privat",
           "normal": "Direktflyg",
-          "hard": "Tjänsteresa"
+          "hard": "Sekretess"
         }
       }
     }
@@ -1174,7 +1174,7 @@
         "hints": {
           "easy": "Termik",
           "normal": "Motorlöst",
-          "hard": "Bogsering"
+          "hard": "Molnbas"
         }
       }
     }
@@ -1195,7 +1195,7 @@
         "hints": {
           "easy": "Brännare",
           "normal": "Korg",
-          "hard": "Lyftkraft"
+          "hard": "Avdrift"
         }
       }
     }
@@ -1216,7 +1216,7 @@
         "hints": {
           "easy": "Zeppelin",
           "normal": "Helium",
-          "hard": "Gondol"
+          "hard": "Markpersonal"
         }
       }
     }
@@ -1237,7 +1237,7 @@
         "hints": {
           "easy": "Radiosond",
           "normal": "Meteorologi",
-          "hard": "Atmosfär"
+          "hard": "Nedfallsplats"
         }
       }
     }
@@ -1258,7 +1258,7 @@
         "hints": {
           "easy": "Förankring",
           "normal": "Spaning",
-          "hard": "Helium"
+          "hard": "Linfäste"
         }
       }
     }
@@ -1281,7 +1281,7 @@
         "hints": {
           "easy": "Sjösättning",
           "normal": "Flytkroppar",
-          "hard": "Landning"
+          "hard": "Förankringslina"
         }
       }
     }
@@ -1302,7 +1302,7 @@
         "hints": {
           "easy": "Båtskrov",
           "normal": "Sjölandning",
-          "hard": "Flygvingar"
+          "hard": "Korssjö"
         }
       }
     }
@@ -1323,7 +1323,7 @@
         "hints": {
           "easy": "Skogsbrand",
           "normal": "Vattenkast",
-          "hard": "Tank"
+          "hard": "Flodkrök"
         }
       }
     }
@@ -1344,7 +1344,7 @@
         "hints": {
           "easy": "Dubbelvinge",
           "normal": "Stag",
-          "hard": "Historisk"
+          "hard": "Vingduk"
         }
       }
     }
@@ -1367,7 +1367,7 @@
         "hints": {
           "easy": "Frispinnande",
           "normal": "Rotormast",
-          "hard": "Framdrift"
+          "hard": "Startsträcka"
         }
       }
     }
@@ -1388,7 +1388,7 @@
         "hints": {
           "easy": "Vridaxel",
           "normal": "Vertikalt",
-          "hard": "Propellrar"
+          "hard": "Övergångsfart"
         }
       }
     }
@@ -1409,7 +1409,7 @@
         "hints": {
           "easy": "Flaxande",
           "normal": "Fågellik",
-          "hard": "Vingar"
+          "hard": "Slagfrekvens"
         }
       }
     }
@@ -1430,7 +1430,7 @@
         "hints": {
           "easy": "Drivmunstycke",
           "normal": "Experiment",
-          "hard": "Hastighet"
+          "hard": "Glidlandning"
         }
       }
     }
@@ -1451,7 +1451,7 @@
         "hints": {
           "easy": "Luftbild",
           "normal": "Fjärrstyrning",
-          "hard": "Batteri"
+          "hard": "Geostängsel"
         }
       }
     }
@@ -1472,7 +1472,7 @@
         "hints": {
           "easy": "Bekämpning",
           "normal": "Grödor",
-          "hard": "Lågflygning"
+          "hard": "Vindavdrift"
         }
       }
     }
@@ -1493,7 +1493,7 @@
         "hints": {
           "easy": "Pedaler",
           "normal": "Lättvikt",
-          "hard": "Uthållighet"
+          "hard": "Kedjespännare"
         }
       }
     }
@@ -1514,7 +1514,7 @@
         "hints": {
           "easy": "Glidflygning",
           "normal": "Sele",
-          "hard": "Triangel"
+          "hard": "Startslänt"
         }
       }
     }
@@ -1535,7 +1535,7 @@
         "hints": {
           "easy": "Ytnära",
           "normal": "Vattenyta",
-          "hard": "Lyftkraft"
+          "hard": "Våghöjd"
         }
       }
     }
@@ -1556,7 +1556,7 @@
         "hints": {
           "easy": "Concorde",
           "normal": "Ljudvall",
-          "hard": "Hastighet"
+          "hard": "Friktionsvärme"
         }
       }
     }
@@ -1577,7 +1577,7 @@
         "hints": {
           "easy": "Lastkrok",
           "normal": "Hovring",
-          "hard": "Bygglyft"
+          "hard": "Handtecken"
         }
       }
     }
@@ -1598,7 +1598,7 @@
         "hints": {
           "easy": "Vinglager",
           "normal": "Stag",
-          "hard": "Tredelad"
+          "hard": "Luftmotstånd"
         }
       }
     }
@@ -1619,7 +1619,7 @@
         "hints": {
           "easy": "Ångpanna",
           "normal": "Kol",
-          "hard": "Skorsten"
+          "hard": "Slagg"
         }
       }
     }
@@ -1640,7 +1640,7 @@
         "hints": {
           "easy": "Kontaktledning",
           "normal": "Strömavtagare",
-          "hard": "Lokstall"
+          "hard": "Gnistbildning"
         }
       }
     }
@@ -1661,7 +1661,7 @@
         "hints": {
           "easy": "Motorbränsle",
           "normal": "Avgaser",
-          "hard": "Växellåda"
+          "hard": "Tomgång"
         }
       }
     }
@@ -1682,7 +1682,7 @@
         "hints": {
           "easy": "Shinkansen",
           "normal": "Aerodynamik",
-          "hard": "Tidsvinst"
+          "hard": "Tryckvåg"
         }
       }
     }
@@ -1703,7 +1703,7 @@
         "hints": {
           "easy": "Magnetfält",
           "normal": "Upplyftning",
-          "hard": "Friktion"
+          "hard": "Upphöjning"
         }
       }
     }
@@ -1724,7 +1724,7 @@
         "hints": {
           "easy": "Stadsgator",
           "normal": "Räls",
-          "hard": "Hållplats"
+          "hard": "Kurvskrik"
         }
       }
     }
@@ -1745,7 +1745,7 @@
         "hints": {
           "easy": "Underjordisk",
           "normal": "Perrong",
-          "hard": "Storstad"
+          "hard": "Ventilationsschakt"
         }
       }
     }
@@ -1766,7 +1766,7 @@
         "hints": {
           "easy": "Balk",
           "normal": "Upphöjt",
-          "hard": "Stadsbana"
+          "hard": "Utrymningsgång"
         }
       }
     }
@@ -1787,7 +1787,7 @@
         "hints": {
           "easy": "Lättvikt",
           "normal": "Landsbygd",
-          "hard": "Stationshus"
+          "hard": "Mötesstation"
         }
       }
     }
@@ -1808,7 +1808,7 @@
         "hints": {
           "easy": "Brant",
           "normal": "Vajer",
-          "hard": "Motvikt"
+          "hard": "Utkiksplats"
         }
       }
     }
@@ -1829,7 +1829,7 @@
         "hints": {
           "easy": "Kuggdrev",
           "normal": "Klättring",
-          "hard": "Berg"
+          "hard": "Smörjfilm"
         }
       }
     }
@@ -1850,7 +1850,7 @@
         "hints": {
           "easy": "Gatuvajer",
           "normal": "Grepp",
-          "hard": "Backar"
+          "hard": "Maskinhus"
         }
       }
     }
@@ -1873,7 +1873,7 @@
         "hints": {
           "easy": "Trampor",
           "normal": "Utflykt",
-          "hard": "Räls"
+          "hard": "Mötesplats"
         }
       }
     }
@@ -1894,7 +1894,7 @@
         "hints": {
           "easy": "Säng",
           "normal": "Natt",
-          "hard": "Kupé"
+          "hard": "Morgonväckning"
         }
       }
     }
@@ -1915,7 +1915,7 @@
         "hints": {
           "easy": "Måltid",
           "normal": "Servering",
-          "hard": "Bord"
+          "hard": "Varmhållning"
         }
       }
     }
@@ -1936,7 +1936,7 @@
         "hints": {
           "easy": "Utsikt",
           "normal": "Fönsteryta",
-          "hard": "Landskap"
+          "hard": "Fotoläge"
         }
       }
     }
@@ -1957,7 +1957,7 @@
         "hints": {
           "easy": "Sortering",
           "normal": "Försändelser",
-          "hard": "Fullastad"
+          "hard": "Datumstämpel"
         }
       }
     }
@@ -1978,7 +1978,7 @@
         "hints": {
           "easy": "Cistern",
           "normal": "Vätska",
-          "hard": "Frakt"
+          "hard": "Kontrollventil"
         }
       }
     }
@@ -1999,7 +1999,7 @@
         "hints": {
           "easy": "Tömningslucka",
           "normal": "Spannmål",
-          "hard": "Gravitation"
+          "hard": "Lastficka"
         }
       }
     }
@@ -2020,7 +2020,7 @@
         "hints": {
           "easy": "Fordonslast",
           "normal": "Våningar",
-          "hard": "Järnväg"
+          "hard": "Takfrigång"
         }
       }
     }
@@ -2041,7 +2041,7 @@
         "hints": {
           "easy": "Spårläge",
           "normal": "Sliprar",
-          "hard": "Ballast"
+          "hard": "Sidokraft"
         }
       }
     }
@@ -2062,7 +2062,7 @@
         "hints": {
           "easy": "Slipsten",
           "normal": "Gnistor",
-          "hard": "Underhåll"
+          "hard": "Ljudnivå"
         }
       }
     }
@@ -2085,7 +2085,7 @@
         "hints": {
           "easy": "Snöslunga",
           "normal": "Kast",
-          "hard": "Vinter"
+          "hard": "Siktbortfall"
         }
       }
     }
@@ -2106,7 +2106,7 @@
         "hints": {
           "easy": "Rälsdrift",
           "normal": "Väghjul",
-          "hard": "Underhåll"
+          "hard": "Avspärrning"
         }
       }
     }
@@ -2127,7 +2127,7 @@
         "hints": {
           "easy": "Rangering",
           "normal": "Bangård",
-          "hard": "Koppling"
+          "hard": "Korttidskörning"
         }
       }
     }
@@ -2148,7 +2148,7 @@
         "hints": {
           "easy": "Skopa",
           "normal": "Schakt",
-          "hard": "Larvband"
+          "hard": "Blindzon"
         }
       }
     }
@@ -2169,7 +2169,7 @@
         "hints": {
           "easy": "Schaktblad",
           "normal": "Larvband",
-          "hard": "Utjämning"
+          "hard": "Siktpinne"
         }
       }
     }
@@ -2190,7 +2190,7 @@
         "hints": {
           "easy": "Frontskopa",
           "normal": "Midjestyrning",
-          "hard": "Upplag"
+          "hard": "Däckslirning"
         }
       }
     }
@@ -2211,7 +2211,7 @@
         "hints": {
           "easy": "Bakskopa",
           "normal": "Kombination",
-          "hard": "Stödben"
+          "hard": "Vändutrymme"
         }
       }
     }
@@ -2232,7 +2232,7 @@
         "hints": {
           "easy": "Trumma",
           "normal": "Asfalt",
-          "hard": "Packning"
+          "hard": "Vibrationsspridning"
         }
       }
     }
@@ -2253,7 +2253,7 @@
         "hints": {
           "easy": "Beläggning",
           "normal": "Avjämning",
-          "hard": "Matta"
+          "hard": "Längdskarv"
         }
       }
     }
@@ -2274,7 +2274,7 @@
         "hints": {
           "easy": "Bortfräsning",
           "normal": "Trumtänder",
-          "hard": "Vägbana"
+          "hard": "Återvinning"
         }
       }
     }
@@ -2295,7 +2295,7 @@
         "hints": {
           "easy": "Avjämning",
           "normal": "Vägbana",
-          "hard": "Schaktblad"
+          "hard": "Tvärlutning"
         }
       }
     }
@@ -2316,7 +2316,7 @@
         "hints": {
           "easy": "Skrapstål",
           "normal": "Jordmassor",
-          "hard": "Transport"
+          "hard": "Skytteltrafik"
         }
       }
     }
@@ -2337,7 +2337,7 @@
         "hints": {
           "easy": "Schaktkedja",
           "normal": "Kablar",
-          "hard": "Markspår"
+          "hard": "Återfyllning"
         }
       }
     }
@@ -2358,7 +2358,7 @@
         "hints": {
           "easy": "Borrkrona",
           "normal": "Borrsköld",
-          "hard": "Berg"
+          "hard": "Bergtryck"
         }
       }
     }
@@ -2379,7 +2379,7 @@
         "hints": {
           "easy": "Pall",
           "normal": "Lager",
-          "hard": "Lyft"
+          "hard": "Lastcentrum"
         }
       }
     }
@@ -2400,7 +2400,7 @@
         "hints": {
           "easy": "Kryssarmar",
           "normal": "Plattform",
-          "hard": "Höjd"
+          "hard": "Fastklämning"
         }
       }
     }
@@ -2421,7 +2421,7 @@
         "hints": {
           "easy": "Arbetskorg",
           "normal": "Räckvidd",
-          "hard": "Manövrering"
+          "hard": "Hinderpassage"
         }
       }
     }
@@ -2442,7 +2442,7 @@
         "hints": {
           "easy": "Teleskopbom",
           "normal": "Stödben",
-          "hard": "Bygglyft"
+          "hard": "Markplatta"
         }
       }
     }
@@ -2463,7 +2463,7 @@
         "hints": {
           "easy": "Containerlyft",
           "normal": "Högbent",
-          "hard": "Terminal"
+          "hard": "Stapelgång"
         }
       }
     }
@@ -2484,7 +2484,7 @@
         "hints": {
           "easy": "Åker",
           "normal": "Plog",
-          "hard": "Dragkraft"
+          "hard": "Vändteg"
         }
       }
     }
@@ -2505,7 +2505,7 @@
         "hints": {
           "easy": "Sädeskörd",
           "normal": "Skärbord",
-          "hard": "Spannmål"
+          "hard": "Spillkorn"
         }
       }
     }
@@ -2526,7 +2526,7 @@
         "hints": {
           "easy": "Ensilage",
           "normal": "Finsnitt",
-          "hard": "Majs"
+          "hard": "Syrning"
         }
       }
     }
@@ -2547,7 +2547,7 @@
         "hints": {
           "easy": "Bindgarn",
           "normal": "Hö",
-          "hard": "Packning"
+          "hard": "Lagringsfukt"
         }
       }
     }
@@ -2568,7 +2568,7 @@
         "hints": {
           "easy": "Trädfällning",
           "normal": "Kvistning",
-          "hard": "Grip"
+          "hard": "Mäthjul"
         }
       }
     }
@@ -2589,7 +2589,7 @@
         "hints": {
           "easy": "Timmerlast",
           "normal": "Gripklo",
-          "hard": "Terräng"
+          "hard": "Körmatta"
         }
       }
     }
@@ -2610,7 +2610,7 @@
         "hints": {
           "easy": "Släpning",
           "normal": "Vinsch",
-          "hard": "Timmer"
+          "hard": "Markskada"
         }
       }
     }
@@ -2631,7 +2631,7 @@
         "hints": {
           "easy": "Skidbacke",
           "normal": "Preparering",
-          "hard": "Larvband"
+          "hard": "Hårdskare"
         }
       }
     }
@@ -2652,7 +2652,7 @@
         "hints": {
           "easy": "Malmtransport",
           "normal": "Lastkapacitet",
-          "hard": "Dagbrott"
+          "hard": "Bromsvärme"
         }
       }
     }

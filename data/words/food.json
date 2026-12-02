@@ -15,7 +15,7 @@
         "hints": {
           "easy": "trianglar",
           "normal": "topping",
-          "hard": "kartong"
+          "hard": "portkod"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "pastaplattor",
           "normal": "lager",
-          "hard": "hörn"
+          "hard": "uppläggningsspade"
         }
       }
     }
@@ -57,7 +57,7 @@
         "hints": {
           "easy": "långpasta",
           "normal": "gaffel",
-          "hard": "stänk"
+          "hard": "vardagsbudget"
         }
       }
     }
@@ -80,7 +80,7 @@
         "hints": {
           "easy": "äggsås",
           "normal": "svartpeppar",
-          "hard": "eftervärme"
+          "hard": "temperering"
         }
       }
     }
@@ -103,7 +103,7 @@
         "hints": {
           "easy": "osttäcke",
           "normal": "gratäng",
-          "hard": "smulor"
+          "hard": "tröstmat"
         }
       }
     }
@@ -124,7 +124,7 @@
         "hints": {
           "easy": "lingon",
           "normal": "runda",
-          "hard": "stekpanna"
+          "hard": "söndagsminne"
         }
       }
     }
@@ -145,7 +145,7 @@
         "hints": {
           "easy": "biff",
           "normal": "bröd",
-          "hard": "sesam"
+          "hard": "sammanhållning"
         }
       }
     }
@@ -166,7 +166,7 @@
         "hints": {
           "easy": "senap",
           "normal": "kiosk",
-          "hard": "kokt"
+          "hard": "köbildning"
         }
       }
     }
@@ -187,7 +187,7 @@
         "hints": {
           "easy": "fredagsmys",
           "normal": "tortilla",
-          "hard": "fyllning"
+          "hard": "bordslogistik"
         }
       }
     }
@@ -208,7 +208,7 @@
         "hints": {
           "easy": "rulle",
           "normal": "bönor",
-          "hard": "folie"
+          "hard": "dragkraft"
         }
       }
     }
@@ -229,7 +229,7 @@
         "hints": {
           "easy": "smältost",
           "normal": "tortilla",
-          "hard": "stekpanna"
+          "hard": "förslutning"
         }
       }
     }
@@ -250,7 +250,7 @@
         "hints": {
           "easy": "gratinerad",
           "normal": "tortilla",
-          "hard": "sås"
+          "hard": "garneringsordning"
         }
       }
     }
@@ -271,7 +271,7 @@
         "hints": {
           "easy": "kikärtor",
           "normal": "friterat",
-          "hard": "pitabröd"
+          "hard": "blötläggning"
         }
       }
     }
@@ -292,7 +292,7 @@
         "hints": {
           "easy": "spett",
           "normal": "pitabröd",
-          "hard": "lök"
+          "hard": "nattbuss"
         }
       }
     }
@@ -313,7 +313,7 @@
         "hints": {
           "easy": "grillspett",
           "normal": "citron",
-          "hard": "Grekland"
+          "hard": "förvätning"
         }
       }
     }
@@ -334,7 +334,7 @@
         "hints": {
           "easy": "aubergine",
           "normal": "lager",
-          "hard": "bechamel"
+          "hard": "förstekning"
         }
       }
     }
@@ -355,7 +355,7 @@
         "hints": {
           "easy": "saffran",
           "normal": "ris",
-          "hard": "panna"
+          "hard": "bottenskikt"
         }
       }
     }
@@ -376,7 +376,7 @@
         "hints": {
           "easy": "krämigt",
           "normal": "buljong",
-          "hard": "omrörning"
+          "hard": "viskositet"
         }
       }
     }
@@ -399,7 +399,7 @@
         "hints": {
           "easy": "risbollar",
           "normal": "friterade",
-          "hard": "Sicilien"
+          "hard": "resthantering"
         }
       }
     }
@@ -420,7 +420,7 @@
         "hints": {
           "easy": "nudlar",
           "normal": "Japan",
-          "hard": "ägghalva"
+          "hard": "köksbar"
         }
       }
     }
@@ -443,7 +443,7 @@
         "hints": {
           "easy": "risnudlar",
           "normal": "buljong",
-          "hard": "stjärnanis"
+          "hard": "klarhet"
         }
       }
     }
@@ -464,7 +464,7 @@
         "hints": {
           "easy": "ris",
           "normal": "nori",
-          "hard": "soja"
+          "hard": "fingertemperatur"
         }
       }
     }
@@ -485,7 +485,7 @@
         "hints": {
           "easy": "råfisk",
           "normal": "skivor",
-          "hard": "wasabi"
+          "hard": "snittyta"
         }
       }
     }
@@ -506,7 +506,7 @@
         "hints": {
           "easy": "risnudlar",
           "normal": "jordnötter",
-          "hard": "tamarind"
+          "hard": "karamellton"
         }
       }
     }
@@ -527,7 +527,7 @@
         "hints": {
           "easy": "risskål",
           "normal": "gochujang",
-          "hard": "blandas"
+          "hard": "bottenkontakt"
         }
       }
     }
@@ -548,7 +548,7 @@
         "hints": {
           "easy": "wok",
           "normal": "rester",
-          "hard": "ärtor"
+          "hard": "torrläggning"
         }
       }
     }
@@ -569,7 +569,7 @@
         "hints": {
           "easy": "pommes",
           "normal": "frityrsmet",
-          "hard": "vinäger"
+          "hard": "kustpromenad"
         }
       }
     }
@@ -590,7 +590,7 @@
         "hints": {
           "easy": "panering",
           "normal": "frys",
-          "hard": "remoulad"
+          "hard": "plåtavstånd"
         }
       }
     }
@@ -611,7 +611,7 @@
         "hints": {
           "easy": "buljong",
           "normal": "räkor",
-          "hard": "dill"
+          "hard": "varsamhet"
         }
       }
     }
@@ -632,7 +632,7 @@
         "hints": {
           "easy": "torsdag",
           "normal": "senap",
-          "hard": "fläsk"
+          "hard": "punsch"
         }
       }
     }
@@ -653,7 +653,7 @@
         "hints": {
           "easy": "grönsaker",
           "normal": "pasta",
-          "hard": "bönor"
+          "hard": "svinn"
         }
       }
     }
@@ -674,7 +674,7 @@
         "hints": {
           "easy": "tomat",
           "normal": "kall",
-          "hard": "Andalusien"
+          "hard": "väntan"
         }
       }
     }
@@ -697,7 +697,7 @@
         "hints": {
           "easy": "rödbeta",
           "normal": "syrligt",
-          "hard": "smetana"
+          "hard": "färggenomslag"
         }
       }
     }
@@ -718,7 +718,7 @@
         "hints": {
           "easy": "bönor",
           "normal": "gryta",
-          "hard": "hetta"
+          "hard": "lindring"
         }
       }
     }
@@ -739,7 +739,7 @@
         "hints": {
           "easy": "paprika",
           "normal": "Ungern",
-          "hard": "gryta"
+          "hard": "herdekultur"
         }
       }
     }
@@ -762,7 +762,7 @@
         "hints": {
           "easy": "rödvin",
           "normal": "champinjoner",
-          "hard": "gryta"
+          "hard": "mörning"
         }
       }
     }
@@ -783,7 +783,7 @@
         "hints": {
           "easy": "tupp",
           "normal": "rödvin",
-          "hard": "småputtrar"
+          "hard": "spad"
         }
       }
     }
@@ -804,7 +804,7 @@
         "hints": {
           "easy": "grönsaksgryta",
           "normal": "aubergine",
-          "hard": "Provence"
+          "hard": "uppskivning"
         }
       }
     }
@@ -827,7 +827,7 @@
         "hints": {
           "easy": "smörsås",
           "normal": "tomat",
-          "hard": "tandoor"
+          "hard": "syrlighetsbalans"
         }
       }
     }
@@ -848,7 +848,7 @@
         "hints": {
           "easy": "tandoor",
           "normal": "tomatsås",
-          "hard": "gräddig"
+          "hard": "menyhistoria"
         }
       }
     }
@@ -869,7 +869,7 @@
         "hints": {
           "easy": "ris",
           "normal": "kryddor",
-          "hard": "skikt"
+          "hard": "tätning"
         }
       }
     }
@@ -892,7 +892,7 @@
         "hints": {
           "easy": "linser",
           "normal": "gurkmeja",
-          "hard": "spiskummin"
+          "hard": "skumning"
         }
       }
     }
@@ -913,7 +913,7 @@
         "hints": {
           "easy": "triangel",
           "normal": "frityr",
-          "hard": "potatisfyllning"
+          "hard": "veck"
         }
       }
     }
@@ -934,7 +934,7 @@
         "hints": {
           "easy": "frasigt",
           "normal": "fyllning",
-          "hard": "dippsås"
+          "hard": "fog"
         }
       }
     }
@@ -955,7 +955,7 @@
         "hints": {
           "easy": "stekpanna",
           "normal": "gula",
-          "hard": "frasighet"
+          "hard": "kontaktvärme"
         }
       }
     }
@@ -976,7 +976,7 @@
         "hints": {
           "easy": "omrörning",
           "normal": "krämigt",
-          "hard": "frukost"
+          "hard": "efterstelnande"
         }
       }
     }
@@ -999,7 +999,7 @@
         "hints": {
           "easy": "ägg",
           "normal": "fyllning",
-          "hard": "vikning"
+          "hard": "restvärme"
         }
       }
     }
@@ -1020,7 +1020,7 @@
         "hints": {
           "easy": "sylt",
           "normal": "smet",
-          "hard": "vändning"
+          "hard": "arbetsdelning"
         }
       }
     }
@@ -1041,7 +1041,7 @@
         "hints": {
           "easy": "rutnät",
           "normal": "järn",
-          "hard": "frasigt"
+          "hard": "kondens"
         }
       }
     }
@@ -1062,7 +1062,7 @@
         "hints": {
           "easy": "råriven",
           "normal": "fläsk",
-          "hard": "rivjärn"
+          "hard": "avrinningshastighet"
         }
       }
     }
@@ -1083,7 +1083,7 @@
         "hints": {
           "easy": "potatisdeg",
           "normal": "fläsk",
-          "hard": "lingon"
+          "hard": "flytkraft"
         }
       }
     }
@@ -1106,7 +1106,7 @@
         "hints": {
           "easy": "tärningar",
           "normal": "stekt",
-          "hard": "rödbetor"
+          "hard": "storlekssortering"
         }
       }
     }
@@ -1127,7 +1127,7 @@
         "hints": {
           "easy": "kålblad",
           "normal": "paket",
-          "hard": "sirap"
+          "hard": "blanchering"
         }
       }
     }
@@ -1148,7 +1148,7 @@
         "hints": {
           "easy": "osttäcke",
           "normal": "krutong",
-          "hard": "buljong"
+          "hard": "andedräkt"
         }
       }
     }
@@ -1169,7 +1169,7 @@
         "hints": {
           "easy": "skivor",
           "normal": "grädde",
-          "hard": "brynt"
+          "hard": "vilotid"
         }
       }
     }
@@ -1190,7 +1190,7 @@
         "hints": {
           "easy": "snurra",
           "normal": "pärlsocker",
-          "hard": "vetedeg"
+          "hard": "glöggmugg"
         }
       }
     }
@@ -1211,7 +1211,7 @@
         "hints": {
           "easy": "halvmåne",
           "normal": "smör",
-          "hard": "smulor"
+          "hard": "temperaturkontroll"
         }
       }
     }
@@ -1234,7 +1234,7 @@
         "hints": {
           "easy": "chokladstänger",
           "normal": "smördeg",
-          "hard": "bageri"
+          "hard": "bristningsgräns"
         }
       }
     }
@@ -1255,7 +1255,7 @@
         "hints": {
           "easy": "långsmal",
           "normal": "skorpa",
-          "hard": "Paris"
+          "hard": "gårdagsbröd"
         }
       }
     }
@@ -1276,7 +1276,7 @@
         "hints": {
           "easy": "startkultur",
           "normal": "jäsning",
-          "hard": "luftbubblor"
+          "hard": "matningsrutin"
         }
       }
     }
@@ -1297,7 +1297,7 @@
         "hints": {
           "easy": "ring",
           "normal": "kokas",
-          "hard": "sesam"
+          "hard": "sträckning"
         }
       }
     }
@@ -1318,7 +1318,7 @@
         "hints": {
           "easy": "knut",
           "normal": "salt",
-          "hard": "alkalisk"
+          "hard": "glans"
         }
       }
     }
@@ -1339,7 +1339,7 @@
         "hints": {
           "easy": "tebröd",
           "normal": "bakpulver",
-          "hard": "smulig"
+          "hard": "arbetslunch"
         }
       }
     }
@@ -1360,7 +1360,7 @@
         "hints": {
           "easy": "blåbär",
           "normal": "bakform",
-          "hard": "kafé"
+          "hard": "utflyktslåda"
         }
       }
     }
@@ -1383,7 +1383,7 @@
         "hints": {
           "easy": "glasyr",
           "normal": "portionsform",
-          "hard": "kalas"
+          "hard": "spritsning"
         }
       }
     }
@@ -1406,7 +1406,7 @@
         "hints": {
           "easy": "jul",
           "normal": "kryddor",
-          "hard": "kavling"
+          "hard": "hushållstid"
         }
       }
     }
@@ -1429,7 +1429,7 @@
         "hints": {
           "easy": "smör",
           "normal": "Skottland",
-          "hard": "smular"
+          "hard": "mörhet"
         }
       }
     }
@@ -1452,7 +1452,7 @@
         "hints": {
           "easy": "chokladprickar",
           "normal": "seg",
-          "hard": "bakplåt"
+          "hard": "avsvalning"
         }
       }
     }
@@ -1473,7 +1473,7 @@
         "hints": {
           "easy": "kladdig",
           "normal": "fyrkant",
-          "hard": "smör"
+          "hard": "eftergräddning"
         }
       }
     }
@@ -1496,7 +1496,7 @@
         "hints": {
           "easy": "fläta",
           "normal": "ägg",
-          "hard": "sabbat"
+          "hard": "bordsvälsignelse"
         }
       }
     }
@@ -1517,7 +1517,7 @@
         "hints": {
           "easy": "olivolja",
           "normal": "gropar",
-          "hard": "rosmarin"
+          "hard": "fördjupning"
         }
       }
     }
@@ -1540,7 +1540,7 @@
         "hints": {
           "easy": "tandoor",
           "normal": "indiskt",
-          "hard": "uppblåst"
+          "hard": "ugnsvägg"
         }
       }
     }
@@ -1563,7 +1563,7 @@
         "hints": {
           "easy": "ficka",
           "normal": "platt",
-          "hard": "fyllning"
+          "hard": "brottyta"
         }
       }
     }
@@ -1584,7 +1584,7 @@
         "hints": {
           "easy": "italiensk",
           "normal": "luftporer",
-          "hard": "skorpa"
+          "hard": "ytmjöl"
         }
       }
     }
@@ -1605,7 +1605,7 @@
         "hints": {
           "easy": "mannagryn",
           "normal": "sirap",
-          "hard": "grynig"
+          "hard": "eftersötma"
         }
       }
     }
@@ -1626,7 +1626,7 @@
         "hints": {
           "easy": "kanel",
           "normal": "vaniljsås",
-          "hard": "deg"
+          "hard": "vätskebindning"
         }
       }
     }
@@ -1649,7 +1649,7 @@
         "hints": {
           "easy": "Florida",
           "normal": "kexbotten",
-          "hard": "syrlig"
+          "hard": "kondensering"
         }
       }
     }
@@ -1670,7 +1670,7 @@
         "hints": {
           "easy": "kaffe",
           "normal": "mascarpone",
-          "hard": "kakao"
+          "hard": "uppiggning"
         }
       }
     }
@@ -1693,7 +1693,7 @@
         "hints": {
           "easy": "sockerskorpa",
           "normal": "brännare",
-          "hard": "vanilj"
+          "hard": "temperaturskillnad"
         }
       }
     }
@@ -1716,7 +1716,7 @@
         "hints": {
           "easy": "gräddpudding",
           "normal": "bärsås",
-          "hard": "kyls"
+          "hard": "darrning"
         }
       }
     }
@@ -1739,7 +1739,7 @@
         "hints": {
           "easy": "kolasås",
           "normal": "stjälps",
-          "hard": "pudding"
+          "hard": "vändfat"
         }
       }
     }
@@ -1762,7 +1762,7 @@
         "hints": {
           "easy": "färskost",
           "normal": "kexbotten",
-          "hard": "kyls"
+          "hard": "sprickbildning"
         }
       }
     }
@@ -1783,7 +1783,7 @@
         "hints": {
           "easy": "luftig",
           "normal": "kakao",
-          "hard": "efterrätt"
+          "hard": "volymbevarande"
         }
       }
     }
@@ -1806,7 +1806,7 @@
         "hints": {
           "easy": "gryn",
           "normal": "kanel",
-          "hard": "mjölk"
+          "hard": "återbruk"
         }
       }
     }
@@ -1827,7 +1827,7 @@
         "hints": {
           "easy": "halvor",
           "normal": "glass",
-          "hard": "chokladsås"
+          "hard": "serveringsfart"
         }
       }
     }
@@ -1848,7 +1848,7 @@
         "hints": {
           "easy": "fruktis",
           "normal": "mjölkfri",
-          "hard": "skopa"
+          "hard": "smältfart"
         }
       }
     }
@@ -1869,7 +1869,7 @@
         "hints": {
           "easy": "bitar",
           "normal": "blandat",
-          "hard": "skål"
+          "hard": "oxidation"
         }
       }
     }
@@ -1890,7 +1890,7 @@
         "hints": {
           "easy": "sockerkaka",
           "normal": "lager",
-          "hard": "glasskål"
+          "hard": "genomblötning"
         }
       }
     }
@@ -1913,7 +1913,7 @@
         "hints": {
           "easy": "petitschoux",
           "normal": "fyllning",
-          "hard": "luftig"
+          "hard": "ångexpansion"
         }
       }
     }
@@ -1934,7 +1934,7 @@
         "hints": {
           "easy": "maräng",
           "normal": "krispig",
-          "hard": "bär"
+          "hard": "luftfuktighet"
         }
       }
     }
@@ -1957,7 +1957,7 @@
         "hints": {
           "easy": "dadlar",
           "normal": "kolasås",
-          "hard": "varm"
+          "hard": "klibbighet"
         }
       }
     }
@@ -1978,7 +1978,7 @@
         "hints": {
           "easy": "rinnande",
           "normal": "kakao",
-          "hard": "ugnstid"
+          "hard": "tidsmarginal"
         }
       }
     }
@@ -1999,7 +1999,7 @@
         "hints": {
           "easy": "filodeg",
           "normal": "nötter",
-          "hard": "sirap"
+          "hard": "uppsugning"
         }
       }
     }
@@ -2020,7 +2020,7 @@
         "hints": {
           "easy": "kärnhus",
           "normal": "fruktträd",
-          "hard": "paj"
+          "hard": "färdproviant"
         }
       }
     }
@@ -2041,7 +2041,7 @@
         "hints": {
           "easy": "avsmalnande",
           "normal": "grön",
-          "hard": "saftig"
+          "hard": "packskada"
         }
       }
     }
@@ -2062,7 +2062,7 @@
         "hints": {
           "easy": "gul",
           "normal": "klase",
-          "hard": "skal"
+          "hard": "eftermognad"
         }
       }
     }
@@ -2083,7 +2083,7 @@
         "hints": {
           "easy": "frukostjuice",
           "normal": "klyfta",
-          "hard": "citrus"
+          "hard": "spill"
         }
       }
     }
@@ -2104,7 +2104,7 @@
         "hints": {
           "easy": "småklyftor",
           "normal": "jul",
-          "hard": "citrus"
+          "hard": "restdoft"
         }
       }
     }
@@ -2125,7 +2125,7 @@
         "hints": {
           "easy": "syrlig",
           "normal": "gul",
-          "hard": "rivet"
+          "hard": "fläckblekning"
         }
       }
     }
@@ -2146,7 +2146,7 @@
         "hints": {
           "easy": "grön",
           "normal": "syrlig",
-          "hard": "drink"
+          "hard": "färgbevarande"
         }
       }
     }
@@ -2167,7 +2167,7 @@
         "hints": {
           "easy": "krona",
           "normal": "ringar",
-          "hard": "taggig"
+          "hard": "emalj"
         }
       }
     }
@@ -2188,7 +2188,7 @@
         "hints": {
           "easy": "tropisk",
           "normal": "kärna",
-          "hard": "chutney"
+          "hard": "trådighet"
         }
       }
     }
@@ -2209,7 +2209,7 @@
         "hints": {
           "easy": "ludet",
           "normal": "stenfrukt",
-          "hard": "sommar"
+          "hard": "gnuggning"
         }
       }
     }
@@ -2230,7 +2230,7 @@
         "hints": {
           "easy": "slätskalig",
           "normal": "stenfrukt",
-          "hard": "sommar"
+          "hard": "släktskap"
         }
       }
     }
@@ -2251,7 +2251,7 @@
         "hints": {
           "easy": "lila",
           "normal": "kärna",
-          "hard": "torkad"
+          "hard": "grenklyka"
         }
       }
     }
@@ -2272,7 +2272,7 @@
         "hints": {
           "easy": "stjälk",
           "normal": "par",
-          "hard": "kärna"
+          "hard": "fågelsvärm"
         }
       }
     }
@@ -2293,7 +2293,7 @@
         "hints": {
           "easy": "russin",
           "normal": "klase",
-          "hard": "vin"
+          "hard": "fältarbete"
         }
       }
     }
@@ -2314,7 +2314,7 @@
         "hints": {
           "easy": "randig",
           "normal": "saftig",
-          "hard": "picknick"
+          "hard": "mognadstecken"
         }
       }
     }
@@ -2335,7 +2335,7 @@
         "hints": {
           "easy": "nätmönster",
           "normal": "apelsinfärgad",
-          "hard": "fruktsallad"
+          "hard": "tryckpunkt"
         }
       }
     }
@@ -2356,7 +2356,7 @@
         "hints": {
           "easy": "kärnor",
           "normal": "rubinröd",
-          "hard": "sallad"
+          "hard": "stänkmärke"
         }
       }
     }
@@ -2377,7 +2377,7 @@
         "hints": {
           "easy": "rynklig",
           "normal": "kärnor",
-          "hard": "syrlig"
+          "hard": "skrumpning"
         }
       }
     }
@@ -2400,7 +2400,7 @@
         "hints": {
           "easy": "luden",
           "normal": "grön",
-          "hard": "sked"
+          "hard": "mörningsenzym"
         }
       }
     }
@@ -2421,7 +2421,7 @@
         "hints": {
           "easy": "orange",
           "normal": "rot",
-          "hard": "blast"
+          "hard": "nattseende"
         }
       }
     }
@@ -2442,7 +2442,7 @@
         "hints": {
           "easy": "ljus",
           "normal": "rot",
-          "hard": "sötaktig"
+          "hard": "stärkelseomvandling"
         }
       }
     }
@@ -2463,7 +2463,7 @@
         "hints": {
           "easy": "mos",
           "normal": "knöl",
-          "hard": "jord"
+          "hard": "ljusförvaring"
         }
       }
     }
@@ -2484,7 +2484,7 @@
         "hints": {
           "easy": "orange",
           "normal": "rostad",
-          "hard": "stärkelserik"
+          "hard": "värmehållning"
         }
       }
     }
@@ -2505,7 +2505,7 @@
         "hints": {
           "easy": "tårar",
           "normal": "skal",
-          "hard": "grytbas"
+          "hard": "svavelförening"
         }
       }
     }
@@ -2526,7 +2526,7 @@
         "hints": {
           "easy": "lila",
           "normal": "ringar",
-          "hard": "picklad"
+          "hard": "färgskifte"
         }
       }
     }
@@ -2547,7 +2547,7 @@
         "hints": {
           "easy": "soppa",
           "normal": "stjälk",
-          "hard": "sand"
+          "hard": "isärtagning"
         }
       }
     }
@@ -2568,7 +2568,7 @@
         "hints": {
           "easy": "klyfta",
           "normal": "press",
-          "hard": "doft"
+          "hard": "grodd"
         }
       }
     }
@@ -2589,7 +2589,7 @@
         "hints": {
           "easy": "vattnig",
           "normal": "sallad",
-          "hard": "växthus"
+          "hard": "avvattning"
         }
       }
     }
@@ -2610,7 +2610,7 @@
         "hints": {
           "easy": "steks",
           "normal": "ratatouille",
-          "hard": "avlång"
+          "hard": "överväxt"
         }
       }
     }
@@ -2631,7 +2631,7 @@
         "hints": {
           "easy": "röd",
           "normal": "sallad",
-          "hard": "lykopen"
+          "hard": "mognadsgas"
         }
       }
     }
@@ -2652,7 +2652,7 @@
         "hints": {
           "easy": "moussaka",
           "normal": "lila",
-          "hard": "mjuknar"
+          "hard": "oljeupptag"
         }
       }
     }
@@ -2673,7 +2673,7 @@
         "hints": {
           "easy": "buketter",
           "normal": "grön",
-          "hard": "ånga"
+          "hard": "efterkokning"
         }
       }
     }
@@ -2694,7 +2694,7 @@
         "hints": {
           "easy": "buketter",
           "normal": "vit",
-          "hard": "gratäng"
+          "hard": "mosbarhet"
         }
       }
     }
@@ -2715,7 +2715,7 @@
         "hints": {
           "easy": "minihuvuden",
           "normal": "jul",
-          "hard": "stjälk"
+          "hard": "frostnatt"
         }
       }
     }
@@ -2736,7 +2736,7 @@
         "hints": {
           "easy": "järn",
           "normal": "blad",
-          "hard": "bladgrönt"
+          "hard": "volymminskning"
         }
       }
     }
@@ -2759,7 +2759,7 @@
         "hints": {
           "easy": "pepprig",
           "normal": "bladsallad",
-          "hard": "flikig"
+          "hard": "blomning"
         }
       }
     }
@@ -2780,7 +2780,7 @@
         "hints": {
           "easy": "krispig",
           "normal": "huvud",
-          "hard": "salladsbar"
+          "hard": "mittparti"
         }
       }
     }
@@ -2801,7 +2801,7 @@
         "hints": {
           "easy": "spjut",
           "normal": "topp",
-          "hard": "vår"
+          "hard": "doftspår"
         }
       }
     }
@@ -2822,7 +2822,7 @@
         "hints": {
           "easy": "hjärta",
           "normal": "blad",
-          "hard": "tistel"
+          "hard": "skrapning"
         }
       }
     }
@@ -2843,7 +2843,7 @@
         "hints": {
           "easy": "färgstark",
           "normal": "urkärnad",
-          "hard": "krispig"
+          "hard": "sortering"
         }
       }
     }
@@ -2864,7 +2864,7 @@
         "hints": {
           "easy": "pepprig",
           "normal": "röd",
-          "hard": "rot"
+          "hard": "knippförsäljning"
         }
       }
     }
@@ -2883,7 +2883,7 @@
         "hints": {
           "easy": "dal",
           "normal": "soppa",
-          "hard": "baljväxt"
+          "hard": "kokskillnad"
         }
       }
     }
@@ -2904,7 +2904,7 @@
         "hints": {
           "easy": "hummus",
           "normal": "baljväxt",
-          "hard": "spad"
+          "hard": "skumersättning"
         }
       }
     }
@@ -2923,7 +2923,7 @@
         "hints": {
           "easy": "burrito",
           "normal": "baljväxt",
-          "hard": "fyllning"
+          "hard": "färgningsrisk"
         }
       }
     }
@@ -2942,7 +2942,7 @@
         "hints": {
           "easy": "krossvete",
           "normal": "tabbouleh",
-          "hard": "gryn"
+          "hard": "snabbblötläggning"
         }
       }
     }
@@ -2961,7 +2961,7 @@
         "hints": {
           "easy": "mannagryn",
           "normal": "småkorn",
-          "hard": "ångas"
+          "hard": "uppluckring"
         }
       }
     }
@@ -2980,7 +2980,7 @@
         "hints": {
           "easy": "Anderna",
           "normal": "frö",
-          "hard": "protein"
+          "hard": "ursköljning"
         }
       }
     }
@@ -2999,7 +2999,7 @@
         "hints": {
           "easy": "gröt",
           "normal": "flingor",
-          "hard": "müsli"
+          "hard": "bindning"
         }
       }
     }
@@ -3018,7 +3018,7 @@
         "hints": {
           "easy": "bakning",
           "normal": "gluten",
-          "hard": "pudrar"
+          "hard": "luftfuktighet"
         }
       }
     }
@@ -3037,7 +3037,7 @@
         "hints": {
           "easy": "jäsning",
           "normal": "pulver",
-          "hard": "deg"
+          "hard": "rumstemperering"
         }
       }
     }
@@ -3056,7 +3056,7 @@
         "hints": {
           "easy": "jäsmedel",
           "normal": "sockerkaka",
-          "hard": "koldioxid"
+          "hard": "dubbelverkan"
         }
       }
     }
@@ -3075,7 +3075,7 @@
         "hints": {
           "easy": "redning",
           "normal": "vit",
-          "hard": "blank"
+          "hard": "kallblandning"
         }
       }
     }
@@ -3094,7 +3094,7 @@
         "hints": {
           "easy": "bredbart",
           "normal": "kärnat",
-          "hard": "saltat"
+          "hard": "brynpunkt"
         }
       }
     }
@@ -3113,7 +3113,7 @@
         "hints": {
           "easy": "fluffig",
           "normal": "toppar",
-          "hard": "efterrätt"
+          "hard": "överarbetning"
         }
       }
     }
@@ -3132,7 +3132,7 @@
         "hints": {
           "easy": "taco",
           "normal": "klick",
-          "hard": "syrlighet"
+          "hard": "skärningsrisk"
         }
       }
     }
@@ -3153,7 +3153,7 @@
         "hints": {
           "easy": "grynig",
           "normal": "ostmassa",
-          "hard": "mellanmål"
+          "hard": "avrinningstid"
         }
       }
     }
@@ -3172,7 +3172,7 @@
         "hints": {
           "easy": "grillost",
           "normal": "gnisslar",
-          "hard": "salt"
+          "hard": "stekfasthet"
         }
       }
     }
@@ -3193,7 +3193,7 @@
         "hints": {
           "easy": "smulig",
           "normal": "saltlake",
-          "hard": "Grekland"
+          "hard": "förvaringsvätska"
         }
       }
     }
@@ -3212,7 +3212,7 @@
         "hints": {
           "easy": "pizza",
           "normal": "smälter",
-          "hard": "buffelmjölk"
+          "hard": "elasticitet"
         }
       }
     }
@@ -3233,7 +3233,7 @@
         "hints": {
           "easy": "riven",
           "normal": "lagrad",
-          "hard": "umami"
+          "hard": "restbit"
         }
       }
     }
@@ -3252,7 +3252,7 @@
         "hints": {
           "easy": "blåmögel",
           "normal": "ådrig",
-          "hard": "Italien"
+          "hard": "mognadshål"
         }
       }
     }
@@ -3271,7 +3271,7 @@
         "hints": {
           "easy": "kallpressad",
           "normal": "Medelhavet",
-          "hard": "dressing"
+          "hard": "grumlighet"
         }
       }
     }
@@ -3290,7 +3290,7 @@
         "hints": {
           "easy": "curryrätt",
           "normal": "krämig",
-          "hard": "konserv"
+          "hard": "skiktseparation"
         }
       }
     }
@@ -3309,7 +3309,7 @@
         "hints": {
           "easy": "sälta",
           "normal": "umami",
-          "hard": "fermenterad"
+          "hard": "utspädning"
         }
       }
     }
@@ -3328,7 +3328,7 @@
         "hints": {
           "easy": "ansjovis",
           "normal": "umami",
-          "hard": "fermenterad"
+          "hard": "aromdjup"
         }
       }
     }
@@ -3349,7 +3349,7 @@
         "hints": {
           "easy": "korv",
           "normal": "kryddfrö",
-          "hard": "stark"
+          "hard": "emulsionsmedel"
         }
       }
     }
@@ -3368,7 +3368,7 @@
         "hints": {
           "easy": "tomat",
           "normal": "pommes",
-          "hard": "flaska"
+          "hard": "flaskvinkel"
         }
       }
     }
@@ -3389,7 +3389,7 @@
         "hints": {
           "easy": "sesam",
           "normal": "hummus",
-          "hard": "pasta"
+          "hard": "bottensats"
         }
       }
     }
@@ -3408,7 +3408,7 @@
         "hints": {
           "easy": "lussekatt",
           "normal": "krokus",
-          "hard": "dyr"
+          "hard": "handplockning"
         }
       }
     }
@@ -3427,7 +3427,7 @@
         "hints": {
           "easy": "rökig",
           "normal": "röd",
-          "hard": "Spanien"
+          "hard": "dragventil"
         }
       }
     }
@@ -3446,7 +3446,7 @@
         "hints": {
           "easy": "kryddkapsel",
           "normal": "bullar",
-          "hard": "arom"
+          "hard": "mortling"
         }
       }
     }
@@ -3467,7 +3467,7 @@
         "hints": {
           "easy": "sötsyrlig",
           "normal": "Modena",
-          "hard": "druvmust"
+          "hard": "fatlagring"
         }
       }
     }
@@ -3486,7 +3486,7 @@
         "hints": {
           "easy": "knoppar",
           "normal": "saltlake",
-          "hard": "pikant"
+          "hard": "förvällning"
         }
       }
     }
@@ -3505,7 +3505,7 @@
         "hints": {
           "easy": "pannkakor",
           "normal": "Kanada",
-          "hard": "sav"
+          "hard": "tappning"
         }
       }
     }
@@ -3526,7 +3526,7 @@
         "hints": {
           "easy": "bubblor",
           "normal": "mineral",
-          "hard": "flaska"
+          "hard": "tryckfall"
         }
       }
     }
@@ -3545,7 +3545,7 @@
         "hints": {
           "easy": "fruktkött",
           "normal": "pressad",
-          "hard": "frukost"
+          "hard": "vitaminförlust"
         }
       }
     }
@@ -3564,7 +3564,7 @@
         "hints": {
           "easy": "fruktpress",
           "normal": "grumlig",
-          "hard": "syrlighet"
+          "hard": "pressrest"
         }
       }
     }
@@ -3583,7 +3583,7 @@
         "hints": {
           "easy": "ingefärssmak",
           "normal": "bubblor",
-          "hard": "drinkmix"
+          "hard": "alkoholfrihet"
         }
       }
     }
@@ -3604,7 +3604,7 @@
         "hints": {
           "easy": "läsk",
           "normal": "brun",
-          "hard": "koffein"
+          "hard": "varumärkestvist"
         }
       }
     }
@@ -3625,7 +3625,7 @@
         "hints": {
           "easy": "syrlig",
           "normal": "svalka",
-          "hard": "socker"
+          "hard": "issmältning"
         }
       }
     }
@@ -3646,7 +3646,7 @@
         "hints": {
           "easy": "gin",
           "normal": "bitter",
-          "hard": "kinin"
+          "hard": "fluorescens"
         }
       }
     }
@@ -3665,7 +3665,7 @@
         "hints": {
           "easy": "kakao",
           "normal": "kopp",
-          "hard": "vinter"
+          "hard": "bottenskrap"
         }
       }
     }
@@ -3686,7 +3686,7 @@
         "hints": {
           "easy": "glass",
           "normal": "sugrör",
-          "hard": "skummig"
+          "hard": "munstycke"
         }
       }
     }
@@ -3705,7 +3705,7 @@
         "hints": {
           "easy": "mjölkdryck",
           "normal": "fermenterad",
-          "hard": "syrlig"
+          "hard": "vidareodling"
         }
       }
     }
@@ -3724,7 +3724,7 @@
         "hints": {
           "easy": "te",
           "normal": "fermenterad",
-          "hard": "bakteriekultur"
+          "hard": "ytfilm"
         }
       }
     }
@@ -3743,7 +3743,7 @@
         "hints": {
           "easy": "kaffeshot",
           "normal": "koncentrerat",
-          "hard": "crema"
+          "hard": "kontakttid"
         }
       }
     }
@@ -3762,7 +3762,7 @@
         "hints": {
           "easy": "kanna",
           "normal": "filter",
-          "hard": "droppar"
+          "hard": "förvätning"
         }
       }
     }
@@ -3784,7 +3784,7 @@
         "hints": {
           "easy": "mjölk",
           "normal": "ångmunstycke",
-          "hard": "barista"
+          "hard": "skumritning"
         }
       }
     }
@@ -3803,7 +3803,7 @@
         "hints": {
           "easy": "mjölkskum",
           "normal": "skikt",
-          "hard": "kopp"
+          "hard": "proportionslära"
         }
       }
     }
@@ -3824,7 +3824,7 @@
         "hints": {
           "easy": "grönt",
           "normal": "vispa",
-          "hard": "pulveriserat"
+          "hard": "temperaturgräns"
         }
       }
     }
@@ -3843,7 +3843,7 @@
         "hints": {
           "easy": "blommor",
           "normal": "ört",
-          "hard": "kväll"
+          "hard": "läggdags"
         }
       }
     }
@@ -3865,7 +3865,7 @@
         "hints": {
           "easy": "tapioka",
           "normal": "pärlor",
-          "hard": "sugrör"
+          "hard": "tuggtid"
         }
       }
     }
@@ -3884,7 +3884,7 @@
         "hints": {
           "easy": "jul",
           "normal": "kryddor",
-          "hard": "russin"
+          "hard": "uppvärmning"
         }
       }
     }
@@ -3903,7 +3903,7 @@
         "hints": {
           "easy": "mynta",
           "normal": "lime",
-          "hard": "sodavatten"
+          "hard": "stötskada"
         }
       }
     }
@@ -3922,7 +3922,7 @@
         "hints": {
           "easy": "saltkant",
           "normal": "tequila",
-          "hard": "lime"
+          "hard": "glasfot"
         }
       }
     }
@@ -3941,7 +3941,7 @@
         "hints": {
           "easy": "bio",
           "normal": "majs",
-          "hard": "puff"
+          "hard": "överfyllning"
         }
       }
     }
@@ -3962,7 +3962,7 @@
         "hints": {
           "easy": "krisp",
           "normal": "fredagsmys",
-          "hard": "salt"
+          "hard": "transportluft"
         }
       }
     }
@@ -3983,7 +3983,7 @@
         "hints": {
           "easy": "trianglar",
           "normal": "majs",
-          "hard": "salsa"
+          "hard": "brottstyrka"
         }
       }
     }
@@ -4004,7 +4004,7 @@
         "hints": {
           "easy": "orange",
           "normal": "ostpulver",
-          "hard": "fingrar"
+          "hard": "färgavtryck"
         }
       }
     }
@@ -4025,7 +4025,7 @@
         "hints": {
           "easy": "nori",
           "normal": "krisp",
-          "hard": "umami"
+          "hard": "mineralton"
         }
       }
     }
@@ -4044,7 +4044,7 @@
         "hints": {
           "easy": "puffat",
           "normal": "runda",
-          "hard": "krispigt"
+          "hard": "sammanpressning"
         }
       }
     }
@@ -4063,7 +4063,7 @@
         "hints": {
           "easy": "saltade",
           "normal": "baljväxt",
-          "hard": "tilltugg"
+          "hard": "överdrag"
         }
       }
     }
@@ -4084,7 +4084,7 @@
         "hints": {
           "easy": "grön",
           "normal": "skal",
-          "hard": "glass"
+          "hard": "öppningsgrad"
         }
       }
     }
@@ -4105,7 +4105,7 @@
         "hints": {
           "easy": "russin",
           "normal": "nötter",
-          "hard": "ryggsäck"
+          "hard": "etapp"
         }
       }
     }
@@ -4126,7 +4126,7 @@
         "hints": {
           "easy": "havre",
           "normal": "mellanmål",
-          "hard": "omslag"
+          "hard": "bytesvara"
         }
       }
     }
@@ -4147,7 +4147,7 @@
         "hints": {
           "easy": "segt",
           "normal": "marinerat",
-          "hard": "färdkost"
+          "hard": "hållbarhet"
         }
       }
     }
@@ -4168,7 +4168,7 @@
         "hints": {
           "easy": "fruktgelé",
           "normal": "sega",
-          "hard": "godispåse"
+          "hard": "gjutform"
         }
       }
     }
@@ -4189,7 +4189,7 @@
         "hints": {
           "easy": "salmiak",
           "normal": "svart",
-          "hard": "godis"
+          "hard": "tillvänjning"
         }
       }
     }
@@ -4208,7 +4208,7 @@
         "hints": {
           "easy": "knäckig",
           "normal": "nötter",
-          "hard": "karamell"
+          "hard": "knäckprov"
         }
       }
     }
@@ -4229,7 +4229,7 @@
         "hints": {
           "easy": "gräddigt",
           "normal": "segt",
-          "hard": "smör"
+          "hard": "pappersomslag"
         }
       }
     }
@@ -4250,7 +4250,7 @@
         "hints": {
           "easy": "sockerfluff",
           "normal": "grillspett",
-          "hard": "kladd"
+          "hard": "innertemperatur"
         }
       }
     }
@@ -4273,7 +4273,7 @@
         "hints": {
           "easy": "fläta",
           "normal": "marmorerad",
-          "hard": "jästdeg"
+          "hard": "uppskärning"
         }
       }
     }

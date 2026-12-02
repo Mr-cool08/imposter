@@ -15,7 +15,7 @@
         "hints": {
           "easy": "läroböcker",
           "normal": "axelrem",
-          "hard": "packning"
+          "hard": "viktgräns"
         }
       }
     }
@@ -36,7 +36,7 @@
         "hints": {
           "easy": "pennor",
           "normal": "dragkedja",
-          "hard": "ordning"
+          "hard": "rassel"
         }
       }
     }
@@ -57,7 +57,7 @@
         "hints": {
           "easy": "blyerts",
           "normal": "smulor",
-          "hard": "omtag"
+          "hard": "nednötning"
         }
       }
     }
@@ -78,7 +78,7 @@
         "hints": {
           "easy": "spetsning",
           "normal": "spån",
-          "hard": "blyerts"
+          "hard": "bottenfack"
         }
       }
     }
@@ -99,7 +99,7 @@
         "hints": {
           "easy": "tavla",
           "normal": "damm",
-          "hard": "knarr"
+          "hard": "sprödhet"
         }
       }
     }
@@ -120,7 +120,7 @@
         "hints": {
           "easy": "tusch",
           "normal": "avtorkning",
-          "hard": "magnet"
+          "hard": "kvarbild"
         }
       }
     }
@@ -141,7 +141,7 @@
         "hints": {
           "easy": "krita",
           "normal": "sudd",
-          "hard": "damm"
+          "hard": "nostalgi"
         }
       }
     }
@@ -162,7 +162,7 @@
         "hints": {
           "easy": "cirkel",
           "normal": "spets",
-          "hard": "radie"
+          "hard": "mittpunkt"
         }
       }
     }
@@ -183,7 +183,7 @@
         "hints": {
           "easy": "grader",
           "normal": "halvcirkel",
-          "hard": "mätning"
+          "hard": "nollriktning"
         }
       }
     }
@@ -204,7 +204,7 @@
         "hints": {
           "easy": "rätvinklig",
           "normal": "geometri",
-          "hard": "ritning"
+          "hard": "parallellförskjutning"
         }
       }
     }
@@ -225,7 +225,7 @@
         "hints": {
           "easy": "centimeter",
           "normal": "rak",
-          "hard": "mätning"
+          "hard": "parallax"
         }
       }
     }
@@ -246,7 +246,7 @@
         "hints": {
           "easy": "rader",
           "normal": "anteckningar",
-          "hard": "spiral"
+          "hard": "fortsättning"
         }
       }
     }
@@ -267,7 +267,7 @@
         "hints": {
           "easy": "kvadrater",
           "normal": "koordinater",
-          "hard": "layout"
+          "hard": "stapelhöjd"
         }
       }
     }
@@ -288,7 +288,7 @@
         "hints": {
           "easy": "kapitel",
           "normal": "uppslag",
-          "hard": "fakta"
+          "hard": "utgivningsår"
         }
       }
     }
@@ -309,7 +309,7 @@
         "hints": {
           "easy": "uppgifter",
           "normal": "ifyllnad",
-          "hard": "övning"
+          "hard": "självrättning"
         }
       }
     }
@@ -330,7 +330,7 @@
         "hints": {
           "easy": "repetition",
           "normal": "vändning",
-          "hard": "minne"
+          "hard": "intervall"
         }
       }
     }
@@ -351,7 +351,7 @@
         "hints": {
           "easy": "grundämnen",
           "normal": "atomnummer",
-          "hard": "grupper"
+          "hard": "förutsägelse"
         }
       }
     }
@@ -372,7 +372,7 @@
         "hints": {
           "easy": "kontinenter",
           "normal": "rotation",
-          "hard": "stativ"
+          "hard": "axellutning"
         }
       }
     }
@@ -393,7 +393,7 @@
         "hints": {
           "easy": "klassrum",
           "normal": "geografi",
-          "hard": "upphängning"
+          "hard": "skalfel"
         }
       }
     }
@@ -414,7 +414,7 @@
         "hints": {
           "easy": "ben",
           "normal": "leder",
-          "hard": "anatomi"
+          "hard": "upprättställning"
         }
       }
     }
@@ -435,7 +435,7 @@
         "hints": {
           "easy": "laboratorium",
           "normal": "glas",
-          "hard": "ställ"
+          "hard": "bräcklighet"
         }
       }
     }
@@ -456,7 +456,7 @@
         "hints": {
           "easy": "hällpip",
           "normal": "blandning",
-          "hard": "vätska"
+          "hard": "väggfilm"
         }
       }
     }
@@ -477,7 +477,7 @@
         "hints": {
           "easy": "volym",
           "normal": "skala",
-          "hard": "menisk"
+          "hard": "ögonlinje"
         }
       }
     }
@@ -498,7 +498,7 @@
         "hints": {
           "easy": "bakterier",
           "normal": "odling",
-          "hard": "inkubation"
+          "hard": "förslutning"
         }
       }
     }
@@ -519,7 +519,7 @@
         "hints": {
           "easy": "låga",
           "normal": "gas",
-          "hard": "upphettning"
+          "hard": "tilluft"
         }
       }
     }
@@ -540,7 +540,7 @@
         "hints": {
           "easy": "surhet",
           "normal": "indikator",
-          "hard": "färgskala"
+          "hard": "färgsinne"
         }
       }
     }
@@ -561,7 +561,7 @@
         "hints": {
           "easy": "mikroskop",
           "normal": "preparat",
-          "hard": "genomskinlig"
+          "hard": "brytningsindex"
         }
       }
     }
@@ -582,7 +582,7 @@
         "hints": {
           "easy": "pärlor",
           "normal": "räkning",
-          "hard": "pinnar"
+          "hard": "tiobas"
         }
       }
     }
@@ -603,7 +603,7 @@
         "hints": {
           "easy": "block",
           "normal": "räkning",
-          "hard": "grupper"
+          "hard": "mängduppfattning"
         }
       }
     }
@@ -624,7 +624,7 @@
         "hints": {
           "easy": "tårtbitar",
           "normal": "delar",
-          "hard": "helhet"
+          "hard": "proportionalitet"
         }
       }
     }
@@ -645,7 +645,7 @@
         "hints": {
           "easy": "lås",
           "normal": "korridor",
-          "hard": "böcker"
+          "hard": "mellanrum"
         }
       }
     }
@@ -666,7 +666,7 @@
         "hints": {
           "easy": "upprop",
           "normal": "namn",
-          "hard": "frånvaro"
+          "hard": "ersättare"
         }
       }
     }
@@ -687,7 +687,7 @@
         "hints": {
           "easy": "lektioner",
           "normal": "tider",
-          "hard": "veckor"
+          "hard": "krock"
         }
       }
     }
@@ -708,7 +708,7 @@
         "hints": {
           "easy": "uppställning",
           "normal": "elever",
-          "hard": "minne"
+          "hard": "samordning"
         }
       }
     }
@@ -729,7 +729,7 @@
         "hints": {
           "easy": "frågor",
           "normal": "poäng",
-          "hard": "skrivtid"
+          "hard": "anonymisering"
         }
       }
     }
@@ -750,7 +750,7 @@
         "hints": {
           "easy": "omdöme",
           "normal": "termin",
-          "hard": "resultat"
+          "hard": "komplettering"
         }
       }
     }
@@ -771,7 +771,7 @@
         "hints": {
           "easy": "rast",
           "normal": "signal",
-          "hard": "korridor"
+          "hard": "rytm"
         }
       }
     }
@@ -792,7 +792,7 @@
         "hints": {
           "easy": "legitimation",
           "normal": "foto",
-          "hard": "passerkontroll"
+          "hard": "giltighet"
         }
       }
     }
@@ -813,7 +813,7 @@
         "hints": {
           "easy": "kortärmad",
           "normal": "bomull",
-          "hard": "tryck"
+          "hard": "tvättråd"
         }
       }
     }
@@ -834,7 +834,7 @@
         "hints": {
           "easy": "krage",
           "normal": "knappar",
-          "hard": "slips"
+          "hard": "halsmått"
         }
       }
     }
@@ -855,7 +855,7 @@
         "hints": {
           "easy": "damöverdel",
           "normal": "drapering",
-          "hard": "tyg"
+          "hard": "fallhöjd"
         }
       }
     }
@@ -876,7 +876,7 @@
         "hints": {
           "easy": "ärmlös",
           "normal": "träning",
-          "hard": "värme"
+          "hard": "solrand"
         }
       }
     }
@@ -897,7 +897,7 @@
         "hints": {
           "easy": "tennis",
           "normal": "knappslå",
-          "hard": "krage"
+          "hard": "ventilation"
         }
       }
     }
@@ -918,7 +918,7 @@
         "hints": {
           "easy": "luva",
           "normal": "känguruficka",
-          "hard": "mys"
+          "hard": "ansiktsskugga"
         }
       }
     }
@@ -939,7 +939,7 @@
         "hints": {
           "easy": "muddar",
           "normal": "fritid",
-          "hard": "mjuk"
+          "hard": "ombyte"
         }
       }
     }
@@ -960,7 +960,7 @@
         "hints": {
           "easy": "knäppning",
           "normal": "stickad",
-          "hard": "ytterplagg"
+          "hard": "temperaturskifte"
         }
       }
     }
@@ -981,7 +981,7 @@
         "hints": {
           "easy": "högkrage",
           "normal": "vikning",
-          "hard": "vinterplagg"
+          "hard": "ansiktsinramning"
         }
       }
     }
@@ -1002,7 +1002,7 @@
         "hints": {
           "easy": "denim",
           "normal": "sömmar",
-          "hard": "metallknappar"
+          "hard": "nött"
         }
       }
     }
@@ -1023,7 +1023,7 @@
         "hints": {
           "easy": "vattentät",
           "normal": "skyfall",
-          "hard": "luva"
+          "hard": "fuktsamling"
         }
       }
     }
@@ -1044,7 +1044,7 @@
         "hints": {
           "easy": "fjädrar",
           "normal": "isolering",
-          "hard": "vinter"
+          "hard": "komprimering"
         }
       }
     }
@@ -1065,7 +1065,7 @@
         "hints": {
           "easy": "dubbelknäppt",
           "normal": "bälte",
-          "hard": "regn"
+          "hard": "officersuniform"
         }
       }
     }
@@ -1086,7 +1086,7 @@
         "hints": {
           "easy": "slag",
           "normal": "skräddad",
-          "hard": "kontor"
+          "hard": "mellanlägg"
         }
       }
     }
@@ -1107,7 +1107,7 @@
         "hints": {
           "easy": "ärmlös",
           "normal": "tredelad",
-          "hard": "knappar"
+          "hard": "tidhållning"
         }
       }
     }
@@ -1128,7 +1128,7 @@
         "hints": {
           "easy": "svalstjärt",
           "normal": "gala",
-          "hard": "formell"
+          "hard": "etikettbrott"
         }
       }
     }
@@ -1151,7 +1151,7 @@
         "hints": {
           "easy": "experiment",
           "normal": "skydd",
-          "hard": "vit"
+          "hard": "stänknivå"
         }
       }
     }
@@ -1172,7 +1172,7 @@
         "hints": {
           "easy": "bröstficka",
           "normal": "snickare",
-          "hard": "arbetsplagg"
+          "hard": "avlastning"
         }
       }
     }
@@ -1193,7 +1193,7 @@
         "hints": {
           "easy": "heldräkt",
           "normal": "midja",
-          "hard": "dragkedja"
+          "hard": "pausbehov"
         }
       }
     }
@@ -1214,7 +1214,7 @@
         "hints": {
           "easy": "denim",
           "normal": "nitar",
-          "hard": "fickor"
+          "hard": "färgöverföring"
         }
       }
     }
@@ -1235,7 +1235,7 @@
         "hints": {
           "easy": "bomull",
           "normal": "kakifärgad",
-          "hard": "pressveck"
+          "hard": "klädkod"
         }
       }
     }
@@ -1256,7 +1256,7 @@
         "hints": {
           "easy": "resår",
           "normal": "snörning",
-          "hard": "helg"
+          "hard": "insjunkning"
         }
       }
     }
@@ -1277,7 +1277,7 @@
         "hints": {
           "easy": "tajta",
           "normal": "stretch",
-          "hard": "lager"
+          "hard": "genomlysning"
         }
       }
     }
@@ -1298,7 +1298,7 @@
         "hints": {
           "easy": "kortbenad",
           "normal": "knän",
-          "hard": "strandpromenad"
+          "hard": "sittbränna"
         }
       }
     }
@@ -1319,7 +1319,7 @@
         "hints": {
           "easy": "skotsk",
           "normal": "tartan",
-          "hard": "högtidsdräkt"
+          "hard": "vindby"
         }
       }
     }
@@ -1340,7 +1340,7 @@
         "hints": {
           "easy": "pressning",
           "normal": "svaj",
-          "hard": "skolfest"
+          "hard": "återfjädring"
         }
       }
     }
@@ -1363,7 +1363,7 @@
         "hints": {
           "easy": "gala",
           "normal": "golvlång",
-          "hard": "fest"
+          "hard": "släpfara"
         }
       }
     }
@@ -1384,7 +1384,7 @@
         "hints": {
           "easy": "axelband",
           "normal": "ärmlös",
-          "hard": "överdel"
+          "hard": "lagerbyte"
         }
       }
     }
@@ -1405,7 +1405,7 @@
         "hints": {
           "easy": "tights",
           "normal": "finmaskig",
-          "hard": "stretch"
+          "hard": "reservpar"
         }
       }
     }
@@ -1426,7 +1426,7 @@
         "hints": {
           "easy": "fötter",
           "normal": "par",
-          "hard": "tvätt"
+          "hard": "ensling"
         }
       }
     }
@@ -1447,7 +1447,7 @@
         "hints": {
           "easy": "underkläder",
           "normal": "lös",
-          "hard": "resår"
+          "hard": "invikning"
         }
       }
     }
@@ -1468,7 +1468,7 @@
         "hints": {
           "easy": "kupa",
           "normal": "stöd",
-          "hard": "band"
+          "hard": "belastningsfördelning"
         }
       }
     }
@@ -1489,7 +1489,7 @@
         "hints": {
           "easy": "tunt",
           "normal": "slätt",
-          "hard": "lager"
+          "hard": "friktionsskydd"
         }
       }
     }
@@ -1510,7 +1510,7 @@
         "hints": {
           "easy": "natt",
           "normal": "säng",
-          "hard": "mys"
+          "hard": "omklädningsrutin"
         }
       }
     }
@@ -1531,7 +1531,7 @@
         "hints": {
           "easy": "sovplagg",
           "normal": "ledigt",
-          "hard": "lakan"
+          "hard": "vändfrihet"
         }
       }
     }
@@ -1552,7 +1552,7 @@
         "hints": {
           "easy": "frotté",
           "normal": "bälte",
-          "hard": "bastu"
+          "hard": "dörrklocka"
         }
       }
     }
@@ -1573,7 +1573,7 @@
         "hints": {
           "easy": "heldräkt",
           "normal": "simning",
-          "hard": "klor"
+          "hard": "sköljbehov"
         }
       }
     }
@@ -1594,7 +1594,7 @@
         "hints": {
           "easy": "tvådelad",
           "normal": "strand",
-          "hard": "sol"
+          "hard": "solspår"
         }
       }
     }
@@ -1615,7 +1615,7 @@
         "hints": {
           "easy": "simning",
           "normal": "badhus",
-          "hard": "resår"
+          "hard": "tömning"
         }
       }
     }
@@ -1636,7 +1636,7 @@
         "hints": {
           "easy": "fotsid",
           "normal": "svepande",
-          "hard": "ledig"
+          "hard": "korsdrag"
         }
       }
     }
@@ -1657,7 +1657,7 @@
         "hints": {
           "easy": "Indien",
           "normal": "drapering",
-          "hard": "veck"
+          "hard": "instick"
         }
       }
     }
@@ -1678,7 +1678,7 @@
         "hints": {
           "easy": "Japan",
           "normal": "omlott",
-          "hard": "skärp"
+          "hard": "korsning"
         }
       }
     }
@@ -1699,7 +1699,7 @@
         "hints": {
           "easy": "matlagning",
           "normal": "spill",
-          "hard": "knytband"
+          "hard": "tvättintervall"
         }
       }
     }
@@ -1720,7 +1720,7 @@
         "hints": {
           "easy": "skärm",
           "normal": "baseball",
-          "hard": "skugga"
+          "hard": "läktare"
         }
       }
     }
@@ -1741,7 +1741,7 @@
         "hints": {
           "easy": "garn",
           "normal": "öron",
-          "hard": "vinterkyla"
+          "hard": "hårresning"
         }
       }
     }
@@ -1762,7 +1762,7 @@
         "hints": {
           "easy": "filt",
           "normal": "rund",
-          "hard": "ateljé"
+          "hard": "lutning"
         }
       }
     }
@@ -1783,7 +1783,7 @@
         "hints": {
           "easy": "nedåtlutande",
           "normal": "brätte",
-          "hard": "sol"
+          "hard": "uppvikning"
         }
       }
     }
@@ -1804,7 +1804,7 @@
         "hints": {
           "easy": "panna",
           "normal": "frisyr",
-          "hard": "stretch"
+          "hard": "hårfäste"
         }
       }
     }
@@ -1825,7 +1825,7 @@
         "hints": {
           "easy": "fyrfingerfack",
           "normal": "kyla",
-          "hard": "värme"
+          "hard": "värmeförlust"
         }
       }
     }
@@ -1846,7 +1846,7 @@
         "hints": {
           "easy": "finmotorik",
           "normal": "kyla",
-          "hard": "fodrad"
+          "hard": "pekskärm"
         }
       }
     }
@@ -1867,7 +1867,7 @@
         "hints": {
           "easy": "halsvärme",
           "normal": "vind",
-          "hard": "ytterplagg"
+          "hard": "fiberludd"
         }
       }
     }
@@ -1888,7 +1888,7 @@
         "hints": {
           "easy": "knut",
           "normal": "krage",
-          "hard": "kostym"
+          "hard": "symmetri"
         }
       }
     }
@@ -1909,7 +1909,7 @@
         "hints": {
           "easy": "rosett",
           "normal": "smoking",
-          "hard": "fest"
+          "hard": "dresskod"
         }
       }
     }
@@ -1930,7 +1930,7 @@
         "hints": {
           "easy": "spänne",
           "normal": "midja",
-          "hard": "hål"
+          "hard": "passform"
         }
       }
     }
@@ -1951,7 +1951,7 @@
         "hints": {
           "easy": "axlar",
           "normal": "byxor",
-          "hard": "spännen"
+          "hard": "dragpunkt"
         }
       }
     }
@@ -1972,7 +1972,7 @@
         "hints": {
           "easy": "skjortärm",
           "normal": "dubbelmanschett",
-          "hard": "metall"
+          "hard": "byte"
         }
       }
     }
@@ -1993,7 +1993,7 @@
         "hints": {
           "easy": "nål",
           "normal": "slag",
-          "hard": "smycke"
+          "hard": "stickmärke"
         }
       }
     }
@@ -2014,7 +2014,7 @@
         "hints": {
           "easy": "berlock",
           "normal": "kedja",
-          "hard": "utsmyckning"
+          "hard": "tyngdpunkt"
         }
       }
     }
@@ -2035,7 +2035,7 @@
         "hints": {
           "easy": "örsnibb",
           "normal": "stiftlås",
-          "hard": "diskret"
+          "hard": "bakstycke"
         }
       }
     }
@@ -2056,7 +2056,7 @@
         "hints": {
           "easy": "handled",
           "normal": "smycke",
-          "hard": "kedja"
+          "hard": "klirr"
         }
       }
     }
@@ -2077,7 +2077,7 @@
         "hints": {
           "easy": "sigill",
           "normal": "gravyr",
-          "hard": "släkt"
+          "hard": "korrespondens"
         }
       }
     }
@@ -2098,7 +2098,7 @@
         "hints": {
           "easy": "syn",
           "normal": "bågar",
-          "hard": "styrka"
+          "hard": "imbildning"
         }
       }
     }
@@ -2119,7 +2119,7 @@
         "hints": {
           "easy": "knyta",
           "normal": "öljetter",
-          "hard": "öglor"
+          "hard": "släng"
         }
       }
     }
@@ -2140,7 +2140,7 @@
         "hints": {
           "easy": "vattenpöl",
           "normal": "lera",
-          "hard": "vattentät"
+          "hard": "uttorkning"
         }
       }
     }
@@ -2161,7 +2161,7 @@
         "hints": {
           "easy": "inomhus",
           "normal": "varma",
-          "hard": "morgon"
+          "hard": "tröskel"
         }
       }
     }
@@ -2182,7 +2182,7 @@
         "hints": {
           "easy": "öppen",
           "normal": "remmar",
-          "hard": "sommar"
+          "hard": "streckmönster"
         }
       }
     }
@@ -2205,7 +2205,7 @@
         "hints": {
           "easy": "tårem",
           "normal": "strand",
-          "hard": "klapprar"
+          "hard": "ljudmönster"
         }
       }
     }
@@ -2226,7 +2226,7 @@
         "hints": {
           "easy": "slip-on",
           "normal": "läder",
-          "hard": "ovandel"
+          "hard": "myntfack"
         }
       }
     }
@@ -2247,7 +2247,7 @@
         "hints": {
           "easy": "dansinspirerad",
           "normal": "platt",
-          "hard": "rundad"
+          "hard": "gångljud"
         }
       }
     }
@@ -2268,7 +2268,7 @@
         "hints": {
           "easy": "pengar",
           "normal": "kort",
-          "hard": "ficka"
+          "hard": "gallring"
         }
       }
     }
@@ -2289,7 +2289,7 @@
         "hints": {
           "easy": "axelrem",
           "normal": "nycklar",
-          "hard": "innehåll"
+          "hard": "rotande"
         }
       }
     }
@@ -2310,7 +2310,7 @@
         "hints": {
           "easy": "hästsvans",
           "normal": "resår",
-          "hard": "handled"
+          "hard": "töjgräns"
         }
       }
     }
@@ -2331,7 +2331,7 @@
         "hints": {
           "easy": "matlagning",
           "normal": "spis",
-          "hard": "diskho"
+          "hard": "arbetsflöde"
         }
       }
     }
@@ -2352,7 +2352,7 @@
         "hints": {
           "easy": "säng",
           "normal": "sömn",
-          "hard": "väckarklocka"
+          "hard": "mörkläggning"
         }
       }
     }
@@ -2373,7 +2373,7 @@
         "hints": {
           "easy": "soffa",
           "normal": "umgänge",
-          "hard": "fjärrkontroll"
+          "hard": "ljudbild"
         }
       }
     }
@@ -2394,7 +2394,7 @@
         "hints": {
           "easy": "måltid",
           "normal": "bord",
-          "hard": "dukning"
+          "hard": "efterprat"
         }
       }
     }
@@ -2415,7 +2415,7 @@
         "hints": {
           "easy": "dusch",
           "normal": "handfat",
-          "hard": "spegel"
+          "hard": "kallras"
         }
       }
     }
@@ -2436,7 +2436,7 @@
         "hints": {
           "easy": "besök",
           "normal": "övernattning",
-          "hard": "reserv"
+          "hard": "säsongsbruk"
         }
       }
     }
@@ -2457,7 +2457,7 @@
         "hints": {
           "easy": "ytterdörr",
           "normal": "skor",
-          "hard": "avhängning"
+          "hard": "genomströmning"
         }
       }
     }
@@ -2478,7 +2478,7 @@
         "hints": {
           "easy": "tvätt",
           "normal": "centrifugering",
-          "hard": "sköljning"
+          "hard": "könummer"
         }
       }
     }
@@ -2499,7 +2499,7 @@
         "hints": {
           "easy": "garderob",
           "normal": "galgar",
-          "hard": "hyllor"
+          "hard": "inventering"
         }
       }
     }
@@ -2520,7 +2520,7 @@
         "hints": {
           "easy": "torrvaror",
           "normal": "mjöl",
-          "hard": "förråd"
+          "hard": "omlopp"
         }
       }
     }
@@ -2541,7 +2541,7 @@
         "hints": {
           "easy": "taklucka",
           "normal": "takbjälkar",
-          "hard": "förvaring"
+          "hard": "bjälklagslast"
         }
       }
     }
@@ -2562,7 +2562,7 @@
         "hints": {
           "easy": "underjord",
           "normal": "trappa",
-          "hard": "svalka"
+          "hard": "kapillärkraft"
         }
       }
     }
@@ -2583,7 +2583,7 @@
         "hints": {
           "easy": "värmepanna",
           "normal": "uppvärmning",
-          "hard": "rör"
+          "hard": "beredskap"
         }
       }
     }
@@ -2604,7 +2604,7 @@
         "hints": {
           "easy": "bil",
           "normal": "port",
-          "hard": "parkering"
+          "hard": "tomgång"
         }
       }
     }
@@ -2627,7 +2627,7 @@
         "hints": {
           "easy": "fönster",
           "normal": "solljus",
-          "hard": "förlängning"
+          "hard": "övertemperatur"
         }
       }
     }
@@ -2648,7 +2648,7 @@
         "hints": {
           "easy": "stövlar",
           "normal": "lera",
-          "hard": "avskrapning"
+          "hard": "golvbrunn"
         }
       }
     }
@@ -2669,7 +2669,7 @@
         "hints": {
           "easy": "distansarbete",
           "normal": "skrivbord",
-          "hard": "videomöte"
+          "hard": "hörbarhet"
         }
       }
     }
@@ -2690,7 +2690,7 @@
         "hints": {
           "easy": "leksaker",
           "normal": "golvyta",
-          "hard": "stök"
+          "hard": "plocktid"
         }
       }
     }
@@ -2711,7 +2711,7 @@
         "hints": {
           "easy": "spjälsäng",
           "normal": "skötbord",
-          "hard": "godnatt"
+          "hard": "närhetsbehov"
         }
       }
     }
@@ -2732,7 +2732,7 @@
         "hints": {
           "easy": "lektioner",
           "normal": "skolbänkar",
-          "hard": "elever"
+          "hard": "siktlinje"
         }
       }
     }
@@ -2755,7 +2755,7 @@
         "hints": {
           "easy": "personal",
           "normal": "rast",
-          "hard": "kaffe"
+          "hard": "avbrott"
         }
       }
     }
@@ -2778,7 +2778,7 @@
         "hints": {
           "easy": "skolledning",
           "normal": "samtal",
-          "hard": "beslut"
+          "hard": "kallelse"
         }
       }
     }
@@ -2799,7 +2799,7 @@
         "hints": {
           "easy": "lån",
           "normal": "tystnad",
-          "hard": "hyllor"
+          "hard": "läsfrämjande"
         }
       }
     }
@@ -2822,7 +2822,7 @@
         "hints": {
           "easy": "lunch",
           "normal": "matbricka",
-          "hard": "kö"
+          "hard": "portionsplanering"
         }
       }
     }
@@ -2843,7 +2843,7 @@
         "hints": {
           "easy": "ribbstolar",
           "normal": "idrott",
-          "hard": "boll"
+          "hard": "golvsvikt"
         }
       }
     }
@@ -2864,7 +2864,7 @@
         "hints": {
           "easy": "klädbyte",
           "normal": "skåp",
-          "hard": "bänkar"
+          "hard": "övergångstid"
         }
       }
     }
@@ -2885,7 +2885,7 @@
         "hints": {
           "easy": "plåster",
           "normal": "hälsa",
-          "hard": "undersökning"
+          "hard": "sekretess"
         }
       }
     }
@@ -2906,7 +2906,7 @@
         "hints": {
           "easy": "färg",
           "normal": "penslar",
-          "hard": "skapande"
+          "hard": "torktid"
         }
       }
     }
@@ -2927,7 +2927,7 @@
         "hints": {
           "easy": "snickeri",
           "normal": "hyvel",
-          "hard": "spån"
+          "hard": "klingljud"
         }
       }
     }
@@ -2948,7 +2948,7 @@
         "hints": {
           "easy": "sömnad",
           "normal": "symaskin",
-          "hard": "tyg"
+          "hard": "trådspänning"
         }
       }
     }
@@ -2969,7 +2969,7 @@
         "hints": {
           "easy": "experiment",
           "normal": "skyddsglasögon",
-          "hard": "gas"
+          "hard": "frånluft"
         }
       }
     }
@@ -2990,7 +2990,7 @@
         "hints": {
           "easy": "inloggning",
           "normal": "tangentbord",
-          "hard": "sittplatser"
+          "hard": "uppdatering"
         }
       }
     }
@@ -3011,7 +3011,7 @@
         "hints": {
           "easy": "scen",
           "normal": "samling",
-          "hard": "publik"
+          "hard": "akustik"
         }
       }
     }
@@ -3032,7 +3032,7 @@
         "hints": {
           "easy": "administration",
           "normal": "blanketter",
-          "hard": "besök"
+          "hard": "diarieföring"
         }
       }
     }
@@ -3053,7 +3053,7 @@
         "hints": {
           "easy": "rengöring",
           "normal": "dosering",
-          "hard": "skum"
+          "hard": "vattenhårdhet"
         }
       }
     }
@@ -3074,7 +3074,7 @@
         "hints": {
           "easy": "mjukhet",
           "normal": "doft",
-          "hard": "dosering"
+          "hard": "uppsugningsförmåga"
         }
       }
     }
@@ -3095,7 +3095,7 @@
         "hints": {
           "easy": "förbehandling",
           "normal": "gnuggning",
-          "hard": "spill"
+          "hard": "provyta"
         }
       }
     }
@@ -3116,7 +3116,7 @@
         "hints": {
           "easy": "centrifug",
           "normal": "trumma",
-          "hard": "vatten"
+          "hard": "lastbalans"
         }
       }
     }
@@ -3137,7 +3137,7 @@
         "hints": {
           "easy": "ludd",
           "normal": "trumma",
-          "hard": "varmluft"
+          "hard": "krympmån"
         }
       }
     }
@@ -3158,7 +3158,7 @@
         "hints": {
           "easy": "galgar",
           "normal": "varmluft",
-          "hard": "dropp"
+          "hard": "kondensrisk"
         }
       }
     }
@@ -3179,7 +3179,7 @@
         "hints": {
           "easy": "utfällbar",
           "normal": "luftning",
-          "hard": "pinnar"
+          "hard": "sidvind"
         }
       }
     }
@@ -3200,7 +3200,7 @@
         "hints": {
           "easy": "nypor",
           "normal": "upphängning",
-          "hard": "vind"
+          "hard": "nedböjning"
         }
       }
     }
@@ -3223,7 +3223,7 @@
         "hints": {
           "easy": "fjäder",
           "normal": "upphängning",
-          "hard": "grepp"
+          "hard": "avtryck"
         }
       }
     }
@@ -3244,7 +3244,7 @@
         "hints": {
           "easy": "släta",
           "normal": "ånga",
-          "hard": "textilvård"
+          "hard": "kontaktvärme"
         }
       }
     }
@@ -3265,7 +3265,7 @@
         "hints": {
           "easy": "fällbar",
           "normal": "pressning",
-          "hard": "överdrag"
+          "hard": "stabilitet"
         }
       }
     }
@@ -3286,7 +3286,7 @@
         "hints": {
           "easy": "smutstvätt",
           "normal": "bärhandtag",
-          "hard": "sortering"
+          "hard": "volymgräns"
         }
       }
     }
@@ -3309,7 +3309,7 @@
         "hints": {
           "easy": "fintvätt",
           "normal": "dragkedja",
-          "hard": "sortering"
+          "hard": "snärjning"
         }
       }
     }
@@ -3330,7 +3330,7 @@
         "hints": {
           "easy": "missfärgning",
           "normal": "kulörtvätt",
-          "hard": "överföring"
+          "hard": "jonattraktion"
         }
       }
     }
@@ -3353,7 +3353,7 @@
         "hints": {
           "easy": "hår",
           "normal": "tejp",
-          "hard": "rullning"
+          "hard": "avrivningskant"
         }
       }
     }
@@ -3376,7 +3376,7 @@
         "hints": {
           "easy": "ludd",
           "normal": "rakblad",
-          "hard": "stickat"
+          "hard": "friktion"
         }
       }
     }
@@ -3397,7 +3397,7 @@
         "hints": {
           "easy": "ånga",
           "normal": "veck",
-          "hard": "hängande"
+          "hard": "vattenkvalitet"
         }
       }
     }
@@ -3418,7 +3418,7 @@
         "hints": {
           "easy": "stadga",
           "normal": "krage",
-          "hard": "pressning"
+          "hard": "inarbetning"
         }
       }
     }
@@ -3439,7 +3439,7 @@
         "hints": {
           "easy": "borst",
           "normal": "putsning",
-          "hard": "söm"
+          "hard": "intorkning"
         }
       }
     }
@@ -3460,7 +3460,7 @@
         "hints": {
           "easy": "läderglans",
           "normal": "polering",
-          "hard": "färg"
+          "hard": "mättnad"
         }
       }
     }
@@ -3481,7 +3481,7 @@
         "hints": {
           "easy": "läst",
           "normal": "form",
-          "hard": "skrynklor"
+          "hard": "spännkraft"
         }
       }
     }
@@ -3502,7 +3502,7 @@
         "hints": {
           "easy": "krok",
           "normal": "axlar",
-          "hard": "garderob"
+          "hard": "axelbredd"
         }
       }
     }
@@ -3523,7 +3523,7 @@
         "hints": {
           "easy": "separation",
           "normal": "ull",
-          "hard": "studs"
+          "hard": "luftflöde"
         }
       }
     }
@@ -3546,7 +3546,7 @@
         "hints": {
           "easy": "symboler",
           "normal": "temperatur",
-          "hard": "söm"
+          "hard": "avklippning"
         }
       }
     }
@@ -3567,7 +3567,7 @@
         "hints": {
           "easy": "valsar",
           "normal": "lakan",
-          "hard": "press"
+          "hard": "matningsvinkel"
         }
       }
     }
@@ -3588,7 +3588,7 @@
         "hints": {
           "easy": "socklagning",
           "normal": "trä",
-          "hard": "stöd"
+          "hard": "trådinfästning"
         }
       }
     }
@@ -3612,7 +3612,7 @@
         "hints": {
           "easy": "sopa",
           "normal": "skaft",
-          "hard": "förråd"
+          "hard": "sidobelastning"
         }
       }
     }
@@ -3636,7 +3636,7 @@
         "hints": {
           "easy": "smulor",
           "normal": "uppsamling",
-          "hard": "skräp"
+          "hard": "kantglipa"
         }
       }
     }
@@ -3660,7 +3660,7 @@
         "hints": {
           "easy": "golvtvätt",
           "normal": "hink",
-          "hard": "vridning"
+          "hard": "vattenfilm"
         }
       }
     }
@@ -3682,7 +3682,7 @@
         "hints": {
           "easy": "fjädrar",
           "normal": "hylla",
-          "hard": "lättstädning"
+          "hard": "höjdled"
         }
       }
     }
@@ -3704,7 +3704,7 @@
         "hints": {
           "easy": "skrubbning",
           "normal": "golv",
-          "hard": "tryck"
+          "hard": "ytmotstånd"
         }
       }
     }
@@ -3726,7 +3726,7 @@
         "hints": {
           "easy": "slang",
           "normal": "munstycke",
-          "hard": "brummande"
+          "hard": "husdjur"
         }
       }
     }
@@ -3748,7 +3748,7 @@
         "hints": {
           "easy": "uppsamling",
           "normal": "filter",
-          "hard": "byte"
+          "hard": "genomströmning"
         }
       }
     }
@@ -3772,7 +3772,7 @@
         "hints": {
           "easy": "gummiblad",
           "normal": "ränder",
-          "hard": "putsning"
+          "hard": "överlappning"
         }
       }
     }
@@ -3796,7 +3796,7 @@
         "hints": {
           "easy": "klosett",
           "normal": "skål",
-          "hard": "hygien"
+          "hard": "avdroppning"
         }
       }
     }
@@ -3820,7 +3820,7 @@
         "hints": {
           "easy": "fintrådig",
           "normal": "repfri",
-          "hard": "damm"
+          "hard": "laddningsskillnad"
         }
       }
     }
@@ -3844,7 +3844,7 @@
         "hints": {
           "easy": "skrubb",
           "normal": "porös",
-          "hard": "disk"
+          "hard": "ytrepor"
         }
       }
     }
@@ -3868,7 +3868,7 @@
         "hints": {
           "easy": "handskydd",
           "normal": "städning",
-          "hard": "vatten"
+          "hard": "fingerfärdighet"
         }
       }
     }
@@ -3892,7 +3892,7 @@
         "hints": {
           "easy": "avfall",
           "normal": "knut",
-          "hard": "läckage"
+          "hard": "luktspärr"
         }
       }
     }
@@ -3914,7 +3914,7 @@
         "hints": {
           "easy": "fotöppning",
           "normal": "lock",
-          "hard": "skräp"
+          "hard": "återfjäder"
         }
       }
     }
@@ -3936,7 +3936,7 @@
         "hints": {
           "easy": "sugkopp",
           "normal": "avloppsstopp",
-          "hard": "pumpning"
+          "hard": "tätkontakt"
         }
       }
     }
@@ -3960,7 +3960,7 @@
         "hints": {
           "easy": "ränder",
           "normal": "spray",
-          "hard": "speglar"
+          "hard": "avdunstning"
         }
       }
     }
@@ -3982,7 +3982,7 @@
         "hints": {
           "easy": "beläggning",
           "normal": "vinäger",
-          "hard": "vattenkokare"
+          "hard": "genomrinning"
         }
       }
     }
@@ -4006,7 +4006,7 @@
         "hints": {
           "easy": "glans",
           "normal": "trä",
-          "hard": "torkning"
+          "hard": "punktprov"
         }
       }
     }
@@ -4030,7 +4030,7 @@
         "hints": {
           "easy": "fettlösning",
           "normal": "skum",
-          "hard": "svamp"
+          "hard": "spädning"
         }
       }
     }
@@ -4054,7 +4054,7 @@
         "hints": {
           "easy": "dosbit",
           "normal": "diskning",
-          "hard": "upplösning"
+          "hard": "fuktskada"
         }
       }
     }
@@ -4078,7 +4078,7 @@
         "hints": {
           "easy": "rumsdoft",
           "normal": "dimma",
-          "hard": "lukt"
+          "hard": "bruksdos"
         }
       }
     }
@@ -4100,7 +4100,7 @@
         "hints": {
           "easy": "uppsugning",
           "normal": "spill",
-          "hard": "avrivning"
+          "hard": "förbrukning"
         }
       }
     }
@@ -4124,7 +4124,7 @@
         "hints": {
           "easy": "badrum",
           "normal": "rulle",
-          "hard": "spolning"
+          "hard": "uppluckring"
         }
       }
     }
@@ -4148,7 +4148,7 @@
         "hints": {
           "easy": "nysning",
           "normal": "snuva",
-          "hard": "ficka"
+          "hard": "dubbellager"
         }
       }
     }
@@ -4170,7 +4170,7 @@
         "hints": {
           "easy": "fuktig",
           "normal": "kladd",
-          "hard": "förpackning"
+          "hard": "förslutning"
         }
       }
     }
@@ -4192,7 +4192,7 @@
         "hints": {
           "easy": "frotté",
           "normal": "dusch",
-          "hard": "fukt"
+          "hard": "absorptionsgrad"
         }
       }
     }
@@ -4214,7 +4214,7 @@
         "hints": {
           "easy": "ansiktstvätt",
           "normal": "fukt",
-          "hard": "hygien"
+          "hard": "omvikning"
         }
       }
     }
@@ -4238,7 +4238,7 @@
         "hints": {
           "easy": "golv",
           "normal": "halkskydd",
-          "hard": "fötter"
+          "hard": "ytgrepp"
         }
       }
     }
@@ -4260,7 +4260,7 @@
         "hints": {
           "easy": "stänk",
           "normal": "ringar",
-          "hard": "opak"
+          "hard": "insugning"
         }
       }
     }
@@ -4284,7 +4284,7 @@
         "hints": {
           "easy": "flytande",
           "normal": "tryck",
-          "hard": "dosering"
+          "hard": "returventil"
         }
       }
     }
@@ -4308,7 +4308,7 @@
         "hints": {
           "easy": "avrinning",
           "normal": "handfat",
-          "hard": "tvålrester"
+          "hard": "glidning"
         }
       }
     }
@@ -4332,7 +4332,7 @@
         "hints": {
           "easy": "handtvätt",
           "normal": "lödder",
-          "hard": "hal"
+          "hard": "nötning"
         }
       }
     }
@@ -4356,7 +4356,7 @@
         "hints": {
           "easy": "kroppstvätt",
           "normal": "flaska",
-          "hard": "parfym"
+          "hard": "hudbarriär"
         }
       }
     }
@@ -4378,7 +4378,7 @@
         "hints": {
           "easy": "hårtvätt",
           "normal": "hårbotten",
-          "hard": "lödder"
+          "hard": "vattenmängd"
         }
       }
     }
@@ -4402,7 +4402,7 @@
         "hints": {
           "easy": "utredning",
           "normal": "mjukhet",
-          "hard": "sköljning"
+          "hard": "glidförmåga"
         }
       }
     }
@@ -4424,7 +4424,7 @@
         "hints": {
           "easy": "fluor",
           "normal": "mint",
-          "hard": "klinik"
+          "hard": "slipmedel"
         }
       }
     }
@@ -4446,7 +4446,7 @@
         "hints": {
           "easy": "borst",
           "normal": "mun",
-          "hard": "handtag"
+          "hard": "slitagegräns"
         }
       }
     }
@@ -4468,7 +4468,7 @@
         "hints": {
           "easy": "mellanrum",
           "normal": "tandkött",
-          "hard": "vaxad"
+          "hard": "töjning"
         }
       }
     }
@@ -4492,7 +4492,7 @@
         "hints": {
           "easy": "gurgla",
           "normal": "flaska",
-          "hard": "andedräkt"
+          "hard": "kontakttid"
         }
       }
     }
@@ -4514,7 +4514,7 @@
         "hints": {
           "easy": "tandglipa",
           "normal": "borsthuvud",
-          "hard": "cylinder"
+          "hard": "vinkling"
         }
       }
     }
@@ -4538,7 +4538,7 @@
         "hints": {
           "easy": "vadd",
           "normal": "öron",
-          "hard": "kosmetik"
+          "hard": "punktarbete"
         }
       }
     }

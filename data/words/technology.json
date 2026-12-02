@@ -17,7 +17,7 @@
         "hints": {
           "easy": "Kassa",
           "normal": "Avläsning",
-          "hard": "Produktnummer"
+          "hard": "Etikettskada"
         }
       }
     }
@@ -40,7 +40,7 @@
         "hints": {
           "easy": "Fotoimport",
           "normal": "Kortplats",
-          "hard": "Bildsamling"
+          "hard": "Skrivspärr"
         }
       }
     }
@@ -63,7 +63,7 @@
         "hints": {
           "easy": "Bildyta",
           "normal": "Upplösning",
-          "hard": "Bildfrekvens"
+          "hard": "Nackvinkel"
         }
       }
     }
@@ -86,7 +86,7 @@
         "hints": {
           "easy": "Pekare",
           "normal": "Rullhjul",
-          "hard": "Underlag"
+          "hard": "Handledsstöd"
         }
       }
     }
@@ -109,7 +109,7 @@
         "hints": {
           "easy": "Beräkningar",
           "normal": "Kärnor",
-          "hard": "Instruktioner"
+          "hard": "Värmestrypning"
         }
       }
     }
@@ -130,7 +130,7 @@
         "hints": {
           "easy": "Skrivbord",
           "normal": "Datorlåda",
-          "hard": "Expansionskort"
+          "hard": "Golvdamm"
         }
       }
     }
@@ -153,7 +153,7 @@
         "hints": {
           "easy": "Bildskärmskabel",
           "normal": "Videosignal",
-          "hard": "Bildfrekvens"
+          "hard": "Låsflik"
         }
       }
     }
@@ -176,7 +176,7 @@
         "hints": {
           "easy": "Anslutningsbas",
           "normal": "Tillbehör",
-          "hard": "Sladdar"
+          "hard": "Kabelavlastning"
         }
       }
     }
@@ -199,7 +199,7 @@
         "hints": {
           "easy": "Flyttbart",
           "normal": "Filer",
-          "hard": "Presentation"
+          "hard": "Ficktömning"
         }
       }
     }
@@ -220,7 +220,7 @@
         "hints": {
           "easy": "Sparikon",
           "normal": "Magnetlagring",
-          "hard": "Överskrivning"
+          "hard": "Metallspjäll"
         }
       }
     }
@@ -241,7 +241,7 @@
         "hints": {
           "easy": "Rendering",
           "normal": "Texturer",
-          "hard": "Fläktar"
+          "hard": "Spoltjut"
         }
       }
     }
@@ -265,7 +265,7 @@
         "hints": {
           "easy": "Rotationsskivor",
           "normal": "Läshuvud",
-          "hard": "Magnetism"
+          "hard": "Vibrationsisolering"
         }
       }
     }
@@ -286,7 +286,7 @@
         "hints": {
           "easy": "Metallribbor",
           "normal": "Värmeavgivning",
-          "hard": "Ytarea"
+          "hard": "Dammtuss"
         }
       }
     }
@@ -309,7 +309,7 @@
         "hints": {
           "easy": "Bläckstråle",
           "normal": "Påfyllning",
-          "hard": "Munstycke"
+          "hard": "Provark"
         }
       }
     }
@@ -330,7 +330,7 @@
         "hints": {
           "easy": "Bokstäver",
           "normal": "Mellanslag",
-          "hard": "Fingrar"
+          "hard": "Smulor"
         }
       }
     }
@@ -353,7 +353,7 @@
         "hints": {
           "easy": "Knapptext",
           "normal": "Avtagbar",
-          "hard": "Fingertopp"
+          "hard": "Slitageglans"
         }
       }
     }
@@ -376,7 +376,7 @@
         "hints": {
           "easy": "Datorväxling",
           "normal": "Bildsignal",
-          "hard": "Skrivbord"
+          "hard": "Kabelbunt"
         }
       }
     }
@@ -399,7 +399,7 @@
         "hints": {
           "easy": "Hopfällbar",
           "normal": "Batteridrift",
-          "hard": "Knä"
+          "hard": "Lårvärme"
         }
       }
     }
@@ -420,7 +420,7 @@
         "hints": {
           "easy": "Kamera",
           "normal": "Lagring",
-          "hard": "Foton"
+          "hard": "Reservficka"
         }
       }
     }
@@ -443,7 +443,7 @@
         "hints": {
           "easy": "Komponentplatser",
           "normal": "Sockel",
-          "hard": "Kopparspår"
+          "hard": "Avståndsskruv"
         }
       }
     }
@@ -466,7 +466,7 @@
         "hints": {
           "easy": "Skivläsning",
           "normal": "Laser",
-          "hard": "Släde"
+          "hard": "Rotationsljud"
         }
       }
     }
@@ -489,7 +489,7 @@
         "hints": {
           "easy": "Datorlåda",
           "normal": "Montering",
-          "hard": "Luftflöde"
+          "hard": "Ljudisolering"
         }
       }
     }
@@ -512,7 +512,7 @@
         "hints": {
           "easy": "Luftflöde",
           "normal": "Temperatur",
-          "hard": "Belastning"
+          "hard": "Dammfilter"
         }
       }
     }
@@ -535,7 +535,7 @@
         "hints": {
           "easy": "Strömmatning",
           "normal": "Kabelhärva",
-          "hard": "Effekt"
+          "hard": "Spänningsrippel"
         }
       }
     }
@@ -556,7 +556,7 @@
         "hints": {
           "easy": "Utskrift",
           "normal": "Papper",
-          "hard": "Kö"
+          "hard": "Sidmarginal"
         }
       }
     }
@@ -579,7 +579,7 @@
         "hints": {
           "easy": "Minnesmodul",
           "normal": "Gigabyte",
-          "hard": "Flikar"
+          "hard": "Växlingsfil"
         }
       }
     }
@@ -602,7 +602,7 @@
         "hints": {
           "easy": "Dokument",
           "normal": "Glasskiva",
-          "hard": "Ljuslinje"
+          "hard": "Dammprick"
         }
       }
     }
@@ -626,7 +626,7 @@
         "hints": {
           "easy": "Stiftkontakt",
           "normal": "Styrutrustning",
-          "hard": "Seriell"
+          "hard": "Teckenram"
         }
       }
     }
@@ -649,7 +649,7 @@
         "hints": {
           "easy": "Lagring",
           "normal": "Starttid",
-          "hard": "Tystnad"
+          "hard": "Skrivslitage"
         }
       }
     }
@@ -670,7 +670,7 @@
         "hints": {
           "easy": "Ljudsignal",
           "normal": "Högtalare",
-          "hard": "Kortplats"
+          "hard": "Jordbrum"
         }
       }
     }
@@ -693,7 +693,7 @@
         "hints": {
           "easy": "Handskrift",
           "normal": "Pekskärm",
-          "hard": "Tryckstyrka"
+          "hard": "Handlovstryck"
         }
       }
     }
@@ -714,7 +714,7 @@
         "hints": {
           "easy": "Pekskärm",
           "normal": "Bokformat",
-          "hard": "Film"
+          "hard": "Soffläsning"
         }
       }
     }
@@ -737,7 +737,7 @@
         "hints": {
           "easy": "Värmeledning",
           "normal": "Ojämnheter",
-          "hard": "Montering"
+          "hard": "Uttorkning"
         }
       }
     }
@@ -760,7 +760,7 @@
         "hints": {
           "easy": "Modellbygge",
           "normal": "Plasttråd",
-          "hard": "Lager"
+          "hard": "Stödgeometri"
         }
       }
     }
@@ -783,7 +783,7 @@
         "hints": {
           "easy": "Pulver",
           "normal": "Laserskrivare",
-          "hard": "Sidantal"
+          "hard": "Skakning"
         }
       }
     }
@@ -806,7 +806,7 @@
         "hints": {
           "easy": "Gester",
           "normal": "Pekare",
-          "hard": "Handled"
+          "hard": "Ytpolering"
         }
       }
     }
@@ -829,7 +829,7 @@
         "hints": {
           "easy": "Tumstyrning",
           "normal": "Rullning",
-          "hard": "Pekare"
+          "hard": "Smutsring"
         }
       }
     }
@@ -853,7 +853,7 @@
         "hints": {
           "easy": "Strömavbrott",
           "normal": "Reservbatteri",
-          "hard": "Avstängning"
+          "hard": "Drifttidsmarginal"
         }
       }
     }
@@ -874,7 +874,7 @@
         "hints": {
           "easy": "Portdelning",
           "normal": "Tillbehör",
-          "hard": "Kabel"
+          "hard": "Effektbudget"
         }
       }
     }
@@ -897,7 +897,7 @@
         "hints": {
           "easy": "Skruvfäste",
           "normal": "Bildskärmskabel",
-          "hard": "Stift"
+          "hard": "Spökbild"
         }
       }
     }
@@ -920,7 +920,7 @@
         "hints": {
           "easy": "Videosamtal",
           "normal": "Skärm",
-          "hard": "Lampa"
+          "hard": "Ögonkontakt"
         }
       }
     }
@@ -943,7 +943,7 @@
         "hints": {
           "easy": "Prototypkoppling",
           "normal": "Kontaktfält",
-          "hard": "Mittspringa"
+          "hard": "Glappkontakt"
         }
       }
     }
@@ -964,7 +964,7 @@
         "hints": {
           "easy": "Laddningslagring",
           "normal": "Utjämning",
-          "hard": "Farad"
+          "hard": "Uppladdningskurva"
         }
       }
     }
@@ -987,7 +987,7 @@
         "hints": {
           "easy": "Återställningsspak",
           "normal": "Elcentral",
-          "hard": "Överström"
+          "hard": "Värmeberoende"
         }
       }
     }
@@ -1010,7 +1010,7 @@
         "hints": {
           "easy": "Antennkabel",
           "normal": "Mittledare",
-          "hard": "Skärmning"
+          "hard": "Impedanssprång"
         }
       }
     }
@@ -1033,7 +1033,7 @@
         "hints": {
           "easy": "Armbandsur",
           "normal": "Platt",
-          "hard": "Silverblank"
+          "hard": "Barnspärr"
         }
       }
     }
@@ -1056,7 +1056,7 @@
         "hints": {
           "easy": "Kvarts",
           "normal": "Frekvens",
-          "hard": "Metallkapsel"
+          "hard": "Temperaturdrift"
         }
       }
     }
@@ -1077,7 +1077,7 @@
         "hints": {
           "easy": "Enkelriktning",
           "normal": "Växelström",
-          "hard": "Spänningsfall"
+          "hard": "Nollgenomgång"
         }
       }
     }
@@ -1101,7 +1101,7 @@
         "hints": {
           "easy": "Reflekterande",
           "normal": "Strömsnål",
-          "hard": "Stillbild"
+          "hard": "Efterbild"
         }
       }
     }
@@ -1124,7 +1124,7 @@
         "hints": {
           "easy": "Böcker",
           "normal": "Solljus",
-          "hard": "Bibliotek"
+          "hard": "Bokstavsstorlek"
         }
       }
     }
@@ -1147,7 +1147,7 @@
         "hints": {
           "easy": "Hörselgång",
           "normal": "Laddfodral",
-          "hard": "Förslutning"
+          "hard": "Öronvax"
         }
       }
     }
@@ -1170,7 +1170,7 @@
         "hints": {
           "easy": "Pipljud",
           "normal": "Varning",
-          "hard": "Timer"
+          "hard": "Nattläge"
         }
       }
     }
@@ -1193,7 +1193,7 @@
         "hints": {
           "easy": "Smälttråd",
           "normal": "Överström",
-          "hard": "Ersättning"
+          "hard": "Reservdelsfack"
         }
       }
     }
@@ -1216,7 +1216,7 @@
         "hints": {
           "easy": "Bildöverföring",
           "normal": "Spelkonsol",
-          "hard": "Adapter"
+          "hard": "Formatförhandling"
         }
       }
     }
@@ -1239,7 +1239,7 @@
         "hints": {
           "easy": "Omslutande",
           "normal": "Kåpor",
-          "hard": "Bygel"
+          "hard": "Glasögonskalmar"
         }
       }
     }
@@ -1262,7 +1262,7 @@
         "hints": {
           "easy": "Värmekrympning",
           "normal": "Isolering",
-          "hard": "Skarv"
+          "hard": "Limskikt"
         }
       }
     }
@@ -1285,7 +1285,7 @@
         "hints": {
           "easy": "Lindning",
           "normal": "Magnetfält",
-          "hard": "Ström"
+          "hard": "Motspänning"
         }
       }
     }
@@ -1308,7 +1308,7 @@
         "hints": {
           "easy": "Indikatorlampa",
           "normal": "Polaritet",
-          "hard": "Halvledare"
+          "hard": "Färgtemperatur"
         }
       }
     }
@@ -1331,7 +1331,7 @@
         "hints": {
           "easy": "Uppladdningsbar",
           "normal": "Mobiltelefon",
-          "hard": "Cykler"
+          "hard": "Laddningsgräns"
         }
       }
     }
@@ -1352,7 +1352,7 @@
         "hints": {
           "easy": "Mätspetsar",
           "normal": "Spänning",
-          "hard": "Kontinuitet"
+          "hard": "Proppsäkring"
         }
       }
     }
@@ -1375,7 +1375,7 @@
         "hints": {
           "easy": "Snäppfäste",
           "normal": "Brandvarnare",
-          "hard": "Rektangel"
+          "hard": "Fickmynt"
         }
       }
     }
@@ -1398,7 +1398,7 @@
         "hints": {
           "easy": "Självlysande",
           "normal": "Svärta",
-          "hard": "Kontrast"
+          "hard": "Pixelvila"
         }
       }
     }
@@ -1419,7 +1419,7 @@
         "hints": {
           "easy": "Vågform",
           "normal": "Signal",
-          "hard": "Tidbas"
+          "hard": "Triggtröskel"
         }
       }
     }
@@ -1440,7 +1440,7 @@
         "hints": {
           "easy": "Ljusmätning",
           "normal": "Infrarött",
-          "hard": "Skugga"
+          "hard": "Mörkerström"
         }
       }
     }
@@ -1461,7 +1461,7 @@
         "hints": {
           "easy": "Volymratt",
           "normal": "Glidkontakt",
-          "hard": "Spänning"
+          "hard": "Signalknaster"
         }
       }
     }
@@ -1485,7 +1485,7 @@
         "hints": {
           "easy": "Reservladdning",
           "normal": "Batteri",
-          "hard": "Resa"
+          "hard": "Viktgräns"
         }
       }
     }
@@ -1509,7 +1509,7 @@
         "hints": {
           "easy": "Lödpunkter",
           "normal": "Ledningsbanor",
-          "hard": "Elektronik"
+          "hard": "Kantfräs"
         }
       }
     }
@@ -1530,7 +1530,7 @@
         "hints": {
           "easy": "Filmduk",
           "normal": "Lins",
-          "hard": "Mörkläggning"
+          "hard": "Takfäste"
         }
       }
     }
@@ -1551,7 +1551,7 @@
         "hints": {
           "easy": "Dörrklocka",
           "normal": "Fjäder",
-          "hard": "Finger"
+          "hard": "Kontaktstuds"
         }
       }
     }
@@ -1575,7 +1575,7 @@
         "hints": {
           "easy": "Dörrsensor",
           "normal": "Metallblad",
-          "hard": "Glaskapsel"
+          "hard": "Avståndstolerans"
         }
       }
     }
@@ -1598,7 +1598,7 @@
         "hints": {
           "easy": "Magnetspole",
           "normal": "Brytarkontakt",
-          "hard": "Styrsignal"
+          "hard": "Hållkrets"
         }
       }
     }
@@ -1621,7 +1621,7 @@
         "hints": {
           "easy": "Volymknapp",
           "normal": "Kanalbyte",
-          "hard": "Soffkudde"
+          "hard": "Siktlinje"
         }
       }
     }
@@ -1644,7 +1644,7 @@
         "hints": {
           "easy": "Färgringar",
           "normal": "Strömbegränsning",
-          "hard": "Ohm"
+          "hard": "Temperaturkoefficient"
         }
       }
     }
@@ -1668,7 +1668,7 @@
         "hints": {
           "easy": "Vinkelmätning",
           "normal": "Axel",
-          "hard": "Utslag"
+          "hard": "Referensnollpunkt"
         }
       }
     }
@@ -1691,7 +1691,7 @@
         "hints": {
           "easy": "Styrarm",
           "normal": "Radiostyrning",
-          "hard": "Återkoppling"
+          "hard": "Dödband"
         }
       }
     }
@@ -1714,7 +1714,7 @@
         "hints": {
           "easy": "Digitalur",
           "normal": "Sifferfält",
-          "hard": "Streck"
+          "hard": "Avläsningsvinkel"
         }
       }
     }
@@ -1737,7 +1737,7 @@
         "hints": {
           "easy": "Appar",
           "normal": "Kamera",
-          "hard": "Hemskärm"
+          "hard": "Fickludd"
         }
       }
     }
@@ -1758,7 +1758,7 @@
         "hints": {
           "easy": "Stegräkning",
           "normal": "Aviseringar",
-          "hard": "Vibrationer"
+          "hard": "Hudkontakt"
         }
       }
     }
@@ -1779,7 +1779,7 @@
         "hints": {
           "easy": "Lödfog",
           "normal": "Smältning",
-          "hard": "Fästpunkt"
+          "hard": "Flytmedelsrest"
         }
       }
     }
@@ -1803,7 +1803,7 @@
         "hints": {
           "easy": "TV-ljud",
           "normal": "Dialog",
-          "hard": "Avlång"
+          "hard": "Läppsynk"
         }
       }
     }
@@ -1824,7 +1824,7 @@
         "hints": {
           "easy": "Ljuduppspelning",
           "normal": "Membran",
-          "hard": "Lufttryck"
+          "hard": "Rumsresonans"
         }
       }
     }
@@ -1845,7 +1845,7 @@
         "hints": {
           "easy": "Positionssteg",
           "normal": "Utskriftshuvud",
-          "hard": "Spolar"
+          "hard": "Resonans"
         }
       }
     }
@@ -1870,7 +1870,7 @@
         "hints": {
           "easy": "Kanalbyte",
           "normal": "Bildruta",
-          "hard": "Soffa"
+          "hard": "Tittartal"
         }
       }
     }
@@ -1893,7 +1893,7 @@
         "hints": {
           "easy": "Temperaturgivare",
           "normal": "Resistansvärde",
-          "hard": "Mätsond"
+          "hard": "Självuppvärmning"
         }
       }
     }
@@ -1916,7 +1916,7 @@
         "hints": {
           "easy": "Strömspak",
           "normal": "Omkoppling",
-          "hard": "Läge"
+          "hard": "Väggöppning"
         }
       }
     }
@@ -1939,7 +1939,7 @@
         "hints": {
           "easy": "Spänningsomvandling",
           "normal": "Lindningar",
-          "hard": "Järnkärna"
+          "hard": "Tomgångsbrum"
         }
       }
     }
@@ -1960,7 +1960,7 @@
         "hints": {
           "easy": "Förstärkning",
           "normal": "Halvledare",
-          "hard": "Miljarder"
+          "hard": "Viloström"
         }
       }
     }
@@ -1983,7 +1983,7 @@
         "hints": {
           "easy": "Vändbar",
           "normal": "Laddning",
-          "hard": "Kontakt"
+          "hard": "Förhandlingsprofil"
         }
       }
     }
@@ -2006,7 +2006,7 @@
         "hints": {
           "easy": "Spänningsstabilisering",
           "normal": "Matning",
-          "hard": "Återkoppling"
+          "hard": "Avfallsvärme"
         }
       }
     }
@@ -2029,7 +2029,7 @@
         "hints": {
           "easy": "Eluttag",
           "normal": "Adapter",
-          "hard": "Kabel"
+          "hard": "Tomgångsförlust"
         }
       }
     }
@@ -2053,7 +2053,7 @@
         "hints": {
           "easy": "Induktion",
           "normal": "Placering",
-          "hard": "Nattduksbord"
+          "hard": "Fodraltjocklek"
         }
       }
     }
@@ -2077,7 +2077,7 @@
         "hints": {
           "easy": "Radiosändare",
           "normal": "Täckning",
-          "hard": "Takmontering"
+          "hard": "Kanalplan"
         }
       }
     }
@@ -2100,7 +2100,7 @@
         "hints": {
           "easy": "Ombord",
           "normal": "Radiosignaler",
-          "hard": "Täckning"
+          "hard": "Offlinekarta"
         }
       }
     }
@@ -2123,7 +2123,7 @@
         "hints": {
           "easy": "Överföringskapacitet",
           "normal": "Hastighet",
-          "hard": "Abonnemang"
+          "hard": "Köbildning"
         }
       }
     }
@@ -2144,7 +2144,7 @@
         "hints": {
           "easy": "Parkoppling",
           "normal": "Högtalare",
-          "hard": "Närhet"
+          "hard": "Felsynk"
         }
       }
     }
@@ -2167,7 +2167,7 @@
         "hints": {
           "easy": "Cache",
           "normal": "Närliggande",
-          "hard": "Besökare"
+          "hard": "Belastningstopp"
         }
       }
     }
@@ -2190,7 +2190,7 @@
         "hints": {
           "easy": "Basstation",
           "normal": "Operatör",
-          "hard": "Täckning"
+          "hard": "Pendeltunnel"
         }
       }
     }
@@ -2213,7 +2213,7 @@
         "hints": {
           "easy": "Tjänsteförfrågan",
           "normal": "Webbläsare",
-          "hard": "Mottagning"
+          "hard": "Versionsskillnad"
         }
       }
     }
@@ -2234,7 +2234,7 @@
         "hints": {
           "easy": "Adresstilldelning",
           "normal": "Automatik",
-          "hard": "Lånetid"
+          "hard": "Förnyelsetid"
         }
       }
     }
@@ -2257,7 +2257,7 @@
         "hints": {
           "easy": "Adressuppslag",
           "normal": "Värdnamn",
-          "hard": "Namnserver"
+          "hard": "Mellanlagring"
         }
       }
     }
@@ -2280,7 +2280,7 @@
         "hints": {
           "easy": "Webbadress",
           "normal": "Ändelse",
-          "hard": "Registrering"
+          "hard": "Förnyelsefaktura"
         }
       }
     }
@@ -2301,7 +2301,7 @@
         "hints": {
           "easy": "Nätverkskabel",
           "normal": "Kontaktstift",
-          "hard": "Hastighet"
+          "hard": "Kabellängd"
         }
       }
     }
@@ -2325,7 +2325,7 @@
         "hints": {
           "easy": "Elledningar",
           "normal": "Uttagsadapter",
-          "hard": "Förlängningslist"
+          "hard": "Säkringsgrupp"
         }
       }
     }
@@ -2349,7 +2349,7 @@
         "hints": {
           "easy": "Ljuspulser",
           "normal": "Glasstrå",
-          "hard": "Internet"
+          "hard": "Böjradie"
         }
       }
     }
@@ -2370,7 +2370,7 @@
         "hints": {
           "easy": "Trafikfilter",
           "normal": "Regler",
-          "hard": "Undantag"
+          "hard": "Logggranskning"
         }
       }
     }
@@ -2391,7 +2391,7 @@
         "hints": {
           "easy": "Webbförfrågan",
           "normal": "Statuskod",
-          "hard": "Svar"
+          "hard": "Omdirigering"
         }
       }
     }
@@ -2414,7 +2414,7 @@
         "hints": {
           "easy": "Nätidentifiering",
           "normal": "Punktnotation",
-          "hard": "Avsändare"
+          "hard": "Platsuppslag"
         }
       }
     }
@@ -2437,7 +2437,7 @@
         "hints": {
           "easy": "Fördröjning",
           "normal": "Responstid",
-          "hard": "Millisekunder"
+          "hard": "Ryckighet"
         }
       }
     }
@@ -2460,7 +2460,7 @@
         "hints": {
           "easy": "Nätverkskort",
           "normal": "Hexadecimal",
-          "hard": "Slumpning"
+          "hard": "Tillverkarprefix"
         }
       }
     }
@@ -2483,7 +2483,7 @@
         "hints": {
           "easy": "Täckningsnoder",
           "normal": "Samarbete",
-          "hard": "Våningsplan"
+          "hard": "Trappavsats"
         }
       }
     }
@@ -2507,7 +2507,7 @@
         "hints": {
           "easy": "Delningsläge",
           "normal": "Datapott",
-          "hard": "Lösenord"
+          "hard": "Batteridränering"
         }
       }
     }
@@ -2528,7 +2528,7 @@
         "hints": {
           "easy": "Signalomvandling",
           "normal": "Internetleverantör",
-          "hard": "Linje"
+          "hard": "Bärvåg"
         }
       }
     }
@@ -2551,7 +2551,7 @@
         "hints": {
           "easy": "Gruppsändning",
           "normal": "Mottagare",
-          "hard": "Strömning"
+          "hard": "Bandbreddsbesparing"
         }
       }
     }
@@ -2574,7 +2574,7 @@
         "hints": {
           "easy": "Adressöversättning",
           "normal": "Hemnät",
-          "hard": "Port"
+          "hard": "Spelserver"
         }
       }
     }
@@ -2597,7 +2597,7 @@
         "hints": {
           "easy": "Filserver",
           "normal": "Fotoarkiv",
-          "hard": "Diskfack"
+          "hard": "Redundans"
         }
       }
     }
@@ -2620,7 +2620,7 @@
         "hints": {
           "easy": "Vidarekoppling",
           "normal": "Enhetsadress",
-          "hard": "Blinkande"
+          "hard": "Inlärningstid"
         }
       }
     }
@@ -2643,7 +2643,7 @@
         "hints": {
           "easy": "Blippa",
           "normal": "Betalning",
-          "hard": "Centimeter"
+          "hard": "Telefonfodral"
         }
       }
     }
@@ -2666,7 +2666,7 @@
         "hints": {
           "easy": "Meddelandefragment",
           "normal": "Överföring",
-          "hard": "Adress"
+          "hard": "Kötid"
         }
       }
     }
@@ -2687,7 +2687,7 @@
         "hints": {
           "easy": "Databortfall",
           "normal": "Hackande",
-          "hard": "Mätvärde"
+          "hard": "Omfrågning"
         }
       }
     }
@@ -2711,7 +2711,7 @@
         "hints": {
           "easy": "Direktutbyte",
           "normal": "Likvärdiga",
-          "hard": "Deltagare"
+          "hard": "Tillgänglighet"
         }
       }
     }
@@ -2734,7 +2734,7 @@
         "hints": {
           "easy": "Ekopaket",
           "normal": "Svarstid",
-          "hard": "Millisekunder"
+          "hard": "Rundtur"
         }
       }
     }
@@ -2755,7 +2755,7 @@
         "hints": {
           "easy": "Tjänsteadress",
           "normal": "Programtrafik",
-          "hard": "Siffra"
+          "hard": "Brandväggsundantag"
         }
       }
     }
@@ -2778,7 +2778,7 @@
         "hints": {
           "easy": "Kommunikationsregler",
           "normal": "Meddelanden",
-          "hard": "Överenskommelse"
+          "hard": "Kompatibilitet"
         }
       }
     }
@@ -2802,7 +2802,7 @@
         "hints": {
           "easy": "Mellanhand",
           "normal": "Förfrågningar",
-          "hard": "Filter"
+          "hard": "Adressmaskering"
         }
       }
     }
@@ -2823,7 +2823,7 @@
         "hints": {
           "easy": "Trafikväg",
           "normal": "Hemnät",
-          "hard": "Internet"
+          "hard": "Tabellval"
         }
       }
     }
@@ -2844,7 +2844,7 @@
         "hints": {
           "easy": "Tjänstevärd",
           "normal": "Förfrågningar",
-          "hard": "Anslutningar"
+          "hard": "Fläktbuller"
         }
       }
     }
@@ -2865,7 +2865,7 @@
         "hints": {
           "easy": "Fjärrskal",
           "normal": "Terminal",
-          "hard": "Nyckel"
+          "hard": "Fingeravtryck"
         }
       }
     }
@@ -2888,7 +2888,7 @@
         "hints": {
           "easy": "Anslutningslista",
           "normal": "Trådlöst",
-          "hard": "Sändare"
+          "hard": "Gästlapp"
         }
       }
     }
@@ -2911,7 +2911,7 @@
         "hints": {
           "easy": "Adressdelning",
           "normal": "Nätmask",
-          "hard": "Snedstreck"
+          "hard": "Gränsbit"
         }
       }
     }
@@ -2932,7 +2932,7 @@
         "hints": {
           "easy": "Återsändning",
           "normal": "Ordningsföljd",
-          "hard": "Bekräftelse"
+          "hard": "Flödesfönster"
         }
       }
     }
@@ -2953,7 +2953,7 @@
         "hints": {
           "easy": "Certifikat",
           "normal": "Kryptering",
-          "hard": "Handslag"
+          "hard": "Klockfel"
         }
       }
     }
@@ -2976,7 +2976,7 @@
         "hints": {
           "easy": "Nätverkshopp",
           "normal": "Rutt",
-          "hard": "Fördröjning"
+          "hard": "Tidsgräns"
         }
       }
     }
@@ -2997,7 +2997,7 @@
         "hints": {
           "easy": "Förbindelselöst",
           "normal": "Livesamtal",
-          "hard": "Datagram"
+          "hard": "Jitterbuffert"
         }
       }
     }
@@ -3020,7 +3020,7 @@
         "hints": {
           "easy": "Tunnel",
           "normal": "Kryptering",
-          "hard": "Arbetsplats"
+          "hard": "Serverland"
         }
       }
     }
@@ -3043,7 +3043,7 @@
         "hints": {
           "easy": "Trådlöst",
           "normal": "Täckning",
-          "hard": "Staplar"
+          "hard": "Mikrovågsugn"
         }
       }
     }
@@ -3066,7 +3066,7 @@
         "hints": {
           "easy": "Räckvidd",
           "normal": "Dödzon",
-          "hard": "Signal"
+          "hard": "Mellanvägg"
         }
       }
     }
@@ -3089,7 +3089,7 @@
         "hints": {
           "easy": "Programgränssnitt",
           "normal": "Anrop",
-          "hard": "Version"
+          "hard": "Versionsbrott"
         }
       }
     }
@@ -3112,7 +3112,7 @@
         "hints": {
           "easy": "Textförslag",
           "normal": "Ordstart",
-          "hard": "Tecken"
+          "hard": "Rangordning"
         }
       }
     }
@@ -3135,7 +3135,7 @@
         "hints": {
           "easy": "Stavfel",
           "normal": "Ersättning",
-          "hard": "Mellanslag"
+          "hard": "Skämskudde"
         }
       }
     }
@@ -3158,7 +3158,7 @@
         "hints": {
           "easy": "Återställning",
           "normal": "Databortfall",
-          "hard": "Version"
+          "hard": "Driftstopp"
         }
       }
     }
@@ -3179,7 +3179,7 @@
         "hints": {
           "easy": "Ränder",
           "normal": "Förpackning",
-          "hard": "Siffror"
+          "hard": "Tystzon"
         }
       }
     }
@@ -3203,7 +3203,7 @@
         "hints": {
           "easy": "Sessionsdata",
           "normal": "Utgångsdatum",
-          "hard": "Webbplats"
+          "hard": "Besöksräknare"
         }
       }
     }
@@ -3226,7 +3226,7 @@
         "hints": {
           "easy": "Insticksprogram",
           "normal": "Reklamblockering",
-          "hard": "Behörigheter"
+          "hard": "Profilbyte"
         }
       }
     }
@@ -3249,7 +3249,7 @@
         "hints": {
           "easy": "Möten",
           "normal": "Veckovy",
-          "hard": "Färgblock"
+          "hard": "Tidszon"
         }
       }
     }
@@ -3270,7 +3270,7 @@
         "hints": {
           "easy": "Människokontroll",
           "normal": "Trafikljus",
-          "hard": "Ljud"
+          "hard": "Tillgänglighetsläge"
         }
       }
     }
@@ -3291,7 +3291,7 @@
         "hints": {
           "easy": "Integritetskontroll",
           "normal": "Siffervärde",
-          "hard": "Överföring"
+          "hard": "Felsannolikhet"
         }
       }
     }
@@ -3312,7 +3312,7 @@
         "hints": {
           "easy": "Inklistring",
           "normal": "Kopiering",
-          "hard": "Temporärt"
+          "hard": "Sekretessrisk"
         }
       }
     }
@@ -3335,7 +3335,7 @@
         "hints": {
           "easy": "Nätlagring",
           "normal": "Synkning",
-          "hard": "Uppladdning"
+          "hard": "Versionskrock"
         }
       }
     }
@@ -3356,7 +3356,7 @@
         "hints": {
           "easy": "Textkommandon",
           "normal": "Enter",
-          "hard": "Markör"
+          "hard": "Radhistorik"
         }
       }
     }
@@ -3377,7 +3377,7 @@
         "hints": {
           "easy": "Kodöversättning",
           "normal": "Maskinkod",
-          "hard": "Felmeddelande"
+          "hard": "Optimeringsflagga"
         }
       }
     }
@@ -3400,7 +3400,7 @@
         "hints": {
           "easy": "Svart",
           "normal": "Bländning",
-          "hard": "Kväll"
+          "hard": "Sömnrytm"
         }
       }
     }
@@ -3421,7 +3421,7 @@
         "hints": {
           "easy": "Datatabeller",
           "normal": "Register",
-          "hard": "Index"
+          "hard": "Låskonflikt"
         }
       }
     }
@@ -3445,7 +3445,7 @@
         "hints": {
           "easy": "Brytpunkt",
           "normal": "Variabel",
-          "hard": "Körning"
+          "hard": "Tillståndsbild"
         }
       }
     }
@@ -3466,7 +3466,7 @@
         "hints": {
           "easy": "Äkthetskontroll",
           "normal": "Avsändare",
-          "hard": "Integritet"
+          "hard": "Tidsstämpel"
         }
       }
     }
@@ -3490,7 +3490,7 @@
         "hints": {
           "easy": "Snabel",
           "normal": "Bilaga",
-          "hard": "Kopia"
+          "hard": "Svarskedja"
         }
       }
     }
@@ -3511,7 +3511,7 @@
         "hints": {
           "easy": "Nyckel",
           "normal": "Oläsligt",
-          "hard": "Slump"
+          "hard": "Entropi"
         }
       }
     }
@@ -3532,7 +3532,7 @@
         "hints": {
           "easy": "Filändelse",
           "normal": "Export",
-          "hard": "Struktur"
+          "hard": "Bakåtkompatibilitet"
         }
       }
     }
@@ -3555,7 +3555,7 @@
         "hints": {
           "easy": "Mappträd",
           "normal": "Bläddring",
-          "hard": "Egenskaper"
+          "hard": "Förhandsvisning"
         }
       }
     }
@@ -3578,7 +3578,7 @@
         "hints": {
           "easy": "Infektion",
           "normal": "Kamouflage",
-          "hard": "Installation"
+          "hard": "Karantän"
         }
       }
     }
@@ -3601,7 +3601,7 @@
         "hints": {
           "easy": "Systemkärna",
           "normal": "Uppstart",
-          "hard": "Behörighet"
+          "hard": "Användarprofil"
         }
       }
     }
@@ -3624,7 +3624,7 @@
         "hints": {
           "easy": "Textutläsning",
           "normal": "Fotografi",
-          "hard": "Bokstavsform"
+          "hard": "Skanningsbrus"
         }
       }
     }
@@ -3647,7 +3647,7 @@
         "hints": {
           "easy": "Lösenordsfri",
           "normal": "Enhetsnyckel",
-          "hard": "Biometri"
+          "hard": "Molnsynk"
         }
       }
     }
@@ -3668,7 +3668,7 @@
         "hints": {
           "easy": "Inloggning",
           "normal": "Teckenföljd",
-          "hard": "Gissning"
+          "hard": "Tangentmönster"
         }
       }
     }
@@ -3689,7 +3689,7 @@
         "hints": {
           "easy": "Säkerhetsvalv",
           "normal": "Inloggningar",
-          "hard": "Huvudnyckel"
+          "hard": "Fältigenkänning"
         }
       }
     }
@@ -3712,7 +3712,7 @@
         "hints": {
           "easy": "Sidlayout",
           "normal": "Manual",
-          "hard": "Formulär"
+          "hard": "Teckensnittsinbäddning"
         }
       }
     }
@@ -3735,7 +3735,7 @@
         "hints": {
           "easy": "Bildspel",
           "normal": "Föredrag",
-          "hard": "Talaranteckningar"
+          "hard": "Färgkontrast"
         }
       }
     }
@@ -3759,7 +3759,7 @@
         "hints": {
           "easy": "Historikfri",
           "normal": "Fönster",
-          "hard": "Nedladdningar"
+          "hard": "Lånedator"
         }
       }
     }
@@ -3782,7 +3782,7 @@
         "hints": {
           "easy": "Rutmönster",
           "normal": "Kamera",
-          "hard": "Hörnmarkering"
+          "hard": "Felkorrigering"
         }
       }
     }
@@ -3803,7 +3803,7 @@
         "hints": {
           "easy": "Återställbar",
           "normal": "Radering",
-          "hard": "Tömning"
+          "hard": "Minnesutrymme"
         }
       }
     }
@@ -3827,7 +3827,7 @@
         "hints": {
           "easy": "Textmönster",
           "normal": "Matchning",
-          "hard": "Hakparentes"
+          "hard": "Girighet"
         }
       }
     }
@@ -3850,7 +3850,7 @@
         "hints": {
           "easy": "Isolering",
           "normal": "Testmiljö",
-          "hard": "Åtkomst"
+          "hard": "Skadebegränsning"
         }
       }
     }
@@ -3871,7 +3871,7 @@
         "hints": {
           "easy": "Uppläsning",
           "normal": "Alternativtext",
-          "hard": "Navigering"
+          "hard": "Fokusordning"
         }
       }
     }
@@ -3894,7 +3894,7 @@
         "hints": {
           "easy": "Stillbild",
           "normal": "Felmeddelande",
-          "hard": "Utsnitt"
+          "hard": "Urklippsminne"
         }
       }
     }
@@ -3915,7 +3915,7 @@
         "hints": {
           "easy": "Träfflista",
           "normal": "Sökord",
-          "hard": "Annons"
+          "hard": "Rangsignal"
         }
       }
     }
@@ -3938,7 +3938,7 @@
         "hints": {
           "easy": "Isolering",
           "normal": "Beroenden",
-          "hard": "Paketering"
+          "hard": "Avbildning"
         }
       }
     }
@@ -3962,7 +3962,7 @@
         "hints": {
           "easy": "Felrättning",
           "normal": "Version",
-          "hard": "Omstart"
+          "hard": "Driftfönster"
         }
       }
     }
@@ -3983,7 +3983,7 @@
         "hints": {
           "easy": "Programtext",
           "normal": "Utvecklare",
-          "hard": "Kommentarer"
+          "hard": "Indrag"
         }
       }
     }
@@ -4006,7 +4006,7 @@
         "hints": {
           "easy": "Oönskat",
           "normal": "Massutskick",
-          "hard": "Filter"
+          "hard": "Domänrykte"
         }
       }
     }
@@ -4027,7 +4027,7 @@
         "hints": {
           "easy": "Diktering",
           "normal": "Mikrofon",
-          "hard": "Tolkning"
+          "hard": "Dialekt"
         }
       }
     }
@@ -4050,7 +4050,7 @@
         "hints": {
           "easy": "Cellformler",
           "normal": "Kolumner",
-          "hard": "Referens"
+          "hard": "Flyttalsfel"
         }
       }
     }
@@ -4071,7 +4071,7 @@
         "hints": {
           "easy": "Processlista",
           "normal": "Avsluta",
-          "hard": "Belastning"
+          "hard": "Svarsbrist"
         }
       }
     }
@@ -4094,7 +4094,7 @@
         "hints": {
           "easy": "Datorröst",
           "normal": "Uppläsning",
-          "hard": "Betoning"
+          "hard": "Uttalslexikon"
         }
       }
     }
@@ -4117,7 +4117,7 @@
         "hints": {
           "easy": "Engångskod",
           "normal": "Inloggning",
-          "hard": "Reservkoder"
+          "hard": "Mobilbyte"
         }
       }
     }
@@ -4138,7 +4138,7 @@
         "hints": {
           "easy": "Bakåtsteg",
           "normal": "Kortkommando",
-          "hard": "Ändring"
+          "hard": "Stapeldjup"
         }
       }
     }
@@ -4161,7 +4161,7 @@
         "hints": {
           "easy": "Ändringshistorik",
           "normal": "Grenar",
-          "hard": "Spårbarhet"
+          "hard": "Konfliktmarkör"
         }
       }
     }
@@ -4184,7 +4184,7 @@
         "hints": {
           "easy": "Gästsystem",
           "normal": "Isolering",
-          "hard": "Värddator"
+          "hard": "Ögonblicksbild"
         }
       }
     }
@@ -4207,7 +4207,7 @@
         "hints": {
           "easy": "Adressrad",
           "normal": "Flikar",
-          "hard": "Bokmärken"
+          "hard": "Processisolering"
         }
       }
     }
@@ -4228,7 +4228,7 @@
         "hints": {
           "easy": "Händelsenotis",
           "normal": "Automatik",
-          "hard": "Betalning"
+          "hard": "Omsändning"
         }
       }
     }
@@ -4251,7 +4251,7 @@
         "hints": {
           "easy": "Dokumentredigering",
           "normal": "Rubriker",
-          "hard": "Markeringar"
+          "hard": "Radfall"
         }
       }
     }
@@ -4275,7 +4275,7 @@
         "hints": {
           "easy": "Komprimering",
           "normal": "Packning",
-          "hard": "Dokument"
+          "hard": "Dubblettfil"
         }
       }
     }
