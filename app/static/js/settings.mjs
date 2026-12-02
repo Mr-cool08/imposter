@@ -9,8 +9,14 @@ const extraRoles = ["spy", "accomplice", "double_agent"];
 const levels = ["familiar", "intermediate", "expert"];
 const hintOptions = ["easy", "normal", "hard", "none"];
 const extraModes = ["classic", "random", "alliance"];
+const categoryGroups = {
+    entertainment: ["games", "minecraft", "fortnite", "clash-royale", "film-tv", "music"],
+    everyday: ["everyday", "home-school-clothes", "food", "occupations"],
+    technology: ["technology", "el", "vehicles"],
+    outdoors: ["nature", "animals", "sports", "travel"],
+};
 const categoryIcons = {
-    minecraft: "⬢", fortnite: "☂", "clash-royale": "♜", games: "✦", everyday: "▦", technology: "⌘",
+    minecraft: "⬢", fortnite: "☂", "clash-royale": "♜", games: "✦", everyday: "▦", technology: "⌘", el: "⚡",
     food: "◒", animals: "❉", nature: "✿", sports: "◉", vehicles: "➤", "film-tv": "▣",
     music: "♫", travel: "✧", occupations: "⚒", "home-school-clothes": "⌂",
 };
@@ -150,7 +156,7 @@ export function mountSettings(ctx, {
     const scope = new Intl.NumberFormat(ctx.lang);
     const editor = el("div", { class: "settings-editor stack" });
     const catalog = el("section", { class: "settings-catalog stack", "aria-label": t("settings.categories") });
-    const choices = el("div", { class: "category-grid" });
+    const choices = el("div", { class: "category-groups stack" });
     const counts = el("p", { class: "settings-counts muted", role: "status" });
     const issuesList = el("ul", { class: "settings-issues error", "aria-live": "polite" });
     const modeDescription = el("p", { class: "settings-mode__description muted" });
@@ -427,32 +433,46 @@ export function mountSettings(ctx, {
         changeField(key, [...ids], { filtering: true });
     }
 
+    function renderCategoryCard(category, isActive) {
+        const name = category.names[ctx.lang] ?? category.names.sv ?? category.id;
+        const icon = categoryIcons[category.id] ?? "◇";
+        const choice = checkbox(el("span", { class: "category-card__label" },
+            el("span", { class: "category-card__icon", "aria-hidden": "true" }, icon),
+            el("span", {}, name)),
+            isActive, (checked) => updateCategory(category, checked), "category-card__select");
+        const card = el("div", { class: "category-card", "data-category": category.id }, choice);
+        if (category.subcategories.length) {
+            const details = el("details", { class: "category-card__details" },
+                el("summary", {}, t("settings.subcategories")),
+                el("div", { class: "stack" }, ...category.subcategories.map((item) => checkbox(
+                    item.names[ctx.lang] ?? item.names.sv ?? item.id, value.subcategories.includes(item.id),
+                    (checked) => toggleMembership("subcategories", item.id, checked),
+                ))));
+            details.hidden = !isActive;
+            categoryDetails.set(category.id, details);
+            card.append(details);
+        }
+        return card;
+    }
+
     function renderCategories() {
         categoryDetails.clear();
-        choices.replaceChildren();
         const categorySelection = new Set(value.categories ?? categories.map(({ id }) => id));
-        for (const category of categories) {
-            const isActive = categorySelection.has(category.id);
-            const name = category.names[ctx.lang] ?? category.names.sv ?? category.id;
-            const icon = categoryIcons[category.id] ?? "◇";
-            const choice = checkbox(el("span", { class: "category-card__label" },
-                el("span", { class: "category-card__icon", "aria-hidden": "true" }, icon),
-                el("span", {}, name)),
-                isActive, (checked) => updateCategory(category, checked), "category-card__select");
-            const card = el("div", { class: "category-card", "data-category": category.id }, choice);
-            if (category.subcategories.length) {
-                const details = el("details", { class: "category-card__details" },
-                    el("summary", {}, t("settings.subcategories")),
-                    el("div", { class: "stack" }, ...category.subcategories.map((item) => checkbox(
-                        item.names[ctx.lang] ?? item.names.sv ?? item.id, value.subcategories.includes(item.id),
-                        (checked) => toggleMembership("subcategories", item.id, checked),
-                    ))));
-                details.hidden = !isActive;
-                categoryDetails.set(category.id, details);
-                card.append(details);
-            }
-            choices.append(card);
-        }
+        const ungrouped = new Map(categories.map((category) => [category.id, category]));
+        const groups = Object.entries(categoryGroups).map(([group, ids]) => {
+            const members = ids.map((id) => ungrouped.get(id)).filter(Boolean);
+            for (const { id } of members) ungrouped.delete(id);
+            return [group, members];
+        });
+        groups.push(["other", [...ungrouped.values()]]);
+
+        choices.replaceChildren(...groups.filter(([, members]) => members.length).map(([group, members]) => {
+            const headingId = `settings-category-group-${group}`;
+            const cards = members.map((category) => renderCategoryCard(category, categorySelection.has(category.id)));
+            return el("section", { class: "category-group stack", "aria-labelledby": headingId },
+                el("h3", { id: headingId }, t(`settings.category_group.${group}`)),
+                el("div", { class: "category-grid" }, ...cards));
+        }));
     }
 
     function setCategories(all) {

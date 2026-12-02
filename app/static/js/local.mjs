@@ -127,8 +127,9 @@ export function mountLocal(ctx) {
         root.dataset.localPhase = "setup";
         root.dataset.testid = "local-setup";
 
-        const playersList = el("ul", { class: "local-player-list stack" });
+        const playersList = el("ol", { class: "local-player-list stack", role: "list" });
         const count = el("p", { class: "local-player-count", "aria-live": "polite" });
+        const orderStatus = el("p", { class: "sr-only", role: "status" });
         let editingId = null;
         let pendingUndo = null;
         const nameAttributes = {
@@ -196,10 +197,26 @@ export function mountLocal(ctx) {
             undoButton.focus();
         }
 
-        function renderPlayerList(focusId = null) {
+        function movePlayer(index, direction) {
+            const position = index + direction;
+            if (starting || position < 0 || position >= players.length) return;
+            const reordered = [...players];
+            const [player] = reordered.splice(index, 1);
+            reordered.splice(position, 0, player);
+            players = reordered;
+            pendingUndo = null;
+            undoButton.hidden = true;
+            savePlayers();
+            renderPlayerList(player.id, direction);
+            orderStatus.textContent = t("local.players.moved", { name: player.name, position: position + 1, count: players.length });
+        }
+
+        function renderPlayerList(focusId = null, moveDirection = 0) {
+            const editingRow = moveDirection && playersList.querySelector(".local-player-edit")?.parentElement;
             let focusControl;
-            playersList.replaceChildren(...players.map((player) => {
+            playersList.replaceChildren(...players.map((player, index) => {
                 const { id, name } = player;
+                if (id === editingId && editingRow) return editingRow;
                 const avatar = el("span", { class: "local-player-avatar", "aria-hidden": "true" }, Array.from(name)[0]?.toLocaleUpperCase(ctx.lang));
                 const row = el("li", { class: "local-player-row" }, avatar);
                 if (id === editingId) {
@@ -235,9 +252,23 @@ export function mountLocal(ctx) {
                     const remove = button(t("local.players.remove"), () => {
                         removePlayers(players.filter((entry) => entry.id !== id), id);
                     }, { variant: "ghost", "aria-label": t("local.players.removeNamed", { name }) });
+                    const moveUp = button("↑", () => movePlayer(index, -1), {
+                        variant: "secondary", class: "local-player-move", disabled: index === 0,
+                        "aria-label": t("local.players.moveUp", { name }),
+                    });
+                    const moveDown = button("↓", () => movePlayer(index, 1), {
+                        variant: "secondary", class: "local-player-move", disabled: index === players.length - 1,
+                        "aria-label": t("local.players.moveDown", { name }),
+                    });
                     row.append(el("span", { class: "local-player-name" }, name),
-                        el("div", { class: "cluster local-player-actions" }, edit, remove));
-                    if (id === focusId) focusControl = edit;
+                        el("div", { class: "local-player-tools" },
+                            el("div", { class: "local-player-order" }, moveUp, moveDown),
+                            el("div", { class: "cluster local-player-actions" }, edit, remove)));
+                    if (id === focusId) {
+                        focusControl = edit;
+                        if (moveDirection < 0) focusControl = moveUp.disabled ? moveDown : moveUp;
+                        if (moveDirection > 0) focusControl = moveDown.disabled ? moveUp : moveDown;
+                    }
                 }
                 return row;
             }));
@@ -247,6 +278,7 @@ export function mountLocal(ctx) {
         function updatePlayers(focusId) {
             renderPlayerList(focusId);
             count.textContent = t("local.players.count", { count: players.length });
+            orderStatus.textContent = "";
             clear.hidden = players.length === 0;
             undoButton.hidden = pendingUndo === null;
             rosterActions.hidden = clear.hidden && undoButton.hidden;
@@ -305,7 +337,7 @@ export function mountLocal(ctx) {
             el("section", { class: "panel stack setup-roster", "aria-labelledby": "local-players-title" },
                 el("div", { class: "split" },
                     el("h2", { id: "local-players-title" }, t("local.players.title")), count),
-                roster, playersList, rosterActions), configRoot,
+                roster, playersList, orderStatus, rosterActions), configRoot,
             el("div", { class: "panel stack local-start-actions" }, setupError, startHelp, liveGamesNotice, start));
 
         updatePlayers();

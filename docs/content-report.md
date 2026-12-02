@@ -1,10 +1,10 @@
 # Innehållsrapport
 
-Innehållsversion `0d834e2fac470c97729cd3ea0cc6a9df4179a79c2335075bcf3a33266a01451a`.
+Innehållsversion `a1196c2206d4cd2383fdbb1804b8414d156af925e3da44b3e01ff13287feb1aa`.
 
 **Uppfyller innehållsgränserna.** Gränserna är 2000 spelbara begrepp och 100 användbara ordpar, spelbart innehåll i obligatoriska och övriga listade kategorier och inga strukturella fel.
 
-Katalogen innehåller **2367 unika begrepp** och **270 unika ordpar** efter automatisk avdubblering.
+Katalogen innehåller **2439 unika begrepp** och **304 unika ordpar** efter automatisk avdubblering.
 
 ## Spelbart innehåll
 
@@ -18,6 +18,7 @@ Tabellen räknar alla kunskapsnivåer. Ett par räknas i en kategori när båda 
 | Spel (`games`) | 128 | 384 | 10 |
 | Vardagsföremål (`everyday`) | 191 | 573 | 25 |
 | Teknologi (`technology`) | 190 | 570 | 24 |
+| EL (`el`) | 72 | 216 | 34 |
 | Mat och dryck (`food`) | 205 | 615 | 35 |
 | Djur (`animals`) | 199 | 597 | 33 |
 | Natur (`nature`) | 132 | 396 | 10 |
@@ -29,11 +30,11 @@ Tabellen räknar alla kunskapsnivåer. Ett par räknas i en kategori när båda 
 | Yrken (`occupations`) | 108 | 324 | 13 |
 | Hem, skola och kläder (`home-school-clothes`) | 211 | 633 | 20 |
 | Mellan kategorier | — | — | 0 |
-| **Totalt** | 2367 | 7101 | 270 |
+| **Totalt** | 2439 | 7317 | 304 |
 
-På nivån Välkända finns **501** begrepp, på Mellannivå **1544** och på Expert **322**.
+På nivån Välkända finns **525** begrepp, på Mellannivå **1568** och på Expert **346**.
 
-Med standardnivån `familiar` och alla kategorier valda finns 501 begrepp och 59 par.
+Med standardnivån `familiar` och alla kategorier valda finns 525 begrepp och 70 par.
 
 ## Automatisk validering
 
@@ -83,6 +84,6 @@ Valideringen kontrollerar JSON, obligatoriska fält, unika identifierare, namn, 
 
 ## Redaktionell granskning
 
-Källfilerna markerar **2367** begrepp som redaktionellt genomgångna och **0** som osäkra.
+Källfilerna markerar **2439** begrepp som redaktionellt genomgångna och **0** som osäkra.
 
 Redaktören bedömer om ord och ledtrådar är naturliga på svenska, om närliggande ord representerar samma begrepp och om paren är jämförbara och går att skilja åt. Bedöm även ledtrådens styrka i små underkategorier.

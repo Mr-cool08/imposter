@@ -1,0 +1,33 @@
+{
+  "id": "el",
+  "names": {
+    "sv": "EL"
+  },
+  "icon": "⚡",
+  "subcategories": [
+    {
+      "id": "el-verktyg-och-materiel",
+      "names": {
+        "sv": "Verktyg och materiel"
+      }
+    },
+    {
+      "id": "el-installation-och-matning",
+      "names": {
+        "sv": "Installation och mätning"
+      }
+    },
+    {
+      "id": "el-elskydd-och-natsystem",
+      "names": {
+        "sv": "Elskydd och nätsystem"
+      }
+    },
+    {
+      "id": "el-felstrommar-och-elkvalitet",
+      "names": {
+        "sv": "Felströmmar och elkvalitet"
+      }
+    }
+  ]
+}

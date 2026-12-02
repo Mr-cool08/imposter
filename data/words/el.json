@@ -1,0 +1,1545 @@
+[
+  {
+    "id": "el-andhylsa",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Ändhylsa",
+        "aliases": [],
+        "hints": {
+          "easy": "Trådar",
+          "normal": "Pressning",
+          "hard": "Kallformning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-apparatdosa",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Apparatdosa",
+        "aliases": [],
+        "hints": {
+          "easy": "Vägguttag",
+          "normal": "Infällning",
+          "hard": "Centrumavstånd"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-bimetallkabelsko",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Bimetallkabelsko",
+        "aliases": [
+          "AlCu-kabelsko"
+        ],
+        "hints": {
+          "easy": "Metallövergång",
+          "normal": "Aluminium",
+          "hard": "Elektrolyt"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-buntband",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Buntband",
+        "aliases": [
+          "kabelstrips"
+        ],
+        "hints": {
+          "easy": "Samla",
+          "normal": "Spärrhake",
+          "hard": "Hygroskopi"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-differentialskydd",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Differentialskydd",
+        "aliases": [],
+        "hints": {
+          "easy": "Strömskillnad",
+          "normal": "Skyddszon",
+          "hard": "Magnetiseringsström"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-dimmer",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Dimmer",
+        "aliases": [
+          "ljusreglerare"
+        ],
+        "hints": {
+          "easy": "Vred",
+          "normal": "Fasstyrning",
+          "hard": "Hållström"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-dragfjader",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Dragfjäder",
+        "aliases": [
+          "dragfisk"
+        ],
+        "hints": {
+          "easy": "Kabeldragning",
+          "normal": "Installationsrör",
+          "hard": "Böjstyvhet"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-dubbelisolering",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Dubbelisolering",
+        "aliases": [],
+        "hints": {
+          "easy": "Kvadrater",
+          "normal": "Skyddsklass",
+          "hard": "Enkelfel"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-elcentral",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Elcentral",
+        "aliases": [
+          "proppskåp",
+          "säkringsskåp"
+        ],
+        "hints": {
+          "easy": "Gruppsäkringar",
+          "normal": "Gruppförteckning",
+          "hard": "Modulbredd"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-elektrisk-golvvarme",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Elektrisk golvvärme",
+        "aliases": [
+          "elgolvvärme"
+        ],
+        "hints": {
+          "easy": "Barfota",
+          "normal": "Termostat",
+          "hard": "Värmetröghet"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-elmatare",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Elmätare",
+        "aliases": [],
+        "hints": {
+          "easy": "Kilowattimme",
+          "normal": "Förbrukning",
+          "hard": "Kvadrant"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-eltejp",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Eltejp",
+        "aliases": [
+          "isoleringstejp"
+        ],
+        "hints": {
+          "easy": "Tejprulle",
+          "normal": "Isolering",
+          "hard": "Mjukgörare"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-emc-kabelforskruvning",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "EMC-kabelförskruvning",
+        "aliases": [
+          "EMC-förskruvning"
+        ],
+        "hints": {
+          "easy": "Kabelskärm",
+          "normal": "Chassikontakt",
+          "hard": "Induktans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-fasfoljd",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Fasföljd",
+        "aliases": [
+          "fassekvens"
+        ],
+        "hints": {
+          "easy": "Trefas",
+          "normal": "Rotationsriktning",
+          "hard": "Permutation"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-flimmer",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Flimmer",
+        "aliases": [],
+        "hints": {
+          "easy": "Blinkning",
+          "normal": "Spänningsvariation",
+          "hard": "Demodulering"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-fyrtradsmatning",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Fyrtrådsmätning",
+        "aliases": [
+          "Kelvinmätning"
+        ],
+        "hints": {
+          "easy": "Lågresistans",
+          "normal": "Milliohm",
+          "hard": "Termospänning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-gnistgap",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Gnistgap",
+        "aliases": [
+          "gniststräcka"
+        ],
+        "hints": {
+          "easy": "Urladdning",
+          "normal": "Elektroder",
+          "hard": "Avjonisering"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-guardanslutning",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Guard-anslutning",
+        "aliases": [
+          "guardterminal"
+        ],
+        "hints": {
+          "easy": "Mätterminal",
+          "normal": "Ytläckage",
+          "hard": "Smutsfilm"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-huvudbrytare",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Huvudbrytare",
+        "aliases": [],
+        "hints": {
+          "easy": "Avstängning",
+          "normal": "Matning",
+          "hard": "Impulstålighet"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-isolationsovervakare",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Isolationsövervakare",
+        "aliases": [],
+        "hints": {
+          "easy": "Larm",
+          "normal": "IT-nät",
+          "hard": "Läckkapacitans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-isolationsprovare",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Isolationsprovare",
+        "aliases": [
+          "isolationsresistansprovare"
+        ],
+        "hints": {
+          "easy": "Megohm",
+          "normal": "Provspänning",
+          "hard": "Absorptionsström"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-jordfelsbrytare",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Jordfelsbrytare",
+        "aliases": [],
+        "hints": {
+          "easy": "Testknapp",
+          "normal": "Läckström",
+          "hard": "Amperevarv"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-jordfelsbrytare-typ-b",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Jordfelsbrytare typ B",
+        "aliases": [
+          "typ B-jordfelsbrytare"
+        ],
+        "hints": {
+          "easy": "Likström",
+          "normal": "Laddstation",
+          "hard": "Mättnad"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kabelkanal",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kabelkanal",
+        "aliases": [
+          "installationskanal"
+        ],
+        "hints": {
+          "easy": "Sladdgömma",
+          "normal": "Lock",
+          "hard": "Skiljevägg"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kabelsax",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kabelsax",
+        "aliases": [],
+        "hints": {
+          "easy": "Klippa",
+          "normal": "Ledarbunt",
+          "hard": "Skjuvbrott"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kabelsko",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kabelsko",
+        "aliases": [],
+        "hints": {
+          "easy": "Anslutning",
+          "normal": "Bult",
+          "hard": "Anliggningsyta"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kabelstege",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kabelstege",
+        "aliases": [],
+        "hints": {
+          "easy": "Kabelbärare",
+          "normal": "Förläggning",
+          "hard": "Grupperingsfaktor"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kabeltrumma",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kabeltrumma",
+        "aliases": [
+          "sladdvinda"
+        ],
+        "hints": {
+          "easy": "Upprullad",
+          "normal": "Handtag",
+          "hard": "Kopparförluster"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kommuteringshack",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kommuteringshack",
+        "aliases": [],
+        "hints": {
+          "easy": "Spänningskurva",
+          "normal": "Tyristor",
+          "hard": "Nätreaktans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kontinuitetsprov",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kontinuitetsprov",
+        "aliases": [
+          "genomgångsprov"
+        ],
+        "hints": {
+          "easy": "Summer",
+          "normal": "Förbindelse",
+          "hard": "Mätledningsresistans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kopplingsdosa",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kopplingsdosa",
+        "aliases": [
+          "förgreningsdosa"
+        ],
+        "hints": {
+          "easy": "Förgrening",
+          "normal": "Doslock",
+          "hard": "Membrangenomföring"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kopplingsklamma",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kopplingsklämma",
+        "aliases": [],
+        "hints": {
+          "easy": "Ledarskarv",
+          "normal": "Fjäderkraft",
+          "hard": "Kallflytning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-kortslutning",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Kortslutning",
+        "aliases": [],
+        "hints": {
+          "easy": "Gnista",
+          "normal": "Lågohmig",
+          "hard": "Elektrodynamik"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-krypstracka",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Krypsträcka",
+        "aliases": [],
+        "hints": {
+          "easy": "Avstånd",
+          "normal": "Isolatoryta",
+          "hard": "Daggbildning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-lackstrom",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Läckström",
+        "aliases": [],
+        "hints": {
+          "easy": "Isolering",
+          "normal": "Hölje",
+          "hard": "Filterkapacitans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-likstrom",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Likström",
+        "aliases": [],
+        "hints": {
+          "easy": "Batteri",
+          "normal": "Polaritet",
+          "hard": "Kommutator"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-mantelprovning",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Mantelprovning",
+        "aliases": [
+          "manteltest"
+        ],
+        "hints": {
+          "easy": "Ytterhölje",
+          "normal": "Kabelskärm",
+          "hard": "Korrosion"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-mellanton",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Mellanton",
+        "aliases": [],
+        "hints": {
+          "easy": "Frekvenskomponent",
+          "normal": "Spektrallinje",
+          "hard": "Likspänningsrippel"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-metalloxidvaristor",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Metalloxidvaristor",
+        "aliases": [
+          "MOV"
+        ],
+        "hints": {
+          "easy": "Spänningsbegränsning",
+          "normal": "Zinkoxid",
+          "hard": "Korngräns"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-nollfoljdsstrom",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Nollföljdsström",
+        "aliases": [],
+        "hints": {
+          "easy": "Summaström",
+          "normal": "Jordretur",
+          "hard": "Deltalindning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-nollskena",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Nollskena",
+        "aliases": [
+          "neutralskena"
+        ],
+        "hints": {
+          "easy": "Elcentral",
+          "normal": "Neutralledare",
+          "hard": "Nollföljd"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-overbelastning",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Överbelastning",
+        "aliases": [],
+        "hints": {
+          "easy": "Överhettning",
+          "normal": "Märkström",
+          "hard": "Joulevärme"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-overspanningsskydd",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Överspänningsskydd",
+        "aliases": [],
+        "hints": {
+          "easy": "Åska",
+          "normal": "Transienter",
+          "hard": "Ledningsinduktans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-overton",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Överton",
+        "aliases": [
+          "harmonisk överton"
+        ],
+        "hints": {
+          "easy": "Distorsion",
+          "normal": "Grundfrekvens",
+          "hard": "Neutralbelastning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-pen-ledare",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "PEN-ledare",
+        "aliases": [
+          "kombinerad skydds- och neutralledare"
+        ],
+        "hints": {
+          "easy": "Skyddsledare",
+          "normal": "Neutralfunktion",
+          "hard": "Strömdelning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-personskyddsautomat",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Personskyddsautomat",
+        "aliases": [
+          "RCBO"
+        ],
+        "hints": {
+          "easy": "Kombiskydd",
+          "normal": "Felström",
+          "hard": "Bimetall"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-petersenspole",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Petersenspole",
+        "aliases": [
+          "jordsläckningsspole"
+        ],
+        "hints": {
+          "easy": "Jordfel",
+          "normal": "Avstämning",
+          "hard": "Parallellmotstånd"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-petskydd",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Petskydd",
+        "aliases": [],
+        "hints": {
+          "easy": "Barnsäkerhet",
+          "normal": "Luckor",
+          "hard": "Fjäderretur"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-polarisationsindex",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Polarisationsindex",
+        "aliases": [
+          "PI-test"
+        ],
+        "hints": {
+          "easy": "Isolationsprov",
+          "normal": "Minutvärden",
+          "hard": "Dipoler"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-potentialutjamning",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Potentialutjämning",
+        "aliases": [],
+        "hints": {
+          "easy": "Förbindning",
+          "normal": "Jordningsskena",
+          "hard": "Armering"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-resonans-i-kondensatorbatteri",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Resonans i kondensatorbatteri",
+        "aliases": [],
+        "hints": {
+          "easy": "Faskompensering",
+          "normal": "Övertonsförstärkning",
+          "hard": "Kortslutningseffekt"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-riktat-jordfelsskydd",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Riktat jordfelsskydd",
+        "aliases": [],
+        "hints": {
+          "easy": "Felriktning",
+          "normal": "Nollpunktsspänning",
+          "hard": "Basvinkel"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-ringkarnetransformator",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Ringkärnetransformator",
+        "aliases": [
+          "toroidtransformator"
+        ],
+        "hints": {
+          "easy": "Ringform",
+          "normal": "Läckfält",
+          "hard": "Kortslutningsvarv"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-rogowskispole",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Rogowskispole",
+        "aliases": [
+          "Rogowskigivare"
+        ],
+        "hints": {
+          "easy": "Strömgivare",
+          "normal": "Luftkärna",
+          "hard": "Likkomponent"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-skaltang",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Skaltång",
+        "aliases": [
+          "avisoleringstång"
+        ],
+        "hints": {
+          "easy": "Avisolera",
+          "normal": "Isolerhölje",
+          "hard": "Brottanvisning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-skarvsladd",
+    "category": "el",
+    "subcategory": "el-verktyg-och-materiel",
+    "tags": [
+      "materiel"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Skarvsladd",
+        "aliases": [
+          "förlängningssladd"
+        ],
+        "hints": {
+          "easy": "Förlängning",
+          "normal": "Sladduttag",
+          "hard": "Slingimpedans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-skyddsjord",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Skyddsjord",
+        "aliases": [],
+        "hints": {
+          "easy": "Gulgrön",
+          "normal": "Hölje",
+          "hard": "Beröringsspänning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-spanningsdipp",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Spänningsdipp",
+        "aliases": [
+          "kortvarig spänningssänkning"
+        ],
+        "hints": {
+          "easy": "Underspänning",
+          "normal": "Kortvarig",
+          "hard": "Hållspänning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-spanningsfall",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Spänningsfall",
+        "aliases": [],
+        "hints": {
+          "easy": "Spänningsförlust",
+          "normal": "Resistans",
+          "hard": "Reaktans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-spanningsosymmetri",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Spänningsosymmetri",
+        "aliases": [
+          "spänningsobalans"
+        ],
+        "hints": {
+          "easy": "Fasobalans",
+          "normal": "Minusföljd",
+          "hard": "Bromsmoment"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-startstrom",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Startström",
+        "aliases": [
+          "inkopplingsström"
+        ],
+        "hints": {
+          "easy": "Motorstart",
+          "normal": "Strömtopp",
+          "hard": "Remanens"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-stickpropp",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Stickpropp",
+        "aliases": [],
+        "hints": {
+          "easy": "Kontakt",
+          "normal": "Stift",
+          "hard": "Böjprovning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-stromavbrott",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Strömavbrott",
+        "aliases": [
+          "elavbrott"
+        ],
+        "hints": {
+          "easy": "Mörker",
+          "normal": "Nätfel",
+          "hard": "Dödtid"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-strombrytare",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Strömbrytare",
+        "aliases": [
+          "lysknapp"
+        ],
+        "hints": {
+          "easy": "Lampknapp",
+          "normal": "Frånslag",
+          "hard": "Materialvandring"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-tan-delta-matning",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Tan delta-mätning",
+        "aliases": [
+          "förlustfaktormätning"
+        ],
+        "hints": {
+          "easy": "Isolationsförluster",
+          "normal": "Fasvinkel",
+          "hard": "Vattenträd"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-tn-c-system",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [
+      "elskydd"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "TN-C-system",
+        "aliases": [
+          "TN-C"
+        ],
+        "hints": {
+          "easy": "PEN-ledare",
+          "normal": "Fyrledarsystem",
+          "hard": "Vattenledning"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-transient",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Transient",
+        "aliases": [],
+        "hints": {
+          "easy": "Spänningsspik",
+          "normal": "Kopplingsförlopp",
+          "hard": "Vågimpedans"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-trappkoppling",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Trappkoppling",
+        "aliases": [],
+        "hints": {
+          "easy": "Hallbelysning",
+          "normal": "Mellantrådar",
+          "hard": "Paritet"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-trefas",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "intermediate",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Trefas",
+        "aliases": [],
+        "hints": {
+          "easy": "Industrimotor",
+          "normal": "Stjärnkoppling",
+          "hard": "Symmetrikomponenter"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-utlosningsvillkor",
+    "category": "el",
+    "subcategory": "el-elskydd-och-natsystem",
+    "tags": [],
+    "level": "expert",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Utlösningsvillkor",
+        "aliases": [
+          "frånkopplingsvillkor"
+        ],
+        "hints": {
+          "easy": "Frånkoppling",
+          "normal": "Slingimpedans",
+          "hard": "Temperaturkorrektion"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-vagguttag",
+    "category": "el",
+    "subcategory": "el-installation-och-matning",
+    "tags": [
+      "installation"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Vägguttag",
+        "aliases": [
+          "eluttag"
+        ],
+        "hints": {
+          "easy": "Väggkontakt",
+          "normal": "Uttagsbrunn",
+          "hard": "Kontakttryck"
+        }
+      }
+    }
+  },
+  {
+    "id": "el-vaxelstrom",
+    "category": "el",
+    "subcategory": "el-felstrommar-och-elkvalitet",
+    "tags": [
+      "elkvalitet"
+    ],
+    "level": "familiar",
+    "review": "editorial",
+    "languages": {
+      "sv": {
+        "word": "Växelström",
+        "aliases": [],
+        "hints": {
+          "easy": "Eluttag",
+          "normal": "Sinus",
+          "hard": "Strömförträngning"
+        }
+      }
+    }
+  }
+]

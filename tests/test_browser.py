@@ -74,7 +74,7 @@ def chromium():
 
 
 def expect_no_horizontal_scroll(page):
-    assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
+    assert page.evaluate("document.documentElement.scrollWidth") <= page.viewport_size["width"]
 
 
 def expect_no_clue_timer_controls(page):
@@ -111,7 +111,24 @@ def test_start_page_and_public_apis(app_url, chromium, device):
         playwright_api.expect(page.get_by_test_id("local-start-voting")).to_have_count(0)
         assert page.request.get(f"{app_url}/healthz").ok
         catalog = page.request.get(f"{app_url}/api/content/manifest").json()
-        assert {entry["id"] for entry in catalog["categories"]} >= {"minecraft", "clash-royale"}
+        category_ids = {entry["id"] for entry in catalog["categories"]}
+        assert category_ids >= {"minecraft", "clash-royale"}
+        groups = page.locator(".category-groups")
+        cards = groups.locator(".category-card[data-category]")
+        playwright_api.expect(cards).to_have_count(len(category_ids))
+        assert set(cards.evaluate_all("cards => cards.map(card => card.dataset.category)")) == category_ids
+        for name, category_id in (
+            ("Spel och underhållning", "minecraft"),
+            ("Vardag", "everyday"),
+            ("Teknik och fordon", "technology"),
+            ("Natur och fritid", "nature"),
+        ):
+            group = groups.get_by_role("region", name=name, exact=True)
+            heading = group.get_by_role("heading", level=3, name=name, exact=True)
+            playwright_api.expect(heading).to_be_visible()
+            playwright_api.expect(heading.locator("input, button, a, [tabindex]")).to_have_count(0)
+            assert heading.evaluate("heading => heading.tabIndex") == -1
+            playwright_api.expect(group.locator(f'[data-category="{category_id}"]')).to_be_visible()
         playwright_api.expect(page.locator('link[rel="manifest"]')).to_have_count(0)
         expect_no_horizontal_scroll(page)
 
@@ -207,6 +224,52 @@ def add_players(page, names):
 
 def saved_players(page):
     return page.evaluate("""() => JSON.parse(localStorage.getItem("imposter:localPlayers"))""")
+
+
+def test_reorder_players_on_narrow_touch_screen(app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    viewport = {"width": 320, "height": 568}
+    options = {**mobile, "viewport": viewport, "screen": viewport}
+    with browser.new_context(base_url=app_url, **options) as context:
+        page = context.new_page()
+        page.goto(app_url)
+        long_name = "WilhelminaKristofferssonLindberg"
+        add_players(page, ["Anna", long_name, "Cia"])
+        original = saved_players(page)
+        names = page.locator(".local-player-name")
+        move_up = page.get_by_role("button", name=f"Flytta {long_name} upp", exact=True)
+        move_down = page.get_by_role("button", name="Flytta Anna ner", exact=True)
+
+        expect(page.get_by_role("button", name="Flytta Anna upp", exact=True)).to_be_disabled()
+        expect(page.get_by_role("button", name="Flytta Cia ner", exact=True)).to_be_disabled()
+        for control in (move_up, move_down):
+            bounds = control.bounding_box()
+            assert bounds is not None and bounds["width"] >= 44 and bounds["height"] >= 44
+        move_up.tap()
+        expect(names).to_have_text([long_name, "Anna", "Cia"])
+        expect(move_up).to_be_disabled()
+        move_down.tap()
+        reordered = [long_name, "Cia", "Anna"]
+        expect(names).to_have_text(reordered)
+        expect(move_down).to_be_disabled()
+        assert saved_players(page) == [original[1], original[2], original[0]]
+
+        page.reload()
+        expect(names).to_have_text(reordered)
+        expect_no_horizontal_scroll(page)
+
+        row = page.locator(".local-player-row").first
+        row.get_by_role("button", name=f"Redigera {long_name}", exact=True).tap()
+        expect(row.get_by_role("textbox", name="Namn", exact=True)).to_have_value(long_name)
+        expect_no_horizontal_scroll(page)
+        page.get_by_role("button", name="Avbryt", exact=True).tap()
+
+        open_random_settings(page)
+        expect_no_horizontal_scroll(page)
+        page.locator('select[name="mode"]').select_option("classic")
+        page.get_by_test_id("local-start").tap()
+        read_private_cards(page, reordered)
 
 
 def test_edit_player_and_undo_roster_removals(app_url, chromium):
