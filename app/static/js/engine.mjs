@@ -270,6 +270,21 @@ function choose(values, rng) {
   return values[Math.floor(rng() * values.length)];
 }
 
+function selectQuestionPair(questionPairs, freeChoice, rng) {
+  const pair = copyQuestionPair(choose(questionPairs, rng));
+  const chance = freeChoice?.chance;
+  const isFreeChoice = Number.isFinite(chance) && chance > 0 && chance <= 1 && rng() >= 1 - chance;
+  if (!isFreeChoice) return pair;
+
+  const playerQuestion = pair.answerType === "player";
+  const prompt = playerQuestion ? freeChoice.playerPrompt : freeChoice.numberPrompt;
+  if (!nonempty(prompt)) return pair;
+  const alternativeQuestion = playerQuestion ? prompt
+    : prompt.replaceAll("{min}", String(pair.min)).replaceAll("{max}", String(pair.max));
+  if (trim(alternativeQuestion) !== trim(pair.mainQuestion)) pair.alternativeQuestion = alternativeQuestion;
+  return pair;
+}
+
 function shuffled(values, rng) {
   const result = [...values];
   for (let last = result.length - 1; last > 0; last -= 1) {
@@ -412,7 +427,8 @@ export function createRound(players, settings, words, pairs, rules, { rng, used,
     ...drawn, rule: effectiveRule,
     settings: { ...drawn.settings, mode, lastGuess: drawn.settings.lastGuess && Boolean(effectiveRule.lastGuess) },
   };
-  const chosen = mode === "question" ? { questionPair: copyQuestionPair(choose(content.questionPairs, random)) }
+  const chosen = mode === "question"
+    ? { questionPair: selectQuestionPair(content.questionPairs, rules.questionFreeChoice, random) }
     : selectWords(content, profile.requiresPair, used ?? [], random);
   const roles = assignRoles(ids, profile, count, random, priorAssignments);
   const order = shuffled(ids, random);

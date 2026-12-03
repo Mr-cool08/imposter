@@ -930,6 +930,70 @@ def test_javascript_player_question_accepts_only_roster_ids_and_restores_locked_
     run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})
 
 
+def test_javascript_question_round_rolls_free_choice_independently_for_both_answer_types():
+    engine = ROOT / "app" / "static" / "js" / "engine.mjs"
+    script = """
+        import assert from "node:assert/strict";
+        import { readFileSync } from "node:fs";
+
+        const { createRound, restoreTableRound } = await import(process.argv[1]);
+        const { players, rules: gameRules } = JSON.parse(readFileSync(0, "utf8"));
+        const settings = { mode: "question" };
+        const questionPairs = [
+          { mainQuestion: "Hur många titlar minns du?", alternativeQuestion: "Hur många kryddor kan du namnge?", min: 2, max: 42 },
+          { mainQuestion: "Vem samlar på serier?", alternativeQuestion: "Vem hittar alltid hem?", answerType: "player" },
+        ];
+        const rules = { ...gameRules, questionPairs };
+        const freePrompts = ["Välj ett heltal mellan 2 och 42.", "Välj valfri spelare."];
+        const originals = questionPairs.map(pair => ({ ...pair }));
+        const snapshot = round => JSON.parse(JSON.stringify(round.snapshotTableRound()));
+        assert.equal(rules.questionFreeChoice.chance, 0.05);
+
+        for (const [index, pair] of questionPairs.entries()) {
+          for (const [freeRoll, free] of [[0.9499, false], [0.95, true], [0.999, true]]) {
+            const rolls = [index === 0 ? 0.25 : 0.75, freeRoll];
+            const options = { rng: () => rolls.shift() ?? 0, flow: "table" };
+            const alternativeQuestion = free ? freePrompts[index] : pair.alternativeQuestion;
+            let round = createRound(players, settings, [], [], rules, options);
+            const saved = snapshot(round);
+            assert.deepEqual(saved.chosen.questionPair, { ...pair, alternativeQuestion });
+
+            const [imposterId] = saved.roles.actual;
+            round = restoreTableRound(saved);
+            for (const { id } of players) {
+              const text = id === imposterId ? alternativeQuestion : pair.mainQuestion;
+              const answer = pair.answerType === "player" ? players.at(-1).id : pair.max;
+              const expected = pair.answerType === "player"
+                ? { text, answerType: "player", options: players }
+                : { text, min: pair.min, max: pair.max };
+              assert.equal(round.publicState().question, null);
+              assert.equal(round.publicState().result, null);
+              assert.deepEqual(round.privateState(id).question, expected);
+              for (const other of players.filter(player => player.id !== id)) {
+                assert.equal(round.privateState(other.id).question, null);
+              }
+              assert.equal(round.act(id, "answer", { value: answer }), true);
+              round = restoreTableRound(snapshot(round));
+            }
+
+            assert.equal(round.publicState().question.text, pair.mainQuestion);
+            assert.equal(round.publicState().result, null);
+            assert.equal(JSON.stringify(round.publicState()).includes(alternativeQuestion), false);
+            assert.equal(JSON.stringify(round.liveStatus()).includes(alternativeQuestion), false);
+            round.act(players[0].id, "reveal_roles");
+            assert.equal(round.publicState().result.alternativeQuestion, alternativeQuestion);
+            assert.equal(round.publicState().result.imposterId, imposterId);
+          }
+        }
+
+        const { questionFreeChoice, ...legacyRules } = rules;
+        const legacy = createRound(players, settings, [], [], legacyRules, { rng: () => 0.999, flow: "table" });
+        assert.deepEqual(snapshot(legacy).chosen.questionPair, originals[1]);
+        assert.deepEqual(questionPairs, originals);
+    """
+    run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})
+
+
 def test_javascript_table_voting_keeps_ballots_private_and_counts_each_player_once():
     roster = players(4)
     ids = [player["id"] for player in roster]

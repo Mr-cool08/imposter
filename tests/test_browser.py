@@ -1210,13 +1210,15 @@ def expect_vote_total(summary, option, total):
     playwright_api.expect(row.get_by_role("cell", name=str(total), exact=True)).to_be_visible()
 
 
-def use_question_answer_type(page, answer_type):
+def use_question_answer_type(page, answer_type, *, free_choice=False):
     response = page.request.get("/api/content/rules")
     assert response.ok
     rules = response.json()
     pairs = [pair for pair in rules["questionPairs"] if pair.get("answerType", "integer") == answer_type]
     assert pairs
-    page.route("**/api/content/rules", lambda route: route.fulfill(json={**rules, "questionPairs": pairs}))
+    rules["questionPairs"] = pairs
+    rules["questionFreeChoice"]["chance"] = int(free_choice)
+    page.route("**/api/content/rules", lambda route: route.fulfill(json=rules))
     return pairs
 
 
@@ -1343,29 +1345,41 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
         assert not pack_requests
 
 
-def test_mobile_question_round_can_show_roles_without_voting(app_url, chromium):
+@pytest.mark.parametrize("free_choice", [False, True], ids=["paired-question", "free-choice"])
+def test_mobile_question_round_can_show_roles_without_voting(app_url, chromium, free_choice):
     browser, mobile = chromium
     expect = playwright_api.expect
     names = ["Alva", "Bo", "Cia"]
     with browser.new_context(base_url=app_url, **mobile) as context:
         page = context.new_page()
-        use_question_answer_type(page, "integer")
+        pairs = use_question_answer_type(page, "integer", free_choice=free_choice)
         page.goto("/")
         add_players(page, names)
         page.locator('select[name="mode"]').select_option("question")
         page.get_by_test_id("local-start").click()
         questions = {}
         for name in names:
-            questions[name] = open_private_question(page, name)
+            question = open_private_question(page, name)
+            questions[name] = question
             answer = page.get_by_test_id("local-answer")
+            if free_choice and question.startswith("Välj ett heltal mellan "):
+                page.reload()
+                assert open_private_question(page, name) == question
             answer.fill(answer.get_attribute("min"))
             page.get_by_test_id("local-lock-answer").click()
 
+        counts = Counter(questions.values())
+        assert sorted(counts.values()) == [1, 2]
+        main, alternative = [question for question, _ in counts.most_common()]
+        pair, = [pair for pair in pairs if pair["mainQuestion"] == main]
+        expected = f"Välj ett heltal mellan {pair['min']} och {pair['max']}." if free_choice else pair["alternativeQuestion"]
+        assert alternative == expected
+        expect(page.get_by_text(alternative, exact=True)).to_have_count(0)
         page.get_by_test_id("local-show-roles").click()
         page.get_by_test_id("local-reveal-confirmation").get_by_test_id("local-confirm-reveal").click()
         result = page.get_by_test_id("local-result")
-        imposter, = [name for name, question in questions.items() if list(questions.values()).count(question) == 1]
-        expect(result.get_by_test_id("local-alternative-question")).to_have_text(questions[imposter])
+        imposter, = [name for name, question in questions.items() if question == alternative]
+        expect(result.get_by_test_id("local-alternative-question")).to_have_text(alternative)
         expect(result.get_by_test_id("local-question-imposter")).to_contain_text(imposter)
         expect(result.get_by_test_id("local-vote-result")).to_have_count(0)
         page.get_by_test_id("local-next-round").click()
@@ -1373,13 +1387,14 @@ def test_mobile_question_round_can_show_roles_without_voting(app_url, chromium):
         expect(page.get_by_test_id("local-private-question")).to_have_count(0)
 
 
-def test_mobile_question_round_can_answer_with_a_player_name(app_url, chromium):
+@pytest.mark.parametrize("free_choice", [False, True], ids=["paired-question", "free-choice"])
+def test_mobile_question_round_can_answer_with_a_player_name(app_url, chromium, free_choice):
     browser, mobile = chromium
     expect = playwright_api.expect
     answers = {"Alva": "Alva", "Bo": "Cia", "Cia": "Bo"}
     with browser.new_context(base_url=app_url, **mobile) as context:
         page = context.new_page()
-        pairs = use_question_answer_type(page, "player")
+        pairs = use_question_answer_type(page, "player", free_choice=free_choice)
         page.goto("/")
         add_players(page, list(answers))
         page.locator('select[name="mode"]').select_option("question")
@@ -1416,7 +1431,8 @@ def test_mobile_question_round_can_answer_with_a_player_name(app_url, chromium):
         counts = Counter(questions.values())
         assert sorted(counts.values()) == [1, 2]
         main, alternative = [question for question, _ in counts.most_common()]
-        assert {"answerType": "player", "mainQuestion": main, "alternativeQuestion": alternative} in pairs
+        pair, = [pair for pair in pairs if pair["mainQuestion"] == main]
+        assert alternative == ("Välj valfri spelare." if free_choice else pair["alternativeQuestion"])
         imposter, = [name for name, question in questions.items() if question == alternative]
         summary = page.get_by_test_id("local-question-summary")
         expect(summary.get_by_role("heading", name=main, exact=True)).to_be_visible()

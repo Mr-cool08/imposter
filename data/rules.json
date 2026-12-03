@@ -38,6 +38,11 @@
     "question": {"min": 3, "imposters": 1, "mobileOnly": true},
     "chaos": {"min": 3}
   },
+  "questionFreeChoice": {
+    "chance": 0.05,
+    "numberPrompt": "Välj ett heltal mellan {min} och {max}.",
+    "playerPrompt": "Välj valfri spelare."
+  },
   "questionPairs": [
     {
       "mainQuestion": "Hur gammal var du första gången du råkade gå rakt in i en glasdörr? Svara 0 om det aldrig hänt.",
@@ -46,7 +51,7 @@
       "max": 80
     },
     {
-      "mainQuestion": "Hur många hela kilo vägde den tyngsta hantel du faktiskt har curlat med en hand? Svara 0 om du aldrig gjort det.",
+      "mainQuestion": "Hur många kilo stod det på den tyngsta hantel du har curlat med en hand? Välj bland hantlar märkta med hela kilo. Svara 0 om du inte minns någon.",
       "alternativeQuestion": "Hur många bokstäver har det konstigaste smeknamn du har haft? Räkna utan mellanrum. Svara 0 om du aldrig haft något.",
       "min": 0,
       "max": 30
@@ -58,16 +63,16 @@
       "max": 30
     },
     {
-      "mainQuestion": "Vad kostade det senaste du köpte för att du tyckte att det såg löjligt ut? Välj ett köp för högst 300 kronor. Svara 0 om du inte kommer på något.",
-      "alternativeQuestion": "Vilket tal får du om du dubblar din skostorlek och lägger till antalet bokstäver i ditt förnamn? Runda till närmaste heltal.",
+      "mainQuestion": "Vad kostade det senaste du köpte för att du tyckte att det såg löjligt ut? Välj ett köp för högst 150 kronor. Svara 0 om du inte kommer på något.",
+      "alternativeQuestion": "Hur gammal var den äldsta personen du har spelat sällskapsspel med? Välj någon vars ålder du vet och svara 0 om du inte kommer på någon.",
       "min": 0,
-      "max": 300
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många bokstäver finns det sammanlagt i titlarna på tre låtar du kan hela refrängen på? Hoppa över mellanrummen.",
-      "alternativeQuestion": "Vilket tal får du om du lägger ihop din ålder med antalet gånger du har flyttat?",
+      "mainQuestion": "Hur många låtar kan du hela refrängen på utan att höra musiken? Räkna dem du kommer på och stanna vid 30.",
+      "alternativeQuestion": "Hur många olika lekplatser minns du att du själv har lekt på? Räkna dem du kan beskriva och stanna vid 30.",
       "min": 0,
-      "max": 120
+      "max": 30
     },
     {
       "mainQuestion": "Hitta på ett artistnamn av två kökssaker du kommer på ur minnet. Hur många bokstäver har namnet utan mellanrum?",
@@ -76,7 +81,7 @@
       "max": 60
     },
     {
-      "mainQuestion": "Hur många gånger har du sett en film som du kan minst en replik ur? Välj en film där du minns antalet. Svara 0 om du inte kommer på någon.",
+      "mainQuestion": "Hur många gånger har du sett en film som du kan minst en replik ur? Välj en film där du minns antalet, eller svara 0. Stanna vid 24.",
       "alternativeQuestion": "Hur många gånger har du fyllt på en vattenflaska sedan du vaknade i dag?",
       "min": 0,
       "max": 24
@@ -89,25 +94,25 @@
     },
     {
       "mainQuestion": "Hur gammal var du första gången du klädde ut dig till ett djur? Svara 0 om det aldrig hänt.",
-      "alternativeQuestion": "Välj ett tal mellan 0 och 80.",
+      "alternativeQuestion": "Hur gammal var du första gången du var uppe en hel natt? Svara 0 om du inte minns eller aldrig har gjort det.",
       "min": 0,
       "max": 80
     },
     {
-      "mainQuestion": "Hur många bokstäver har ditt fullständiga namn om du lägger till orden ”den tredje” efteråt? Räkna utan mellanrum.",
-      "alternativeQuestion": "Välj ett tal mellan 0 och 120.",
+      "mainQuestion": "Hur många bokstäver har det knasigaste namnet du faktiskt har gett en spelkaraktär? Svara 0 om du inte kommer på något.",
+      "alternativeQuestion": "Hur många sorters fåglar kan du namnge som du själv har sett i naturen? Räkna ur minnet och stanna vid 40.",
       "min": 0,
-      "max": 120
+      "max": 40
     },
     {
       "mainQuestion": "Hur många olika djur kan du räkna upp som du faktiskt har matat? Räkna varje sorts djur en gång.",
-      "alternativeQuestion": "Välj ett tal mellan 0 och 50.",
+      "alternativeQuestion": "Hur många olika busslinjer har du själv åkt med där du minns numret eller namnet? Räkna dem en gång var och stanna vid 50.",
       "min": 0,
       "max": 50
     },
     {
       "mainQuestion": "Hur många repliker från filmer eller spel kan du säga ordagrant? Räkna dem tyst för dig själv och stanna vid 60.",
-      "alternativeQuestion": "Välj ett tal mellan 0 och 60.",
+      "alternativeQuestion": "Hur många chipssmaker kan du namnge som du själv har smakat? Räkna dem du minns och stanna vid 60.",
       "min": 0,
       "max": 60
     },
@@ -119,7 +124,7 @@
     },
     {
       "mainQuestion": "Hur många gånger minns du att du har letat efter något som du redan höll i handen? Stanna vid 20.",
-      "alternativeQuestion": "Hur många grannar kan du hälsa på med förnamn? Räkna dem vars förnamn du kommer på.",
+      "alternativeQuestion": "Hur många grannar kan du hälsa på med förnamn? Räkna dem vars förnamn du kommer på och stanna vid 20.",
       "min": 0,
       "max": 20
     },
@@ -148,22 +153,304 @@
       "max": 20
     },
     {
-      "mainQuestion": "Hur många strömavbrott kommer du ihåg? Räkna dem där du minns vad du gjorde när strömmen gick och stanna vid 30.",
-      "alternativeQuestion": "Hur många gånger har du gått av på fel hållplats och märkt det först när fordonet åkt vidare? Räkna gångerna du minns och stanna vid 30.",
+      "mainQuestion": "Hur många gånger minns du att du fick göra om en koppling på skolans övningsbräda för att lampan inte tändes? Stanna vid 30.",
+      "alternativeQuestion": "Hur många gånger minns du att du började skratta åt ett skämt innan du ens hann dra det? Stanna vid 30.",
       "min": 0,
       "max": 30
     },
     {
-      "mainQuestion": "Hur många olika apparater har du laddat sedan du vaknade i dag? Räkna varje apparat en gång.",
-      "alternativeQuestion": "Hur många skor tog du på dig sammanlagt i går? Räkna varje gång du tog på en sko, även om det var samma sko.",
+      "mainQuestion": "Tänk på ett av dina första pass i elverkstan. Hur många olika handverktyg minns du att du använde? Räkna varje sort en gång.",
+      "alternativeQuestion": "Hur många olika bollsporter har du själv testat? Räkna varje sport en gång.",
       "min": 0,
       "max": 30
     },
     {
-      "mainQuestion": "Hur många olika lampor har du tänt i dag? Räkna varje lampa en gång.",
-      "alternativeQuestion": "Hur många gånger har du råkat kalla någon vid fel namn? Räkna de gånger du minns och stanna vid 20.",
+      "mainQuestion": "Hur många olika symboler från ett elschema kan du förklara ur minnet? Räkna dem du kan förklara och stanna vid 20.",
+      "alternativeQuestion": "Hur många olika glassmaker kan du namnge som du faktiskt har smakat? Räkna dem du minns och stanna vid 20.",
       "min": 0,
       "max": 20
+    },
+    {
+      "mainQuestion": "Hur många olika elkomponenter kan du namnge som du själv har använt i skolans elövningar? Räkna varje sort en gång.",
+      "alternativeQuestion": "Hur många frisyrer har du själv provat som du aldrig skulle välja igen? Räkna dem du minns.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika saker har du använt en multimeter för att kontrollera i skolan? Räkna varje sorts sak du minns en gång.",
+      "alternativeQuestion": "Hur många spel minns du att du har spelat klart och tittat på hela eftertexterna till? Stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika delar minns du att du själv har lött fast under ellektionerna? Räkna varje sorts del en gång och stanna vid 20.",
+      "alternativeQuestion": "Hur många gånger minns du att du försökte locka till dig ett djur genom att härma dess läte? Stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur gammal var du när du bakade din första tårta som någon annan faktiskt åt av? Svara 0 om du inte minns eller aldrig har gjort det.",
+      "alternativeQuestion": "Hur gammal var du första gången du åkte buss eller tåg själv? Svara 0 om du inte minns eller aldrig har gjort det.",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "mainQuestion": "Hur gammal var du första gången du klippte ditt eget hår? Även en misslyckad lugg räknas. Svara 0 om du inte minns eller aldrig har gjort det.",
+      "alternativeQuestion": "Hur gammal var du första gången du sparade ihop till något du verkligen ville ha? Svara 0 om du inte minns eller aldrig har gjort det.",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "mainQuestion": "Hur gammal var du när du första gången såg en hel film på bio? Svara 0 om du inte minns eller aldrig har gjort det.",
+      "alternativeQuestion": "Hur gammal var du när du lärde dig cykla utan stödhjul? Svara 0 om du inte minns eller aldrig har gjort det.",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "mainQuestion": "Hur gammal var du första gången du fick välja vad alla i familjen skulle äta till middag? Svara 0 om du inte minns något sådant tillfälle.",
+      "alternativeQuestion": "Hur gammal var du när du fick ditt första helt egna tv-spel eller datorspel? Svara 0 om du inte minns eller aldrig har haft något.",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "mainQuestion": "Välj ett tillfälle då du uppträdde inför publik och minns tydligt vad du gjorde. Hur gammal var du då? Svara 0 om du inte kommer på något.",
+      "alternativeQuestion": "Välj ett tillfälle då du hade ansvar för att passa någon annans husdjur. Hur gammal var du då? Svara 0 om du inte kommer på något.",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "mainQuestion": "Hur många olika saker har du själv försökt laga med tejp? Räkna även försöken som såg fåniga ut och stanna vid 25.",
+      "alternativeQuestion": "Hur många olika klubbar eller föreningar har du själv varit aktiv i? Räkna dem du minns och stanna vid 25.",
+      "min": 0,
+      "max": 25
+    },
+    {
+      "mainQuestion": "Välj ett födelsedagskalas där du själv blåste ut ljusen och minns vilka som kom. Hur många gäster var där? Stanna vid 30 och svara 0 om du inte kommer på något.",
+      "alternativeQuestion": "Välj ett spel som du har spelat från början till slut flera gånger. Hur många hela genomspelningar minns du? Stanna vid 30 och svara 0 om du inte kommer på något.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Vilket tröjnummer har du själv haft i en match eller tävling? Välj ett nummer du minns mellan 1 och 99. Svara 0 om du inte kommer på något.",
+      "alternativeQuestion": "Hur många kronor betalade du för en bok eller serietidning som du köpte själv? Välj ett köp på högst 99 kronor som du minns priset på. Svara annars 0.",
+      "min": 0,
+      "max": 99
+    },
+    {
+      "mainQuestion": "Hur många kronor kostade ett fynd som du var så nöjd med att du berättade priset för någon? Välj ett köp på högst 500 kronor som du minns. Svara annars 0.",
+      "alternativeQuestion": "Hur många bitar hade ett pussel som du har lagt klart? Välj ett pussel på högst 500 bitar där du minns antalet. Svara annars 0.",
+      "min": 0,
+      "max": 500
+    },
+    {
+      "mainQuestion": "Välj en resa där du bytte färdsätt och minns varje byte. Hur många fordon åkte du med under hela resan? Stanna vid 20 och svara 0 om du inte kommer på någon.",
+      "alternativeQuestion": "Välj en middag där du minns vad som serverades från början till slut. Hur många rätter fick ni? Stanna vid 20 och svara 0 om du inte kommer på någon.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj ett gruppfoto ni fick ta om för att någon blundade eller började skratta. Hur många försök tog det innan ni fick en bild ni behöll? Svara 0 om du inte minns och stanna vid 30.",
+      "alternativeQuestion": "Hur många olika länder har du själv övernattat i? Räkna även det land där du bor och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många gånger har du beställt något på en meny för att namnet överraskade dig? Räkna gångerna du minns och stanna vid 20.",
+      "alternativeQuestion": "Hur många olika spelkonsoler har du faktiskt spelat på? Räkna varje modell en gång och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj en lagmatch du var med i där du minns slutresultatet. Hur många mål eller poäng gjorde ditt lag? Svara 0 om du inte kommer på någon och stanna vid 50.",
+      "alternativeQuestion": "Välj en kväll då du läste fler kapitel än du först tänkt och minns antalet du hann med. Hur många blev det? Svara 0 om du inte kommer på någon och stanna vid 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många gånger den senaste veckan åt du något du brukar äta till frukost till kvällsmat? Räkna tillfällena du faktiskt minns.",
+      "alternativeQuestion": "Hur många personer har du sagt grattis till under den senaste månaden? Räkna både meddelanden och samtal, en gång per person, och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj ett spel där du faktiskt räknade försöken innan du klarade en krånglig bana. Hur många försök blev det? Svara 0 om du inte kommer på något och stanna vid 60.",
+      "alternativeQuestion": "Hur många personer minns du på en släktträff där du kände igen alla? Välj en träff där du vet antalet, räkna dig själv och stanna vid 60. Svara annars 0.",
+      "min": 0,
+      "max": 60
+    },
+    {
+      "mainQuestion": "Hur många gånger har du börjat applådera innan en föreställning faktiskt var slut? Räkna gångerna du minns och stanna vid 20.",
+      "alternativeQuestion": "Hur många olika husdjur har du delat hem med? Räkna de djur du minns och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många olika figurer har du faktiskt klätt ut dig till på kalas eller maskerader? Räkna dem du minns och stanna vid 40.",
+      "alternativeQuestion": "Välj ett kortspel där du minns ett tillfälle då du fick ovanligt många kort. Hur många kort hade du då i handen? Svara 0 om du inte kommer på något och stanna vid 40.",
+      "min": 0,
+      "max": 40
+    },
+    {
+      "mainQuestion": "Välj ett tillfälle då du skrattade så mycket att du fick börja om när du skulle berätta en historia. Hur många gånger började du om? Svara 0 om du inte minns något.",
+      "alternativeQuestion": "Hur många dragkedjor på jackor eller väskor har du fått att fungera igen själv? Räkna dem du minns och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många gånger den senaste månaden har du åkt iväg och sedan vänt direkt för att hämta något du glömt? Räkna gångerna du minns och stanna vid 30.",
+      "alternativeQuestion": "Hur många gånger har du ätit samma maträtt på två olika ställen samma dag? Räkna gångerna du minns och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Välj en omgång gömma där du minns hur många som gömde sig. Hur många personer letade den som stod efter? Svara 0 om du inte kommer på någon och stanna vid 25.",
+      "alternativeQuestion": "Hur många olika sorters kakor har du själv bakat? Räkna dem du minns och stanna vid 25.",
+      "min": 0,
+      "max": 25
+    },
+    {
+      "mainQuestion": "Välj en gång då du köpte flera av samma sak bara för att du hittade ett erbjudande. Hur många köpte du? Svara 0 om du inte kommer på något och stanna vid 40.",
+      "alternativeQuestion": "Välj ett tillfälle då personer du kände sjöng för någon tillsammans. Hur många sjöng? Svara 0 om du inte minns antalet och stanna vid 40.",
+      "min": 0,
+      "max": 40
+    },
+    {
+      "mainQuestion": "Hur många olika personer har du faktiskt lärt något som de sedan gjorde själva? Tänk på en viss sak du kan lära ut och räkna dem du minns, upp till 30.",
+      "alternativeQuestion": "Hur många gånger har du tappat skon så att du fått vända tillbaka och hämta den? Räkna gångerna du minns och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Välj en måltid då flera beställde samma rätt utan att ha bestämt det i förväg. Hur många vid bordet beställde den rätten? Svara 0 om du inte kommer på något och stanna vid 20.",
+      "alternativeQuestion": "Hur många olika instrument har du testat att spela åtminstone en hel låt eller övning på? Räkna varje slags instrument en gång och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Du ska bjuda ett spöke på frukost. Hur många olika saker som du själv brukar äta till frukost kan du sätta på menyn? Räkna upp till 30.",
+      "alternativeQuestion": "Hur många olika sporter kan du namnge där du har sett spelare bära handskar under matchen? Stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Vilket nummer hade en bana du faktiskt har klarat i ett spel? Välj en bana vars nummer du minns, upp till 60. Svara 0 om ingen passar.",
+      "alternativeQuestion": "Hur många hela kronor betalade du för ett begagnat fynd du minns? Välj något som kostade högst 60 kronor. Svara 0 om inget passar.",
+      "min": 0,
+      "max": 60
+    },
+    {
+      "mainQuestion": "Hur många olika ljudord som skulle passa i en serietidning kan du säga ur minnet, som pang eller klonk? Stanna vid 20.",
+      "alternativeQuestion": "Hur många olika såser kan du namnge som du faktiskt har ätit till något friterat? Räkna dem du minns och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj en lagsport vars regler du kan. Hur många spelare får ett lag ha på planen samtidigt? Svara 0 om du inte kommer på någon.",
+      "alternativeQuestion": "En pirat har tappat sin sked. Hur många andra föremål kan du komma på som piraten faktiskt skulle kunna äta soppa med? Stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika saker kan du namnge som du själv försökt bygga av byggklossar? Räkna även byggen som rasade och stanna vid 30.",
+      "alternativeQuestion": "Hur många djur kan du namnge där ungen har ett särskilt namn, som lamm för får? Räkna bara djuren där du också minns ungens namn och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Välj en figur som är med i flera filmer. Hur många olika filmer med figuren har du faktiskt sett? Räkna upp till 30.",
+      "alternativeQuestion": "På hur många olika språk kan du säga hej? Räkna högst en hälsning per språk och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika pålägg har du faktiskt testat på en ostmacka utöver osten? Räkna dem du minns och stanna vid 20.",
+      "alternativeQuestion": "Hur många yrken kan du namnge där man brukar använda hjälm? Räkna de yrken där du vet vad hjälmen skyddar mot och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många låtar kan du namnge som har en veckodag i titeln? Räkna varje låt en gång och stanna vid 20.",
+      "alternativeQuestion": "Hur många sorters saker har du själv använt som nödbokmärke? Räkna dem du minns och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många förnamn kan du komma på som också är vanliga svenska ord, som Liv? Räkna dem du minns och stanna vid 30.",
+      "alternativeQuestion": "Hur många djur kan du känna igen enbart på lätet? Räkna bara dem vars läten du själv kan föreställa dig och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Välj en klass du gått i. Hur många tidigare klasskamraters förnamn kan du räkna upp? Räkna varje person en gång och stanna vid 30.",
+      "alternativeQuestion": "Hur många olika saker skulle du vilja hitta i en drakes skattkista? Räkna dina förslag tyst och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många sorters frukostflingor kan du namnge som du själv har ätit? Räkna ur minnet och stanna vid 20.",
+      "alternativeQuestion": "Hur många runda föremål kan du komma på som skulle fungera riktigt dåligt som cykelhjul? Räkna dem du kan förklara och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj en dag du minns då du såg flera avsnitt av samma serie. Hur många avsnitt såg du den dagen? Svara 0 om du inte kommer på någon och stanna vid 24.",
+      "alternativeQuestion": "Hur många olika sätt kan du knyta en halsduk på? Räkna bara de sätt du kan förklara och stanna vid 24.",
+      "min": 0,
+      "max": 24
+    },
+    {
+      "mainQuestion": "Hur många flaggor med minst en stjärna kan du koppla till rätt land ur minnet? Räkna varje land en gång och stanna vid 30.",
+      "alternativeQuestion": "Hur många ord eller smeknamn kan du komma på som du faktiskt har hört någon använda för att kalla på ett husdjur? Stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika saker kan du komma på att göra med ett paraply utöver att skydda sig mot regn? Räkna bara idéer du kan beskriva och stanna vid 30.",
+      "alternativeQuestion": "Välj en säsong av en tv-serie där du vet antalet avsnitt. Hur många avsnitt har säsongen? Välj en med högst 30 avsnitt och svara 0 om ingen passar.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många sorters godis kan du namnge som är formade som något som inte brukar vara godis, som skumsvampar? Räkna dem du har sett och stanna vid 30.",
+      "alternativeQuestion": "Hur många olika andranamn kan du räkna upp som personer du känner faktiskt har? Räkna varje namn en gång och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många rollfigurer kan du namnge där huvudbonaden är en del av deras vanliga utstyrsel? Räkna ur minnet och stanna vid 30.",
+      "alternativeQuestion": "Hur många olika drycker kan du namnge som du faktiskt har druckit ur en mugg? Räkna ur minnet och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många olika danssteg kan du göra ur minnet? Räkna stegen du själv kan beskriva och stanna vid 20.",
+      "alternativeQuestion": "Hur många maträtter kan du namnge som du faktiskt har ätit med händerna trots att de serverades med bestick? Stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många skämt kan du dra där poängen handlar om ett djur? Räkna bara skämt du kan berätta färdigt och stanna vid 20.",
+      "alternativeQuestion": "Hur många appar kan du namnge som du faktiskt har använt för att lära dig något? Räkna ur minnet och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Hur många klassiska spelljud kan du koppla till rätt spel, som ett myntpling eller ett förlorat extraliv? Räkna ljuden du kan beskriva och stanna vid 30.",
+      "alternativeQuestion": "Hur många torg kan du namnge som du faktiskt har varit på? Räkna ur minnet och stanna vid 30.",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många lekar som går att spela utan redskap kan du förklara reglerna till? Räkna dem du minns och stanna vid 20.",
+      "alternativeQuestion": "Hur många melodier passar enligt dig som entrémusik åt en skurk? Räkna bara sådana du själv faktiskt kan nynna och stanna vid 20.",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Välj första bokstaven i ditt förnamn eller efternamn. Hur många svenska orter på den bokstaven kan du namnge ur minnet? Stanna vid 30.",
+      "alternativeQuestion": "Hur många olika saker kan du komma på som skulle få en snögubbe att vilja ta semester? Räkna bara sådant du kan förklara och stanna vid 30.",
+      "min": 0,
+      "max": 30
     },
     {
       "answerType": "player",
@@ -183,12 +470,12 @@
     {
       "answerType": "player",
       "mainQuestion": "Vem av er har gjort det knasigaste impulsköpet du känner till?",
-      "alternativeQuestion": "Vem av er skulle troligast kunna nynna en låt så att gruppen känner igen den inom fem sekunder?"
+      "alternativeQuestion": "Vem av er skulle troligast kunna nynna en låt så att någon annan känner igen den direkt?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er har gjort den mest dramatiska entrén du själv har sett?",
-      "alternativeQuestion": "Vem av er fyller år närmast halloween?"
+      "alternativeQuestion": "Vem av er har berättat om den mest oväntade presenten de faktiskt har fått?"
     },
     {
       "answerType": "player",
@@ -204,6 +491,126 @@
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast säga sex laxar i en laxask tre gånger i rad utan att snubbla på orden?",
       "alternativeQuestion": "Vem av er har haft den tokigaste frisyren du minns från förr?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er har berättat den roligaste historien om att komma för sent?",
+      "alternativeQuestion": "Vem av er skulle troligast få en pappersdrake att flyga på första försöket?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar ge saker som en robotdammsugare eller en cykel egna namn?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna läsa en barnbok högt på ett annat språk?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast sortera en hel påse godis efter färg innan någon fick smaka?",
+      "alternativeQuestion": "Vem av er har gjort den mest oväntade utflykten du har hört talas om?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna härma en dörrklocka så att någon faktiskt gick och öppnade?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna sy fast en knapp så att den sitter kvar?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar känna igen en röst innan personen hinner presentera sig?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna få en snögubbe att se ut som en kändis?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna kommentera ett helt vanligt diskpass som om det vore en VM-final?",
+      "alternativeQuestion": "Vem av er har sparat den mest oväntade saken som ett minne?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna rita en cykel ur minnet som faktiskt ser ut att gå att cykla på?",
+      "alternativeQuestion": "Vem av er brukar kunna återberätta vad som hände i förra avsnittet även om ni såg det för flera månader sedan?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna rabbla huvudstäder tills alla andra ger upp?",
+      "alternativeQuestion": "Vem av er brukar ge bort den sista biten av sitt favoritgodis?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar läsa skyltar med roliga ortsnamn högt?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna slå in en boll som present utan att paketet ser ut som en boll?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar övertyga andra att prova en smak som först låter konstig?",
+      "alternativeQuestion": "Vem av er brukar hitta lösningen på en gåta medan alla andra fortfarande diskuterar ledtråden?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna spela upp en scen ur en barnserie med rätt röster och repliker?",
+      "alternativeQuestion": "Vem av er brukar få ihop en möbel även när instruktionerna är svåra att förstå?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna skriva ett födelsedagskort där varje rad rimmar?",
+      "alternativeQuestion": "Vem av er har berättat om den märkligaste tågresan du känner till?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar lyckas byta dialekt mitt i en berättelse?",
+      "alternativeQuestion": "Vem av er brukar veta vad man kan prova när en app plötsligt slutar fungera?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar hitta på en ny regel när ett sällskapsspel blir för lätt?",
+      "alternativeQuestion": "Vem av er skulle troligast känna igen en maträtt bara på doften?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er har den roligaste historien om när de vinkade till någon som de trodde var en kompis?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna få en slokande krukväxt att piggna till igen?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar beskriva ett vanligt duggregn som om det vore ett oväder i en katastroffilm?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna återskapa en maträtt de bara har smakat en gång?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar döpa om gruppchattar till något helt oväntat?",
+      "alternativeQuestion": "Vem av er brukar vara den som lyckas öppna syltburken när andra har försökt?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar föreslå en genväg som slutar med en omväg?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna vika en fågel av ett enda papper?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna skriva en läslig mening med sin ovana hand?",
+      "alternativeQuestion": "Vem av er har haft den mest oväntade hobbyn du har hört om?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar återberätta en film så att den låter som en helt annan film?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna bygga ett korthus som faktiskt står kvar?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar minnas en gammal match som om den spelades i går?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna få ett pepparkakshus att hålla ihop på första försöket?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar få andra att skratta genom att läsa en vanlig text överdrivet högtidligt?",
+      "alternativeQuestion": "Vem av er brukar hitta något bra på loppis som alla andra gick förbi?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast kunna känna igen ett gammalt tv-spel på bara startljudet?",
+      "alternativeQuestion": "Vem av er har gjort den roligaste dekorationen på en tårta du har sett?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er brukar skratta åt sin egen ordvits innan någon annan har hunnit reagera?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna få ett gäng småbarn att enas om samma lek?"
     }
   ],
   "extras": {
