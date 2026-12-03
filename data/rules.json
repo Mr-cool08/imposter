@@ -41,43 +41,43 @@
   "questionPairs": [
     {
       "mainQuestion": "Hur gammal var du när du lärde dig cykla utan stödhjul? Svara 0 om det inte har hänt.",
-      "alternativeQuestion": "Hur gammal var du första gången du sov över hos en kompis? Svara 0 om det inte har hänt.",
+      "alternativeQuestion": "Hur gammal var du när du tappade din första mjölktand? Svara 0 om det inte har hänt.",
       "min": 0,
       "max": 80
     },
     {
       "mainQuestion": "Hur många kilo tror du att du kan curla med en hantel i ena handen?",
-      "alternativeQuestion": "Hur många kilo tror du att du kan bära i en matkasse med ena handen i fem minuter?",
+      "alternativeQuestion": "Hur många kilo potatis tror du att ditt hushåll gör av med på en månad?",
       "min": 0,
       "max": 30
     },
     {
       "mainQuestion": "Hur många mål tror du att du skulle göra på tio straffar mot en kompis?",
-      "alternativeQuestion": "Hur många av tio kast tror du att du skulle sätta i en basketkorg från strafflinjen?",
+      "alternativeQuestion": "Hur många av tio saker på en inköpslista tror du att du skulle minnas efter att ha läst den en gång?",
       "min": 0,
       "max": 10
     },
     {
       "mainQuestion": "Hur många kronor tycker du är rimligt att betala för en stor pizza?",
-      "alternativeQuestion": "Hur många kronor tycker du är rimligt att betala för en biobiljett?",
+      "alternativeQuestion": "Hur många sidor tror du att du skulle läsa på en ledig dag om du fastnade för boken?",
       "min": 0,
       "max": 300
     },
     {
       "mainQuestion": "Hur många minuter tar det för dig att bli klar på morgonen en vanlig dag?",
-      "alternativeQuestion": "Hur många minuter behöver du för att packa en väska för en helgresa?",
+      "alternativeQuestion": "Hur många minuter skulle det ta dig att gå tre kilometer i vanlig takt?",
       "min": 0,
       "max": 120
     },
     {
       "mainQuestion": "Hur många larm brukar du ställa när du måste upp tidigt?",
-      "alternativeQuestion": "Hur många gånger brukar du kolla att dörren är låst när du går hemifrån?",
+      "alternativeQuestion": "Hur många olika sorters frukt har du hemma just nu?",
       "min": 0,
       "max": 10
     },
     {
       "mainQuestion": "Hur många timmar kan du gå utan att kolla mobilen en ledig dag medan du är vaken?",
-      "alternativeQuestion": "Hur många timmar skulle du kunna sitta på en buss innan du behöver en paus?",
+      "alternativeQuestion": "Ungefär hur många timmar umgicks du med kompisar förra helgen?",
       "min": 0,
       "max": 24
     },
@@ -113,7 +113,7 @@
     },
     {
       "mainQuestion": "Hur gammal var du när du första gången lagade en hel middag själv? Svara 0 om det inte har hänt.",
-      "alternativeQuestion": "Hur gammal var du när du gick på bio utan en vuxen för första gången? Svara 0 om det inte har hänt.",
+      "alternativeQuestion": "Hur gammal var du när du första gången var vaken till midnatt? Svara 0 om det inte har hänt.",
       "min": 0,
       "max": 80
     },
@@ -125,67 +125,67 @@
     },
     {
       "mainQuestion": "Ungefär hur många timmar sov du i natt?",
-      "alternativeQuestion": "Ungefär hur många timmar tillbringade du utanför hemmet i går?",
+      "alternativeQuestion": "Hur många timmar skulle det ta dig att se en hel säsong av din favoritserie?",
       "min": 0,
       "max": 24
     },
     {
       "mainQuestion": "Hur många minuter skulle du vänta på en kompis som är sen och inte svarar innan du går därifrån?",
-      "alternativeQuestion": "Hur många minuter skulle du stå i kö utomhus för att köpa lunch?",
+      "alternativeQuestion": "Hur många minuter skulle du leta efter en försvunnen hundralapp hemma innan du gav upp?",
       "min": 0,
       "max": 60
     },
     {
       "mainQuestion": "Hur många dagar skulle du kunna vänta med att öppna ett paket som du vet är till dig?",
-      "alternativeQuestion": "Hur många dagar brukar det ta innan du packar upp väskan efter en resa?",
+      "alternativeQuestion": "Hur många dagar i rad skulle du kunna äta samma matlåda till lunch?",
       "min": 0,
       "max": 30
     },
     {
       "mainQuestion": "Hur många födelsedagar i din släkt kan du utantill?",
-      "alternativeQuestion": "Hur många personer som bor på din gata kan du nämna vid förnamn?",
+      "alternativeQuestion": "Hur många glas vatten dricker du en vanlig dag?",
       "min": 0,
       "max": 20
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast hinna med ett tåg som går om två minuter?",
-      "alternativeQuestion": "Vem av er skulle troligast fixa en bra födelsedagspresent på tio minuter?"
+      "alternativeQuestion": "Vem av er skulle troligast kunna rädda en vissen krukväxt?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast känna igen en låt på de första två sekunderna?",
-      "alternativeQuestion": "Vem av er skulle troligast vinna en frågesport om gamla barnprogram?"
+      "alternativeQuestion": "Vem av er skulle troligast ha ett plåster i fickan när någon skrapar knät?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast få ett lag med främlingar att samarbeta i ett escape room?",
-      "alternativeQuestion": "Vem av er skulle troligast hålla ett övertygande tacktal helt oförberedd?"
+      "alternativeQuestion": "Vem av er skulle troligast fånga en stor spindel i ett glas och släppa ut den?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast laga en god middag av det som råkar finnas i kylskåpet?",
-      "alternativeQuestion": "Vem av er skulle troligast få ihop en möbel utan att läsa instruktionerna?"
+      "alternativeQuestion": "Vem av er skulle troligast läsa ut en bok på 500 sidor under en regnig helg?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast först märka att ni tagit fel väg på en promenad?",
-      "alternativeQuestion": "Vem av er skulle troligast märka att två saker i ett rum har bytt plats?"
+      "alternativeQuestion": "Vem av er skulle troligast somna mitt i en film på bio?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast lyckas pruta på en loppis?",
-      "alternativeQuestion": "Vem av er skulle troligast kunna byta till sig den sista fönsterplatsen på tåget?"
+      "alternativeQuestion": "Vem av er skulle troligast lära sig jonglera med tre bollar på en vecka?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast dyka upp i dinosauriedräkt på en vanlig middag efter en utmaning?",
-      "alternativeQuestion": "Vem av er skulle troligast gå upp först på scen när någon frågar efter en frivillig?"
+      "alternativeQuestion": "Vem av er skulle troligast spara ett handskrivet födelsedagskort i tio år?"
     },
     {
       "answerType": "player",
       "mainQuestion": "Vem av er skulle troligast börja bygga en snögubbe medan resten väntar på bussen?",
-      "alternativeQuestion": "Vem av er skulle troligast hitta på ett spel när allas mobiler har laddat ur?"
+      "alternativeQuestion": "Vem av er skulle troligast erbjuda en kompis den sista biten av sin favoritpizza?"
     }
   ],
   "extras": {
