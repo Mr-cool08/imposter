@@ -1210,6 +1210,16 @@ def expect_vote_total(summary, option, total):
     playwright_api.expect(row.get_by_role("cell", name=str(total), exact=True)).to_be_visible()
 
 
+def use_question_answer_type(page, answer_type):
+    response = page.request.get("/api/content/rules")
+    assert response.ok
+    rules = response.json()
+    pairs = [pair for pair in rules["questionPairs"] if pair.get("answerType", "integer") == answer_type]
+    assert pairs
+    page.route("**/api/content/rules", lambda route: route.fulfill(json={**rules, "questionPairs": pairs}))
+    return pairs
+
+
 def open_private_question(page, name):
     expect = playwright_api.expect
     expect(page.get_by_test_id("local-handoff").get_by_role("heading", level=1)).to_contain_text(name)
@@ -1217,7 +1227,6 @@ def open_private_question(page, name):
     expect(page.get_by_test_id("local-question-summary")).to_have_count(0)
     page.get_by_test_id("local-show-question").click()
     expect(page.get_by_test_id("local-private-question")).to_be_visible()
-    expect(page.get_by_test_id("local-answer")).to_have_value("")
     expect(page.get_by_test_id("local-lock-answer")).to_have_accessible_name("Lås mitt svar")
     return page.get_by_test_id("local-question-text").inner_text()
 
@@ -1232,6 +1241,7 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
     ):
         admin = open_admin_dashboard(admin_context)
         page = player_context.new_page()
+        pairs = use_question_answer_type(page, "integer")
         page.add_init_script('localStorage.setItem("imposter:localSettings", JSON.stringify({ mode: "question" }))')
         pack_requests = []
 
@@ -1252,7 +1262,6 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
         expect(page.locator('select[name="mode"] option:checked')).to_have_text("Frågeimposter")
         expect(page.locator('select[name="hint"]')).to_be_hidden()
         expect(page.locator(".category-groups")).to_be_hidden()
-        pairs = page.request.get("/api/content/rules").json()["questionPairs"]
         all_questions = {pair[key] for pair in pairs for key in ("mainQuestion", "alternativeQuestion")}
         add_players(page, names)
         with page.expect_response("**/api/live-games") as first_report:
@@ -1265,6 +1274,7 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
         low, high = None, None
         for index, name in enumerate(names):
             question = open_private_question(page, name)
+            expect(answer).to_have_value("")
             received[name] = question
             expect(page.locator("#local-view").get_by_text(question, exact=True)).to_have_count(1)
             for other_question in all_questions - {question}:
@@ -1278,6 +1288,7 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
                 answer.fill(str(low))
                 page.reload()
                 assert open_private_question(page, name) == question
+                expect(answer).to_have_value("")
             expect(answer).to_have_attribute("min", str(low))
             expect(answer).to_have_attribute("max", str(high))
             expect(question_range).to_contain_text(str(low))
@@ -1338,6 +1349,7 @@ def test_mobile_question_round_can_show_roles_without_voting(app_url, chromium):
     names = ["Alva", "Bo", "Cia"]
     with browser.new_context(base_url=app_url, **mobile) as context:
         page = context.new_page()
+        use_question_answer_type(page, "integer")
         page.goto("/")
         add_players(page, names)
         page.locator('select[name="mode"]').select_option("question")
@@ -1359,6 +1371,66 @@ def test_mobile_question_round_can_show_roles_without_voting(app_url, chromium):
         page.get_by_test_id("local-next-round").click()
         expect(page.get_by_test_id("local-show-question")).to_be_visible()
         expect(page.get_by_test_id("local-private-question")).to_have_count(0)
+
+
+def test_mobile_question_round_can_answer_with_a_player_name(app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    answers = {"Alva": "Alva", "Bo": "Cia", "Cia": "Bo"}
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        pairs = use_question_answer_type(page, "player")
+        page.goto("/")
+        add_players(page, list(answers))
+        page.locator('select[name="mode"]').select_option("question")
+        page.get_by_test_id("local-start").click()
+
+        questions = {}
+        handoff = page.get_by_test_id("local-handoff")
+        form = page.get_by_test_id("local-private-question")
+        lock = form.get_by_test_id("local-lock-answer")
+        for index, (name, selected) in enumerate(answers.items()):
+            expect(page.get_by_role("radio")).to_have_count(0)
+            questions[name] = open_private_question(page, name)
+            expect(form.get_by_role("radio")).to_have_count(len(answers))
+            for candidate in answers:
+                expect(form.get_by_role("radio", name=candidate, exact=True)).not_to_be_checked()
+            expect(lock).to_be_disabled()
+            expect(form.get_by_role("spinbutton")).to_have_count(0)
+
+            choice = form.get_by_role("radio", name=selected, exact=True)
+            choice.check()
+            if index == 0:
+                page.reload()
+                expect(handoff.get_by_role("heading", level=1)).to_contain_text(name)
+                expect(form).to_have_count(0)
+                assert open_private_question(page, name) == questions[name]
+                expect(choice).not_to_be_checked()
+                expect(lock).to_be_disabled()
+                choice.check()
+            lock.click()
+            expect(form).to_have_count(0)
+            if index == 0:
+                page.reload()
+
+        counts = Counter(questions.values())
+        assert sorted(counts.values()) == [1, 2]
+        main, alternative = [question for question, _ in counts.most_common()]
+        assert {"answerType": "player", "mainQuestion": main, "alternativeQuestion": alternative} in pairs
+        imposter, = [name for name, question in questions.items() if question == alternative]
+        summary = page.get_by_test_id("local-question-summary")
+        expect(summary.get_by_role("heading", name=main, exact=True)).to_be_visible()
+        expect(page.get_by_text(alternative, exact=True)).to_have_count(0)
+        for name, selected in answers.items():
+            row = summary.get_by_role("row").filter(has=page.get_by_role("rowheader", name=name, exact=True))
+            expect(row.get_by_role("cell")).to_have_text(selected)
+        expect_no_horizontal_scroll(page)
+
+        page.get_by_test_id("local-show-roles").click()
+        page.get_by_test_id("local-confirm-reveal").click()
+        result = page.get_by_test_id("local-result")
+        expect(result.get_by_test_id("local-alternative-question")).to_have_text(alternative)
+        expect(result.get_by_test_id("local-question-imposter")).to_contain_text(imposter)
 
 
 def test_mobile_secret_vote_handoffs_and_group_result(app_url, chromium):

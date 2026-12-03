@@ -508,8 +508,31 @@ export function mountLocal(ctx) {
     }
 
     function renderQuestion(content, id) {
-        const { text, min, max } = round.privateState(id).question;
+        const { text, answerType, options, min, max } = round.privateState(id).question;
         const question = el("h2", { id: "local-question-text", tabindex: "-1", ...test("question-text") }, text);
+        const form = el("form", {
+            class: "local-private-content stack", autocomplete: "off", novalidate: true,
+            "aria-labelledby": question.id, ...test("private-question"),
+        }, question);
+        if (answerType === "player") renderPlayerAnswer(form, id, options);
+        else renderNumberAnswer(form, id, min, max);
+        content.append(form);
+        return question;
+    }
+
+    function renderPlayerAnswer(form, id, options) {
+        const choices = renderChoices(options, "value", t("local.question.choosePlayer"));
+        const lock = button(t("local.question.lock"), null, { type: "submit", disabled: true, ...test("lock-answer") });
+        form.addEventListener("change", () => { lock.disabled = !choices.querySelector(":checked"); });
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const selected = choices.querySelector(":checked");
+            if (selected) advance(id, "answer", { value: selected.value });
+        });
+        form.append(choices, lock);
+    }
+
+    function renderNumberAnswer(form, id, min, max) {
         const range = el("p", { id: "local-question-range", class: "muted", ...test("question-range") },
             t("local.question.range", { min, max }));
         const error = el("p", { id: "local-answer-error", class: "error", "aria-live": "polite" });
@@ -521,23 +544,27 @@ export function mountLocal(ctx) {
                 error.textContent = "";
             },
         });
-        content.append(el("form", {
-            class: "local-private-content stack", autocomplete: "off", novalidate: true,
-            "aria-labelledby": question.id, ...test("private-question"),
-            onSubmit: (event) => {
-                event.preventDefault();
-                const value = input.valueAsNumber;
-                if (!input.validity.valid || !Number.isSafeInteger(value)) {
-                    input.setAttribute("aria-invalid", "true");
-                    error.textContent = t("local.question.invalidAnswer");
-                    input.focus();
-                    return;
-                }
-                advance(id, "answer", { value });
-            },
-        }, question, range, el("label", { class: "field local-answer-field" }, t("local.question.answer"), input),
-        error, button(t("local.question.lock"), null, { type: "submit", ...test("lock-answer") })));
-        return question;
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const value = input.valueAsNumber;
+            if (!input.validity.valid || !Number.isSafeInteger(value)) {
+                input.setAttribute("aria-invalid", "true");
+                error.textContent = t("local.question.invalidAnswer");
+                input.focus();
+                return;
+            }
+            advance(id, "answer", { value });
+        });
+        form.append(range, el("label", { class: "field local-answer-field" }, t("local.question.answer"), input),
+            error, button(t("local.question.lock"), null, { type: "submit", ...test("lock-answer") }));
+    }
+
+    function renderChoices(options, fieldName, caption) {
+        return el("fieldset", { class: "local-vote-choices" }, el("legend", {}, caption),
+            el("div", { class: "local-vote-options" }, options.map(({ id, name }) =>
+                el("label", { class: "local-vote-option" },
+                    el("input", { type: "radio", name: fieldName, value: id, required: true }),
+                    el("span", {}, name)))));
     }
 
     function voteOptionName(state, targetId) {
@@ -549,12 +576,8 @@ export function mountLocal(ctx) {
 
     function renderBallot(content, state, voterId) {
         const title = el("h2", { tabindex: "-1" }, t("local.vote.title"));
-        const choices = el("fieldset", { class: "local-vote-choices" },
-            el("legend", {}, t("local.vote.choose")),
-            el("div", { class: "local-vote-options" }, state.options.filter((id) => id !== voterId).map((id) =>
-                el("label", { class: "local-vote-option" },
-                    el("input", { type: "radio", name: "target", value: id, required: true }),
-                    el("span", {}, voteOptionName(state, id))))));
+        const options = state.options.filter((id) => id !== voterId).map((id) => ({ id, name: voteOptionName(state, id) }));
+        const choices = renderChoices(options, "target", t("local.vote.choose"));
         const confirm = button(t("local.vote.confirm"), null, {
             type: "submit", disabled: true, ...test("confirm-vote"),
         });
@@ -613,7 +636,8 @@ export function mountLocal(ctx) {
 
     function renderQuestionSummary({ question, result, players: roster }, actions = null) {
         const questionHeading = el(result ? "h2" : "h1", { id: "local-main-question", tabindex: "-1" }, question.text);
-        const answers = el("table", { class: "local-answer-table", "aria-labelledby": questionHeading.id },
+        const tableClass = question.answerType === "player" ? "local-answer-table" : "local-answer-table local-answer-table--number";
+        const answers = el("table", { class: tableClass, "aria-labelledby": questionHeading.id },
             el("thead", {}, el("tr", {},
                 el("th", { scope: "col" }, t("local.result.column.participant")),
                 result ? el("th", { scope: "col" }, t("local.result.column.role")) : null,

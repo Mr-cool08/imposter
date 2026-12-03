@@ -147,7 +147,7 @@
 
 .local-answer-table { table-layout: fixed; }
 .local-answer-table tbody th { color: var(--ink); }
-.local-answer-table :is(th, td):last-child { width: 5rem; text-align: end; }
+.local-answer-table--number :is(th, td):last-child { width: 5rem; text-align: end; }
 .local-answer-table tbody tr:last-child > * { border-bottom: 0; }
 
 .local-private-content[data-role] {

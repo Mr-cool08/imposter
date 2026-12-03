@@ -110,6 +110,82 @@
       "alternativeQuestion": "Välj ett tal mellan 0 och 60.",
       "min": 0,
       "max": 60
+    },
+    {
+      "mainQuestion": "Hur gammal var du när du första gången lagade en hel middag själv? Svara 0 om det inte har hänt.",
+      "alternativeQuestion": "Hur gammal var du när du gick på bio utan en vuxen för första gången? Svara 0 om det inte har hänt.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många nycklar har du med dig en vanlig dag?",
+      "alternativeQuestion": "Hur många telefonnummer kan du utantill?",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "mainQuestion": "Ungefär hur många timmar sov du i natt?",
+      "alternativeQuestion": "Ungefär hur många timmar tillbringade du utanför hemmet i går?",
+      "min": 0,
+      "max": 24
+    },
+    {
+      "mainQuestion": "Hur många minuter skulle du vänta på en kompis som är sen och inte svarar innan du går därifrån?",
+      "alternativeQuestion": "Hur många minuter skulle du stå i kö utomhus för att köpa lunch?",
+      "min": 0,
+      "max": 60
+    },
+    {
+      "mainQuestion": "Hur många dagar skulle du kunna vänta med att öppna ett paket som du vet är till dig?",
+      "alternativeQuestion": "Hur många dagar brukar det ta innan du packar upp väskan efter en resa?",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många födelsedagar i din släkt kan du utantill?",
+      "alternativeQuestion": "Hur många personer som bor på din gata kan du nämna vid förnamn?",
+      "min": 0,
+      "max": 20
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast hinna med ett tåg som går om två minuter?",
+      "alternativeQuestion": "Vem av er skulle troligast fixa en bra födelsedagspresent på tio minuter?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast känna igen en låt på de första två sekunderna?",
+      "alternativeQuestion": "Vem av er skulle troligast vinna en frågesport om gamla barnprogram?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast få ett lag med främlingar att samarbeta i ett escape room?",
+      "alternativeQuestion": "Vem av er skulle troligast hålla ett övertygande tacktal helt oförberedd?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast laga en god middag av det som råkar finnas i kylskåpet?",
+      "alternativeQuestion": "Vem av er skulle troligast få ihop en möbel utan att läsa instruktionerna?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast först märka att ni tagit fel väg på en promenad?",
+      "alternativeQuestion": "Vem av er skulle troligast märka att två saker i ett rum har bytt plats?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast lyckas pruta på en loppis?",
+      "alternativeQuestion": "Vem av er skulle troligast kunna byta till sig den sista fönsterplatsen på tåget?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast dyka upp i dinosauriedräkt på en vanlig middag efter en utmaning?",
+      "alternativeQuestion": "Vem av er skulle troligast gå upp först på scen när någon frågar efter en frivillig?"
+    },
+    {
+      "answerType": "player",
+      "mainQuestion": "Vem av er skulle troligast börja bygga en snögubbe medan resten väntar på bussen?",
+      "alternativeQuestion": "Vem av er skulle troligast hitta på ett spel när allas mobiler har laddat ur?"
     }
   ],
   "extras": {
