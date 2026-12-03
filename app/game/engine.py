@@ -237,6 +237,10 @@ def _prepare(raw_settings, player_count, words, pairs, rules):
         if not isinstance(profile_mode, str) or profile_mode not in rules["modes"] or profile_mode == "chaos":
             issue("invalid_mode", profile_mode)
             continue
+        rule = rules["modes"][profile_mode]
+        if rule.get("mobileOnly"):
+            issue("invalid_mode", profile_mode)
+            continue
         if mode == "chaos" and any(
             field in raw_profile and not _same_setting(raw_profile[field], settings[field])
             for field in _COMMON_FIELDS
@@ -248,7 +252,6 @@ def _prepare(raw_settings, player_count, words, pairs, rules):
         if not _valid_settings(options, rules):
             issue("invalid_settings", profile_mode)
             continue
-        rule = rules["modes"][profile_mode]
         extra = rules["extras"].get(options["extraRole"])
         options["joker"] = bool(options["joker"] or rule.get("forcedJoker"))
         count_ok = _whole(player_count) and rule["min"] <= player_count <= rules["playerMax"]

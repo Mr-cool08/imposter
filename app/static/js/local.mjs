@@ -306,7 +306,7 @@ export function mountLocal(ctx) {
         });
         const liveGamesNotice = liveGames && el("p", {
             id: "local-live-games-notice", class: "muted", ...test("live-games-notice"),
-        }, t("local.setup.liveGames"));
+        });
 
         function startBlocker(selection) {
             if (players.length < 3) return t("local.players.minimum");
@@ -314,11 +314,16 @@ export function mountLocal(ctx) {
             if (!selection || selection.loading) return t("settings.loading");
             if (selection.error) return selection.error;
             if (selection.issues.length) return editor.formatIssue(selection.issues[0], settings.mode === "chaos");
-            if (!selection.words.length) return t("settings.issue.no_words");
+            if (settings.mode !== "question" && !selection.words.length) return t("settings.issue.no_words");
             return "";
         }
 
         function adjustStart(selection = editor?.getSelection()) {
+            if (liveGamesNotice) {
+                const noticeKey = settings.mode === "question" ? "local.setup.liveQuestions" : "local.setup.liveGames";
+                const notice = t(noticeKey);
+                if (liveGamesNotice.textContent !== notice) liveGamesNotice.textContent = notice;
+            }
             const message = startBlocker(selection);
             start.disabled = Boolean(message);
             if (startHelp.textContent !== message) startHelp.textContent = message;
@@ -356,6 +361,7 @@ export function mountLocal(ctx) {
     }
 
     async function loadRoundSelection(selected) {
+        if (selected.mode === "question") return { words: [], pairs: [], categories: [] };
         const fetchContent = (input, init) => fetch(input, { ...init, signal });
         const custom = getCustomContent();
         const manifest = await loadManifest({ fetch: fetchContent });
@@ -380,7 +386,9 @@ export function mountLocal(ctx) {
             roundSelection = content;
             round = nextRound;
         } catch {
-            if (!signal.aborted) sourceError.textContent = t("local.error.start");
+            if (!signal.aborted) {
+                sourceError.textContent = t(selected.mode === "question" ? "local.error.startQuestion" : "local.error.start");
+            }
             return;
         } finally {
             starting = false;
@@ -444,6 +452,7 @@ export function mountLocal(ctx) {
 
     function renderPrivate(stage, state) {
         const voting = state.phase === "voting";
+        const answering = state.mode === "question" && !voting;
         const { id, name } = state.players[state.completed];
         const position = { step: state.completed + 1, count: state.players.length };
         const progress = el("div", { class: "local-handoff-progress" },
@@ -457,12 +466,14 @@ export function mountLocal(ctx) {
         if (!privateOpen) {
             const description = el("span", { id: "local-handoff-description", hidden: true },
                 t(voting ? "local.vote.description" : "local.private.description", { name, ...position }));
-            const open = button(t(voting ? "local.vote.show" : "local.private.show"), () => {
+            const openLabel = voting ? "local.vote.show" : answering ? "local.question.show" : "local.private.show";
+            const openTest = voting ? "show-vote" : answering ? "show-question" : "show-private";
+            const open = button(t(openLabel), () => {
                 if (document.hidden || !document.hasFocus()) return;
                 privateOpen = true;
                 renderRound();
                 ctx.feedback("reveal");
-            }, { "aria-describedby": description.id, ...test(voting ? "show-vote" : "show-private") });
+            }, { "aria-describedby": description.id, ...test(openTest) });
             content.append(el("div", { class: "local-handoff-body" },
                 el("div", { class: "local-handoff-art", "aria-hidden": "true" }, el("span", {}, voting ? "✓" : "?")),
                 el("div", { class: "stack local-handoff-copy" }, title, paragraph(t("local.private.ready")), open, description)));
@@ -471,7 +482,9 @@ export function mountLocal(ctx) {
 
         const opened = el("div", { class: "local-handoff-open stack" }, title);
         content.append(opened);
-        return voting ? renderBallot(opened, state, id) : renderCard(opened, state, id);
+        if (voting) return renderBallot(opened, state, id);
+        if (answering) return renderQuestion(opened, id);
+        return renderCard(opened, state, id);
     }
 
     function renderCard(content, state, id) {
@@ -492,6 +505,39 @@ export function mountLocal(ctx) {
         }, role, fields,
             button(t("local.card.hide"), () => advance(id, "ack_role"), test("hide-card"))));
         return role;
+    }
+
+    function renderQuestion(content, id) {
+        const { text, min, max } = round.privateState(id).question;
+        const question = el("h2", { id: "local-question-text", tabindex: "-1", ...test("question-text") }, text);
+        const range = el("p", { id: "local-question-range", class: "muted", ...test("question-range") },
+            t("local.question.range", { min, max }));
+        const error = el("p", { id: "local-answer-error", class: "error", "aria-live": "polite" });
+        const input = el("input", {
+            name: "value", type: "number", inputmode: "numeric", min, max, step: 1, required: true,
+            "aria-describedby": `${range.id} ${error.id}`, ...test("answer"),
+            onInput: () => {
+                input.removeAttribute("aria-invalid");
+                error.textContent = "";
+            },
+        });
+        content.append(el("form", {
+            class: "local-private-content stack", autocomplete: "off", novalidate: true,
+            "aria-labelledby": question.id, ...test("private-question"),
+            onSubmit: (event) => {
+                event.preventDefault();
+                const value = input.valueAsNumber;
+                if (!input.validity.valid || !Number.isSafeInteger(value)) {
+                    input.setAttribute("aria-invalid", "true");
+                    error.textContent = t("local.question.invalidAnswer");
+                    input.focus();
+                    return;
+                }
+                advance(id, "answer", { value });
+            },
+        }, question, range, el("label", { class: "field local-answer-field" }, t("local.question.answer"), input),
+        error, button(t("local.question.lock"), null, { type: "submit", ...test("lock-answer") })));
+        return question;
     }
 
     function voteOptionName(state, targetId) {
@@ -527,7 +573,6 @@ export function mountLocal(ctx) {
     }
 
     function renderPlaying(stage, state) {
-        const starter = state.players.find(({ id }) => id === state.firstClueGiverId);
         const startVoting = button(t("local.playing.vote"), () => {
             advance(state.players[0].id, "start_voting");
         }, test("start-voting"));
@@ -540,7 +585,8 @@ export function mountLocal(ctx) {
             "aria-labelledby": "local-reveal-question",
             ...test("reveal-confirmation"),
         }, el("div", { class: "stack" },
-            el("h2", { id: "local-reveal-question" }, t("local.playing.revealQuestion")),
+            el("h2", { id: "local-reveal-question" },
+                t(state.question ? "local.question.reveal" : "local.playing.revealQuestion")),
             el("div", { class: "cluster local-dialog-actions" },
                 button(t("local.playing.continue"), () => confirmation.close(), {
                     variant: "secondary", autofocus: true, ...test("continue-playing"),
@@ -550,13 +596,44 @@ export function mountLocal(ctx) {
                     confirmation.close();
                     advance(state.players[0].id, "reveal_roles");
                 }, test("confirm-reveal")))));
+        const actions = el("div", { class: "cluster local-playing-actions" }, startVoting, showRoles);
+        if (state.question) {
+            stage.append(renderQuestionSummary(state, actions), confirmation);
+            return;
+        }
+        const starter = state.players.find(({ id }) => id === state.firstClueGiverId);
         stage.append(el("section", { class: "panel local-playing-card" },
             el("div", { class: "local-playing-art", "aria-hidden": "true" }, el("span", {})),
             el("div", { class: "stack local-playing-copy" },
                 el("header", { class: "page-header" },
                     el("h1", { tabindex: "-1", ...test("first-clue-giver") }, t("local.playing.starter", { name: starter.name })),
                     paragraph(t("local.playing.prompt"))),
-                el("div", { class: "cluster local-playing-actions" }, startVoting, showRoles)), confirmation));
+                actions), confirmation));
+    }
+
+    function renderQuestionSummary({ question, result, players: roster }, actions = null) {
+        const questionHeading = el(result ? "h2" : "h1", { id: "local-main-question", tabindex: "-1" }, question.text);
+        const answers = el("table", { class: "local-answer-table", "aria-labelledby": questionHeading.id },
+            el("thead", {}, el("tr", {},
+                el("th", { scope: "col" }, t("local.result.column.participant")),
+                result ? el("th", { scope: "col" }, t("local.result.column.role")) : null,
+                el("th", { scope: "col" }, t("local.question.answerColumn")))),
+            el("tbody", {}, question.answers.map(({ playerId, name, value }) =>
+                el("tr", {}, el("th", { scope: "row" }, name),
+                    result ? el("td", {}, resultRole(result.roles[playerId])) : null,
+                    el("td", {}, value)))));
+        const section = el("section", {
+            class: "panel stack local-question-summary", ...test("question-summary"),
+        }, questionHeading);
+        if (result) {
+            const imposter = roster.find(({ id }) => id === result.imposterId);
+            section.append(el("div", { class: "stack local-alternative-question" },
+                el("h3", { ...test("question-imposter") }, t("local.question.imposter", { name: imposter.name })),
+                el("p", { ...test("alternative-question") }, result.alternativeQuestion)));
+        }
+        section.append(answers);
+        if (actions) section.append(paragraph(t("local.question.discuss")), actions);
+        return section;
     }
 
     function renderVoteResult(state) {
@@ -577,7 +654,11 @@ export function mountLocal(ctx) {
                 el("tbody", {}, rows)));
     }
 
-    function renderResult(stage, state) {
+    function resultRole(role) {
+        return el("span", { class: "local-result-role", "data-role": role }, ctx.roleName(role));
+    }
+
+    function renderWordResult(stage, state, actions) {
         const { result } = state;
         const categoryText = Object.hasOwn(categoryNames, result.category) ? categoryNames[result.category] : result.category;
         const wordGroup = el("div", { class: "local-result-words" },
@@ -595,9 +676,8 @@ export function mountLocal(ctx) {
         const rows = state.players.map(({ id, name }) => {
             const { word, hint } = result.cardContents[id];
             const value = word ?? (hint ? t("local.result.hint", { hint }) : t("local.result.empty"));
-            const role = result.roles[id];
             return el("tr", {}, el("th", { scope: "row" }, name),
-                el("td", {}, el("span", { class: "local-result-role", "data-role": role }, ctx.roleName(role))),
+                el("td", {}, resultRole(result.roles[id])),
                 el("td", { lang: settings.language }, value));
         });
         const roles = el("table", { class: "local-result-table" },
@@ -607,6 +687,14 @@ export function mountLocal(ctx) {
                 el("th", { scope: "col" }, t("local.result.column.card")))),
             el("tbody", {}, rows));
 
+        stage.append(
+            el("section", { class: "panel stack local-result-reveal" }, words,
+                result.reused ? paragraph(t("local.result.reused")) : ""),
+            actions,
+            el("section", { class: "panel stack local-result-roles" }, el("h2", {}, t("local.result.roles")), roles));
+    }
+
+    function renderResult(stage, state) {
         const replayError = el("p", { class: "error", "aria-live": "polite" });
         const setup = button(t("local.result.settings"), returnToSetup, { variant: "secondary" });
         const next = button(t("local.result.next"), () => void beginRound(roundSelection, replayError, () => {
@@ -616,13 +704,11 @@ export function mountLocal(ctx) {
         }), test("next-round"));
         stage.setAttribute("data-testid", "local-result");
         stage.append(heading(t("local.result.title")));
-        if (result.voteTotals) stage.append(renderVoteResult(state));
-        stage.append(
-            el("section", { class: "panel stack local-result-reveal" }, words,
-                result.reused ? paragraph(t("local.result.reused")) : ""),
-            el("div", { class: "stack local-result-actions" },
-                el("div", { class: "cluster" }, next, setup), replayError),
-            el("section", { class: "panel stack local-result-roles" }, el("h2", {}, t("local.result.roles")), roles));
+        if (state.result.voteTotals) stage.append(renderVoteResult(state));
+        const actions = el("div", { class: "stack local-result-actions" },
+            el("div", { class: "cluster" }, next, setup), replayError);
+        if (state.question) stage.append(renderQuestionSummary(state), actions);
+        else renderWordResult(stage, state, actions);
     }
 
     function concealPrivate() {
@@ -632,7 +718,7 @@ export function mountLocal(ctx) {
     }
 
     function advance(id, action, data) {
-        if (signal.aborted || ((action === "ack_role" || action === "vote") && !privateOpen)) return;
+        if (signal.aborted || (["ack_role", "answer", "vote"].includes(action) && !privateOpen)) return;
         if (privateOpen) {
             privateOpen = false;
             root.querySelector(".local-private-content")?.remove();

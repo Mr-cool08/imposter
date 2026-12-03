@@ -58,11 +58,11 @@
 }
 
 .admin-players th { color: var(--muted); font-size: .86rem; }
-.admin-players td:last-child { width: 45%; }
+.admin-players td:nth-child(3) { width: 45%; }
 .admin-players td[data-role="imposter"] { color: var(--danger); font-weight: 700; }
 .admin-card-detail { display: block; color: var(--muted); font-size: .8rem; }
 
 @media (max-width: 24rem) {
   .admin-players th:nth-child(2) { width: 36%; }
-  .admin-players td:last-child { width: 41%; }
+  .admin-players td:nth-child(3) { width: 41%; }
 }

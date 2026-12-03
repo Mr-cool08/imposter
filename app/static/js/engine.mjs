@@ -4,7 +4,7 @@ const COMMON_SETTINGS = [
   "categories", "subcategories", "levels", "freePlay",
 ];
 const PHASE_ACTIONS = new Map([
-  ["ack_role", "roles"], ["clue", "clues"], ["ability", "abilities"],
+  ["ack_role", "roles"], ["answer", "roles"], ["clue", "clues"], ["ability", "abilities"],
   ["end_discussion", "discussion"], ["vote", "voting"], ["guess", "last_guess"],
   ["start_voting", "playing"], ["reveal_roles", "playing"],
 ]);
@@ -46,6 +46,24 @@ function sameSetting(first, second) {
 
 function stringList(value) {
   return Array.isArray(value) && value.every(nonempty);
+}
+
+function validQuestionPair(pair) {
+  if (!isRecord(pair) || !nonempty(pair.mainQuestion) || !nonempty(pair.alternativeQuestion)
+      || trim(pair.mainQuestion) === trim(pair.alternativeQuestion)) return false;
+  if (pair.answerType === "player") return !Object.hasOwn(pair, "min") && !Object.hasOwn(pair, "max");
+  return pair.answerType === undefined
+    && Number.isSafeInteger(pair.min) && Number.isSafeInteger(pair.max) && pair.min <= pair.max;
+}
+
+function copyQuestionPair({ mainQuestion, alternativeQuestion, answerType, min, max }) {
+  return answerType === "player" ? { mainQuestion, alternativeQuestion, answerType }
+    : { mainQuestion, alternativeQuestion, min, max };
+}
+
+function validAnswer(value, { answerType, min, max }, ids) {
+  if (answerType === "player") return typeof value === "string" && ids.includes(value);
+  return Number.isSafeInteger(value) && value >= min && value <= max;
 }
 
 function commonSettingsValid(settings, rules) {
@@ -161,8 +179,12 @@ function validateProfile(settings, playerCount, content, rules, addIssue) {
 
   if (lastGuess && !rule.lastGuess) addIssue("last_guess_incompatible", mode);
   const requiresPair = Boolean(rule.requiresPair || extra?.requiresPair);
-  if (!content.words.length) addIssue("no_words", mode);
-  if (requiresPair && !content.pairs.length) addIssue("no_pairs", mode);
+  if (mode === "question") {
+    if (!content.questionPairs.length) addIssue("no_questions", mode);
+  } else {
+    if (!content.words.length) addIssue("no_words", mode);
+    if (requiresPair && !content.pairs.length) addIssue("no_pairs", mode);
+  }
   return { settings: { ...settings, joker }, rule, extra, requiresPair, counts };
 }
 
@@ -184,7 +206,9 @@ function prepare(settings, playerCount, words, pairs, rules) {
     addIssue("invalid_settings", mode);
     return { issues };
   }
-  const content = selectContent(words, pairs, selected);
+  const content = mode === "question" ? {
+    questionPairs: Array.isArray(rules.questionPairs) ? rules.questionPairs.filter(validQuestionPair) : [],
+  } : selectContent(words, pairs, selected);
   if (mode !== "chaos") {
     const profiles = [validateProfile(selected, playerCount, content, rules, addIssue)];
     return { selected, profiles, content, issues };
@@ -206,7 +230,8 @@ function prepare(settings, playerCount, words, pairs, rules) {
       if (!Number.isFinite(profile.weight) || profile.weight <= 0) {
         addIssue("chaos_weight", profileMode);
       }
-      if (profileMode === null || profileMode === "chaos" || !Object.hasOwn(rules.modes, profileMode)) {
+      if (profileMode === null || profileMode === "chaos" || profileMode === "question"
+          || !Object.hasOwn(rules.modes, profileMode)) {
         addIssue("invalid_mode", profileMode);
         continue;
       }
@@ -359,6 +384,7 @@ export function createRound(players, settings, words, pairs, rules, { rng, used,
   if (issues.length) throw new EngineError(issues[0].code, issues);
   instant(now);
   if (flow !== undefined && flow !== "table") throw new EngineError("invalid_data");
+  if (selected.mode === "question" && flow !== "table") throw new EngineError("invalid_mode");
   const random = rng ?? randomValue;
   const chaos = selected.mode === "chaos";
   const ids = roster.map(({ id }) => id);
@@ -386,7 +412,8 @@ export function createRound(players, settings, words, pairs, rules, { rng, used,
     ...drawn, rule: effectiveRule,
     settings: { ...drawn.settings, mode, lastGuess: drawn.settings.lastGuess && Boolean(effectiveRule.lastGuess) },
   };
-  const chosen = selectWords(content, profile.requiresPair, used ?? [], random);
+  const chosen = mode === "question" ? { questionPair: copyQuestionPair(choose(content.questionPairs, random)) }
+    : selectWords(content, profile.requiresPair, used ?? [], random);
   const roles = assignRoles(ids, profile, count, random, priorAssignments);
   const order = shuffled(ids, random);
   const id = newId(random);
@@ -416,11 +443,24 @@ function validStoredWord(word) {
     && (word.hint === null || nonempty(word.hint));
 }
 
+function validStoredAnswers(answers, ids, phase, pair) {
+  if (!Array.isArray(answers) || (phase === "roles" ? answers.length >= ids.length : answers.length !== ids.length)) {
+    return false;
+  }
+  for (const [index, entry] of answers.entries()) {
+    if (!Array.isArray(entry) || entry.length !== 2 || entry[0] !== ids[index] || !validAnswer(entry[1], pair, ids)) {
+      return false;
+    }
+  }
+  return true;
+}
+
 export function restoreTableRound(snapshot) {
   if (!isRecord(snapshot) || snapshot.version !== TABLE_SNAPSHOT_VERSION) {
     throw new EngineError("invalid_data");
   }
   const { id, players, selected, mode, chosen, roles, order, rules, groupOptions, progress } = snapshot;
+  const questionRound = mode === "question";
   if (!nonempty(id) || !isRecord(selected) || !isRecord(rules) || !isRecord(rules.modes)
       || !isRecord(rules.extras) || !stringList(rules.groupOptions) || !Number.isInteger(rules.playerMax)
       || !Number.isInteger(rules.teamPoints) || !Number.isInteger(rules.jokerPoints)
@@ -428,6 +468,7 @@ export function restoreTableRound(snapshot) {
       || !nonempty(mode) || !Object.hasOwn(rules.modes, mode) || !isRecord(rules.modes[mode])
       || !nonempty(selected.clueStyle) || !Number.isInteger(selected.clueRounds)
       || !Number.isInteger(selected.discussionSeconds)
+      || questionRound !== (selected.mode === "question")
       || !uniqueMembers(groupOptions, rules.groupOptions)
       || (rules.modes[mode].groupOption && !groupOptions.includes(rules.modes[mode].groupOption))) {
     throw new EngineError("invalid_data");
@@ -455,7 +496,15 @@ export function restoreTableRound(snapshot) {
   const hasAccomplice = dealtRoles.includes("accomplice");
   if (!uniqueMembers(roles.actual, imposters) || roles.actual.length !== imposters.length
       || (hasAccomplice ? !imposters.includes(roles.accomplicePartner) : roles.accomplicePartner !== null)
-      || !isRecord(chosen) || !validStoredWord(chosen.word) || typeof chosen.reused !== "boolean"
+      || !isRecord(chosen)) {
+    throw new EngineError("invalid_data");
+  }
+  if (questionRound) {
+    if (!validQuestionPair(chosen.questionPair) || imposters.length !== 1 || groupOptions.length
+        || dealtRoles.some(role => role !== "civil" && role !== "imposter")) {
+      throw new EngineError("invalid_data");
+    }
+  } else if (!validStoredWord(chosen.word) || typeof chosen.reused !== "boolean"
       || (chosen.pairedWord === null ? needsPair : !validStoredWord(chosen.pairedWord) || chosen.pairedWord.id === chosen.word.id)) {
     throw new EngineError("invalid_data");
   }
@@ -464,9 +513,14 @@ export function restoreTableRound(snapshot) {
       || !uniqueMembers(progress.roleReady, ids) || !uniqueMembers(progress.voted, ids)) {
     throw new EngineError("invalid_data");
   }
-  const { phase, roleReady, firstClueGiverId, voted, voteTotals } = progress;
-  const ready = phase === "roles" ? firstClueGiverId === null && roleReady.length < ids.length
-    : ids.includes(firstClueGiverId) && roleReady.length === ids.length;
+  const { phase, roleReady, firstClueGiverId, voted, voteTotals, answers } = progress;
+  let ready;
+  if (questionRound) {
+    ready = firstClueGiverId === null && roleReady.length === 0 && validStoredAnswers(answers, ids, phase, chosen.questionPair);
+  } else {
+    ready = phase === "roles" ? firstClueGiverId === null && roleReady.length < ids.length
+      : ids.includes(firstClueGiverId) && roleReady.length === ids.length;
+  }
   const targets = phase === "voting" ? [...ids, ...groupOptions] : [];
   if (!ready || voted.length >= ids.length || (phase !== "voting" && voted.length > 0)
       || !Array.isArray(voteTotals) || voteTotals.length !== targets.length
@@ -476,10 +530,15 @@ export function restoreTableRound(snapshot) {
   }
 
   return new Round({
-    id, roster, ids, selected, profile: { settings: { mode } }, chosen, order, rules, groupOptions,
+    id, roster, ids, selected, profile: { settings: { mode } }, order, rules, groupOptions,
+    chosen: questionRound ? { questionPair: copyQuestionPair(chosen.questionPair) } : chosen,
     roles: { assignments, actual: new Set(roles.actual), accomplicePartner: roles.accomplicePartner },
     table: true, random: randomValue,
-  }, { ...progress, voteTotals: targets.map((target, index) => [target, voteTotals[index]]) });
+  }, {
+    ...progress,
+    answers: questionRound ? answers : [],
+    voteTotals: targets.map((target, index) => [target, voteTotals[index]]),
+  });
 }
 
 function instant(now) {
@@ -499,6 +558,7 @@ class Round {
   #round;
   #phase = "roles";
   #roleReady = new Set();
+  #answers = new Map();
   #firstClueGiverId = null;
   #abilityReady = new Set();
   #votes = new Map();
@@ -521,6 +581,7 @@ class Round {
       this.#phase = progress.phase;
       this.#paused = progress.paused;
       this.#roleReady = new Set(progress.roleReady);
+      this.#answers = new Map(progress.answers);
       this.#firstClueGiverId = progress.firstClueGiverId;
       this.#votes = new Map(progress.voted.map(id => [id, null]));
       this.#voteTotals = new Map(progress.voteTotals);
@@ -557,6 +618,7 @@ class Round {
       progress: {
         phase: this.#phase, paused: this.#paused, roleReady: [...this.#roleReady],
         firstClueGiverId: this.#firstClueGiverId, voted: [...this.#votes.keys()], voteTotals: [...this.#voteTotals.values()],
+        ...(profile.settings.mode === "question" ? { answers: [...this.#answers] } : {}),
       },
     });
   }
@@ -564,14 +626,16 @@ class Round {
   liveStatus() {
     const { roster, profile, selected, chosen, table } = this.#round;
     if (!table || !TABLE_PHASES.has(this.#phase)) return null;
+    const mode = profile.settings.mode;
     return {
       phase: this.#phase === "voting" ? "playing" : this.#phase,
-      mode: profile.settings.mode,
+      mode,
       selectedMode: selected.mode,
-      word: chosen.word.word,
+      word: chosen.word?.word ?? null,
       pairedWord: chosen.pairedWord?.word ?? null,
       players: roster.map(({ id, name }) => {
         const role = this.#role(id);
+        if (mode === "question") return { name, role };
         const { role: cardRole, word, hint, partners } = this.#card(id, role);
         const partnerNames = roster.filter((player) => partners.includes(player.id)).map((player) => player.name);
         return { name, role, card: { role: cardRole, word, hint, partners: partnerNames } };
@@ -587,15 +651,35 @@ class Round {
   }
 
   publicState() {
-    const { id, selected, roster, order, table } = this.#round;
+    const { id, selected, roster, order, table, chosen } = this.#round;
     const { mode, clueStyle, clueRounds, discussionSeconds } = selected;
     const phase = this.#phase;
-    const completed = { roles: this.#roleReady.size, abilities: this.#abilityReady.size, voting: this.#votes.size };
+    const questionRound = mode === "question";
+    const collecting = questionRound && phase === "roles";
+    let question = null;
+    if (questionRound && this.#answers.size === roster.length) {
+      const { mainQuestion, answerType } = chosen.questionPair;
+      question = {
+        text: mainQuestion,
+        answers: roster.map(({ id: playerId, name }) => {
+          const answer = this.#answers.get(playerId);
+          const value = answerType === "player" ? roster.find(({ id }) => id === answer).name : answer;
+          return { playerId, name, value };
+        }),
+      };
+    }
+    const completed = {
+      roles: questionRound ? this.#answers.size : this.#roleReady.size,
+      abilities: this.#abilityReady.size,
+      voting: this.#votes.size,
+    };
     return {
       id, mode, phase, players: roster.map(player => ({ ...player })), order: [...order],
       clueStyle, clueRounds, discussionSeconds,
       clueRound: phase === "clues" ? Math.floor(this.#clueIndex / order.length) + 1 : null,
-      currentPlayerId: phase === "clues" ? order[this.#clueIndex % order.length] : null,
+      currentPlayerId: collecting ? roster[this.#answers.size].id
+        : phase === "clues" ? order[this.#clueIndex % order.length] : null,
+      ...(questionRound ? { question } : {}),
       ...(table ? { firstClueGiverId: this.#firstClueGiverId } : {}),
       clues: this.#clues.map(clue => ({ ...clue })), completed: completed[phase] ?? 0,
       options: phase === "voting" ? [...this.#voteTotals.keys()] : [],
@@ -606,11 +690,22 @@ class Round {
 
   privateState(playerId) {
     const role = this.#role(playerId);
+    const { chosen, ids, profile, roster, table } = this.#round;
+    const questionRound = profile.settings.mode === "question";
     const active = !FINISHED_PHASES.has(this.#phase);
-    const cardAvailable = this.#round.table ? this.#phase === "roles" : active;
+    const cardAvailable = !questionRound && (table ? this.#phase === "roles" : active);
+    let question = null;
+    if (questionRound && this.#phase === "roles" && ids[this.#answers.size] === playerId) {
+      const { mainQuestion, alternativeQuestion, answerType, min, max } = chosen.questionPair;
+      const text = role === "imposter" ? alternativeQuestion : mainQuestion;
+      question = answerType === "player"
+        ? { text, answerType, options: roster.map(player => ({ ...player })) }
+        : { text, min, max };
+    }
     const result = active ? this.#investigations.get(playerId) : null;
     return {
       playerId, card: cardAvailable ? this.#card(playerId, role) : null,
+      ...(questionRound ? { question } : {}),
       roleReady: this.#roleReady.has(playerId), abilityReady: this.#abilityReady.has(playerId),
       voted: this.#votes.has(playerId),
       ability: this.#phase === "abilities" && (role === "guardian" || role === "detective") ? role : null,
@@ -660,6 +755,7 @@ class Round {
 
     switch (action) {
       case "ack_role":
+        if (this.#round.profile.settings.mode === "question") throw new EngineError("wrong_phase");
         if (this.#roleReady.has(playerId)) throw new EngineError("already_done");
         if (this.#roleReady.size === this.#round.ids.length - 1) {
           const { ids, roles, random, table } = this.#round;
@@ -673,6 +769,10 @@ class Round {
           this.#phase = table ? "playing" : "clues";
         }
         this.#roleReady.add(playerId);
+        break;
+      case "answer":
+        if (this.#round.profile.settings.mode !== "question") throw new EngineError("wrong_phase");
+        this.#answer(playerId, data.value);
         break;
       case "clue":
         this.#clue(playerId, data.text, now);
@@ -765,6 +865,15 @@ class Round {
     return role === "imposter" || this.#round.rules.extras[role]?.team === "impostors";
   }
 
+  #answer(playerId, value) {
+    const { ids, chosen } = this.#round;
+    if (this.#answers.has(playerId)) throw new EngineError("already_done");
+    if (ids[this.#answers.size] !== playerId) throw new EngineError("not_your_turn");
+    if (!validAnswer(value, chosen.questionPair, ids)) throw new EngineError("invalid_answer");
+    this.#answers.set(playerId, value);
+    if (this.#answers.size === ids.length) this.#phase = "playing";
+  }
+
   #startDiscussion(now) {
     this.#phase = "discussion";
     const seconds = this.#round.selected.discussionSeconds;
@@ -853,11 +962,20 @@ class Round {
 
   #revealDetails() {
     const { id, selected, profile, chosen, roles, table } = this.#round;
+    const mode = profile.settings.mode;
+    const assignments = this.roleAssignments();
+    if (mode === "question") {
+      return {
+        id, mode, selectedMode: selected.mode, roles: assignments,
+        alternativeQuestion: chosen.questionPair.alternativeQuestion,
+        imposterId: roles.actual.values().next().value,
+      };
+    }
     const details = {
-      id, mode: profile.settings.mode, selectedMode: selected.mode, wordId: chosen.word.id,
+      id, mode, selectedMode: selected.mode, wordId: chosen.word.id,
       word: chosen.word.word, pairedWordId: chosen.pairedWord?.id ?? null,
       pairedWord: chosen.pairedWord?.word ?? null, category: chosen.word.category,
-      reused: chosen.reused, roles: this.roleAssignments(),
+      reused: chosen.reused, roles: assignments,
     };
     if (table) {
       details.cardContents = Object.fromEntries(Array.from(roles.assignments, ([playerId, role]) => {

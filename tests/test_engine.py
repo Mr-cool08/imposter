@@ -126,6 +126,14 @@ def free_play_counts(player_count):
         yield actual, settings
 
 
+@pytest.mark.parametrize("settings", [
+    {"mode": "question"},
+    {"mode": "chaos", "chaos": [{"mode": "question", "weight": 1}]},
+])
+def test_python_word_engine_rejects_mobile_only_modes(settings):
+    assert issues(settings) == [{"code": "invalid_mode", "mode": "question"}]
+
+
 @pytest.mark.parametrize("player_count", range(3, 21))
 def test_free_play_random_can_draw_or_fix_every_count(player_count):
     for actual, settings in free_play_counts(player_count):
@@ -715,6 +723,122 @@ def test_javascript_table_play_reveals_only_after_physical_play():
         }
         assert result["votes"] == {} and result["points"] == {} and result["winners"] == []
         assert all(result[field] is None for field in ("winnerTeam", "voteWinner", "eliminated", "protected", "guess"))
+
+
+def test_javascript_question_round_validates_turns_and_keeps_questions_private():
+    engine = ROOT / "app" / "static" / "js" / "engine.mjs"
+    script = """
+        import assert from "node:assert/strict";
+        import { readFileSync } from "node:fs";
+
+        const { createRound, profileIssues, restoreTableRound } = await import(process.argv[1]);
+        const { players, rules } = JSON.parse(readFileSync(0, "utf8"));
+        const settings = { mode: "question" };
+        const { mainQuestion, alternativeQuestion, min, max } = rules.questionPairs[0];
+        const options = { rng: () => 0, flow: "table" };
+        const ids = players.map(({ id }) => id);
+        const reject = (fn, code) => assert.throws(fn, { name: "EngineError", code });
+        const snapshot = round => JSON.parse(JSON.stringify(round.snapshotTableRound()));
+
+        for (const count of [3, 20]) {
+          assert.deepEqual(profileIssues(settings, count, [], [], rules), []);
+        }
+        for (const count of [2, 21]) {
+          assert.deepEqual(profileIssues(settings, count, [], [], rules), [{ mode: "question", code: "player_count" }]);
+        }
+        const missingPairs = { ...rules, questionPairs: [] };
+        assert.deepEqual(profileIssues(settings, 3, [], [], missingPairs), [{ mode: "question", code: "no_questions" }]);
+        reject(() => createRound(players, settings, [], [], rules), "invalid_mode");
+        const chaos = { mode: "chaos", chaos: [{ mode: "question", weight: 1 }] };
+        reject(() => createRound(players, chaos, [], [], rules, options), "invalid_mode");
+
+        let round = createRound(players, settings, [], [], rules, options);
+        const testedAnswers = [min, max, min + 1];
+        const asked = [];
+        for (const [index, playerId] of ids.entries()) {
+          const current = round.publicState();
+          assert.equal(current.phase, "roles");
+          assert.equal(current.currentPlayerId, playerId);
+          assert.equal(current.completed, index);
+          assert.equal(current.question, null);
+          assert.equal(current.result, null);
+          for (const otherId of ids.filter(id => id !== playerId)) {
+            assert.equal(round.privateState(otherId).question, null);
+          }
+          const view = round.privateState(playerId);
+          assert.equal(view.card, null);
+          const { text } = view.question;
+          assert.deepEqual(view.question, { text, min, max });
+          asked.push(text);
+
+          if (index === 0) {
+            reject(() => round.act(playerId, "ack_role"), "wrong_phase");
+            reject(() => round.act(playerId, "reveal_roles"), "wrong_phase");
+            reject(() => round.act(ids[1], "answer", { value: min }), "not_your_turn");
+            for (const value of [undefined, null, "", String(min), false, min + 0.5, min - 1, max + 1, NaN, Infinity]) {
+              reject(() => round.act(playerId, "answer", { value }), "invalid_answer");
+              assert.equal(round.publicState().completed, 0);
+            }
+            round = restoreTableRound(snapshot(round));
+            assert.deepEqual(round.privateState(playerId).question, view.question);
+          }
+
+          assert.equal(round.act(playerId, "answer", { value: testedAnswers[index] }), true);
+          if (index < ids.length - 1) {
+            reject(() => round.act(playerId, "answer", { value: max }), "already_done");
+          }
+          const saved = snapshot(round);
+          if (index === 0) {
+            for (const answers of [[[ids[1], min]], [[playerId, max + 1]], [[playerId, min + 0.5]],
+              [[playerId, min], [playerId, max]]]) {
+              reject(() => restoreTableRound({ ...saved, progress: { ...saved.progress, answers } }), "invalid_data");
+            }
+          }
+          round = restoreTableRound(saved);
+        }
+        assert.equal(asked.filter(question => question === alternativeQuestion).length, 1);
+        assert.equal(asked.filter(question => question === mainQuestion).length, ids.length - 1);
+
+        const playing = round.publicState();
+        assert.equal(playing.phase, "playing");
+        assert.deepEqual(playing.question, {
+          text: mainQuestion,
+          answers: players.map(({ id: playerId, name }, index) => ({ playerId, name, value: testedAnswers[index] })),
+        });
+        assert.equal(playing.result, null);
+        assert.equal(JSON.stringify(playing).includes(alternativeQuestion), false);
+        reject(() => round.act(ids.at(-1), "answer", { value: min }), "wrong_phase");
+        const savedPlaying = snapshot(round);
+        savedPlaying.progress.answers.pop();
+        reject(() => restoreTableRound(savedPlaying), "invalid_data");
+
+        const imposterId = ids[asked.indexOf(alternativeQuestion)];
+        assert.deepEqual(round.liveStatus(), {
+          mode: "question", selectedMode: "question", phase: "playing", word: null, pairedWord: null,
+          players: players.map(({ id, name }) => ({ name, role: id === imposterId ? "imposter" : "civil" })),
+        });
+
+        const earlyReveal = restoreTableRound(snapshot(round));
+        earlyReveal.act(ids[0], "reveal_roles");
+        assert.equal(earlyReveal.publicState().result.alternativeQuestion, alternativeQuestion);
+        assert.equal(earlyReveal.publicState().result.imposterId, imposterId);
+
+        round.act(ids[0], "start_voting");
+        assert.equal(round.publicState().phase, "voting");
+        assert.deepEqual(round.publicState().question, playing.question);
+        assert.equal(round.publicState().result, null);
+        const civilId = ids.find(id => id !== imposterId);
+        for (const playerId of ids) {
+          round.act(playerId, "vote", { targetId: playerId === imposterId ? civilId : imposterId });
+        }
+        const revealed = round.publicState();
+        assert.equal(revealed.phase, "reveal");
+        assert.equal(revealed.result.alternativeQuestion, alternativeQuestion);
+        assert.equal(revealed.result.imposterId, imposterId);
+        assert.equal(revealed.result.roles[imposterId], "imposter");
+        assert.equal(revealed.result.winnerTeam, "civils");
+    """
+    run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})
 
 
 def test_javascript_table_voting_keeps_ballots_private_and_counts_each_player_once():

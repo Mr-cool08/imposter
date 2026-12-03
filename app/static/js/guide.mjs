@@ -1,4 +1,4 @@
-const modeOrder = ["classic", "random", "joker", "undercover", "alliance", "chaos"];
+const modeOrder = ["classic", "random", "joker", "undercover", "alliance", "question", "chaos"];
 const randomOutcomes = ["none", "reverse", "all"];
 const roleOrder = ["civil", "imposter", "joker", "spy", "accomplice", "double_agent", "undercover"];
 const tabletopRoles = ["detective", "guardian"];

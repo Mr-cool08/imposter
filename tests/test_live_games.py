@@ -118,6 +118,36 @@ def test_admin_authentication_and_logout_protect_active_game_data(app):
     assert browser.get("/admin/games").status_code == 401
 
 
+def test_admin_keeps_only_the_roster_and_status_for_question_rounds(app):
+    browser = app.test_client()
+    report = {
+        **ROUND,
+        "mode": "question",
+        "selectedMode": "question",
+        "question": "Vad tycker du om stark mat?",
+        "alternativeQuestion": "Vad tycker du om sur mat?",
+        "answers": [0, 5, 10],
+        "players": [{**player, "answer": 5} for player in ROUND["players"]],
+    }
+    assert browser.put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 204
+    assert login(browser).status_code == 303
+
+    game, = browser.get("/admin/games").json["games"]
+    assert {key: game[key] for key in report if key in game} == {
+        "phase": "roles",
+        "mode": "question",
+        "selectedMode": "question",
+        "word": None,
+        "pairedWord": None,
+        "players": [{"name": player["name"], "role": player["role"]} for player in ROUND["players"]],
+    }
+    html = browser.get("/admin/games", headers={"Accept": "text/html"}).get_data(as_text=True)
+    assert "Frågeimposter" in html
+    assert "Svarar på frågor" in html
+    assert "Kortinnehåll" not in html
+    assert all(text not in html for text in (ROUND_WORD, ROUND_HINT, report["question"], report["alternativeQuestion"]))
+
+
 def test_disconnected_live_game_stays_visible_and_reconnects_on_the_same_row(app, monkeypatch):
     now = 0.0
     started_at = datetime(2026, 12, 1, 10, 0, tzinfo=UTC)

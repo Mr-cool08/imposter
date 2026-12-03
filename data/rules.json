@@ -35,8 +35,83 @@
     "joker": {"min": 5, "imposters": 1, "joker": true, "forcedJoker": true, "lastGuess": true},
     "undercover": {"min": 3, "imposters": 0, "requiresPair": true},
     "alliance": {"min": 5, "imposters": 2, "joker": true, "lastGuess": true},
+    "question": {"min": 3, "imposters": 1, "mobileOnly": true},
     "chaos": {"min": 3}
   },
+  "questionPairs": [
+    {
+      "mainQuestion": "Hur gammal var du när du lärde dig cykla utan stödhjul? Svara 0 om det inte har hänt.",
+      "alternativeQuestion": "Hur gammal var du första gången du sov över hos en kompis? Svara 0 om det inte har hänt.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många kilo tror du att du kan curla med en hantel i ena handen?",
+      "alternativeQuestion": "Hur många kilo tror du att du kan bära i en matkasse med ena handen i fem minuter?",
+      "min": 0,
+      "max": 30
+    },
+    {
+      "mainQuestion": "Hur många mål tror du att du skulle göra på tio straffar mot en kompis?",
+      "alternativeQuestion": "Hur många av tio kast tror du att du skulle sätta i en basketkorg från strafflinjen?",
+      "min": 0,
+      "max": 10
+    },
+    {
+      "mainQuestion": "Hur många kronor tycker du är rimligt att betala för en stor pizza?",
+      "alternativeQuestion": "Hur många kronor tycker du är rimligt att betala för en biobiljett?",
+      "min": 0,
+      "max": 300
+    },
+    {
+      "mainQuestion": "Hur många minuter tar det för dig att bli klar på morgonen en vanlig dag?",
+      "alternativeQuestion": "Hur många minuter behöver du för att packa en väska för en helgresa?",
+      "min": 0,
+      "max": 120
+    },
+    {
+      "mainQuestion": "Hur många larm brukar du ställa när du måste upp tidigt?",
+      "alternativeQuestion": "Hur många gånger brukar du kolla att dörren är låst när du går hemifrån?",
+      "min": 0,
+      "max": 10
+    },
+    {
+      "mainQuestion": "Hur många timmar kan du gå utan att kolla mobilen en ledig dag medan du är vaken?",
+      "alternativeQuestion": "Hur många timmar skulle du kunna sitta på en buss innan du behöver en paus?",
+      "min": 0,
+      "max": 24
+    },
+    {
+      "mainQuestion": "Hur många dagar i veckan brukar du laga middag själv?",
+      "alternativeQuestion": "Hur många dagar i veckan brukar du träna eller motionera?",
+      "min": 0,
+      "max": 7
+    },
+    {
+      "mainQuestion": "Hur gammal var du när du fick din första egna mobil? Svara 0 om det inte har hänt.",
+      "alternativeQuestion": "Välj ett tal mellan 0 och 80.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många minuter skulle du kunna gå hem efter att ha missat sista bussen innan du ringer efter skjuts?",
+      "alternativeQuestion": "Välj ett tal mellan 0 och 120.",
+      "min": 0,
+      "max": 120
+    },
+    {
+      "mainQuestion": "Hur många försök skulle du behöva för att träffa en papperskorg med en pappersboll från fem meter?",
+      "alternativeQuestion": "Välj ett tal mellan 1 och 50.",
+      "min": 1,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många sekunder skulle du kunna hålla dig för skratt om de andra försökte få dig att skratta?",
+      "alternativeQuestion": "Välj ett tal mellan 0 och 60.",
+      "min": 0,
+      "max": 60
+    }
+  ],
   "extras": {
     "detective": {"min": 6, "modes": ["classic", "random", "alliance"], "team": "civils", "ability": true},
     "guardian": {"min": 6, "modes": ["classic", "random", "alliance"], "team": "civils", "ability": true},

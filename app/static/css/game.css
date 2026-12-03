@@ -132,6 +132,24 @@
 
 .local-private-content .button { justify-self: start; }
 
+.local-answer-field { width: min(100%, 12rem); }
+
+.local-question-summary h1,
+.local-question-summary h2 { font-size: clamp(1.65rem, 5vw, 2.65rem); }
+
+.local-alternative-question {
+  gap: .45rem;
+  padding: clamp(.8rem, 2.5vw, 1.15rem);
+  border: 1px solid color-mix(in srgb, var(--violet) 36%, var(--line));
+  border-radius: calc(var(--radius) - .35rem);
+  background: var(--raised);
+}
+
+.local-answer-table { table-layout: fixed; }
+.local-answer-table tbody th { color: var(--ink); }
+.local-answer-table :is(th, td):last-child { width: 5rem; text-align: end; }
+.local-answer-table tbody tr:last-child > * { border-bottom: 0; }
+
 .local-private-content[data-role] {
   --role-color: #d3baff;
   border-color: color-mix(in srgb, var(--role-color) 55%, var(--line));

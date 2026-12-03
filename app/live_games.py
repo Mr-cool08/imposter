@@ -215,6 +215,7 @@ def register_live_games(app: Flask) -> None:
         if not isinstance(players, list) or not min_players <= len(players) <= max_players:
             abort(400)
 
+        question_mode = mode == "question"
         roster: list[LivePlayer] = []
         for player in players:
             if not isinstance(player, dict):
@@ -223,7 +224,7 @@ def register_live_games(app: Flask) -> None:
             if not valid_text(name, MAX_NAME_LENGTH) or not isinstance(role, str) or role not in roles:
                 abort(400)
             entry: LivePlayer = {"name": name, "role": role}
-            if "card" in player:
+            if not question_mode and "card" in player:
                 entry["card"] = read_card(player["card"], roles, len(players) - 1)
             roster.append(entry)
 
@@ -235,8 +236,8 @@ def register_live_games(app: Flask) -> None:
             "phase": phase,
             "mode": mode,
             "selectedMode": selected_mode,
-            "word": optional_text(report.get("word"), MAX_WORD_LENGTH),
-            "pairedWord": optional_text(report.get("pairedWord"), MAX_WORD_LENGTH),
+            "word": None if question_mode else optional_text(report.get("word"), MAX_WORD_LENGTH),
+            "pairedWord": None if question_mode else optional_text(report.get("pairedWord"), MAX_WORD_LENGTH),
             "players": roster,
         }):
             abort(503)

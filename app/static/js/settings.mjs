@@ -3,7 +3,7 @@ import { profileIssues } from "./engine.mjs";
 import { getCustomContent } from "./extras.mjs";
 
 const chaosModes = ["classic", "random", "joker", "undercover", "alliance"];
-const modes = [...chaosModes, "chaos"];
+const modes = [...chaosModes, "question", "chaos"];
 const retiredRandomModes = ["none", "reverse", "all"];
 const extraRoles = ["spy", "accomplice", "double_agent"];
 const levels = ["familiar", "intermediate", "expert"];
@@ -41,7 +41,7 @@ function activeChaosProfiles(settings) {
 }
 
 function profileUsesHints({ mode, extraRole, randomMax }) {
-    if (mode === "undercover" || mode === "none") return false;
+    if (["undercover", "none", "question"].includes(mode)) return false;
     if (mode === "random") return randomMax !== 0 && (extraRole !== "spy" || randomMax !== 1);
     return mode !== "classic" || extraRole !== "spy";
 }
@@ -158,6 +158,7 @@ export function mountSettings(ctx, {
     const catalog = el("section", { class: "settings-catalog stack", "aria-label": t("settings.categories") });
     const choices = el("div", { class: "category-groups stack" });
     const counts = el("p", { class: "settings-counts muted", role: "status" });
+    const questionStatus = el("p", { class: "muted", role: "status", hidden: true });
     const issuesList = el("ul", { class: "settings-issues error", "aria-live": "polite" });
     const modeDescription = el("p", { class: "settings-mode__description muted" });
     const modeRange = el("div", { class: "stack" });
@@ -242,12 +243,13 @@ export function mountSettings(ctx, {
     }
 
     function selectMode(mode) {
+        const filtering = mode === "question" || value.mode === "question";
         const next = cleanMode({ ...value, mode });
         if (mode === "chaos" && !chaosInitialized) {
             chaosInitialized = true;
             next.chaos = [newProfile("classic"), newProfile("random")];
         }
-        handleChange(next, { modeChanged: true });
+        handleChange(next, { modeChanged: true, filtering });
     }
 
     function numberField(key, number, update, { min = 1, max, step = 1 } = {}) {
@@ -402,6 +404,7 @@ export function mountSettings(ctx, {
 
     function renderMode() {
         modeDescription.textContent = t(`settings.mode_description.${value.mode}`);
+        catalog.hidden = value.mode === "question";
         const range = value.mode === "random" ? randomRange(value, changeField, "main") : null;
         modeRange.replaceChildren(...(range ? [range] : []));
         modeRange.hidden = !range;
@@ -509,9 +512,13 @@ export function mountSettings(ctx, {
 
     function renderStatus() {
         counts.replaceChildren();
-        if (selection.loading) counts.append(t("settings.loading"));
-        else if (selection.error) counts.append(selection.error, button(t("settings.retry"), () => void refreshSelection(), buttonAttrs));
-        else counts.append(t("settings.counts", { words: scope.format(selection.words.length), pairs: scope.format(selection.pairs.length) }));
+        questionStatus.replaceChildren();
+        const questionMode = value.mode === "question";
+        const status = questionMode ? questionStatus : counts;
+        questionStatus.hidden = !questionMode || (!selection.loading && !selection.error);
+        if (selection.loading) status.append(t("settings.loading"));
+        else if (selection.error) status.append(selection.error, button(t("settings.retry"), () => void refreshSelection(), buttonAttrs));
+        else if (!questionMode) counts.append(t("settings.counts", { words: scope.format(selection.words.length), pairs: scope.format(selection.pairs.length) }));
         renderIssues(issuesList, value.mode === "chaos" ? [] : selection.issues);
         renderChaosIssues();
         for (const [index, list] of profileErrorLists.entries()) {
@@ -557,10 +564,23 @@ export function mountSettings(ctx, {
         if (controller.signal.aborted) return;
         const request = ++revision;
         const snapshot = getSettings();
+        const isCurrent = () => request === revision && !controller.signal.aborted;
         publish({ words: [], pairs: [], categories, issues: [], loading: true, error: null });
+        if (snapshot.mode === "question") {
+            try {
+                const ruleData = await getRules();
+                if (!isCurrent()) return;
+                const issues = profileIssues(getRoundSettings(value), playerCount, [], [], ruleData);
+                publish({ words: [], pairs: [], categories: [], issues, loading: false, error: null });
+            } catch {
+                if (!isCurrent()) return;
+                publish({ words: [], pairs: [], categories: [], issues: [], loading: false, error: t("settings.rules_error") });
+            }
+            return;
+        }
         try {
             const currentManifest = await getManifest();
-            if (request !== revision || controller.signal.aborted) return;
+            if (!isCurrent()) return;
             if (!categories.length) {
                 categories = [...currentManifest.categories, ...(selectedCustom?.categories ?? [])];
                 renderCategories();
@@ -569,11 +589,11 @@ export function mountSettings(ctx, {
                 loadContent(snapshot, { manifest: currentManifest, custom: selectedCustom, fetch: fetchContent }),
                 getRules(),
             ]);
-            if (request !== revision || controller.signal.aborted) return;
+            if (!isCurrent()) return;
             const validation = profileIssues(getRoundSettings(value), playerCount, content.words, content.pairs, ruleData);
             publish({ ...content, categories, loading: false, error: null, issues: validation });
         } catch {
-            if (request !== revision || controller.signal.aborted) return;
+            if (!isCurrent()) return;
             publish({ words: [], pairs: [], categories, issues: [], loading: false, error: t(manifest ? "settings.content_error" : "settings.catalog_error") });
         }
     }
@@ -600,7 +620,7 @@ export function mountSettings(ctx, {
             el("div", { class: "cluster" }, ...levels.map((level) => checkbox(t(`settings.level.${level}`), value.levels.includes(level),
                 (checked) => toggleMembership("levels", level, checked))))), counts);
     editor.append(el("section", { class: "panel stack settings-round", "aria-labelledby": "settings-round-title" },
-        el("h2", { id: "settings-round-title" }, t("settings.round")), basic, modeRange, advanced, pool), catalog, issuesList);
+        el("h2", { id: "settings-round-title" }, t("settings.round")), basic, modeRange, advanced, pool, questionStatus), catalog, issuesList);
     root.replaceChildren(editor);
     renderMode();
     ctx.signal?.addEventListener("abort", destroy, { once: true, signal: controller.signal });

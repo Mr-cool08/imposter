@@ -2,10 +2,13 @@
   <p class="muted">{{ games|length }} {{ 'pågående omgång' if games|length == 1 else 'pågående omgångar' }}</p>
   <div class="admin-games-grid">
     {% for game in games %}
+      {% set show_cards = game.mode != 'question' %}
       <article class="panel stack admin-game">
         <header class="split">
           <h2 data-game-mode="{{ game.mode }}">{{ translations.get('ui.mode.' ~ game.mode, game.mode) }}</h2>
-          <span class="admin-phase" data-phase="{{ game.phase }}">{{ phase_names.get(game.phase, game.phase) }}</span>
+          <span class="admin-phase" data-phase="{{ game.phase }}">
+            {{ 'Svarar på frågor' if game.mode == 'question' and game.phase == 'roles' else phase_names.get(game.phase, game.phase) }}
+          </span>
         </header>
         <dl class="admin-game-meta">
           {% if game.selectedMode and game.selectedMode != game.mode %}
@@ -52,7 +55,7 @@
             <tr>
               <th scope="col">Spelare ({{ game.players|length }})</th>
               <th scope="col">Roll</th>
-              <th scope="col">Kortinnehåll</th>
+              {% if show_cards %}<th scope="col">Kortinnehåll</th>{% endif %}
             </tr>
           </thead>
           <tbody>
@@ -61,7 +64,7 @@
               <tr>
                 <td><bdi>{{ player.name }}</bdi></td>
                 <td data-role="{{ player.role }}">{{ translations.get('rules.roleName.' ~ player.role, player.role) }}</td>
-                <td>
+                {% if show_cards %}<td>
                   {% if card %}
                     {% if card.word %}
                     <span class="admin-card-detail">Ord</span>
@@ -83,7 +86,7 @@
                   {% else %}
                     <span class="muted">Kortuppgifter saknas</span>
                   {% endif %}
-                </td>
+                </td>{% endif %}
               </tr>
             {% endfor %}
           </tbody>
