@@ -661,6 +661,7 @@ class Round {
       const { mainQuestion, answerType } = chosen.questionPair;
       question = {
         text: mainQuestion,
+        ...(answerType === "player" ? { answerType } : {}),
         answers: roster.map(({ id: playerId, name }) => {
           const answer = this.#answers.get(playerId);
           const value = answerType === "player" ? roster.find(({ id }) => id === answer).name : answer;
