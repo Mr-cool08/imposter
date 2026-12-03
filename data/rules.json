@@ -52,10 +52,10 @@
       "max": 30
     },
     {
-      "mainQuestion": "Hur många mål tror du att du skulle göra på tio straffar mot en kompis?",
-      "alternativeQuestion": "Hur många av tio saker på en inköpslista tror du att du skulle minnas efter att ha läst den en gång?",
+      "mainQuestion": "Hur många mål tror du att du skulle göra på 30 straffar mot en kompis?",
+      "alternativeQuestion": "Hur många av 30 kända låtar tror du att du skulle kunna namnge efter att bara ha hört introt?",
       "min": 0,
-      "max": 10
+      "max": 30
     },
     {
       "mainQuestion": "Hur många kronor tycker du är rimligt att betala för en stor pizza?",
@@ -70,10 +70,10 @@
       "max": 120
     },
     {
-      "mainQuestion": "Hur många larm brukar du ställa när du måste upp tidigt?",
-      "alternativeQuestion": "Hur många olika sorters frukt har du hemma just nu?",
+      "mainQuestion": "Hur många minuter brukar det gå från första morgonlarmet tills du faktiskt går upp?",
+      "alternativeQuestion": "Hur många minuter tror du att det skulle ta dig att lägga ett pussel med 100 bitar?",
       "min": 0,
-      "max": 10
+      "max": 60
     },
     {
       "mainQuestion": "Hur många timmar kan du gå utan att kolla mobilen en ledig dag medan du är vaken?",
@@ -82,10 +82,10 @@
       "max": 24
     },
     {
-      "mainQuestion": "Hur många dagar i veckan brukar du laga middag själv?",
-      "alternativeQuestion": "Hur många dagar i veckan brukar du träna eller motionera?",
+      "mainQuestion": "Ungefär hur många av de senaste 30 dagarna lagade du middag själv?",
+      "alternativeQuestion": "Ungefär hur många av de senaste 30 dagarna tränade eller motionerade du?",
       "min": 0,
-      "max": 7
+      "max": 30
     },
     {
       "mainQuestion": "Hur gammal var du när du fick din första egna mobil? Svara 0 om det inte har hänt.",
