@@ -1,5 +1,5 @@
 import { loadContent, loadManifest } from "./content.mjs";
-import { createRound, restoreTableRound } from "./engine.mjs";
+import { createRound, normalizeUnboundedAnswer, restoreTableRound } from "./engine.mjs";
 import { getCustomContent } from "./extras.mjs";
 import { createLiveGameReporter } from "./live-games.mjs";
 import { DEFAULT_SETTINGS, getRoundSettings, mountSettings } from "./settings.mjs";
@@ -515,7 +515,7 @@ export function mountLocal(ctx) {
             "aria-labelledby": question.id, ...test("private-question"),
         }, question);
         if (answerType === "player") renderPlayerAnswer(form, id, options);
-        else renderNumberAnswer(form, id, min, max);
+        else renderNumberAnswer(form, id, { answerType, min, max });
         content.append(form);
         return question;
     }
@@ -532,13 +532,20 @@ export function mountLocal(ctx) {
         form.append(choices, lock);
     }
 
-    function renderNumberAnswer(form, id, min, max) {
-        const range = el("p", { id: "local-question-range", class: "muted", ...test("question-range") },
-            t("local.question.range", { min, max }));
+    function renderNumberAnswer(form, id, { answerType, min, max }) {
+        const unbounded = answerType === "unbounded";
+        const help = unbounded
+            ? el("p", { id: "local-question-unbounded", class: "muted", ...test("question-unbounded") },
+                t("local.question.unbounded"))
+            : el("p", { id: "local-question-range", class: "muted", ...test("question-range") },
+                t("local.question.range", { min, max }));
         const error = el("p", { id: "local-answer-error", class: "error", "aria-live": "polite" });
         const input = el("input", {
-            name: "value", type: "number", inputmode: "numeric", min, max, step: 1, required: true,
-            "aria-describedby": `${range.id} ${error.id}`, ...test("answer"),
+            name: "value", required: true,
+            ...(unbounded
+                ? { type: "text", autocapitalize: "off", spellcheck: "false" }
+                : { type: "number", inputmode: "numeric", min, max, step: 1 }),
+            "aria-describedby": `${help.id} ${error.id}`, ...test("answer"),
             onInput: () => {
                 input.removeAttribute("aria-invalid");
                 error.textContent = "";
@@ -546,16 +553,17 @@ export function mountLocal(ctx) {
         });
         form.addEventListener("submit", (event) => {
             event.preventDefault();
-            const value = input.valueAsNumber;
-            if (!input.validity.valid || !Number.isSafeInteger(value)) {
+            const value = unbounded ? normalizeUnboundedAnswer(input.value) : input.valueAsNumber;
+            if (!input.validity.valid || (unbounded ? value === null : !Number.isSafeInteger(value))) {
                 input.setAttribute("aria-invalid", "true");
-                error.textContent = t("local.question.invalidAnswer");
+                error.textContent = t(unbounded ? "local.question.invalidUnboundedAnswer" : "local.question.invalidAnswer");
                 input.focus();
                 return;
             }
             advance(id, "answer", { value });
         });
-        form.append(range, el("label", { class: "field local-answer-field" }, t("local.question.answer"), input),
+        const fieldClass = unbounded ? "field local-answer-field local-answer-field--unbounded" : "field local-answer-field";
+        form.append(help, el("label", { class: fieldClass }, t("local.question.answer"), input),
             error, button(t("local.question.lock"), null, { type: "submit", ...test("lock-answer") }));
     }
 
@@ -636,7 +644,10 @@ export function mountLocal(ctx) {
 
     function renderQuestionSummary({ question, result, players: roster }, actions = null) {
         const questionHeading = el(result ? "h2" : "h1", { id: "local-main-question", tabindex: "-1" }, question.text);
-        const tableClass = question.answerType === "player" ? "local-answer-table" : "local-answer-table local-answer-table--number";
+        const tableClass = {
+            player: "local-answer-table",
+            unbounded: "local-answer-table local-answer-table--unbounded",
+        }[question.answerType] ?? "local-answer-table local-answer-table--number";
         const answers = el("table", { class: tableClass, "aria-labelledby": questionHeading.id },
             el("thead", {}, el("tr", {},
                 el("th", { scope: "col" }, t("local.result.column.participant")),

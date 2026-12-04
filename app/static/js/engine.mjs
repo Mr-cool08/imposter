@@ -51,19 +51,31 @@ function stringList(value) {
 function validQuestionPair(pair) {
   if (!isRecord(pair) || !nonempty(pair.mainQuestion) || !nonempty(pair.alternativeQuestion)
       || trim(pair.mainQuestion) === trim(pair.alternativeQuestion)) return false;
-  if (pair.answerType === "player") return !Object.hasOwn(pair, "min") && !Object.hasOwn(pair, "max");
+  if (pair.answerType === "player" || pair.answerType === "unbounded") {
+    return !Object.hasOwn(pair, "min") && !Object.hasOwn(pair, "max");
+  }
   return pair.answerType === undefined
     && Number.isSafeInteger(pair.min) && Number.isSafeInteger(pair.max) && pair.min <= pair.max;
 }
 
 function copyQuestionPair({ mainQuestion, alternativeQuestion, answerType, min, max }) {
-  return answerType === "player" ? { mainQuestion, alternativeQuestion, answerType }
-    : { mainQuestion, alternativeQuestion, min, max };
+  return answerType === undefined ? { mainQuestion, alternativeQuestion, min, max }
+    : { mainQuestion, alternativeQuestion, answerType };
 }
 
-function validAnswer(value, { answerType, min, max }, ids) {
-  if (answerType === "player") return typeof value === "string" && ids.includes(value);
-  return Number.isSafeInteger(value) && value >= min && value <= max;
+export function normalizeUnboundedAnswer(value) {
+  if (typeof value !== "string") return null;
+  const text = trim(value);
+  if (!/^[+-]?(?:[0-9]+|[0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+)$/u.test(text)) return null;
+
+  const answer = text.replace(/[+ \u00a0\u202f]/gu, "").replace(/^(-?)0+(?=[0-9])/u, "$1");
+  return answer === "-0" ? "0" : answer;
+}
+
+function normalizeAnswer(value, { answerType, min, max }, ids) {
+  if (answerType === "player") return ids.includes(value) ? value : null;
+  if (answerType === "unbounded") return normalizeUnboundedAnswer(value);
+  return Number.isSafeInteger(value) && value >= min && value <= max ? value : null;
 }
 
 function commonSettingsValid(settings, rules) {
@@ -276,11 +288,12 @@ function selectQuestionPair(questionPairs, freeChoice, rng) {
   const isFreeChoice = Number.isFinite(chance) && chance > 0 && chance <= 1 && rng() >= 1 - chance;
   if (!isFreeChoice) return pair;
 
-  const playerQuestion = pair.answerType === "player";
-  const prompt = playerQuestion ? freeChoice.playerPrompt : freeChoice.numberPrompt;
+  const { answerType, min, max } = pair;
+  const prompt = answerType === "player" ? freeChoice.playerPrompt
+    : answerType === "unbounded" ? freeChoice.unboundedPrompt : freeChoice.numberPrompt;
   if (!nonempty(prompt)) return pair;
-  const alternativeQuestion = playerQuestion ? prompt
-    : prompt.replaceAll("{min}", String(pair.min)).replaceAll("{max}", String(pair.max));
+  const alternativeQuestion = answerType === undefined
+    ? prompt.replaceAll("{min}", String(min)).replaceAll("{max}", String(max)) : prompt;
   if (trim(alternativeQuestion) !== trim(pair.mainQuestion)) pair.alternativeQuestion = alternativeQuestion;
   return pair;
 }
@@ -464,9 +477,9 @@ function validStoredAnswers(answers, ids, phase, pair) {
     return false;
   }
   for (const [index, entry] of answers.entries()) {
-    if (!Array.isArray(entry) || entry.length !== 2 || entry[0] !== ids[index] || !validAnswer(entry[1], pair, ids)) {
-      return false;
-    }
+    if (!Array.isArray(entry) || entry.length !== 2 || entry[0] !== ids[index]) return false;
+    const stored = entry[1];
+    if (stored === null || normalizeAnswer(stored, pair, ids) !== stored) return false;
   }
   return true;
 }
@@ -651,6 +664,7 @@ class Round {
       word: chosen.word?.word ?? null,
       pairedWord: chosen.pairedWord?.word ?? null,
       ...(questionPair ? { question: questionPair.mainQuestion, alternativeQuestion: questionPair.alternativeQuestion } : {}),
+      ...(questionPair?.answerType === "unbounded" ? { answerType: questionPair.answerType } : {}),
       players: roster.map(({ id, name }) => {
         const role = this.#role(id);
         if (questionPair) {
@@ -682,7 +696,7 @@ class Round {
       const { mainQuestion, answerType } = chosen.questionPair;
       question = {
         text: mainQuestion,
-        ...(answerType === "player" ? { answerType } : {}),
+        ...(answerType === undefined ? {} : { answerType }),
         answers: roster.map(({ id: playerId, name }) => ({ playerId, name, value: this.#questionAnswer(playerId) })),
       };
     }
@@ -718,7 +732,7 @@ class Round {
       const text = role === "imposter" ? alternativeQuestion : mainQuestion;
       question = answerType === "player"
         ? { text, answerType, options: roster.map(player => ({ ...player })) }
-        : { text, min, max };
+        : answerType === "unbounded" ? { text, answerType } : { text, min, max };
     }
     const result = active ? this.#investigations.get(playerId) : null;
     return {
@@ -734,7 +748,8 @@ class Round {
 
   #questionAnswer(playerId) {
     const answer = this.#answers.get(playerId);
-    return typeof answer === "string" ? this.#round.roster.find(({ id }) => id === answer).name : answer;
+    if (answer === undefined || this.#round.chosen.questionPair.answerType !== "player") return answer;
+    return this.#round.roster.find(({ id }) => id === answer).name;
   }
 
   #role(playerId) {
@@ -892,8 +907,9 @@ class Round {
     const { ids, chosen } = this.#round;
     if (this.#answers.has(playerId)) throw new EngineError("already_done");
     if (ids[this.#answers.size] !== playerId) throw new EngineError("not_your_turn");
-    if (!validAnswer(value, chosen.questionPair, ids)) throw new EngineError("invalid_answer");
-    this.#answers.set(playerId, value);
+    const answer = normalizeAnswer(value, chosen.questionPair, ids);
+    if (answer === null) throw new EngineError("invalid_answer");
+    this.#answers.set(playerId, answer);
     if (this.#answers.size === ids.length) this.#phase = "playing";
   }
 

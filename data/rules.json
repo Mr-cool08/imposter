@@ -41,416 +41,601 @@
   "questionFreeChoice": {
     "chance": 0.05,
     "numberPrompt": "Välj ett heltal mellan {min} och {max}.",
+    "unboundedPrompt": "Välj valfritt heltal.",
     "playerPrompt": "Välj valfri spelare."
   },
   "questionPairs": [
     {
-      "mainQuestion": "Hur många spel kan du komma på som går att spela på mobil, dator eller konsol? Räkna varje titel en gång, upp till 80.",
-      "alternativeQuestion": "Hur många olika sorters affärer kan du komma på som brukar finnas i en stad? Räkna varje sort en gång, upp till 80.",
+      "mainQuestion": "Hur många spel kan du komma på som går att spela på mobil, dator eller konsol? Räkna varje titel en gång, upp till 200.",
+      "alternativeQuestion": "Hur många olika sorters affärer kan du komma på som brukar finnas i en stad? Räkna varje sort en gång, upp till 200.",
+      "min": 0,
+      "max": 200
+    },
+    {
+      "mainQuestion": "Hur många olika styrkeövningar kommer du på? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika saker kommer du på att göra med en mobil utan internet? Räkna dina idéer, upp till 80.",
       "min": 0,
       "max": 80
     },
     {
-      "mainQuestion": "Hur många olika styrkeövningar kommer du på? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika saker kan du göra med en mobil utan internet? Räkna det du kommer på, upp till 30.",
+      "mainQuestion": "Hur många filmer kan du namnge som bygger på en bok? Räkna titlarna du minns, upp till 80.",
+      "alternativeQuestion": "Hur många sällskapsspel känner du till reglerna för? Räkna även enkla kortspel, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många filmer kan du namnge som bygger på en bok? Räkna titlarna du minns, upp till 30.",
-      "alternativeQuestion": "Hur många sällskapsspel känner du till reglerna för? Räkna även enkla kortspel, upp till 30.",
+      "mainQuestion": "Hur många platser i ditt närområde skulle du tipsa en besökare om? Stanna vid 150.",
+      "alternativeQuestion": "Hur många olika saker kan du komma på som brukar ha en motor? Räkna varje sorts sak en gång, upp till 150.",
       "min": 0,
-      "max": 30
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många platser i ditt närområde skulle du tipsa en besökare om? Stanna vid 60.",
-      "alternativeQuestion": "Hur många olika saker kan du komma på som brukar ha en motor? Räkna varje sorts sak en gång, upp till 60.",
+      "mainQuestion": "Hur många låtar kan du hela refrängen på utan att höra musiken? Räkna dem du kommer på och stanna vid 80.",
+      "alternativeQuestion": "Hur många olika sporter kommer du på som går att spela på en vanlig gräsmatta? Stanna vid 80.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många olika musikinstrument kan du namnge ur minnet? Stanna vid 150.",
+      "alternativeQuestion": "Hur många sorters båtar och andra fordon på vatten kommer du på? Räkna varje sort en gång, upp till 150.",
+      "min": 0,
+      "max": 150
+    },
+    {
+      "mainQuestion": "Hur många tv-serier kan du nämna där du kommer ihåg namnet på minst en rollfigur? Stanna vid 60.",
+      "alternativeQuestion": "Hur många sorters dryck skulle du vilja ha på menyn om du öppnade ett kafé? Räkna varje sort en gång, upp till 60.",
       "min": 0,
       "max": 60
     },
     {
-      "mainQuestion": "Hur många låtar kan du hela refrängen på utan att höra musiken? Räkna dem du kommer på och stanna vid 30.",
-      "alternativeQuestion": "Hur många olika sporter kommer du på som går att spela på en vanlig gräsmatta? Stanna vid 30.",
+      "mainQuestion": "Hur många sätt att styra ett tv- eller datorspel kommer du på? Räkna till exempel handkontroll och tangentbord som olika sätt. Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika pålägg som brukar finnas på en pizza kan du komma på? Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika musikinstrument kan du namnge ur minnet? Stanna vid 60.",
-      "alternativeQuestion": "Hur många sorters båtar och andra fordon på vatten kommer du på? Räkna varje sort en gång, upp till 60.",
+      "mainQuestion": "Hur många olika saker skulle du ta med för att se en match utomhus i dåligt väder? Räkna varje sak en gång, upp till 80.",
+      "alternativeQuestion": "Hur många sorters ljud kan du namnge som kan väcka någon på natten? Räkna varje sorts ljud en gång, upp till 80.",
       "min": 0,
-      "max": 60
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många tv-serier kan du nämna där du kommer ihåg namnet på minst en rollfigur? Stanna vid 24.",
-      "alternativeQuestion": "Hur många gånger har du druckit något sedan du gick upp i dag? Räkna tillfällena du minns, upp till 24.",
+      "mainQuestion": "Hur många olika typer av spel kommer du på, som kortspel eller frågesport? Räkna varje typ en gång, upp till 100.",
+      "alternativeQuestion": "Hur många olika situationer i trafiken kommer du på där man kan behöva sakta ner? Stanna vid 100.",
       "min": 0,
-      "max": 24
+      "max": 100
     },
     {
-      "mainQuestion": "Hur många sätt att styra ett tv- eller datorspel kommer du på? Räkna till exempel handkontroll och tangentbord som olika sätt. Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika pålägg som brukar finnas på en pizza kan du komma på? Stanna vid 30.",
+      "mainQuestion": "Hur många olika saker kommer du på som man kan använda en cykel till? Räkna olika användningar, upp till 125.",
+      "alternativeQuestion": "Hur många typer av platser kommer du på där man visar något på en stor skärm? Tänk till exempel på arenor och biografer. Räkna varje typ en gång, upp till 125.",
       "min": 0,
-      "max": 30
+      "max": 125
     },
     {
-      "mainQuestion": "Hur många olika saker skulle du ta med för att se en match utomhus i dåligt väder? Räkna varje sak en gång, upp till 30.",
-      "alternativeQuestion": "Hur många sorters ljud kan du namnge som kan väcka någon på natten? Räkna varje sorts ljud en gång, upp till 30.",
+      "mainQuestion": "Hur många olika tidningar eller nyhetssajter kan du namnge? Räkna namnen du minns, upp till 150.",
+      "alternativeQuestion": "Hur många olika chipssmaker kan du komma på som finns att köpa? Räkna varje smak en gång, upp till 150.",
       "min": 0,
-      "max": 30
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många olika typer av spel kommer du på, som kortspel eller frågesport? Räkna varje typ en gång, upp till 40.",
-      "alternativeQuestion": "Hur många olika situationer i trafiken kommer du på där man kan behöva sakta ner? Stanna vid 40.",
+      "mainQuestion": "Hur många olika arbetsuppgifter för en lärare kommer du på? Stanna vid 150.",
+      "alternativeQuestion": "Hur många olika övningar för att värma upp inför träning kommer du på? Stanna vid 150.",
       "min": 0,
-      "max": 40
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många olika saker kommer du på som man kan använda en cykel till? Räkna olika användningar, upp till 50.",
-      "alternativeQuestion": "Hur många olika platser brukar visa något på en stor skärm, som en arena eller en biograf? Räkna varje sorts plats en gång, upp till 50.",
+      "mainQuestion": "Hur många saker brukar du dubbelkolla att du har med dig när du ska vara borta en hel dag? Räkna varje sak en gång, upp till 50.",
+      "alternativeQuestion": "Hur många olika prylar kommer du på som kan styras med en fjärrkontroll? Räkna varje typ av pryl en gång, upp till 50.",
       "min": 0,
       "max": 50
     },
     {
-      "mainQuestion": "Hur många olika tidningar eller nyhetssajter kan du namnge? Räkna namnen du minns, upp till 60.",
-      "alternativeQuestion": "Hur många olika chipssmaker kan du komma på som finns att köpa? Räkna varje smak en gång, upp till 60.",
+      "mainQuestion": "Hur många olika mellanmål skulle du vilja packa för en heldagsutflykt med vänner? Stanna vid 60.",
+      "alternativeQuestion": "Hur många olika saker kommer du på som brukar ligga i en träningsväska? Stanna vid 60.",
       "min": 0,
       "max": 60
     },
     {
-      "mainQuestion": "Hur många olika arbetsuppgifter för en lärare kommer du på? Stanna vid 60.",
-      "alternativeQuestion": "Hur många olika övningar för att värma upp inför träning kommer du på? Stanna vid 60.",
+      "mainQuestion": "Hur många vanliga ställen skulle du leta på efter en borttappad nyckel? Stanna vid 150.",
+      "alternativeQuestion": "Hur många sorters saker kan du namnge som brukar synas på en karta? Räkna de exempel du kommer på, upp till 150.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många saker brukar du dubbelkolla att du har med dig när du ska vara borta en hel dag? Räkna varje sak en gång, upp till 20.",
-      "alternativeQuestion": "Hur många olika prylar kommer du på som kan styras med en fjärrkontroll? Räkna varje typ av pryl en gång, upp till 20.",
+      "mainQuestion": "Hur många olika saker skulle du kolla innan du köpte en begagnad cykel? Räkna varje sak en gång, upp till 80.",
+      "alternativeQuestion": "Hur många olika spellägen kommer du på i tv- och datorspel där man kan spela tillsammans? Räkna varje typ av läge en gång, upp till 80.",
       "min": 0,
-      "max": 20
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många gånger åt du något mellan måltiderna i går? Räkna även smakprov direkt ur kylskåpet.",
-      "alternativeQuestion": "Hur många olika saker kommer du på som brukar ligga i en träningsväska? Stanna vid 24.",
+      "mainQuestion": "Hur många olika saker kan du namnge som brukar ha hjul? Räkna varje sorts sak en gång, upp till 50.",
+      "alternativeQuestion": "Hur många olika skäl kommer du på till att spelet pausas under en match? Räkna till exempel skador och byten som olika skäl, upp till 50.",
       "min": 0,
-      "max": 24
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många vanliga ställen skulle du leta på efter en borttappad nyckel? Stanna vid 60.",
-      "alternativeQuestion": "Hur många sorters saker kan du namnge som brukar synas på en karta? Räkna de exempel du kommer på, upp till 60.",
+      "mainQuestion": "Hur många olika sätt att tända eller släcka en lampa kommer du på? Tänk på teknik du känner till och stanna vid 80.",
+      "alternativeQuestion": "Hur många olika saker kan få dig att skratta när du försöker hålla dig allvarlig? Räkna dem i tankarna, upp till 80.",
       "min": 0,
-      "max": 60
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika saker skulle du kolla innan du köpte en begagnad cykel? Räkna varje sak en gång, upp till 30.",
-      "alternativeQuestion": "Hur många olika spellägen kommer du på i tv- och datorspel där man kan spela tillsammans? Räkna varje typ av läge en gång, upp till 30.",
+      "mainQuestion": "Hur många olika handverktyg som brukar finnas i en elverkstad känner du till? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika bollsporter kan du namnge där man har ett mål eller en korg? Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika saker kan du namnge som brukar ha hjul? Räkna varje sorts sak en gång, upp till 20.",
-      "alternativeQuestion": "Hur många olika skäl kommer du på till att spelet pausas under en match? Räkna till exempel skador och byten som olika skäl, upp till 20.",
+      "mainQuestion": "Hur många olika delar som kan finnas i en enkel elkrets kan du namnge, som en lampa eller en strömbrytare? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika skydd som används i sport kommer du på? Räkna varje sort en gång, upp till 50.",
       "min": 0,
-      "max": 20
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika sätt att tända eller släcka en lampa kommer du på? Tänk på teknik du känner till och stanna vid 30.",
-      "alternativeQuestion": "Hur många olika saker kan få dig att skratta när du försöker hålla dig allvarlig? Räkna dem i tankarna, upp till 30.",
+      "mainQuestion": "Hur många olika saker som drivs med batterier kan du namnge? Räkna varje sorts sak en gång, upp till 80.",
+      "alternativeQuestion": "Hur många olika sätt att träna kondition kommer du på? Räkna varje sorts aktivitet en gång, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika handverktyg som brukar finnas i en elverkstad känner du till? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika bollsporter kan du namnge där man har ett mål eller en korg? Stanna vid 30.",
+      "mainQuestion": "Hur många olika saker kan du namnge som skyddar människor mot risker med el i vardagen? Tänk till exempel på sladdarnas isolering och stanna vid 80.",
+      "alternativeQuestion": "Hur många olika typer av idrottsanläggningar kommer du på, som en simhall eller en ishall? Räkna varje typ en gång, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika delar som kan finnas i en enkel elkrets kan du namnge, som en lampa eller en strömbrytare? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika skydd som används i sport kommer du på? Räkna varje sort en gång, upp till 20.",
+      "mainQuestion": "Hur många olika sorters belysning i samhället kommer du på? Tänk på vad belysningen används till, upp till 50.",
+      "alternativeQuestion": "Hur många olika slags belöningar skulle du vilja ha i ett spel du fick designa själv? Räkna varje typ en gång, upp till 50.",
       "min": 0,
-      "max": 20
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika saker som drivs med batterier kan du namnge? Räkna varje sorts sak en gång, upp till 30.",
-      "alternativeQuestion": "Hur många olika sätt att träna kondition kommer du på? Räkna varje sorts aktivitet en gång, upp till 30.",
-      "min": 0,
-      "max": 30
-    },
-    {
-      "mainQuestion": "Hur många olika saker kan du namnge som skyddar människor mot risker med el i vardagen? Tänk till exempel på sladdarnas isolering och stanna vid 30.",
-      "alternativeQuestion": "Hur många olika typer av idrottsanläggningar kommer du på, som en simhall eller en ishall? Räkna varje typ en gång, upp till 30.",
-      "min": 0,
-      "max": 30
-    },
-    {
-      "mainQuestion": "Hur många olika sorters belysning i samhället kommer du på? Tänk på vad belysningen används till, upp till 20.",
-      "alternativeQuestion": "Hur många olika slags belöningar kan man få när man klarar ett uppdrag i ett spel? Räkna varje typ du kommer på en gång, upp till 20.",
-      "min": 0,
-      "max": 20
-    },
-    {
-      "mainQuestion": "Hur många olika saker har du hunnit göra sedan du vaknade i dag? Räkna vanliga saker som att äta, borsta tänderna och svara på ett meddelande.",
+      "mainQuestion": "Hur många olika saker skulle du vilja hinna göra före lunch på din perfekta lediga dag? Räkna aktiviteterna du kommer på.",
       "alternativeQuestion": "Hur många olika orter kan du nämna där du har varit minst en gång? Räkna även orten där du bor.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många olika redskap som går att styrketräna med kommer du på? Räkna varje sorts redskap en gång, upp till 60.",
+      "mainQuestion": "Hur många olika redskap som går att styrketräna med kommer du på? Räkna varje sorts redskap en gång, upp till 150.",
       "alternativeQuestion": "Hur många olika yrken har du varit nyfiken på någon gång? Räkna dem du kommer på.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många sorters fordon kan du känna igen på ljudet? Räkna de ljud du minns, upp till 60.",
+      "mainQuestion": "Hur många sorters fordon kan du känna igen på ljudet? Räkna de ljud du minns, upp till 150.",
       "alternativeQuestion": "Hur många olika saker brukar du ta med dig när du går hemifrån? Räkna sådant du brukar använda under dagen.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många olika saker kommer du på som hjälper någon att synas i trafiken? Räkna varje sorts sak en gång, upp till 60.",
+      "mainQuestion": "Hur många olika saker kommer du på som hjälper någon att synas i trafiken? Räkna varje sorts sak en gång, upp till 150.",
       "alternativeQuestion": "Hur många olika filmer och serier kan du nämna som har en svensk titel? Räkna de titlar du kommer på.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
       "mainQuestion": "Hur många olika musikstilar kan du nämna? Räkna stilar där du kan komma på en låt eller artist som exempel.",
-      "alternativeQuestion": "Hur många olika sorters prylar skulle du vilja prova innan du köpte dem begagnade? Stanna vid 60.",
+      "alternativeQuestion": "Hur många olika sorters prylar skulle du vilja prova innan du köpte dem begagnade? Stanna vid 150.",
+      "min": 0,
+      "max": 150
+    },
+    {
+      "mainQuestion": "Hur många olika sätt att använda tejp i vardagen kan du nämna? Räkna sådant du själv har sett eller gjort, upp till 60.",
+      "alternativeQuestion": "Hur många olika fritidsaktiviteter kan du nämna som man kan göra tillsammans med andra? Räkna dem du kommer på, upp till 60.",
       "min": 0,
       "max": 60
     },
     {
-      "mainQuestion": "Hur många olika sätt att använda tejp i vardagen kan du nämna? Räkna sådant du själv har sett eller gjort, upp till 25.",
-      "alternativeQuestion": "Hur många olika fritidsaktiviteter kan du nämna som man kan göra tillsammans med andra? Räkna dem du kommer på, upp till 25.",
+      "mainQuestion": "Hur många olika situationer i en match skulle få dig att resa dig från läktarplatsen? Räkna det du kommer på, upp till 80.",
+      "alternativeQuestion": "Hur många olika trafikskyltar känner du igen? Räkna dem vars betydelse du känner till, upp till 80.",
       "min": 0,
-      "max": 25
-    },
-    {
-      "mainQuestion": "Hur många olika situationer i en match kan få publiken att resa sig? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika trafikskyltar känner du igen? Räkna dem vars betydelse du känner till, upp till 30.",
-      "min": 0,
-      "max": 30
+      "max": 80
     },
     {
       "mainQuestion": "Hur många olika sporter kan du namnge? Räkna sporter du vet ungefär hur de går till.",
-      "alternativeQuestion": "Hur många olika saker som brukar sitta fast med magneter kommer du på? Räkna varje sorts sak en gång, upp till 60.",
+      "alternativeQuestion": "Hur många olika saker som brukar sitta fast med magneter kommer du på? Räkna varje sorts sak en gång, upp till 150.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många sorters väder kommer du på som kan påverka en match utomhus? Räkna varje sort en gång, upp till 60.",
+      "mainQuestion": "Hur många sorters väder kommer du på som kan påverka en match utomhus? Räkna varje sort en gång, upp till 150.",
       "alternativeQuestion": "Hur många olika saker i vardagen kan du nämna som går att laga när de går sönder? Räkna saker du vet går att reparera.",
       "min": 0,
-      "max": 60
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många olika sätt att ta sig mellan två närliggande orter kan du komma på? Räkna färdsätten du känner till, upp till 20.",
-      "alternativeQuestion": "Hur många olika saker kan du nämna som en elev brukar använda under en vanlig skoldag? Räkna exempel du känner igen, upp till 20.",
-      "min": 0,
-      "max": 20
-    },
-    {
-      "mainQuestion": "Hur många olika tillfällen kan du nämna då folk brukar vilja ta en gruppbild? Räkna situationer du själv känner igen, upp till 30.",
-      "alternativeQuestion": "Hur många grenar kommer du på där man tävlar mot klockan? Stanna vid 30.",
-      "min": 0,
-      "max": 30
-    },
-    {
-      "mainQuestion": "Hur många olika saker kan du komma på som brukar säljas på en bensinmack utöver drivmedel? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika spel kan du nämna som går att spela två och två? Räkna spel du vet ungefär hur de fungerar, upp till 20.",
-      "min": 0,
-      "max": 20
-    },
-    {
-      "mainQuestion": "Hur många olika sätt att vinna finns det i spel och lekar du känner till? Flest poäng och först i mål är två olika exempel.",
-      "alternativeQuestion": "Hur många olika slags texter brukar du läsa under en vanlig dag? Räkna till exempel meddelanden, skyltar och artiklar som olika sorter.",
+      "mainQuestion": "Hur många olika sätt att ta sig mellan två närliggande orter kan du komma på? Räkna färdsätten du känner till, upp till 50.",
+      "alternativeQuestion": "Hur många olika saker kan du nämna som en elev brukar använda under en vanlig skoldag? Räkna exempel du känner igen, upp till 50.",
       "min": 0,
       "max": 50
     },
     {
-      "mainQuestion": "Hur många gånger den senaste veckan har du gått någonstans fast du hade kunnat åka? Räkna tillfällena du minns, upp till 20.",
-      "alternativeQuestion": "Hur många personer har du sagt grattis till under den senaste månaden? Räkna både meddelanden och samtal, en gång per person, och stanna vid 20.",
+      "mainQuestion": "Hur många olika tillfällen kan du nämna då folk brukar vilja ta en gruppbild? Räkna situationer du själv känner igen, upp till 80.",
+      "alternativeQuestion": "Hur många grenar kommer du på där man tävlar mot klockan? Stanna vid 80.",
       "min": 0,
-      "max": 20
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika sätt har du använt för att höra av dig till en vän? Räkna till exempel att ringa, skicka ett meddelande eller knacka på som olika sätt.",
-      "alternativeQuestion": "Hur många olika saker påverkar ditt val mellan tåg och bil på en längre resa? Räkna i tankarna, upp till 60.",
+      "mainQuestion": "Hur många olika saker kan du komma på som brukar säljas på en bensinmack utöver drivmedel? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika spel kan du nämna som går att spela två och två? Räkna spel du vet ungefär hur de fungerar, upp till 50.",
       "min": 0,
-      "max": 60
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika anledningar till att en buss kan behöva stanna längs vägen kommer du på? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika sporter kommer du på där man använder en racket eller ett slagträ? Stanna vid 20.",
+      "mainQuestion": "Hur många olika sätt att vinna kommer du på från spel och lekar du känner till? Flest poäng och först i mål är två olika exempel.",
+      "alternativeQuestion": "Hur många olika slags texter brukar du läsa under en vanlig dag? Räkna till exempel meddelanden, skyltar och artiklar som olika sorter.",
       "min": 0,
-      "max": 20
+      "max": 125
     },
     {
-      "mainQuestion": "Hur många olika sätt kan du komma på som människor visar vilket lag eller vilken förening de håller på? Räkna dina exempel, upp till 40.",
+      "mainQuestion": "Hur många gånger skulle du vilja komma ut på en promenad under din perfekta vecka? Stanna vid 50.",
+      "alternativeQuestion": "Hur många gånger skulle du vilja prata med en vän under en ledig vecka? Räkna både samtal och träffar, upp till 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många olika sätt skulle du kunna tänka dig att höra av dig till en vän som flyttat utomlands? Räkna till exempel telefonsamtal och brev som olika sätt.",
+      "alternativeQuestion": "Hur många olika saker påverkar ditt val mellan tåg och bil på en längre resa? Räkna i tankarna, upp till 150.",
+      "min": 0,
+      "max": 150
+    },
+    {
+      "mainQuestion": "Hur många olika anledningar till att en buss kan behöva stanna längs vägen kommer du på? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika sporter kommer du på där man använder en racket eller ett slagträ? Stanna vid 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många olika sätt kan du komma på som människor visar vilket lag eller vilken förening de håller på? Räkna dina exempel, upp till 100.",
       "alternativeQuestion": "Hur många kortspel kan du nämna som går att spela med en vanlig kortlek? Räkna spel du känner till.",
       "min": 0,
-      "max": 40
+      "max": 100
     },
     {
-      "mainQuestion": "Hur många olika felmeddelanden minns du att du har sett på en dator eller mobil? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika saker kan du nämna som brukar ha en dragkedja? Räkna sådant du känner igen, upp till 20.",
+      "mainQuestion": "Hur många olika felmeddelanden minns du att du har sett på en dator eller mobil? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika saker kan du nämna som brukar ha en dragkedja? Räkna sådant du känner igen, upp till 50.",
       "min": 0,
-      "max": 20
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika genvägar använder du när du har bråttom i vardagen? Räkna sådant du kan ge ett exempel på, upp till 30.",
-      "alternativeQuestion": "Hur många olika användningar för en mikrofon kommer du på utöver sång? Tänk till exempel på spelchatt och sportkommentarer. Stanna vid 30.",
+      "mainQuestion": "Hur många genvägar kan du komma på som skulle spara tid när du har bråttom i vardagen? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika användningar för en mikrofon kommer du på utöver sång? Tänk till exempel på spelchatt och sportkommentarer. Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
       "mainQuestion": "Hur många lekar känner du till där någon ska hitta eller fånga de andra? Räkna varje lek en gång.",
-      "alternativeQuestion": "Hur många olika delar på en cykel känner du till? Räkna varje sorts del en gång, upp till 25.",
-      "min": 0,
-      "max": 25
-    },
-    {
-      "mainQuestion": "Hur många olika saker kan hålla något på plats under ett bygge eller en reparation? Räkna varje sorts sak en gång, upp till 40.",
-      "alternativeQuestion": "Hur många låtar kan du namnge som folk brukar sjunga med i tillsammans? Räkna låtar du känner igen, upp till 40.",
-      "min": 0,
-      "max": 40
-    },
-    {
-      "mainQuestion": "Hur många olika personer har du hjälpt med något du själv hade lärt dig? Räkna dem du minns att du har hjälpt, upp till 30.",
-      "alternativeQuestion": "Hur många olika motorfordon som används på byggarbetsplatser kommer du på? Räkna varje sort en gång, upp till 30.",
-      "min": 0,
-      "max": 30
-    },
-    {
-      "mainQuestion": "Hur många olika aktiviteter kommer du på som tränar balansen? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika instrument kan du känna igen på ljudet? Räkna de instrument vars ljud du känner igen, upp till 20.",
-      "min": 0,
-      "max": 20
-    },
-    {
-      "mainQuestion": "Hur många olika saker kan hjälpa dig att hitta rätt i en spelvärld? Räkna hjälpmedel som kartor och markeringar, upp till 30.",
-      "alternativeQuestion": "Hur många olika sorters fordon kan du komma på som transporterar flera personer samtidigt? Räkna till exempel buss och spårvagn som olika sorter, upp till 30.",
-      "min": 0,
-      "max": 30
-    },
-    {
-      "mainQuestion": "Hur många olika typer av meddelanden brukar en mobil kunna visa på låsskärmen? Räkna till exempel samtal och påminnelser som olika typer, upp till 60.",
-      "alternativeQuestion": "Hur många djur kan du namnge som lever i vatten? Räkna både fiskar och andra vattendjur, upp till 60.",
+      "alternativeQuestion": "Hur många olika delar på en cykel känner du till? Räkna varje sorts del en gång, upp till 60.",
       "min": 0,
       "max": 60
     },
     {
-      "mainQuestion": "Hur många olika figurer från sagor kan du namnge? Räkna dina exempel, upp till 20.",
-      "alternativeQuestion": "Hur många olika saker i en bil kan föraren slå på och av? Räkna dem du kommer på, upp till 20.",
+      "mainQuestion": "Hur många olika saker kommer du på som du skulle kunna använda för att hålla något på plats under ett bygge eller en reparation? Räkna varje sort en gång, upp till 100.",
+      "alternativeQuestion": "Hur många låtar kan du namnge som folk brukar sjunga med i tillsammans? Räkna låtar du känner igen, upp till 100.",
       "min": 0,
-      "max": 20
+      "max": 100
     },
     {
-      "mainQuestion": "Hur många olika redskap kommer du på som brukar finnas i en idrottshall? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika filmgenrer kommer du på? Stanna vid 30.",
+      "mainQuestion": "Hur många olika saker skulle du känna dig bekväm med att lära ut till någon annan? Räkna sådant du själv har lärt dig, upp till 80.",
+      "alternativeQuestion": "Hur många olika motorfordon som används på byggarbetsplatser kommer du på? Räkna varje sort en gång, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många praktiska saker kan du komma på att göra med ett vanligt papper? Räkna dina exempel, upp till 30.",
-      "alternativeQuestion": "Hur många olika sorters kablar känner du igen på kontakten? Tänk på kablar för till exempel laddning, ljud och bild. Stanna vid 30.",
+      "mainQuestion": "Hur många olika aktiviteter kommer du på som tränar balansen? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika instrument kan du känna igen på ljudet? Räkna de instrument vars ljud du känner igen, upp till 50.",
       "min": 0,
-      "max": 30
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika saker brukar hjälpa dig att koppla av efter en lång dag? Räkna sådant du känner igen från din vardag, upp till 30.",
-      "alternativeQuestion": "På hur många olika språk kan du säga hej? Räkna högst en hälsning per språk och stanna vid 30.",
+      "mainQuestion": "Hur många olika hjälpmedel kommer du på som du själv skulle använda för att hitta rätt i en spelvärld? Räkna till exempel kartor och markeringar som olika hjälpmedel, upp till 80.",
+      "alternativeQuestion": "Hur många olika sorters fordon kan du komma på som transporterar flera personer samtidigt? Räkna till exempel buss och spårvagn som olika sorter, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika sätt kan ett spel visa att ett uppdrag är klart? Tänk till exempel på ljud och text. Stanna vid 20.",
-      "alternativeQuestion": "Hur många yrken kan du namnge där man brukar använda hjälm? Räkna de yrken där du vet vad hjälmen skyddar mot och stanna vid 20.",
+      "mainQuestion": "Hur många olika typer av meddelanden skulle du vilja kunna se på mobilens låsskärm? Räkna till exempel samtal och påminnelser som olika typer, upp till 150.",
+      "alternativeQuestion": "Hur många djur kan du namnge som lever i vatten? Räkna både fiskar och andra vattendjur, upp till 150.",
       "min": 0,
-      "max": 20
+      "max": 150
     },
     {
-      "mainQuestion": "Hur många låtar kan du namnge som brukar sjungas när man firar något? Räkna dina exempel, upp till 20.",
-      "alternativeQuestion": "Hur många olika sorters lås kan du komma på? Räkna till exempel hänglås och kodlås som olika sorter. Stanna vid 20.",
+      "mainQuestion": "Hur många olika figurer från sagor kan du namnge? Räkna dina exempel, upp till 50.",
+      "alternativeQuestion": "Hur många olika saker i en bil kommer du på som föraren kan slå på och av? Räkna dina exempel, upp till 50.",
       "min": 0,
-      "max": 20
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika saker kommer du på som brukar blinka för att visa att de är i gång? Tänk på apparater och fordon. Stanna vid 30.",
-      "alternativeQuestion": "Hur många djur kan du koppla till ett typiskt läte? Räkna dina exempel, upp till 30.",
+      "mainQuestion": "Hur många olika redskap kommer du på som brukar finnas i en idrottshall? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika filmgenrer kommer du på? Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många förnamn kommer du ihåg från en grupp du själv har tillhört? Tänk till exempel på en skolklass och räkna varje person en gång, upp till 30.",
-      "alternativeQuestion": "Hur många appar brukar du öppna under en vanlig dag? Räkna varje app en gång, upp till 30.",
+      "mainQuestion": "Hur många praktiska saker kan du komma på att göra med ett vanligt papper? Räkna dina exempel, upp till 80.",
+      "alternativeQuestion": "Hur många olika sorters kablar känner du igen på kontakten? Tänk på kablar för till exempel laddning, ljud och bild. Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika saker kan du komma på som brukar finnas på ett frukostbord? Räkna dina exempel, upp till 20.",
-      "alternativeQuestion": "Hur många olika tjänster för musik, film eller spel kan du komma på som går att använda i en webbläsare? Räkna dem du känner till, upp till 20.",
+      "mainQuestion": "Hur många olika saker brukar hjälpa dig att koppla av efter en lång dag? Räkna sådant du känner igen från din vardag, upp till 80.",
+      "alternativeQuestion": "På hur många olika språk kan du säga hej? Räkna högst en hälsning per språk och stanna vid 80.",
       "min": 0,
-      "max": 20
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika saker kan du göra när du tittar på en video utöver att spela upp och pausa den? Tänk på sådant som att spola eller ändra hastighet. Stanna vid 24.",
-      "alternativeQuestion": "Hur många sorters kläder kan du komma på som skyddar mot regn eller kyla? Räkna varje sorts plagg en gång, upp till 24.",
+      "mainQuestion": "Hur många olika sätt kommer du på att visa i ett spel att ett uppdrag är klart? Tänk till exempel på ljud och text. Stanna vid 50.",
+      "alternativeQuestion": "Hur många yrken kan du namnge där man brukar använda hjälm? Räkna de yrken där du vet vad hjälmen skyddar mot och stanna vid 50.",
       "min": 0,
-      "max": 24
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många länders flaggor kan du se framför dig? Räkna varje land en gång, upp till 30.",
-      "alternativeQuestion": "Hur många olika jobb kommer du på som en robot kan göra åt en människa? Räkna varje sorts uppgift en gång, upp till 30.",
+      "mainQuestion": "Hur många låtar kan du namnge som brukar sjungas när man firar något? Räkna dina exempel, upp till 50.",
+      "alternativeQuestion": "Hur många olika sorters lås kan du komma på? Räkna till exempel hänglås och kodlås som olika sorter. Stanna vid 50.",
       "min": 0,
-      "max": 30
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika sätt kan du komma på att hitta fram på en plats du inte känner till? Räkna dina exempel, upp till 30.",
-      "alternativeQuestion": "Hur många olika uppdrag brukar finnas i spel? Räkna till exempel att hitta något eller hjälpa en figur som olika typer av uppdrag, upp till 30.",
+      "mainQuestion": "Hur många olika saker kommer du på som brukar blinka för att visa att de är i gång? Tänk på apparater och fordon. Stanna vid 80.",
+      "alternativeQuestion": "Hur många djur kan du koppla till ett typiskt läte? Räkna dina exempel, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika saker kan du använda en dator till under en vanlig skoldag? Stanna vid 30.",
-      "alternativeQuestion": "Hur många förnamn kan du komma på som börjar på samma bokstav som ditt eget? Räkna även ditt eget namn och stanna vid 30.",
+      "mainQuestion": "Hur många förnamn kommer du ihåg från en grupp du själv har tillhört? Tänk till exempel på en skolklass och räkna varje person en gång, upp till 80.",
+      "alternativeQuestion": "Hur många appar skulle du vilja ha kvar om du rensade mobilen och bara behöll dina favoriter? Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många skådespelare kommer du på från filmer eller serier du känner till? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika vardagssaker kommer du på som är ihopsatta med skruvar? Stanna vid 30.",
+      "mainQuestion": "Hur många olika saker kan du komma på som brukar finnas på ett frukostbord? Räkna dina exempel, upp till 50.",
+      "alternativeQuestion": "Hur många olika tjänster för musik, film eller spel kan du komma på som går att använda i en webbläsare? Räkna dem du känner till, upp till 50.",
       "min": 0,
-      "max": 30
+      "max": 50
     },
     {
-      "mainQuestion": "Hur många olika cykeltillbehör kommer du på? Räkna till exempel hjälm och pump som olika tillbehör, upp till 20.",
-      "alternativeQuestion": "Hur många maträtter kan du komma på som man brukar äta med händerna? Räkna dina exempel, upp till 20.",
+      "mainQuestion": "Hur många olika funktioner skulle du vilja ha i en app där du tittar på videor? Räkna funktioner som paus och ändrad hastighet var för sig, upp till 60.",
+      "alternativeQuestion": "Hur många sorters kläder kan du komma på som skyddar mot regn eller kyla? Räkna varje sorts plagg en gång, upp till 60.",
       "min": 0,
-      "max": 20
+      "max": 60
     },
     {
-      "mainQuestion": "Hur många olika saker kommer du på som brukar behöva smörjas för att röra sig lättare? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika sätt kan du komma på att lära dig något på egen hand? Räkna dina exempel, upp till 20.",
+      "mainQuestion": "Hur många länders flaggor kan du se framför dig? Räkna varje land en gång, upp till 80.",
+      "alternativeQuestion": "Hur många olika jobb kommer du på som en robot kan göra åt en människa? Räkna varje sorts uppgift en gång, upp till 80.",
       "min": 0,
-      "max": 20
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många olika ljud kan du komma på som används för att signalera något? Räkna till exempel ringsignaler, visselpipor och larm som olika typer, upp till 30.",
-      "alternativeQuestion": "Hur många olika material kommer du på som används för att bygga cyklar, bilar eller andra fordon? Stanna vid 30.",
+      "mainQuestion": "Hur många olika sätt kan du komma på att hitta fram på en plats du inte känner till? Räkna dina exempel, upp till 80.",
+      "alternativeQuestion": "Hur många olika typer av uppdrag skulle du vilja ha i ett spel du fick hitta på själv? Räkna till exempel att hitta något och att hjälpa en figur som olika typer, upp till 80.",
       "min": 0,
-      "max": 30
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många lekar utan redskap känner du till reglerna för? Stanna vid 20.",
-      "alternativeQuestion": "Hur många olika datorfel kommer du på som märks redan innan man öppnar en app? Stanna vid 20.",
+      "mainQuestion": "Hur många olika saker skulle du vilja använda en dator till under en skoldag? Stanna vid 80.",
+      "alternativeQuestion": "Hur många förnamn kan du komma på som börjar på samma bokstav som ditt eget? Räkna även ditt eget namn och stanna vid 80.",
       "min": 0,
-      "max": 20
+      "max": 80
     },
     {
-      "mainQuestion": "Hur många svenska orter utöver Stockholm kommer du på? Stanna vid 30.",
-      "alternativeQuestion": "Hur många olika sätt kan du komma på att hålla kontakten med någon du sällan träffar? Räkna till exempel telefonsamtal och brev som olika sätt, upp till 30.",
+      "mainQuestion": "Hur många skådespelare kommer du på från filmer eller serier du känner till? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika vardagssaker kommer du på som är ihopsatta med skruvar? Stanna vid 80.",
       "min": 0,
-      "max": 30
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många olika cykeltillbehör kommer du på? Räkna till exempel hjälm och pump som olika tillbehör, upp till 50.",
+      "alternativeQuestion": "Hur många maträtter kan du komma på som man brukar äta med händerna? Räkna dina exempel, upp till 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många olika saker kommer du på som brukar behöva smörjas för att röra sig lättare? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika sätt kan du komma på att lära dig något på egen hand? Räkna dina exempel, upp till 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många olika ljud kan du komma på som används för att signalera något? Räkna till exempel ringsignaler, visselpipor och larm som olika typer, upp till 80.",
+      "alternativeQuestion": "Hur många olika material kommer du på som används för att bygga cyklar, bilar eller andra fordon? Stanna vid 80.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många lekar utan redskap känner du till reglerna för? Stanna vid 50.",
+      "alternativeQuestion": "Hur många olika datorfel kommer du på som märks redan innan man öppnar en app? Stanna vid 50.",
+      "min": 0,
+      "max": 50
+    },
+    {
+      "mainQuestion": "Hur många svenska orter utöver Stockholm kommer du på? Stanna vid 80.",
+      "alternativeQuestion": "Hur många olika sätt kan du komma på att hålla kontakten med någon du sällan träffar? Räkna till exempel telefonsamtal och brev som olika sätt, upp till 80.",
+      "min": 0,
+      "max": 80
+    },
+    {
+      "mainQuestion": "Hur många minuter per dygn skulle du vilja ha helt för dig själv?",
+      "alternativeQuestion": "Hur många minuter per dygn skulle du vilja lägga på ditt största fritidsintresse?",
+      "min": 0,
+      "max": 1440
+    },
+    {
+      "mainQuestion": "Hur många steg skulle vara lagom för dig en dag då du vill ta det lugnt men ändå röra på dig?",
+      "alternativeQuestion": "Hur många steg skulle du sikta på under en dag då du utforskar en ny stad till fots?",
+      "min": 0,
+      "max": 50000
+    },
+    {
+      "mainQuestion": "En skola har 100 000 kronor för att rusta upp biblioteket. Hur många kronor tycker du att skolan borde lägga på nya bokhyllor?",
+      "alternativeQuestion": "En kommun har 100 000 kronor för att rusta upp en lekplats. Hur många kronor tycker du att kommunen borde lägga på nya bänkar och bord?",
+      "min": 0,
+      "max": 100000
+    },
+    {
+      "mainQuestion": "Ett pussel har 1 000 bitar. Hur många bitar tror du att du skulle få på plats under din första timme?",
+      "alternativeQuestion": "En burk har 1 000 pärlor. Hur många pärlor tror du att du skulle hinna sortera efter färg på tio minuter?",
+      "min": 0,
+      "max": 1000
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilket pris tycker du vore rimligt för drömhuset du föreställer dig? Svara i kronor.",
+      "alternativeQuestion": "Vilken budget tycker du vore rimlig för att bygga ett stort fritidshus vid en sjö? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilket pris tycker du vore rättvist för en ny elbil med plats för sju personer? Svara i kronor.",
+      "alternativeQuestion": "Vilket pris skulle du sätta på en ny motorbåt med plats för sex personer? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vad vore ett rimligt pris för en hotellvecka för ett sällskap på 20 personer, enligt dig? Svara i kronor.",
+      "alternativeQuestion": "Vilken budget tycker du att en förening borde sätta för lokal och middag till 100 gäster? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilket pris skulle du sätta på en speldator som du själv fick designa? Svara i kronor.",
+      "alternativeQuestion": "Vilket pris tycker du vore rimligt för en elcykel byggd för daglig pendling? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur stor budget tycker du att en förening borde ha för att inreda en liten musikstudio? Svara i kronor.",
+      "alternativeQuestion": "Hur stor budget tycker du att ett litet kafé borde avsätta till köksutrustning? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vad tycker du vore ett schysst pris för en stor portion biopopcorn? Svara i kronor.",
+      "alternativeQuestion": "Vad tycker du vore ett schysst pris för en varmkorv med bröd och en läsk på en arena? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilket biljettpris tycker du att en nöjespark borde sätta för en vuxen? Svara i kronor.",
+      "alternativeQuestion": "Vad tycker du vore ett rimligt pris för en vuxenbiljett till en ishockeymatch? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vad vore ett rättvist pris för att få däck och slang bytta på ett cykelhjul, enligt dig? Svara i kronor.",
+      "alternativeQuestion": "Vad tycker du vore ett rättvist pris för att hyra längdskidor, stavar och pjäxor över en helg? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilket mål i kronor skulle du sätta för en biografs biljettintäkter under en välgörenhetskväll?",
+      "alternativeQuestion": "Vilket insamlingsmål i kronor tycker du är lagom för en förening som ordnar en stor loppis?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vad vore ett rimligt dagspris för en turistbuss med chaufför, enligt dig? Svara i kronor.",
+      "alternativeQuestion": "Vilket pris tycker du vore rimligt för att hyra en liten scen med ljudanläggning en kväll? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilken budget skulle du föreslå för en musikvideo till ett nytt band? Svara i kronor.",
+      "alternativeQuestion": "Vilken budget tycker du vore lagom för att illustrera och trycka en liten upplaga av en bilderbok? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur stor budget tycker du att en kommun borde avsätta till ett utegym med tio stationer? Svara i kronor.",
+      "alternativeQuestion": "Hur stor budget tycker du att en kommun borde avsätta till belysning längs en kilometer motionsspår? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur mycket tycker du att en mindre kommun borde satsa på en ny simhall? Svara i kronor.",
+      "alternativeQuestion": "Hur mycket tycker du att en mindre kommun borde satsa på en ny skola med tjugo klassrum? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilken budget skulle du föreslå för en ny ambulans med utrustning? Svara i kronor.",
+      "alternativeQuestion": "Vilken budget skulle du föreslå för en ny stadsbuss med plats för 50 resenärer? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur stor budget tycker du vore rimlig för första avsnittet av en ny animerad serie? Svara i kronor.",
+      "alternativeQuestion": "Hur stor budget tycker du vore rimlig för ett litet team som vill utveckla ett mobilspel? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Vilken budget tycker du vore lagom för en utomhuskonsert för tusen besökare? Svara i kronor.",
+      "alternativeQuestion": "Vilken budget skulle du välja åt arrangören av en matfestival för tusen besökare? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur stor budget tycker du att en kommun borde avsätta till en gångbro över en bred å? Svara i kronor.",
+      "alternativeQuestion": "Hur stor budget tycker du att en kommun borde avsätta till en kilometer ny cykelväg? Svara i kronor."
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många kvadratmeter stort skulle ditt drömboende vara?",
+      "alternativeQuestion": "Hur många kvadratmeter stort skulle ditt drömställe för fester och spelkvällar vara?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många timmar skulle du vilja lägga på ditt favoritspel under en helt ledig vecka?",
+      "alternativeQuestion": "Hur många timmar skulle du vilja ägna åt att lyssna på musik under en helt ledig vecka?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många kilometer skulle du kunna tänka dig att cykla sammanlagt under en semester?",
+      "alternativeQuestion": "Hur många kilometer skulle du kunna tänka dig att vandra sammanlagt under en semester?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många kilometer skulle du kunna tänka dig att åka för att se ditt favoritlag eller din favoritartist?",
+      "alternativeQuestion": "Hur många kilometer skulle du kunna tänka dig att åka för att överraska en vän som fyller år?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många ord skulle du vilja att en berättelse om din drömresa innehöll?",
+      "alternativeQuestion": "Hur många ord skulle du skriva om du berättade om ditt liv i en bok?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många foton skulle du välja ut till ett album om hela ditt liv hittills?",
+      "alternativeQuestion": "Hur många små minnessaker skulle du lägga i en tidskapsel om ditt liv hittills?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många låtar skulle du lägga in på din perfekta spellista?",
+      "alternativeQuestion": "Hur många böcker skulle du vilja ha om du byggde ett eget bibliotek?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många personer skulle du bjuda till en fest om du fick välja fritt?",
+      "alternativeQuestion": "Hur många personer skulle du bjuda om du fick hyra en biograf för en privat visning?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många år framåt skulle du resa om du fick besöka framtiden en gång?",
+      "alternativeQuestion": "Hur många år bakåt skulle du resa om du fick besöka det förflutna en gång?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många dagar i rad skulle du klara dig i en stuga utan internet?",
+      "alternativeQuestion": "Hur många dagar i rad skulle du kunna äta din favoriträtt innan du tröttnar?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många dagar skulle du vilja att din drömsemester varade?",
+      "alternativeQuestion": "Hur många dagar skulle du vilja bo i en spelvärld som du själv får välja?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många byggklossar skulle du välja att använda i en modell av ditt drömhus?",
+      "alternativeQuestion": "Hur många bitar skulle du vilja ha i det största pussel du skulle ge dig på?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många djur skulle du vilja ta hand om om du hade gott om plats och hjälp?",
+      "alternativeQuestion": "Hur många växter skulle du vilja odla om du hade ett eget växthus?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många extra timmar skulle du vilja att ett dygn hade?",
+      "alternativeQuestion": "Hur många timmar skulle du vilja att en film om ditt liv varade?"
+    },
+    {
+      "answerType": "unbounded",
+      "mainQuestion": "Hur många rum skulle du vilja ha i ett slott du själv fick rita?",
+      "alternativeQuestion": "Hur många rum skulle du vilja ha om du fick öppna ett eget hotell?"
     },
     {
       "answerType": "player",
@@ -464,7 +649,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar vara först med att föreslå en utflykt när en helg blir ledig?",
+      "mainQuestion": "Vem av er tror du skulle föreslå en utflykt först om en helg plötsligt blev ledig?",
       "alternativeQuestion": "Vem av er skulle troligast vilja byta position mitt i en match för att prova något nytt?"
     },
     {
@@ -479,7 +664,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar börja skratta när alla försöker hålla sig allvarliga?",
+      "mainQuestion": "Vem av er tror du skulle börja skratta först om alla försökte hålla sig allvarliga?",
       "alternativeQuestion": "Vem av er skulle troligast fråga en förbipasserande om vägen innan de tar fram mobilen?"
     },
     {
@@ -489,7 +674,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar komma ihåg namnet på folk de bara har träffat en gång?",
+      "mainQuestion": "Vem av er skulle troligast komma ihåg namnet på någon de bara träffat en gång?",
       "alternativeQuestion": "Vem av er skulle troligast stänga av notiserna innan de sätter sig med ett spel?"
     },
     {
@@ -509,22 +694,22 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar komma ihåg var de har sett en skådespelare förut?",
+      "mainQuestion": "Vem av er tror du skulle komma ihåg var de har sett en skådespelare förut?",
       "alternativeQuestion": "Vem av er skulle troligast läsa hela bruksanvisningen innan de provar något nytt?"
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar känna igen en röst innan personen hinner presentera sig?",
+      "mainQuestion": "Vem av er skulle troligast känna igen en röst innan personen hinner presentera sig?",
       "alternativeQuestion": "Vem av er skulle troligast ha en reservplan om det regnar på en utflykt?"
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar få andra på bättre humör under en riktigt tråkig väntan?",
+      "mainQuestion": "Vem av er tror du skulle kunna muntra upp de andra under en riktigt tråkig väntan?",
       "alternativeQuestion": "Vem av er skulle troligast dra ihop en turnering när flera vill spela?"
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar vara först med att upptäcka stavfel på en skylt?",
+      "mainQuestion": "Vem av er skulle troligast vara först med att upptäcka ett stavfel på en skylt?",
       "alternativeQuestion": "Vem av er skulle troligast komma ihåg en films slut men glömma titeln?"
     },
     {
@@ -554,8 +739,8 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar härma tonen hos personen de berättar om?",
-      "alternativeQuestion": "Vem av er brukar veta vad man kan prova när en app plötsligt slutar fungera?"
+      "mainQuestion": "Vem av er skulle troligast härma rösten hos personen de berättar om?",
+      "alternativeQuestion": "Vem av er tror du skulle komma på ett sätt att få en krånglande app att fungera igen?"
     },
     {
       "answerType": "player",
@@ -589,7 +774,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar återberätta en film så att andra också vill se den?",
+      "mainQuestion": "Vem av er tror du skulle kunna berätta om en film så att alla andra blev sugna på att se den?",
       "alternativeQuestion": "Vem av er skulle troligast lägga ett pussel när de vill ta en paus från mobilen?"
     },
     {
@@ -599,7 +784,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar komma på en fyndig bildtext till ett foto innan det delas?",
+      "mainQuestion": "Vem av er skulle troligast komma på en fyndig bildtext till ett gruppfoto?",
       "alternativeQuestion": "Vem av er skulle troligast hitta något på loppis och komma på vad det kan användas till efteråt?"
     },
     {
@@ -609,7 +794,7 @@
     },
     {
       "answerType": "player",
-      "mainQuestion": "Vem av er brukar skratta åt sin egen ordvits innan någon annan har hunnit reagera?",
+      "mainQuestion": "Vem av er skulle troligast skratta åt sin egen ordvits innan någon annan hunnit reagera?",
       "alternativeQuestion": "Vem av er skulle troligast få ett gäng med olika viljor att enas om en aktivitet?"
     }
   ],

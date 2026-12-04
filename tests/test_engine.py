@@ -942,7 +942,63 @@ def test_javascript_player_question_accepts_only_roster_ids_and_restores_locked_
     run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})
 
 
-def test_javascript_question_round_rolls_free_choice_independently_for_both_answer_types():
+def test_javascript_unbounded_question_preserves_exact_answers_when_restored():
+    engine = ROOT / "app" / "static" / "js" / "engine.mjs"
+    script = """
+        import assert from "node:assert/strict";
+        import { readFileSync } from "node:fs";
+
+        const { createRound, profileIssues, restoreTableRound } = await import(process.argv[1]);
+        const { players, rules: gameRules } = JSON.parse(readFileSync(0, "utf8"));
+        const pair = gameRules.questionPairs.find(({ answerType }) => answerType === "unbounded");
+        const settings = { mode: "question" };
+        const rules = { ...gameRules, questionPairs: [pair] };
+        const options = { rng: () => 0, flow: "table" };
+        const [first, second, third] = players;
+        const reject = (fn, code) => assert.throws(fn, { name: "EngineError", code });
+        const snapshot = round => JSON.parse(JSON.stringify(round.snapshotTableRound()));
+
+        assert.deepEqual(profileIssues(settings, players.length, [], [], rules), []);
+        const boundedPair = { ...pair, max: 1_000 };
+        assert.deepEqual(profileIssues(settings, players.length, [], [], { ...rules, questionPairs: [boundedPair] }), [
+          { mode: "question", code: "no_questions" },
+        ]);
+        let round = createRound(players, settings, [], [], rules, options);
+        const question = round.privateState(first.id).question;
+        assert.deepEqual(question, { text: question.text, answerType: "unbounded" });
+        for (const value of [12, "", "  ", "-", "12,5", "1.5", "1e8", "7 k", "12 34", "--2", "Infinity", null]) {
+          reject(() => round.act(first.id, "answer", { value }), "invalid_answer");
+          assert.equal(round.publicState().completed, 0);
+        }
+
+        const large = "90071992547409931234567899";
+        round.act(first.id, "answer", { value: large });
+        assert.equal(round.publicState().question, null);
+        const saved = snapshot(round);
+        assert.deepEqual(saved.chosen.questionPair, pair);
+        assert.deepEqual(saved.progress.answers, [[first.id, large]]);
+        for (const value of [null, 100, "0100", "-0", "+100", "1 000", "1e8"]) {
+          const invalid = { ...saved, progress: { ...saved.progress, answers: [[first.id, value]] } };
+          reject(() => restoreTableRound(invalid), "invalid_data");
+        }
+
+        round = restoreTableRound(saved);
+        round.act(second.id, "answer", { value: " -1\u00a0234\u202f567 " });
+        round.act(third.id, "answer", { value: "-000" });
+        round = restoreTableRound(snapshot(round));
+        assert.deepEqual(round.publicState().question, {
+          text: pair.mainQuestion, answerType: "unbounded",
+          answers: players.map(({ id: playerId, name }, index) => ({
+            playerId, name, value: [large, "-1234567", "0"][index],
+          })),
+        });
+        assert.equal(round.liveStatus().answerType, "unbounded");
+        assert.deepEqual(round.liveStatus().players.map(({ answer }) => answer), [large, "-1234567", "0"]);
+    """
+    run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})
+
+
+def test_javascript_question_round_rolls_free_choice_independently_for_each_answer_type():
     engine = ROOT / "app" / "static" / "js" / "engine.mjs"
     script = """
         import assert from "node:assert/strict";
@@ -954,16 +1010,18 @@ def test_javascript_question_round_rolls_free_choice_independently_for_both_answ
         const questionPairs = [
           { mainQuestion: "Hur många titlar minns du?", alternativeQuestion: "Hur många kryddor kan du namnge?", min: 2, max: 42 },
           { mainQuestion: "Vem samlar på serier?", alternativeQuestion: "Vem hittar alltid hem?", answerType: "player" },
+          { mainQuestion: "Vad skulle ditt drömhus kosta?", alternativeQuestion: "Vad skulle ditt drömhotell kosta?", answerType: "unbounded" },
         ];
         const rules = { ...gameRules, questionPairs };
-        const freePrompts = ["Välj ett heltal mellan 2 och 42.", "Välj valfri spelare."];
+        const freePrompts = ["Välj ett heltal mellan 2 och 42.", "Välj valfri spelare.", rules.questionFreeChoice.unboundedPrompt];
         const originals = questionPairs.map(pair => ({ ...pair }));
         const snapshot = round => JSON.parse(JSON.stringify(round.snapshotTableRound()));
         assert.equal(rules.questionFreeChoice.chance, 0.05);
+        assert.match(freePrompts[2], /heltal/u);
 
         for (const [index, pair] of questionPairs.entries()) {
           for (const [freeRoll, free] of [[0.9499, false], [0.95, true], [0.999, true]]) {
-            const rolls = [index === 0 ? 0.25 : 0.75, freeRoll];
+            const rolls = [(index + 0.5) / questionPairs.length, freeRoll];
             const options = { rng: () => rolls.shift() ?? 0, flow: "table" };
             const alternativeQuestion = free ? freePrompts[index] : pair.alternativeQuestion;
             let round = createRound(players, settings, [], [], rules, options);
@@ -974,10 +1032,11 @@ def test_javascript_question_round_rolls_free_choice_independently_for_both_answ
             round = restoreTableRound(saved);
             for (const { id } of players) {
               const text = id === imposterId ? alternativeQuestion : pair.mainQuestion;
-              const answer = pair.answerType === "player" ? players.at(-1).id : pair.max;
+              const answer = pair.answerType === "player" ? players.at(-1).id
+                : pair.answerType === "unbounded" ? "7000000" : pair.max;
               const expected = pair.answerType === "player"
                 ? { text, answerType: "player", options: players }
-                : { text, min: pair.min, max: pair.max };
+                : pair.answerType === "unbounded" ? { text, answerType: "unbounded" } : { text, min: pair.min, max: pair.max };
               assert.equal(round.publicState().question, null);
               assert.equal(round.publicState().result, null);
               assert.deepEqual(round.privateState(id).question, expected);
@@ -1000,7 +1059,7 @@ def test_javascript_question_round_rolls_free_choice_independently_for_both_answ
 
         const { questionFreeChoice, ...legacyRules } = rules;
         const legacy = createRound(players, settings, [], [], legacyRules, { rng: () => 0.999, flow: "table" });
-        assert.deepEqual(snapshot(legacy).chosen.questionPair, originals[1]);
+        assert.deepEqual(snapshot(legacy).chosen.questionPair, originals.at(-1));
         assert.deepEqual(questionPairs, originals);
     """
     run_javascript_engine(["--input-type=module", "--eval", script, engine.as_uri()], {"players": players(3)})

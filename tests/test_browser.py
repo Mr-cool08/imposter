@@ -1476,6 +1476,51 @@ def test_mobile_question_round_can_answer_with_a_player_name(app_url, chromium, 
         expect(result.get_by_test_id("local-question-imposter")).to_contain_text(imposter)
 
 
+def test_mobile_question_round_preserves_unbounded_whole_numbers(app_url, chromium):
+    browser, mobile = chromium
+    expect = playwright_api.expect
+    answers = {
+        "Alva": ("900719925474099312345678901234567890123456789",) * 2,
+        "Bo": ("+8 500 000", "8500000"),
+        "Cia": ("-42", "-42"),
+    }
+    with browser.new_context(base_url=app_url, **mobile) as context:
+        page = context.new_page()
+        use_question_answer_type(page, "unbounded")
+        page.goto("/")
+        add_players(page, list(answers))
+        page.locator('select[name="mode"]').select_option("question")
+        page.get_by_test_id("local-start").click()
+
+        answer = page.get_by_test_id("local-answer")
+        lock = page.get_by_test_id("local-lock-answer")
+        for index, (name, (entered, _)) in enumerate(answers.items()):
+            open_private_question(page, name)
+            expect(page.get_by_test_id("local-question-unbounded")).to_be_visible()
+            expect(page.get_by_test_id("local-question-range")).to_have_count(0)
+            expect(answer).to_have_attribute("type", "text")
+            expect(answer).to_have_value("")
+            assert answer.get_attribute("min") is None
+            assert answer.get_attribute("max") is None
+            assert answer.get_attribute("maxlength") is None
+            if index == 0:
+                answer.fill("4,5")
+                lock.click()
+                expect(answer).to_have_attribute("aria-invalid", "true")
+                expect(page.locator("#local-answer-error")).to_have_text("Svaret måste vara ett heltal.")
+            answer.fill(entered)
+            lock.click()
+            expect(answer).to_have_count(0)
+            if index == 0:
+                page.reload()
+
+        summary = page.get_by_test_id("local-question-summary")
+        for name, (_, expected) in answers.items():
+            row = summary.get_by_role("row").filter(has=page.get_by_role("rowheader", name=name, exact=True))
+            expect(row.get_by_role("cell")).to_have_text(expected)
+        expect_no_horizontal_scroll(page)
+
+
 def test_mobile_secret_vote_handoffs_and_group_result(app_url, chromium):
     browser, mobile = chromium
     expect = playwright_api.expect

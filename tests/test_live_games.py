@@ -125,11 +125,17 @@ def test_admin_authentication_and_logout_protect_active_game_data(app):
     assert browser.get("/admin/games").status_code == 401
 
 
-@pytest.mark.parametrize("answers", [(0, -5), ("Cia", "Alva")])
-def test_admin_shows_the_questions_and_submitted_answers(app, answers):
+@pytest.mark.parametrize(("answers", "answer_type"), [
+    ((0, -5), None),
+    (("Cia", "Alva"), None),
+    (("0", "-1234567890123456789012345678901234567890"), "unbounded"),
+])
+def test_admin_shows_the_questions_and_submitted_answers(app, answers, answer_type):
     browser = app.test_client()
+    answer_metadata = {"answerType": answer_type} if answer_type else {}
     report = {
         **QUESTION_ROUND,
+        **answer_metadata,
         "answers": [0, 5, 10],
         "players": [
             {**ROUND["players"][0], "answer": answers[0]},
@@ -151,6 +157,7 @@ def test_admin_shows_the_questions_and_submitted_answers(app, answers):
         "pairedWord": None,
         "question": report["question"],
         "alternativeQuestion": report["alternativeQuestion"],
+        **answer_metadata,
         "players": [
             {"name": "Alva", "role": "civil", "answer": answers[0]},
             {"name": "Bo", "role": "imposter", "answer": answers[1]},
@@ -164,9 +171,14 @@ def test_admin_shows_the_questions_and_submitted_answers(app, answers):
         assert "Kortinnehåll" not in html
         assert all(text in html for text in (report["question"], report["alternativeQuestion"]))
         assert all(text not in html for text in (ROUND_WORD, ROUND_HINT))
+        assert all(f"<bdi data-player-answer>{answer}</bdi>" in html for answer in answers)
 
 
-def test_older_question_reports_preserve_questions_and_locked_answers(app):
+@pytest.mark.parametrize("answer_metadata, answer", [
+    ({}, 0),
+    ({"answerType": "unbounded"}, "12345678901234567890"),
+])
+def test_older_question_reports_preserve_questions_and_locked_answers(app, answer_metadata, answer):
     browser = app.test_client()
     old_report = {key: value for key, value in QUESTION_ROUND.items() if key not in {"question", "alternativeQuestion"}}
     assert browser.put("/api/live-games", json=old_report, headers=FIRST_GAME).status_code == 204
@@ -176,12 +188,13 @@ def test_older_question_reports_preserve_questions_and_locked_answers(app):
 
     report = {
         **QUESTION_ROUND,
-        "players": [{**ROUND["players"][0], "answer": 0}, *ROUND["players"][1:]],
+        **answer_metadata,
+        "players": [{**ROUND["players"][0], "answer": answer}, *ROUND["players"][1:]],
     }
     assert browser.put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 204
     assert browser.put("/api/live-games", json=QUESTION_ROUND, headers=FIRST_GAME).status_code == 204
     game, = app.extensions["live_games"].snapshot()
-    assert game["players"][0]["answer"] == 0
+    assert game["players"][0]["answer"] == answer
 
     assert browser.put("/api/live-games", json={**old_report, "phase": "playing"}, headers=FIRST_GAME).status_code == 204
     assert browser.put("/api/live-games", json=QUESTION_ROUND, headers=FIRST_GAME).status_code == 204
@@ -189,13 +202,24 @@ def test_older_question_reports_preserve_questions_and_locked_answers(app):
     assert game["phase"] == "playing"
     assert game["question"] == QUESTION_ROUND["question"]
     assert game["alternativeQuestion"] == QUESTION_ROUND["alternativeQuestion"]
-    assert game["players"][0]["answer"] == 0
+    assert game.get("answerType") == answer_metadata.get("answerType")
+    assert game["players"][0]["answer"] == answer
 
 
-@pytest.mark.parametrize("answer", [True, None, 1.5, 2 ** 53, "Saknad spelare", []])
+@pytest.mark.parametrize("answer", [True, None, 1.5, 2 ** 53, "12345678901234567890", "Saknad spelare", []])
 def test_live_game_reporting_rejects_invalid_question_answers(app, answer):
     report = {
         **QUESTION_ROUND,
+        "players": [{**ROUND["players"][0], "answer": answer}, *ROUND["players"][1:]],
+    }
+    assert app.test_client().put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 400
+
+
+@pytest.mark.parametrize("answer", [1, "", "-0", "01", "+1", "1.5", "1e9", "9\n", "９", "Alva"])
+def test_live_game_reporting_requires_canonical_unbounded_integers(app, answer):
+    report = {
+        **QUESTION_ROUND,
+        "answerType": "unbounded",
         "players": [{**ROUND["players"][0], "answer": answer}, *ROUND["players"][1:]],
     }
     assert app.test_client().put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 400

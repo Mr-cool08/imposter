@@ -133,6 +133,7 @@
 .local-private-content .button { justify-self: start; }
 
 .local-answer-field { width: min(100%, 12rem); }
+.local-answer-field--unbounded { width: min(100%, 24rem); }
 
 .local-question-summary h1,
 .local-question-summary h2 { font-size: clamp(1.65rem, 5vw, 2.65rem); }
@@ -148,6 +149,7 @@
 .local-answer-table { table-layout: fixed; }
 .local-answer-table tbody th { color: var(--ink); }
 .local-answer-table--number :is(th, td):last-child { width: 5rem; text-align: end; }
+.local-answer-table--unbounded :is(th, td):last-child { width: 48%; text-align: end; }
 .local-answer-table tbody tr:last-child > * { border-bottom: 0; }
 
 .local-private-content[data-role] {

@@ -7,7 +7,7 @@ from datetime import UTC, datetime
 from hashlib import sha256
 from threading import Condition, Thread
 from time import monotonic
-from typing import NotRequired, TypeGuard, TypedDict
+from typing import Literal, NotRequired, TypeGuard, TypedDict
 
 from flask import Flask, abort, request
 
@@ -24,6 +24,7 @@ MAX_SAFE_INTEGER = 2 ** 53 - 1
 PHASES = {"roles", "playing"}
 BASE_ROLES = {"civil", "imposter", "joker", "undercover"}
 TOKEN_PATTERN = re.compile(r"[0-9a-f]{64}")
+DECIMAL_INTEGER_PATTERN = re.compile(r"0|-?[1-9][0-9]*")
 INVALID_TEXT_CHARACTERS = re.compile(r"[\x00-\x1f\x7f\ud800-\udfff]")
 
 
@@ -50,6 +51,7 @@ class LiveReport(TypedDict):
     players: list[LivePlayer]
     question: NotRequired[str]
     alternativeQuestion: NotRequired[str]
+    answerType: NotRequired[Literal["unbounded"]]
 
 
 def keep_question_progress(previous: LiveReport, report: LiveReport) -> None:
@@ -63,6 +65,13 @@ def keep_question_progress(previous: LiveReport, report: LiveReport) -> None:
     if "question" in previous:
         report.setdefault("question", previous["question"])
         report.setdefault("alternativeQuestion", previous["alternativeQuestion"])
+    # Keep unbounded strings separate from the names and integers in legacy reports.
+    if "answerType" in previous and "answerType" not in report:
+        report["answerType"] = previous["answerType"]
+        for player in players:
+            player.pop("answer", None)
+    elif "answerType" in report and "answerType" not in previous:
+        return
     for old_player, player in zip(old_players, players):
         if "answer" in old_player:
             player.setdefault("answer", old_player["answer"])
@@ -240,6 +249,9 @@ def register_live_games(app: Flask) -> None:
 
         question_mode = mode == "question"
         has_questions = "question" in report or "alternativeQuestion" in report
+        unbounded_answers = question_mode and report.get("answerType") == "unbounded"
+        if question_mode and "answerType" in report and (not unbounded_answers or not has_questions):
+            abort(400)
         roster: list[LivePlayer] = []
         for player in players:
             if not isinstance(player, dict):
@@ -252,7 +264,11 @@ def register_live_games(app: Flask) -> None:
                 if not has_questions:
                     abort(400)
                 answer = player["answer"]
-                if type(answer) is int and -MAX_SAFE_INTEGER <= answer <= MAX_SAFE_INTEGER:
+                if unbounded_answers:
+                    if not isinstance(answer, str) or DECIMAL_INTEGER_PATTERN.fullmatch(answer) is None:
+                        abort(400)
+                    entry["answer"] = answer
+                elif type(answer) is int and -MAX_SAFE_INTEGER <= answer <= MAX_SAFE_INTEGER:
                     entry["answer"] = answer
                 elif valid_text(answer, MAX_NAME_LENGTH):
                     entry["answer"] = answer
@@ -265,7 +281,9 @@ def register_live_games(app: Flask) -> None:
         names = {player["name"] for player in roster}
         if any("card" in player and not names.issuperset(player["card"]["partners"]) for player in roster):
             abort(400)
-        if any(isinstance(player.get("answer"), str) and player["answer"] not in names for player in roster):
+        if not unbounded_answers and any(
+            isinstance(player.get("answer"), str) and player["answer"] not in names for player in roster
+        ):
             abort(400)
 
         live_report: LiveReport = {
@@ -282,6 +300,8 @@ def register_live_games(app: Flask) -> None:
                 abort(400)
             live_report["question"] = question
             live_report["alternativeQuestion"] = alternative
+            if unbounded_answers:
+                live_report["answerType"] = "unbounded"
 
         if not games.record(key, live_report):
             abort(503)
