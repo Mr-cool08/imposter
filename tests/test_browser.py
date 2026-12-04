@@ -1233,15 +1233,16 @@ def open_private_question(page, name):
     return page.get_by_test_id("local-question-text").inner_text()
 
 
-def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_reload(admin_app_url, chromium):
+def test_admin_dashboard_follows_question_round_answers_after_reload(admin_app_url, chromium):
     browser, mobile = chromium
     expect = playwright_api.expect
     names = ["Anna", "Bo", "Cia"]
     with (
         browser.new_context(base_url=admin_app_url, **mobile) as player_context,
-        browser.new_context(base_url=admin_app_url) as admin_context,
+        browser.new_context(base_url=admin_app_url, viewport={"width": 390, "height": 844}) as admin_context,
     ):
         admin = open_admin_dashboard(admin_context)
+        games = admin.locator("#admin-games")
         page = player_context.new_page()
         pairs = use_question_answer_type(page, "integer")
         page.add_init_script('localStorage.setItem("imposter:localSettings", JSON.stringify({ mode: "question" }))')
@@ -1252,13 +1253,6 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
             route.abort()
 
         page.route("**/api/content/packs/**", block_pack)
-        reports = []
-
-        def record_report(request):
-            if request.method == "PUT" and urlsplit(request.url).path == "/api/live-games":
-                reports.append(request.post_data_json)
-
-        page.on("request", record_report)
         page.goto("/")
         expect(page.locator('select[name="mode"]')).to_have_value("question")
         expect(page.locator('select[name="mode"] option:checked')).to_have_text("Frågeimposter")
@@ -1266,9 +1260,24 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
         expect(page.locator(".category-groups")).to_be_hidden()
         all_questions = {pair[key] for pair in pairs for key in ("mainQuestion", "alternativeQuestion")}
         add_players(page, names)
+        expect(page.get_by_test_id("local-live-games-notice")).to_contain_text("frågor")
+        expect(page.get_by_test_id("local-live-games-notice")).to_contain_text("svar")
         with page.expect_response("**/api/live-games") as first_report:
             page.get_by_test_id("local-start").click()
         assert first_report.value.status == 204
+        assert page.request.get("/admin/games").status == 401
+
+        dealing, = admin.request.get("/admin/games").json()["games"]
+        admin.bring_to_front()
+        expect(games.locator("[data-game-mode]")).to_have_text("Frågeimposter", timeout=12000)
+        expect(games.locator("[data-phase]")).to_have_text("Svarar på frågor")
+        expect(games.locator("[data-main-question]")).to_have_text(dealing["question"])
+        expect(games.locator("[data-alternative-question]")).to_have_text(dealing["alternativeQuestion"])
+        expect(games.get_by_role("columnheader", name="Svar", exact=True)).to_be_visible()
+        expect(games.get_by_text("Ej svarat", exact=True)).to_have_count(len(names))
+        expect_no_horizontal_scroll(admin)
+        assert all("answer" not in player for player in dealing["players"])
+        page.bring_to_front()
 
         received = {}
         values = {}
@@ -1298,10 +1307,25 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
             value = (low, high, (low + high) // 2)[index]
             values[name] = value
             answer.fill(str(value))
-            page.get_by_test_id("local-lock-answer").click()
+            with page.expect_response(lambda response: (
+                urlsplit(response.url).path == "/api/live-games" and response.request.method == "PUT"
+                and response.request.post_data_json["players"][index].get("answer") == value
+            )) as answer_report:
+                page.get_by_test_id("local-lock-answer").click()
+            assert answer_report.value.status == 204
             expect(page.get_by_test_id("local-private-question")).to_have_count(0)
             if index == 0:
-                page.reload()
+                admin.bring_to_front()
+                expect(games.locator("[data-player-answer]")).to_have_text(str(value), timeout=12000)
+                expect(games.get_by_text("Ej svarat", exact=True)).to_have_count(len(names) - 1)
+                expect(games.locator("[data-phase]")).to_have_text("Svarar på frågor")
+                page.bring_to_front()
+                with page.expect_response("**/api/live-games") as restored_report:
+                    page.reload()
+                assert restored_report.value.status == 204
+                restored, = admin.request.get("/admin/games").json()["games"]
+                assert restored["id"] == dealing["id"]
+                assert restored["players"][0]["answer"] == value
 
         question_counts = Counter(received.values())
         assert sorted(question_counts.values()) == [1, 2]
@@ -1319,17 +1343,18 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
             expect(row.get_by_role("cell")).to_have_text(str(value))
         expect_no_horizontal_scroll(page)
 
-        playing = admin.wait_for_function("""async () => {
-            const { games } = await (await fetch('/admin/games')).json();
-            return games[0]?.phase === 'playing' && games[0];
-        }""", polling=100).json_value()
-        roster = [{"name": name, "role": "imposter" if name == imposter else "civil"} for name in names]
-        assert {entry["phase"] for entry in reports} == {"roles", "playing"}
-        for report in reports:
-            assert report == {
-                "mode": "question", "selectedMode": "question", "phase": report["phase"],
-                "word": None, "pairedWord": None, "players": roster,
-            }
+        admin.bring_to_front()
+        expect(games.locator("[data-phase]")).to_have_text("Spelar", timeout=12000)
+        expect(games.locator("[data-main-question]")).to_have_text(main)
+        expect(games.locator("[data-alternative-question]")).to_have_text(alternative)
+        expect(games.locator("[data-player-answer]")).to_have_text([str(values[name]) for name in names])
+        expect(games.get_by_text("Ej svarat", exact=True)).to_have_count(0)
+        roster = [
+            {"name": name, "role": "imposter" if name == imposter else "civil", "answer": values[name]}
+            for name in names
+        ]
+        playing, = admin.request.get("/admin/games").json()["games"]
+        assert playing["id"] == dealing["id"]
         assert playing["players"] == roster
         assert playing["mode"] == "question"
 
@@ -1342,6 +1367,8 @@ def test_mobile_question_round_keeps_answers_on_the_phone_and_resumes_after_relo
         expect(result.get_by_test_id("local-alternative-question")).to_have_text(alternative)
         expect(result.get_by_test_id("local-question-imposter")).to_contain_text(imposter)
         expect_vote_total(result.get_by_test_id("local-vote-result"), imposter, 2)
+        admin.bring_to_front()
+        expect(games.locator("[data-game-mode]")).to_have_count(0, timeout=12000)
         assert not pack_requests
 
 

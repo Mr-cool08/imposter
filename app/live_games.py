@@ -19,6 +19,8 @@ MAX_REPORT_BYTES = 256 * 1024
 MAX_NAME_LENGTH = 32
 MAX_WORD_LENGTH = 100
 MAX_HINT_LENGTH = 160
+MAX_QUESTION_LENGTH = 300
+MAX_SAFE_INTEGER = 2 ** 53 - 1
 PHASES = {"roles", "playing"}
 BASE_ROLES = {"civil", "imposter", "joker", "undercover"}
 TOKEN_PATTERN = re.compile(r"[0-9a-f]{64}")
@@ -36,6 +38,7 @@ class LivePlayer(TypedDict):
     name: str
     role: str
     card: NotRequired[LiveCard]
+    answer: NotRequired[int | str]
 
 
 class LiveReport(TypedDict):
@@ -45,6 +48,24 @@ class LiveReport(TypedDict):
     word: str | None
     pairedWord: str | None
     players: list[LivePlayer]
+    question: NotRequired[str]
+    alternativeQuestion: NotRequired[str]
+
+
+def keep_question_progress(previous: LiveReport, report: LiveReport) -> None:
+    old_players, players = previous["players"], report["players"]
+    old_roster = [(player["name"], player["role"]) for player in old_players]
+    roster = [(player["name"], player["role"]) for player in players]
+    if old_roster != roster:
+        return
+
+    # Older reports can arrive after newer answers have already been locked.
+    if "question" in previous:
+        report.setdefault("question", previous["question"])
+        report.setdefault("alternativeQuestion", previous["alternativeQuestion"])
+    for old_player, player in zip(old_players, players):
+        if "answer" in old_player:
+            player.setdefault("answer", old_player["answer"])
 
 
 @dataclass(frozen=True, slots=True)
@@ -102,6 +123,8 @@ class LiveGames:
             if existing and existing.report["phase"] == "playing" and report["phase"] == "roles":
                 report = existing.report
                 stamp = existing.updated_at
+            elif existing and existing.report["mode"] == report["mode"] == "question":
+                keep_question_progress(existing.report, report)
             self._games[key] = LiveGame(
                 id=key[:16], report=report,
                 started_at=existing.started_at if existing else stamp,
@@ -216,6 +239,7 @@ def register_live_games(app: Flask) -> None:
             abort(400)
 
         question_mode = mode == "question"
+        has_questions = "question" in report or "alternativeQuestion" in report
         roster: list[LivePlayer] = []
         for player in players:
             if not isinstance(player, dict):
@@ -224,21 +248,41 @@ def register_live_games(app: Flask) -> None:
             if not valid_text(name, MAX_NAME_LENGTH) or not isinstance(role, str) or role not in roles:
                 abort(400)
             entry: LivePlayer = {"name": name, "role": role}
-            if not question_mode and "card" in player:
+            if question_mode and "answer" in player:
+                if not has_questions:
+                    abort(400)
+                answer = player["answer"]
+                if type(answer) is int and -MAX_SAFE_INTEGER <= answer <= MAX_SAFE_INTEGER:
+                    entry["answer"] = answer
+                elif valid_text(answer, MAX_NAME_LENGTH):
+                    entry["answer"] = answer
+                else:
+                    abort(400)
+            elif not question_mode and "card" in player:
                 entry["card"] = read_card(player["card"], roles, len(players) - 1)
             roster.append(entry)
 
         names = {player["name"] for player in roster}
         if any("card" in player and not names.issuperset(player["card"]["partners"]) for player in roster):
             abort(400)
+        if any(isinstance(player.get("answer"), str) and player["answer"] not in names for player in roster):
+            abort(400)
 
-        if not games.record(key, {
+        live_report: LiveReport = {
             "phase": phase,
             "mode": mode,
             "selectedMode": selected_mode,
             "word": None if question_mode else optional_text(report.get("word"), MAX_WORD_LENGTH),
             "pairedWord": None if question_mode else optional_text(report.get("pairedWord"), MAX_WORD_LENGTH),
             "players": roster,
-        }):
+        }
+        if question_mode and has_questions:
+            question, alternative = report.get("question"), report.get("alternativeQuestion")
+            if not valid_text(question, MAX_QUESTION_LENGTH) or not valid_text(alternative, MAX_QUESTION_LENGTH):
+                abort(400)
+            live_report["question"] = question
+            live_report["alternativeQuestion"] = alternative
+
+        if not games.record(key, live_report):
             abort(503)
         return "", 204

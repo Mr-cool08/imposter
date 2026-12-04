@@ -757,6 +757,9 @@ def test_javascript_question_round_validates_turns_and_keeps_questions_private()
         let round = createRound(players, settings, [], [], rules, options);
         const testedAnswers = [min, max, min + 1];
         const asked = [];
+        assert.equal(round.liveStatus().question, mainQuestion);
+        assert.equal(round.liveStatus().alternativeQuestion, alternativeQuestion);
+        assert.equal(round.liveStatus().players.some(player => Object.hasOwn(player, "answer")), false);
         for (const [index, playerId] of ids.entries()) {
           const current = round.publicState();
           assert.equal(current.phase, "roles");
@@ -799,6 +802,9 @@ def test_javascript_question_round_validates_turns_and_keeps_questions_private()
             }
           }
           round = restoreTableRound(saved);
+          const reported = round.liveStatus().players;
+          assert.deepEqual(reported.filter(player => Object.hasOwn(player, "answer")).map(({ answer }) => answer),
+            testedAnswers.slice(0, index + 1));
         }
         assert.equal(asked.filter(question => question === alternativeQuestion).length, 1);
         assert.equal(asked.filter(question => question === mainQuestion).length, ids.length - 1);
@@ -819,7 +825,10 @@ def test_javascript_question_round_validates_turns_and_keeps_questions_private()
         const imposterId = ids[asked.indexOf(alternativeQuestion)];
         assert.deepEqual(round.liveStatus(), {
           mode: "question", selectedMode: "question", phase: "playing", word: null, pairedWord: null,
-          players: players.map(({ id, name }) => ({ name, role: id === imposterId ? "imposter" : "civil" })),
+          question: mainQuestion, alternativeQuestion,
+          players: players.map(({ id, name }, index) => ({
+            name, role: id === imposterId ? "imposter" : "civil", answer: testedAnswers[index],
+          })),
         });
 
         const earlyReveal = restoreTableRound(snapshot(round));
@@ -920,7 +929,10 @@ def test_javascript_player_question_accepts_only_roster_ids_and_restores_locked_
         assert.equal(round.publicState().result, null);
         assert.deepEqual(round.liveStatus(), {
           mode: "question", selectedMode: "question", phase: "playing", word: null, pairedWord: null,
-          players: players.map(({ id, name }) => ({ name, role: id === imposter.id ? "imposter" : "civil" })),
+          question: mainQuestion, alternativeQuestion,
+          players: players.map(({ id, name }, index) => ({
+            name, role: id === imposter.id ? "imposter" : "civil", answer: picked[index].name,
+          })),
         });
         round.act(first.id, "reveal_roles");
         assert.deepEqual(round.publicState().question, question);
@@ -979,7 +991,7 @@ def test_javascript_question_round_rolls_free_choice_independently_for_both_answ
             assert.equal(round.publicState().question.text, pair.mainQuestion);
             assert.equal(round.publicState().result, null);
             assert.equal(JSON.stringify(round.publicState()).includes(alternativeQuestion), false);
-            assert.equal(JSON.stringify(round.liveStatus()).includes(alternativeQuestion), false);
+            assert.equal(round.liveStatus().alternativeQuestion, alternativeQuestion);
             round.act(players[0].id, "reveal_roles");
             assert.equal(round.publicState().result.alternativeQuestion, alternativeQuestion);
             assert.equal(round.publicState().result.imposterId, imposterId);

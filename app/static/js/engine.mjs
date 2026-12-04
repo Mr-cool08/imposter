@@ -643,15 +643,20 @@ class Round {
     const { roster, profile, selected, chosen, table } = this.#round;
     if (!table || !TABLE_PHASES.has(this.#phase)) return null;
     const mode = profile.settings.mode;
+    const questionPair = mode === "question" ? chosen.questionPair : null;
     return {
       phase: this.#phase === "voting" ? "playing" : this.#phase,
       mode,
       selectedMode: selected.mode,
       word: chosen.word?.word ?? null,
       pairedWord: chosen.pairedWord?.word ?? null,
+      ...(questionPair ? { question: questionPair.mainQuestion, alternativeQuestion: questionPair.alternativeQuestion } : {}),
       players: roster.map(({ id, name }) => {
         const role = this.#role(id);
-        if (mode === "question") return { name, role };
+        if (questionPair) {
+          const answer = this.#questionAnswer(id);
+          return answer === undefined ? { name, role } : { name, role, answer };
+        }
         const { role: cardRole, word, hint, partners } = this.#card(id, role);
         const partnerNames = roster.filter((player) => partners.includes(player.id)).map((player) => player.name);
         return { name, role, card: { role: cardRole, word, hint, partners: partnerNames } };
@@ -678,11 +683,7 @@ class Round {
       question = {
         text: mainQuestion,
         ...(answerType === "player" ? { answerType } : {}),
-        answers: roster.map(({ id: playerId, name }) => {
-          const answer = this.#answers.get(playerId);
-          const value = answerType === "player" ? roster.find(({ id }) => id === answer).name : answer;
-          return { playerId, name, value };
-        }),
+        answers: roster.map(({ id: playerId, name }) => ({ playerId, name, value: this.#questionAnswer(playerId) })),
       };
     }
     const completed = {
@@ -729,6 +730,11 @@ class Round {
       investigation: result ? { ...result } : null,
       canGuess: this.#phase === "last_guess" && this.#guessPlayer === playerId && this.#guess === null,
     };
+  }
+
+  #questionAnswer(playerId) {
+    const answer = this.#answers.get(playerId);
+    return typeof answer === "string" ? this.#round.roster.find(({ id }) => id === answer).name : answer;
   }
 
   #role(playerId) {

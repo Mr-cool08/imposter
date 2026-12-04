@@ -49,6 +49,8 @@
 }
 
 .admin-game-words dd { font-size: 1rem; font-weight: 750; }
+.admin-game-questions { flex-direction: column; }
+.admin-game-questions dd, [data-player-answer] { overflow-wrap: anywhere; }
 .admin-players { width: 100%; border-collapse: collapse; }
 .admin-players th, .admin-players td {
   padding: .5rem .3rem;

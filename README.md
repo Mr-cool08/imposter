@@ -38,7 +38,7 @@ python3 -m venv .venv
 
 Ange `ADMIN_USERNAME` och `ADMIN_PASSWORD` i `.env` och starta om appen. Öppna sedan `/admin` och logga in. Vid drift över HTTPS sätter du även `ADMIN_COOKIE_SECURE=true`.
 
-Adminsidan uppdateras automatiskt och visar spelläge, fas, omgångens ord och spelarnas namn, roller och kortinnehåll. Om Chaos eller Random Imposters ger ett annat läge visas både det valda läget och det som spelas. Spelarna får information om rapporteringen innan de startar. Efter 90 sekunder utan kontakt visas omgången som **Frånkopplad**, tillsammans med tiden för den senaste uppdateringen. Uppgifterna sparas i upp till 24 timmar från senaste kontakt. När samma omgång rapporteras igen visas den som **Ansluten**. När spelarna visar rollerna eller avbryter omgången skickar spelet en begäran om att rensa uppgifterna.
+Adminsidan uppdateras automatiskt och visar spelläge, fas, omgångens ord och spelarnas namn, roller och kortinnehåll. För Frågeimposter visas huvudfrågan, imposterns fråga och spelarnas låsta svar. Om Chaos eller Random Imposters ger ett annat läge visas både det valda läget och det som spelas. Spelarna får information om rapporteringen innan de startar. Efter 90 sekunder utan kontakt visas omgången som **Frånkopplad**, tillsammans med tiden för den senaste uppdateringen. Uppgifterna sparas i upp till 24 timmar från senaste kontakt. När samma omgång rapporteras igen visas den som **Ansluten**. När spelarna visar rollerna eller avbryter omgången skickar spelet en begäran om att rensa uppgifterna.
 
 Adminfunktionen är avstängd tills båda inloggningsuppgifterna har angetts. Omgångar lagras i serverprocessens arbetsminne och försvinner vid omstart. Kör appen med en serverprocess för att se alla omgångar i samma vy.
 

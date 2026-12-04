@@ -35,6 +35,13 @@ ROUND = {
 }
 FIRST_GAME = {"Authorization": "Bearer " + "a" * 64}
 SECOND_GAME = {"Authorization": "Bearer " + "b" * 64}
+QUESTION_ROUND = {
+    **ROUND,
+    "mode": "question",
+    "selectedMode": "question",
+    "question": "Vad tycker du om stark mat?",
+    "alternativeQuestion": "Vad tycker du om sur mat?",
+}
 
 
 @pytest.fixture
@@ -118,34 +125,95 @@ def test_admin_authentication_and_logout_protect_active_game_data(app):
     assert browser.get("/admin/games").status_code == 401
 
 
-def test_admin_keeps_only_the_roster_and_status_for_question_rounds(app):
+@pytest.mark.parametrize("answers", [(0, -5), ("Cia", "Alva")])
+def test_admin_shows_the_questions_and_submitted_answers(app, answers):
     browser = app.test_client()
     report = {
-        **ROUND,
-        "mode": "question",
-        "selectedMode": "question",
-        "question": "Vad tycker du om stark mat?",
-        "alternativeQuestion": "Vad tycker du om sur mat?",
+        **QUESTION_ROUND,
         "answers": [0, 5, 10],
-        "players": [{**player, "answer": 5} for player in ROUND["players"]],
+        "players": [
+            {**ROUND["players"][0], "answer": answers[0]},
+            {**ROUND["players"][1], "answer": answers[1]},
+            ROUND["players"][2],
+        ],
     }
     assert browser.put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 204
+    assert browser.get("/admin/games").status_code == 401
+    assert report["question"] not in browser.get("/admin").get_data(as_text=True)
     assert login(browser).status_code == 303
 
     game, = browser.get("/admin/games").json["games"]
-    assert {key: game[key] for key in report if key in game} == {
+    assert {key: value for key, value in game.items() if key not in {"id", "startedAt", "updatedAt", "connected"}} == {
         "phase": "roles",
         "mode": "question",
         "selectedMode": "question",
         "word": None,
         "pairedWord": None,
-        "players": [{"name": player["name"], "role": player["role"]} for player in ROUND["players"]],
+        "question": report["question"],
+        "alternativeQuestion": report["alternativeQuestion"],
+        "players": [
+            {"name": "Alva", "role": "civil", "answer": answers[0]},
+            {"name": "Bo", "role": "imposter", "answer": answers[1]},
+            {"name": "Cia", "role": "civil"},
+        ],
     }
-    html = browser.get("/admin/games", headers={"Accept": "text/html"}).get_data(as_text=True)
-    assert "Frågeimposter" in html
-    assert "Svarar på frågor" in html
-    assert "Kortinnehåll" not in html
-    assert all(text not in html for text in (ROUND_WORD, ROUND_HINT, report["question"], report["alternativeQuestion"]))
+    for path in ("/admin", "/admin/games"):
+        html = browser.get(path, headers={"Accept": "text/html"}).get_data(as_text=True)
+        assert "Frågeimposter" in html
+        assert "Svarar på frågor" in html
+        assert "Kortinnehåll" not in html
+        assert all(text in html for text in (report["question"], report["alternativeQuestion"]))
+        assert all(text not in html for text in (ROUND_WORD, ROUND_HINT))
+
+
+def test_older_question_reports_preserve_questions_and_locked_answers(app):
+    browser = app.test_client()
+    old_report = {key: value for key, value in QUESTION_ROUND.items() if key not in {"question", "alternativeQuestion"}}
+    assert browser.put("/api/live-games", json=old_report, headers=FIRST_GAME).status_code == 204
+    game, = app.extensions["live_games"].snapshot()
+    assert "question" not in game
+    assert game["players"] == [{"name": player["name"], "role": player["role"]} for player in ROUND["players"]]
+
+    report = {
+        **QUESTION_ROUND,
+        "players": [{**ROUND["players"][0], "answer": 0}, *ROUND["players"][1:]],
+    }
+    assert browser.put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 204
+    assert browser.put("/api/live-games", json=QUESTION_ROUND, headers=FIRST_GAME).status_code == 204
+    game, = app.extensions["live_games"].snapshot()
+    assert game["players"][0]["answer"] == 0
+
+    assert browser.put("/api/live-games", json={**old_report, "phase": "playing"}, headers=FIRST_GAME).status_code == 204
+    assert browser.put("/api/live-games", json=QUESTION_ROUND, headers=FIRST_GAME).status_code == 204
+    game, = app.extensions["live_games"].snapshot()
+    assert game["phase"] == "playing"
+    assert game["question"] == QUESTION_ROUND["question"]
+    assert game["alternativeQuestion"] == QUESTION_ROUND["alternativeQuestion"]
+    assert game["players"][0]["answer"] == 0
+
+
+@pytest.mark.parametrize("answer", [True, None, 1.5, 2 ** 53, "Saknad spelare", []])
+def test_live_game_reporting_rejects_invalid_question_answers(app, answer):
+    report = {
+        **QUESTION_ROUND,
+        "players": [{**ROUND["players"][0], "answer": answer}, *ROUND["players"][1:]],
+    }
+    assert app.test_client().put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 400
+
+
+def test_live_game_reporting_requires_a_complete_question_pair(app):
+    report = {key: value for key, value in QUESTION_ROUND.items() if key != "alternativeQuestion"}
+    assert app.test_client().put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 400
+
+
+def test_live_game_reporting_requires_questions_with_answers(app):
+    report = {
+        **ROUND,
+        "mode": "question",
+        "selectedMode": "question",
+        "players": [{**ROUND["players"][0], "answer": 0}, *ROUND["players"][1:]],
+    }
+    assert app.test_client().put("/api/live-games", json=report, headers=FIRST_GAME).status_code == 400
 
 
 def test_disconnected_live_game_stays_visible_and_reconnects_on_the_same_row(app, monkeypatch):

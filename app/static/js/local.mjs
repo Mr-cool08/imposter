@@ -775,7 +775,8 @@ export function mountLocal(ctx) {
             ctx.setRoundActive(false);
             ctx.feedback("finish");
         } else {
-            liveGames?.updatePhase(round.phase === "voting" ? "playing" : round.phase);
+            if (action === "answer") liveGames?.updateStatus(round.liveStatus());
+            else liveGames?.updatePhase(round.phase === "voting" ? "playing" : round.phase);
             ctx.feedback("advance");
         }
         renderRound();

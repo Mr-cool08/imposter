@@ -2,12 +2,12 @@
   <p class="muted">{{ games|length }} {{ 'pågående omgång' if games|length == 1 else 'pågående omgångar' }}</p>
   <div class="admin-games-grid">
     {% for game in games %}
-      {% set show_cards = game.mode != 'question' %}
+      {% set is_question = game.mode == 'question' %}
       <article class="panel stack admin-game">
         <header class="split">
           <h2 data-game-mode="{{ game.mode }}">{{ translations.get('ui.mode.' ~ game.mode, game.mode) }}</h2>
           <span class="admin-phase" data-phase="{{ game.phase }}">
-            {{ 'Svarar på frågor' if game.mode == 'question' and game.phase == 'roles' else phase_names.get(game.phase, game.phase) }}
+            {{ 'Svarar på frågor' if is_question and game.phase == 'roles' else phase_names.get(game.phase, game.phase) }}
           </span>
         </header>
         <dl class="admin-game-meta">
@@ -36,7 +36,18 @@
             <dd><time data-game-updated datetime="{{ game.updatedAt }}">{{ game.updatedAt[:10] }} {{ game.updatedAt[11:19] }} UTC</time></dd>
           </div>
         </dl>
-        {% if game.word %}
+        {% if is_question and game.question %}
+        <dl class="admin-game-meta admin-game-words admin-game-questions">
+          <div>
+            <dt>Huvudfråga</dt>
+            <dd data-main-question><bdi>{{ game.question }}</bdi></dd>
+          </div>
+          <div>
+            <dt>Imposterns fråga</dt>
+            <dd data-alternative-question><bdi>{{ game.alternativeQuestion }}</bdi></dd>
+          </div>
+        </dl>
+        {% elif game.word %}
         <dl class="admin-game-meta admin-game-words">
           <div>
             <dt>{{ translations['local.card.word'] }}</dt>
@@ -55,7 +66,7 @@
             <tr>
               <th scope="col">Spelare ({{ game.players|length }})</th>
               <th scope="col">Roll</th>
-              {% if show_cards %}<th scope="col">Kortinnehåll</th>{% endif %}
+              <th scope="col">{{ translations['local.question.answerColumn'] if is_question else 'Kortinnehåll' }}</th>
             </tr>
           </thead>
           <tbody>
@@ -64,8 +75,14 @@
               <tr>
                 <td><bdi>{{ player.name }}</bdi></td>
                 <td data-role="{{ player.role }}">{{ translations.get('rules.roleName.' ~ player.role, player.role) }}</td>
-                {% if show_cards %}<td>
-                  {% if card %}
+                <td>
+                  {% if is_question %}
+                    {% if player.answer is defined %}
+                      <bdi data-player-answer>{{ player.answer }}</bdi>
+                    {% else %}
+                      <span class="muted">{{ 'Ej svarat' if game.question else 'Svar saknas' }}</span>
+                    {% endif %}
+                  {% elif card %}
                     {% if card.word %}
                     <span class="admin-card-detail">Ord</span>
                     <bdi data-card-word>{{ card.word }}</bdi>
@@ -86,7 +103,7 @@
                   {% else %}
                     <span class="muted">Kortuppgifter saknas</span>
                   {% endif %}
-                </td>{% endif %}
+                </td>
               </tr>
             {% endfor %}
           </tbody>

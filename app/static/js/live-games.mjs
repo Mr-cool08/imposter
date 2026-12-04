@@ -101,6 +101,11 @@ export function createLiveGameReporter() {
             active.status.phase = phase;
             refresh();
         },
+        updateStatus(status) {
+            if (!active || !status) return;
+            active.status = status;
+            refresh();
+        },
         refresh,
         finish,
         detach() {

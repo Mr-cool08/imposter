@@ -118,7 +118,7 @@
   "local.setup.title": "Spelinställningar",
   "local.setup.intro": "Lägg till spelare, välj spelläge och skicka runt mobilen när omgången börjar.",
   "local.setup.liveGames": "En administratör kan se omgångens spelläge, fas, ord, spelarnas namn och roller samt kortens innehåll. De senast rapporterade uppgifterna kan visas i upp till 24 timmar efter senaste kontakt, även om mobilen har kopplats från.",
-  "local.setup.liveQuestions": "En administratör kan se omgångens spelläge, fas och spelarnas namn och roller i upp till 24 timmar efter senaste kontakt. Frågorna och svaren stannar på mobilen.",
+  "local.setup.liveQuestions": "En administratör kan se omgångens spelläge, fas, båda frågorna, spelarnas namn och roller samt deras låsta svar. De senast rapporterade uppgifterna kan visas i upp till 24 timmar efter senaste kontakt, även om mobilen har kopplats från.",
   "local.setup.start": "Starta omgång",
   "local.setup.loading": "Förbereder omgången…",
   "local.players.title": "Spelare",
